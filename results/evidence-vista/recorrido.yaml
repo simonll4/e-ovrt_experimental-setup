@@ -7,7 +7,8 @@ pasos:
     claim: >
       El campeón zero-shot sobre 6.477 imágenes de tres fuentes independientes.
       La asimetría es estructural: person y helmet sólidas, vest débil, y
-      bare_head floja incluso en el especialista, que es donde menos mal rinde.
+      bare_head floja incluso en el contraste base-560, que sólo la detecta
+      mejor en una de las tres fuentes.
     cifra: "0,551"
     cifra_label: mAP50, bench_v3 completo
     cifra_nota: gdino-tiny-560 · 560 / 0,30

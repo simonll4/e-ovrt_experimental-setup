@@ -86,7 +86,7 @@ Desde la raíz de este repositorio, `python3 tools/evidence_runs.py sync` regene
 1. **Qué ve el detector sin entrenar** — `gdino-tiny-560`, campeón robusto a la fuente:
    **mAP50 0,551** sobre 6.477 imágenes de 3 fuentes independientes. La asimetría es
    estructural: `person`/`helmet` sólidas, `vest` débil, `bare_head` fuerte solo en el
-   especialista. → `bench_imagenes/`
+   especialista, y solo en `shel5k` (✎ 2026-11-23: en `bench_obra` empata con el campeón). → `bench_imagenes/`
 2. **Cómo conviene expresar la condición** — evidencia positiva + inferencia (E-IND)
    gana a los prompts directos de ausencia (E-DIR) en los dos niveles: a Nivel A por
    F1 con IC no solapados en `shel5k` (el gate pre-registrado **no se disparó** y

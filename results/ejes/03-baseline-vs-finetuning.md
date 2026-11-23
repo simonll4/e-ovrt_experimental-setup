@@ -33,6 +33,9 @@ Par de operación que hay que citar **siempre junto**: `image_size` **560** ·
 Especialista secundario: `gdino-base-560` para CR-02 / `bare_head` — recall CR-01
 **0,599 vs 0,308** del campeón.
 
+> ✎ 2026-11-23 — esa ventaja se midió en `shel5k`, que aporta el 99 % de las cajas de `bare_head`; en `bench_obra`
+> las dos combinaciones empatan, y la ventaja en `vest` no se distingue. Ver `bench_imagenes/index.md`, punto 2.
+
 ---
 
 ## Fine-tuning — la jornada E-04, cerrada

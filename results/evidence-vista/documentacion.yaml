@@ -64,7 +64,9 @@ metodo:
     quedo: >
       Un perfil operativo robusto a la fuente, y una asimetría que condiciona
       todo lo que viene después: persona y casco sólidas, chaleco débil y
-      cabeza descubierta fuerte solo en el contraste base-560.
+      cabeza descubierta floja. El contraste base-560 la detecta mejor, pero
+      solo en una de las tres fuentes: en obra curada rinde como el perfil
+      operativo.
     evidencia_href: /preguntas/que-detecta
     evidencia_label: ¿Qué detecta un modelo sin entrenar?
     terminos: [S1, B5, mAP50, person, helmet, vest, bare_head, OVD]
@@ -392,8 +394,11 @@ vocabulario:
         definicion: >
           Cabeza descubierta. Es la vía directa a CR-01 y la clase MÁS FLOJA del
           perfil operativo, bastante por debajo de vest. Sólo el modelo grande la detecta
-          con algo de solvencia, y ésa es UNA de las dos razones por las que hay
-          un especialista: la otra es vest, donde también rinde mejor. Los
+          con algo de solvencia, y sólo en SHEL5K, la fuente que aporta casi todas
+          las cajas de esta clase: en el estrato de obra curada rinde igual que el
+          perfil operativo. Ojo además con la caja: en obra curada la referencia
+          marca sólo la parte superior de la cabeza y en SHEL5K la cabeza entera,
+          así que el AP de obra curada subestima lo que se detecta. Los
           modelos de la familia YOLOE son directamente ciegos a esta clase.
       - id: canonical_v2
         termino: canonical_v2
@@ -623,8 +628,11 @@ vocabulario:
         termino: mAP50
         definicion: >
           La métrica del banco de IMÁGENES: precisión promedio por clase con
-          medio solapamiento exigido, promediada entre clases. No es comparable
-          con el F1 del banco de video: son niveles distintos.
+          medio solapamiento exigido, promediada entre clases. Cada clase se
+          evalúa sólo en los estratos que la anotan y, entre ellos, se pondera
+          por su cantidad de cajas de referencia: el agregado de chaleco sale
+          casi todo de un estrato y el de cabeza descubierta de otro. No es
+          comparable con el F1 del banco de video: son niveles distintos.
       - id: SDR
         termino: SDR
         definicion: >
@@ -689,7 +697,10 @@ vocabulario:
           subconjunto curado internamente de su dataset de origen, no un cuarto
           dataset. Se reporta siempre por estrato Y agregado, nunca sólo el
           agregado: uno de los tres es el 77 % de las imágenes y se lleva puesto
-          el promedio.
+          el promedio. Los estratos no anotan las mismas clases: uno no anota la
+          cabeza descubierta y otro no anota el chaleco, y cada clase se evalúa
+          sólo donde está anotada. Por eso tampoco se compara el mAP50 de un
+          estrato con el de otro: promedian clases distintas.
           ⚠ La misma palabra nombra otra cosa en el banco de VIDEO: ahí «estrato
           A» y «estrato B» son los dos bloques de material —el rodaje guionado y
           el lote de obra real— y son dos, no tres. Al leer «las campañas de

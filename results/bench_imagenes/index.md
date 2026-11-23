@@ -160,6 +160,13 @@ no un artefacto del denominador chico.
    (CR-02)** (0,582 vs 0,520 en `bench_obra`; en video, SDR CR-02 0,281→0,920 — T2).
    (✎ 2026-08-06: *la etiqueta anterior "especialista CR-02/`bare_head`" mezclaba
    los dos ejes* — `bare_head` es evidencia de CR-01, no de CR-02.)
+   ✎ **2026-11-23 — tres precisiones** (campaña final; ficha `bench_v3.md` de `e-ovrt_datasets`, «Qué anota cada
+   fuente y cómo se agrega»): (a) la ventaja en `bare_head` **es de `shel5k`**, que aporta el 99 % de las cajas de
+   esa clase; en `bench_obra` las dos combinaciones empatan (en la campaña final, 25 y 24 infractores detectados
+   de 60), así que «no era ruido de denominador chico» dice de más: el efecto se midió en una fuente. (b) La
+   ventaja en `vest` (0,582 vs 0,520, n=79) **no se distingue**: el intervalo de confianza de la diferencia
+   incluye el cero en `bench_obra` y en `chv`. (c) El mAP50 de `bench_obra` de la tabla de arriba promedia sus
+   dos particiones ponderadas por imágenes, y el agregado de `bench_v3` pondera por cajas: son dos reglas.
 3. **La familia YOLOE no sirve para CR-01**: AP 0,000 en `bare_head` en las cuatro
    variantes medidas (26x/26l/26s/26m); recall CR-01 0,000 en `26x` (0,049 en `26s`).
    Es rápida (43 ms) pero ciega a la condición que importa.

@@ -122,6 +122,68 @@ preguntas:
           - {nombre: Casco, prueba: IMG-01, celdas: [{clave: ap50_helmet, decimales: 3}]}
           - {nombre: Chaleco, prueba: IMG-01, celdas: [{clave: ap50_vest, decimales: 3}]}
           - {nombre: Cabeza descubierta, prueba: IMG-01, celdas: [{clave: ap50_bare_head, decimales: 3}]}
+      # Las tres fuentes no anotan las mismas clases: CHV no anota la cabeza descubierta y SHEL5K no
+      # anota el chaleco. Cada clase se evalúa solo en las fuentes que la anotan (una celda vacía es
+      # «no anotada»), y el agregado de arriba pondera esas fuentes por sus cajas de referencia.
+      # Análisis: docs, operacion/147.
+      - titulo: Por clase y por fuente, con el perfil operativo
+        informe: "§17.5.2"
+        columnas: [Obra curada, CHV, SHEL5K]
+        filas:
+          - nombre: Persona
+            prueba: IMG-01
+            celdas:
+              - - {etiqueta: partición de validación, clave: obra_val.person, decimales: 3}
+                - {etiqueta: partición de prueba, clave: obra_test.person, decimales: 3}
+              - {clave: chv.person, decimales: 3}
+              - {clave: shel5k.person, decimales: 3}
+          - nombre: Casco
+            prueba: IMG-01
+            celdas:
+              - - {etiqueta: partición de validación, clave: obra_val.helmet, decimales: 3}
+                - {etiqueta: partición de prueba, clave: obra_test.helmet, decimales: 3}
+              - {clave: chv.helmet, decimales: 3}
+              - {clave: shel5k.helmet, decimales: 3}
+          - nombre: Chaleco
+            prueba: IMG-01
+            celdas:
+              - - {etiqueta: partición de validación, clave: obra_val.vest, decimales: 3}
+                - {etiqueta: partición de prueba, clave: obra_test.vest, decimales: 3}
+              - {clave: chv.vest, decimales: 3}
+              - null
+          - nombre: Cabeza descubierta
+            prueba: IMG-01
+            celdas:
+              - - {etiqueta: partición de validación, clave: obra_val.bare_head, decimales: 3}
+                - {etiqueta: partición de prueba, clave: obra_test.bare_head, decimales: 3}
+              - null
+              - {clave: shel5k.bare_head, decimales: 3}
+        nota: >-
+          AP50. Cada clase se evalúa solo en las fuentes que la anotan: CHV no anota la cabeza
+          descubierta y SHEL5K no anota el chaleco. Por eso el agregado de chaleco sale casi todo de
+          CHV, y el de cabeza descubierta, casi todo de SHEL5K.
+      - titulo: La cabeza descubierta, fuente por fuente
+        informe: "§17.5.2"
+        columnas: [SHEL5K, Obra curada]
+        filas:
+          - nombre: gdino-tiny-560, el perfil operativo
+            prueba: IMG-01
+            celdas:
+              - - {etiqueta: AP50, clave: shel5k.bare_head, decimales: 3}
+                - {etiqueta: recall por evidencia directa, clave: shel5k.cr01_recall, decimales: 3}
+              - - {etiqueta: "recall, partición de validación", clave: obra_val.cr01_recall, decimales: 3}
+                - {etiqueta: "recall, partición de prueba", clave: obra_test.cr01_recall, decimales: 3}
+          - nombre: gdino-base-560, el contraste
+            prueba: IMG-02
+            celdas:
+              - - {etiqueta: AP50, clave: shel5k.bare_head, decimales: 3}
+                - {etiqueta: recall por evidencia directa, clave: shel5k.cr01_recall, decimales: 3}
+              - - {etiqueta: "recall, partición de validación", clave: obra_val.cr01_recall, decimales: 3}
+                - {etiqueta: "recall, partición de prueba", clave: obra_test.cr01_recall, decimales: 3}
+        nota: >-
+          La ventaja del contraste en cabeza descubierta se midió en SHEL5K, la fuente que aporta
+          casi todas las cajas de esa clase. En obra curada las dos combinaciones detectan casi lo
+          mismo.
       - titulo: Una clase nueva sin entrenar
         informe: "§17.5.2"
         columnas: [AP50]
@@ -136,6 +198,7 @@ preguntas:
     limites:
       - El perfil se eligió para estas combinaciones y estos materiales; no es una clasificación general de las familias de modelos.
       - Una clase nueva se agrega sin entrenar, pero no sin validar; la cabeza descubierta es la clase más floja del perfil.
+      - El agregado no pesa igual a las tres fuentes; el de chaleco sale casi todo de CHV y el de cabeza descubierta, de SHEL5K. Se lee junto con el detalle por fuente.
 
   # ---------------------------------------------------------------------------------------------
   - id: como-expresar
