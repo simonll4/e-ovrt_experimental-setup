@@ -8,6 +8,7 @@ import { useTargetQuery } from '../api/queries/platform'
 import { useCatalogPromptSets, useDatasets, useIngestPlugins } from '../api/queries/catalog'
 import { sourceLabel } from '../runview'
 import { ayudaDeClase, ayudaDeConjunto } from '../ayudaPrompts'
+import { umbralesQueActuan } from '../umbrales'
 import type { PromptSet } from '../types'
 
 /** Nombre legible de cada umbral del modelo. Las claves son de la API. */
@@ -113,14 +114,14 @@ export default function CatalogPage() {
               <dt>Dispositivo</dt>
               <dd>{target.model.device ?? '—'}</dd>
             </div>
-            {Object.entries(target.model.thresholds)
-              .filter(([, v]) => v != null)
-              .map(([k, v]) => (
-                <div key={k}>
-                  <dt>{UMBRAL_LABEL[k] ?? k}</dt>
-                  <dd>{dec2(Number(v))}</dd>
-                </div>
-              ))}
+            {/* Solo los umbrales que actúan en este adaptador: el servicio informa los
+                cuatro del esquema para cualquier modelo (ver umbrales.ts). */}
+            {umbralesQueActuan(target.model.adapter, target.model.thresholds).map(([k, v]) => (
+              <div key={k}>
+                <dt>{UMBRAL_LABEL[k] ?? k}</dt>
+                <dd>{dec2(v)}</dd>
+              </div>
+            ))}
           </dl>
           <p className="eo-cap">
             Estos valores son fijos por instancia. Para usar otro modelo hay que activar otra
