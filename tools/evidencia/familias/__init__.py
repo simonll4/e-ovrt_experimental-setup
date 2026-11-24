@@ -29,6 +29,7 @@ class Contexto:
     catalogo: dict[str, Prueba]
     avisar: Callable[[str], None] = print
     forzar: bool = False
+    enmienda: bool = False  # cambió una lectura derivada del pre-registro: se rehace solo eso
     solo: list[str] | None = None  # subconjunto de claves (clips, trabajos) para correr
     reagregar: bool = False  # no dispara corridas: re-evalúa y re-agrega lo que ya existe
     opciones: dict = field(default_factory=dict)  # opciones de una familia (p.ej. la toma en vivo)
@@ -45,6 +46,23 @@ class Contexto:
                 f"{prueba_id} no está completa (estado {resultado.get('estado')!r}): corréla antes"
             )
         return {k: v for k, v in carpeta.corridas().items() if v.get("estado") == "ok"}
+
+
+def identidad(spec: dict, donde: str) -> dict:
+    """La parte de `input` que pide la lectura por sujeto: `track_persons` y con qué asociador.
+
+    El asociador se declara SIEMPRE (`tracker: {type: ...}`). El plano de control tiene uno por
+    defecto, pero una prueba que no lo nombra dependería de ese valor: si cambia, el mismo
+    pre-registro mediría otra cosa sin que nada lo diga.
+    """
+    if not spec.get("track_persons"):
+        if spec.get("tracker"):
+            raise ValueError(f"{donde}: declara `tracker` sin `track_persons`")
+        return {}
+    if not (spec.get("tracker") or {}).get("type"):
+        raise ValueError(f"{donde}: la lectura por sujeto tiene que declarar su asociador "
+                         "(`tracker: {type: botsort | bytetrack | simple_iou}`)")
+    return {"track_persons": True, "tracker": dict(spec["tracker"])}
 
 
 FAMILIAS: dict[str, Callable[[Contexto, Prueba, Carpeta], dict]] = {}

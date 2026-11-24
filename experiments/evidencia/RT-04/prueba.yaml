@@ -54,7 +54,11 @@ receta:
   # cada toma lleva la calibración vigente en marcas.json; el driver la copia a toma.json y cuenta las tomas
   # por encuadre (pasó / aceptado sin pasar / sin calibrar). No excluye ninguna.
   sesiones: defensa/sesiones
-  sujeto: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+  # Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+  # La relectura por sujeto de cada toma pasa a usar BoT-SORT, el asociador de la plataforma. Las tomas, sus
+  # descartes y la lectura por escena no se tocan: se rehace solo la relectura (`correr RT-04 --enmienda`), y lo
+  # que había dado con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
+  sujeto: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
   # Ensayo aprobado de la demo (spec 2026-10-23 §9), para las tomas DEMO.
   ensayo_demo:
     escena: DEMO

@@ -4,7 +4,8 @@ Cada carpeta `<ID>/prueba.yaml` es el **pre-registro** de una prueba (doc 134 de
 qué mide, contra qué tabla del informe, con qué insumo y configuración (con sus huellas), qué
 se espera y qué veredicto puede salir. **Se commitea antes de correr y no se toca después**: el
 driver copia el pre-registro a su carpeta de resultados y, si cambia, se niega a seguir sobre
-la misma carpeta (`--forzar` archiva la anterior y deja constancia).
+la misma carpeta (`--forzar` archiva la anterior y deja constancia; `--enmienda` rehace solo la
+relectura por sujeto o las variantes, ver la enmienda del 2026-11-23).
 
 Los resultados quedan en `results/gen2/<ID>/` (`resultado.json`, `corridas.json`,
 `entorno.json`, `comandos.txt`, `logs/`). Esa carpeta se versiona; lo pesado (detecciones,
@@ -81,6 +82,42 @@ cuadros ciegos y propone una respuesta por cuadro (`propuestas_ia.json`), con un
 cambia cada respuesta y descarga el CSV. Después, `evidencia.sh revision-ciega cerrar` lo valida y lo
 deja en `results/gen2/ERR-01/revision_humana.csv`, con la propuesta de Claude al lado de la respuesta
 final. ERR-01 informa `asistida_por_ia` y `cambios_de_la_persona`.
+
+## Enmienda del 2026-11-23: el asociador de la lectura por sujeto (doc 134 §13.24)
+
+La lectura por sujeto necesita un asociador que le dé a cada persona una identidad en el tiempo. Hasta
+esta enmienda era uno propio, sin un documento que lo justificara. Se comparó con los asociadores
+publicados que trabajan solo con detecciones (SORT, ByteTrack, OC-SORT y BoT-SORT), con una regla
+escrita antes de medir, y la plataforma pasó a **BoT-SORT** sin re-identificación ni compensación de
+cámara, con los valores de su repositorio.
+
+- **Toda lectura por sujeto declara su asociador** en el pre-registro
+  (`control: {track_persons: true, tracker: {type: botsort}}`). El driver se niega a correr una
+  lectura por sujeto que no lo declare.
+- **22 pruebas enmendadas:** ALR-02, ALR-03, ALR-08 a ALR-14, DEN-02, DEN-04, DEN-06, DEN-07,
+  SEG-01, ERR-01, ERR-02, GT-02, VIS-01, RT-04, RT-06, RT-07 y RT-08. Reemplazan resultados que ya
+  tenían veredicto: lo anterior queda archivado al lado, no se borra.
+- **Una prueba nueva, `RT-10`:** una corrida en vivo por el bus leída por sujeto, y su relectura.
+  Mide que releer las detecciones guardadas da lo mismo que haber corrido por sujeto en vivo. El
+  catálogo pasa a **50**.
+- **No se repite ninguna inferencia ni ninguna toma.** Son relecturas de las detecciones que ya
+  existen. Las lecturas por escena no cambian, y no se vuelven a correr.
+- **El asociador anterior queda como contraste** (variante `asociador_anterior`) en ALR-02, ALR-08 y
+  las tres densidades, y como segunda fila en SEG-01 y ERR-01.
+- **La mejora es de juzgabilidad, no de asociación.** BoT-SORT abre un track recién cuando ve a la
+  persona con confianza 0,7. A quien no llega no se lo juzga por sujeto. Por eso toda cifra por
+  sujeto va con la fracción de detecciones de persona que quedó sin identidad (SEG-01 la mide).
+
+Dos maneras de rehacer una prueba que ya corrió:
+
+| Opción | Qué rehace | Qué archiva | Para qué pruebas |
+|---|---|---|---|
+| `correr <ID> --forzar` | la prueba entera | la carpeta completa, como `<ID>.descartada-<fecha>` | las que son solo relectura o análisis: ALR-02, ALR-08, DEN-02, DEN-04, DEN-06, DEN-07, SEG-01, ERR-01, ERR-02, GT-02, VIS-01 |
+| `correr <ID> --enmienda` | solo las variantes, o la relectura por sujeto de cada toma | lo reemplazado, en `<ID>/enmiendas/<fecha>/` | las que tienen inferencia o tomas que no se repiten: ALR-03, ALR-09 a ALR-14, RT-04, RT-06, RT-07, RT-08 |
+
+`--enmienda` exige que el pre-registro haya cambiado **solo** en la relectura. Si cambió algo más, se
+niega y pide `--forzar`. No carga ningún modelo: si no queda nada por inferir, la instancia activa no
+se toca.
 
 ## Las pruebas de contraste se regeneran (doc 134 §13.10)
 

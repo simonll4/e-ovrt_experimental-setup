@@ -1,39 +1,103 @@
 schema: prueba.gen2.v1
 id: DEN-07
-titulo: "Ganancia por identidad y costo de la densidad, con remuestreo pareado por clip"
+titulo: "Lo que aporta la identidad y lo que cuesta la densidad, con remuestreo pareado por clip"
 informe: ["Tabla 54 (fila «Identidad», F-96.4)", "§17.5.5"]
 fase: F5
 familia: analisis
 depende_de: [ALR-01, ALR-02, DEN-01, DEN-02, DEN-03, DEN-04, DEN-05, DEN-06]
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: las lecturas por sujeto (ALR-02, DEN-02/04/06) pasan a ser con BoT-SORT, y la diferencia entre sujeto y
+# escena se separa en sus partes con doce contrastes nuevos. Lo que esta prueba había dado con el asociador propio
+# de la primera versión (+0,058 a 30 fps; el intervalo excluía el cero en 2 de 4 cadencias) queda archivado.
 pregunta: >
-  ¿La ganancia por identidad (sujeto contra escena a la misma densidad) excluye el cero en cada
-  densidad? ¿Y la pérdida por densidad?
+  ¿La lectura por sujeto supera a la de escena en cada cadencia, y el intervalo excluye el cero? De esa
+  diferencia, ¿cuánto se debe a sostener la falta por persona (identidad) y cuánto a que el asociador no
+  juzga a las personas que el detector ve con poca confianza (juzgabilidad)? ¿Y cuánto cuesta bajar la cadencia?
 gen1:
-  result_id: (doc 96, revisión adversarial)
-  doc: operacion/96
+  result_id: (medición de desarrollo del 2026-11-23)
+  doc: operacion/148
   referencia:
-    fuente: docs/operacion/datos/96-critica-verificacion.json (GT anterior)
+    fuente: >
+      docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (den07): el mismo remuestreo (`_boot_delta`, 10.000 réplicas, semilla 96) sobre las evaluaciones de la
+      medición de desarrollo y las de ALR-01 y DEN-01/03/05 de la Victus.
     valores:
-      "R1−T1.obs": 0.005385
-      "R3−T1.obs": -0.050271
-      "R5−T1.obs": -0.142579
-      "R2−G1.obs": -0.063906
-      "R4−G1.obs": -0.054577
-      "R6−G1.obs": -0.187642
-      "R2−T1.obs": 0.076939
-      "G1−T1.obs": 0.140845
-      "R2−R1.obs": 0.071554
-      "R4−R3.obs": 0.136538
-      "R6−R5.obs": 0.095782
-diferencia_esperada: >
-  La generación 1 se calculó contra el GT anterior; con el GT corregido cambian T1 (0,789 → 0,841)
-  y G1 (0,930 → 0,899), así que los deltas no pueden coincidir. Se comparan al lado.
+      "R1−T1.obs": -0.094311
+      "R1−T1.excluye_0": false
+      "R3−T1.obs": -0.12183
+      "R3−T1.excluye_0": false
+      "R5−T1.obs": -0.225195
+      "R5−T1.excluye_0": true
+      "R2−G1.obs": -0.111474
+      "R2−G1.excluye_0": true
+      "R4−G1.obs": -0.135552
+      "R4−G1.excluye_0": true
+      "R6−G1.obs": -0.255224
+      "R6−G1.excluye_0": true
+      "G1−T1.obs": 0.114644
+      "G1−T1.excluye_0": true
+      "R2−R1.obs": 0.097481
+      "R2−R1.excluye_0": true
+      "R4−R3.obs": 0.100922
+      "R4−R3.excluye_0": false
+      "R6−R5.obs": 0.084615
+      "R6−R5.excluye_0": false
+      "G1−T1p.obs": 0.072871
+      "G1−T1p.excluye_0": false
+      "R2−R1p.obs": 0.04375
+      "R2−R1p.excluye_0": false
+      "R4−R3p.obs": 0.057767
+      "R4−R3p.excluye_0": false
+      "R6−R5p.obs": 0.065079
+      "R6−R5p.excluye_0": false
+      "T1p−T1.obs": 0.041773
+      "T1p−T1.excluye_0": false
+      "R1p−R1.obs": 0.053731
+      "R1p−R1.excluye_0": false
+      "R3p−R3.obs": 0.043155
+      "R3p−R3.excluye_0": false
+      "R5p−R5.obs": 0.019536
+      "R5p−R5.excluye_0": false
+      "G1−G1a.obs": 0.056673
+      "G1−G1a.excluye_0": false
+      "R2−R2a.obs": 0.012981
+      "R2−R2a.excluye_0": false
+      "R4−R4a.obs": 0.007172
+      "R4−R4a.excluye_0": false
+      "R6−R6a.obs": 0.022581
+      "R6−R6a.excluye_0": false
 esperado: >
-  Mismo método, misma semilla y mismos 10.000 remuestreos que el 96-critica. Con el GT corregido
-  la ganancia G1 − T1 baja de +0,141 a +0,058 (piloto 134): puede dejar de excluir el cero.
-veredictos_posibles: [equivalente_con_diferencia, otra_combinacion]
+  Idéntico a la medición de desarrollo: mismas evaluaciones, mismo método y misma semilla.
+  Cuatro lecturas, por cadencia (30 · 4,29 · 2,00 · 1,15 fps):
+  sujeto − escena, tal como se informan: 0,115 [0,011; 0,233] · 0,097 [0,008; 0,201] · 0,101 [-0,024; 0,222] · 0,085 [-0,016; 0,190]; excluye el cero en 2 de 4.
+  Identidad sola (sujeto − escena con persona ≥ 0,70): 0,073 [0,000; 0,160] · 0,044 [0,000; 0,104] · 0,058 [-0,056; 0,165] · 0,065 [-0,035; 0,174]; en 0 de 4.
+  Juzgabilidad sola (escena con persona ≥ 0,70 − escena): 0,042 [-0,058; 0,149] · 0,054 [-0,049; 0,165] · 0,043 [0,000; 0,119] · 0,020 [0,000; 0,043]; en 0 de 4.
+  BoT-SORT − asociador anterior: 0,057 [0,000; 0,128] · 0,013 [0,000; 0,040] · 0,007 [-0,086; 0,080] · 0,023 [-0,060; 0,111]; en 0 de 4.
+  Es un análisis descriptivo: las cifras ya se vieron en desarrollo. No se promete que ningún intervalo excluya el cero.
+diferencia_esperada: null
+veredictos_posibles: [identico, equivalente_con_diferencia]
+config:
+  campanas: >
+    T1/R1/R3/R5 = escena a 30, 4,29, 2,00 y 1,15 fps. G1/R2/R4/R6 = sujeto con BoT-SORT. El sufijo «p» es la
+    escena con la regla que no juzga a una persona vista con menos de 0,70 de confianza. El sufijo «a» es el
+    sujeto con el asociador anterior.
 receta:
-  campanas: {T1: ALR-01, R1: DEN-01, R3: DEN-03, R5: DEN-05, G1: ALR-02, R2: DEN-02, R4: DEN-04, R6: DEN-06}
+  campanas:
+    T1: ALR-01
+    R1: DEN-01
+    R3: DEN-03
+    R5: DEN-05
+    G1: ALR-02
+    R2: DEN-02
+    R4: DEN-04
+    R6: DEN-06
+    T1p: {prueba: ALR-02, variante: escena_persona_070}
+    R1p: {prueba: DEN-02, variante: escena_persona_070}
+    R3p: {prueba: DEN-04, variante: escena_persona_070}
+    R5p: {prueba: DEN-06, variante: escena_persona_070}
+    G1a: {prueba: ALR-02, variante: asociador_anterior}
+    R2a: {prueba: DEN-02, variante: asociador_anterior}
+    R4a: {prueba: DEN-04, variante: asociador_anterior}
+    R6a: {prueba: DEN-06, variante: asociador_anterior}
   contrastes:
     - ["R1−T1", T1, R1]
     - ["R3−T1", T1, R3]
@@ -41,11 +105,22 @@ receta:
     - ["R2−G1", G1, R2]
     - ["R4−G1", G1, R4]
     - ["R6−G1", G1, R6]
-    - ["R2−T1", T1, R2]
     - ["G1−T1", T1, G1]
     - ["R2−R1", R1, R2]
     - ["R4−R3", R3, R4]
     - ["R6−R5", R5, R6]
+    - ["G1−T1p", T1p, G1]
+    - ["R2−R1p", R1p, R2]
+    - ["R4−R3p", R3p, R4]
+    - ["R6−R5p", R5p, R6]
+    - ["T1p−T1", T1, T1p]
+    - ["R1p−R1", R1, R1p]
+    - ["R3p−R3", R3, R3p]
+    - ["R5p−R5", R5, R5p]
+    - ["G1−G1a", G1a, G1]
+    - ["R2−R2a", R2a, R2]
+    - ["R4−R4a", R4a, R4]
+    - ["R6−R6a", R6a, R6]
   n_boot: 10000
   semilla: 96
 salida: e-ovrt_experimental-setup/results/gen2/DEN-07/

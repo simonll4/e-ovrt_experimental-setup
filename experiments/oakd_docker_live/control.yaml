@@ -10,6 +10,10 @@ run:
 input:
   type: bus
   track_persons: true
+  # El asociador de la plataforma (ADR-021, 2026-11-23). Se declara para que el ensayo no dependa
+  # del valor por defecto del plano de control.
+  tracker:
+    type: botsort
   bus:
     endpoint: tcp://mp-gdino-tiny-560:5557
     topics:

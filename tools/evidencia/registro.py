@@ -14,8 +14,11 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 from datetime import UTC, datetime
 from pathlib import Path
+
+import yaml
 
 from .catalogo import Prueba
 from .entorno import Entorno
@@ -23,6 +26,11 @@ from .entorno import Entorno
 
 class PreRegistroCambiado(RuntimeError):
     """El `prueba.yaml` cambió después de que la prueba empezó a correr."""
+
+
+# Lectura derivada de cada familia: la parte de la receta que se relee sobre lo ya corrido
+# (las mismas detecciones, las mismas sesiones) sin repetir la inferencia ni las tomas.
+LECTURAS_DERIVADAS = {"clips": "variantes", "rodaje": "sujeto"}
 
 
 def ahora() -> str:
@@ -49,24 +57,92 @@ class Carpeta:
 
     # --- pre-registro -----------------------------------------------------------------
 
-    def preparar(self, *, forzar: bool = False) -> None:
-        """Copia el pre-registro. Si la copia existente difiere, no se sigue (salvo `forzar`)."""
+    def preparar(self, *, forzar: bool = False, enmienda: bool = False) -> None:
+        """Copia el pre-registro. Si la copia existente difiere, no se sigue, salvo que se pida:
+
+        - `enmienda`: cambió solo una lectura derivada (las variantes de una prueba de clips, la
+          relectura por sujeto de una de tomas). Se archiva lo que esa lectura había dado y se
+          rehace; lo demás (la inferencia, las sesiones importadas) queda como está.
+        - `forzar`: se archiva la carpeta entera y la prueba empieza de cero.
+        """
         self.dir.mkdir(parents=True, exist_ok=True)
         copia = self.dir / "prueba.yaml"
         original = self.prueba.ruta.read_text(encoding="utf-8")
         if copia.is_file() and copia.read_text(encoding="utf-8") != original:
-            if not forzar:
+            if enmienda:
+                self._enmendar(copia)
+            elif not forzar:
                 raise PreRegistroCambiado(
                     f"{self.prueba.id}: el pre-registro cambió después de empezar a correr "
                     f"({copia} difiere de {self.prueba.ruta}). Una prueba no se re-ajusta: "
-                    "volvé el prueba.yaml a como estaba, o usá --forzar para archivar la carpeta "
-                    "actual y empezar de cero (queda constancia)."
+                    "volvé el prueba.yaml a como estaba. Si es una enmienda declarada, usá --enmienda "
+                    "(rehace solo las lecturas derivadas que cambiaron) o --forzar (archiva la carpeta "
+                    "actual y empieza de cero). De las dos queda constancia."
                 )
-            archivo = self.dir.with_name(f"{self.prueba.id}.descartada-{ahora().replace(':', '')}")
-            os.replace(self.dir, archivo)
-            self.dir.mkdir(parents=True)
-            self.comando(f"--forzar: la carpeta anterior se archivó en {archivo.name}")
+            else:
+                archivo = self.dir.with_name(f"{self.prueba.id}.descartada-{ahora().replace(':', '')}")
+                os.replace(self.dir, archivo)
+                self.dir.mkdir(parents=True)
+                self.comando(f"--forzar: la carpeta anterior se archivó en {archivo.name}")
         escribir_atomico(copia, original)
+
+    def _enmendar(self, copia: Path) -> None:
+        """Rehace solo la lectura derivada que cambió; lo que había dado queda en `enmiendas/<fecha>/`.
+
+        Exige que el resto de la receta sea idéntico: si cambió algo más (el modelo, los prompts, la
+        regla principal, los clips), no es una relectura y hay que empezar de cero con `--forzar`.
+        El veredicto confirmado se va con el resultado archivado: lo rehecho se vuelve a firmar.
+        """
+        clave = LECTURAS_DERIVADAS.get(self.prueba.familia)
+        if clave is None:
+            raise PreRegistroCambiado(
+                f"{self.prueba.id}: la familia {self.prueba.familia!r} no tiene lecturas derivadas. "
+                "Para rehacerla entera con el pre-registro nuevo, --forzar."
+            )
+        vieja = (yaml.safe_load(copia.read_text(encoding="utf-8")) or {}).get("receta") or {}
+        nueva = self.prueba.receta
+        otras = sorted(k for k in set(vieja) | set(nueva) if k != clave and vieja.get(k) != nueva.get(k))
+        if otras:
+            raise PreRegistroCambiado(
+                f"{self.prueba.id}: --enmienda solo rehace `receta.{clave}`, y el pre-registro cambió "
+                f"también {otras}. Para rehacer la prueba entera, --forzar."
+            )
+        marca = ahora().replace(":", "")
+        archivo = self.dir / "enmiendas" / marca
+        archivo.mkdir(parents=True)
+        shutil.copyfile(copia, archivo / "prueba.yaml")
+        for nombre in ("resultado.json", "metrics.json"):
+            if (self.dir / nombre).is_file():
+                os.replace(self.dir / nombre, archivo / nombre)
+        crudo = (json.loads(self._corridas_path.read_text(encoding="utf-8"))
+                 if self._corridas_path.is_file() else None)
+        registros = (crudo or {}).get("corridas", {})
+        retirado: dict = {}
+        if clave == "variantes":
+            antes = {v["nombre"]: v.get("control") for v in vieja.get("variantes") or []}
+            ahora_ = {v["nombre"]: v.get("control") for v in nueva.get("variantes") or []}
+            rehechas = sorted(n for n in antes if antes[n] != ahora_.get(n))
+            for nombre in rehechas:
+                if (self.dir / "variantes" / nombre).is_dir():
+                    (archivo / "variantes").mkdir(exist_ok=True)
+                    os.replace(self.dir / "variantes" / nombre, archivo / "variantes" / nombre)
+                for clave_corrida, reg in registros.items():
+                    previo = (reg.get("variantes") or {}).pop(nombre, None)
+                    if previo is not None:
+                        retirado.setdefault(clave_corrida, {})[nombre] = previo
+            detalle = (f"variantes que se rehacen o se retiran: {rehechas or 'ninguna'}; "
+                       f"nuevas: {sorted(set(ahora_) - set(antes)) or 'ninguna'}")
+        else:
+            cambio = vieja.get(clave) != nueva.get(clave)
+            if cambio:
+                for clave_corrida, reg in registros.items():
+                    if reg.get(clave) is not None:
+                        retirado[clave_corrida] = reg.pop(clave)
+            detalle = f"`{clave}` {'se rehace' if cambio else 'no cambió'} ({len(retirado)} registros retirados)"
+        escribir_json(archivo / "corridas_retiradas.json", retirado)
+        if crudo is not None:
+            escribir_json(self._corridas_path, crudo)
+        self.comando(f"--enmienda: {detalle}. Lo anterior quedó en enmiendas/{marca}/")
 
     # --- corridas ---------------------------------------------------------------------
 

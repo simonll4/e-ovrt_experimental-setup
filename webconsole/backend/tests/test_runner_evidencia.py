@@ -315,6 +315,25 @@ async def test_replay_conserva_track_persons_de_la_config(tmp_path):
     assert config["input"]["path"] != "/placeholder"
 
 
+async def test_replay_conserva_el_tracker_de_la_config(tmp_path):
+    """Si la config pide un algoritmo de identidad, el replay lo conserva (2026-11-23)."""
+    control = FakeControl()
+    config_botsort = {**SUBJECT_CONTROL_CONFIG,
+                      "input": {**SUBJECT_CONTROL_CONFIG["input"], "tracker": {"type": "botsort"}}}
+    await run_experiment(
+        _manifest({"media": MEDIA_RUN, "control": CONTROL_REPLAY}),
+        media_backend=FakeMedia(),
+        control_backend=control,
+        now=NOW,
+        load_config=_loader({"media.yaml": MEDIA_CONFIG, "control.yaml": config_botsort}),
+        resolve_run_dir=lambda plane, run_id: tmp_path / f"{plane}_runs" / run_id,
+        dest_root=tmp_path / "consolidado",
+    )
+    entrada = control.launched[0][0]["input"]
+    assert entrada["tracker"] == {"type": "botsort"}
+    assert entrada["track_persons"] is True
+
+
 async def test_replay_sin_track_persons_no_lo_agrega(tmp_path):
     control = FakeControl()
     await run_experiment(

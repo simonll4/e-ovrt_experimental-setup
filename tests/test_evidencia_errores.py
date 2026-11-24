@@ -51,7 +51,7 @@ def test_reumbral_relee_por_carpeta_y_la_variante_tambien(banco):  # noqa: F811
     receta = {"tipo": "reumbral", "reusa": "ALR-01", "umbral": 0.35, "clips": ["a_p1_c02", "a_p1_c03"],
               "control": {"patrones": "cr01_cr02_v2", "activos": ["CR-01", "CR-02"]},
               "variantes": [{"nombre": "sujeto", "control": {"patrones": "cr01_cr02_v2_subject",
-                                                              "activos": ["CR-01", "CR-02"], "track_persons": True}}]}
+                                                              "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}}}]}
     ruta = _prueba(banco.ws.parent / "cat10" / "ALR-10", "ALR-10", receta=receta, depende_de=["ALR-01"])
     p10 = cat.cargar_prueba(ruta)
     c10 = Carpeta(banco, p10)

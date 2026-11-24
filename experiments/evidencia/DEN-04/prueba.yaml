@@ -1,28 +1,48 @@
 schema: prueba.gen2.v1
 id: DEN-04
-titulo: "Densidad de evidencia: sujeto, stride 15 (R4)"
-informe: ["Tabla 54 (densidad)", "§17.5.5"]
+titulo: "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 15 cuadros (2,00 fps; R4)"
+informe: ["Tabla 54", "§17.5.5"]
 fase: F5
 familia: clips
 depende_de: [DEN-03]
-pregunta: "Con las detecciones de DEN-03, ¿la ganancia por identidad sobrevive a 2,00 fps?"
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: la identidad por sujeto la asigna BoT-SORT. Lo que esta prueba había dado con el asociador propio
+# de la primera versión (F1 0,812, firmada idéntica) queda archivado (`DEN-04.descartada-…`) y se
+# vuelve a medir como la variante `asociador_anterior`.
+pregunta: "Con las detecciones de DEN-03 (2,00 fps), ¿cuánto da la lectura por sujeto con BoT-SORT, y cuánto aporta la identidad?"
 gen1:
-  result_id: r4_gdinotiny560_v2short_subject_s15
-  doc: operacion/96
-  evals: results/clip_bench/r4_gdinotiny560_v2short_subject_s15/evals
-  clips_gt_corregido: [a_p1_c05, a_p2_c01, a_p2_c02, a_p2_c05, a_p7_c02, a_p7_c03, a_p8_c01, a_p9_c08]
+  result_id: (medición de desarrollo del 2026-11-23)
+  doc: operacion/148
   referencia:
-    fuente: docs/operacion/datos/134-piloto-gt02-sensibilidad-bordes/gt02_todas_gt_corregido.json (R4)
-    valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 26, missed: 7,
-              false_positives: 5, re_alerts: 8, sub_threshold: 0, recall_micro: 0.787879,
-              precision_micro: 0.83871, f1_micro: 0.8125, neg_false_positives: 0}
-esperado: "Igual a la generación 1 re-evaluada con el GT corregido (F1 0,813)."
-veredictos_posibles: [identico, equivalente_con_diferencia, otra_combinacion]
-config: {pattern_set: cr01_cr02_v2_subject, granularidad: subject (input.track_persons), stride: 15}
+    fuente: >
+      docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (DEN-04, principal): esta misma lectura en la PC de desarrollo, sobre las detecciones de DEN-03
+      de la Victus. No es evidencia: es lo que la Victus tiene que reproducir.
+    valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 25, missed: 8, false_positives: 3, re_alerts: 6, sub_threshold: 0, recall_micro: 0.757576, precision_micro: 0.892857, f1_micro: 0.819672, neg_false_positives: 0}
+esperado: >
+  Idéntico a la medición de desarrollo (F1 0,820, 25 de 33).
+  La memoria del asociador se define en milisegundos y se lleva a cuadros con la cadencia del flujo: a 2,00 fps
+  recuerda un track perdido durante un segundo, igual que a 30 fps.
+  `asociador_anterior` tiene que dar lo que esta prueba dio antes de la enmienda (F1 0,812).
+  `escena_persona_070` es la lectura por escena sin juzgar a una persona vista con menos de 0,70 de confianza
+  (F1 0,762): contra ella se mide lo que aporta la identidad sola (DEN-07).
+diferencia_esperada: null
+veredictos_posibles: [identico, equivalente_con_diferencia]
+config: {pattern_set: cr01_cr02_v2_subject, granularidad: por sujeto (input.track_persons), asociador: BoT-SORT (input.tracker.type botsort), stride: 15}
 receta:
   tipo: reuso
   reusa: DEN-03
   clips: rodaje
-  control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+  control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+  variantes:
+    - nombre: asociador_anterior
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: simple_iou}}
+      gen1:
+        fuente: esta prueba antes de la enmienda (firmada idéntica); recalculada en docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json
+        valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 26, missed: 7, false_positives: 5, re_alerts: 8, sub_threshold: 0, recall_micro: 0.787879, precision_micro: 0.83871, f1_micro: 0.8125, neg_false_positives: 0}
+    - nombre: escena_persona_070
+      control: {patrones: cr01_cr02_v2_sens_persona070, activos: [CR-01, CR-02]}
+      gen1:
+        fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (DEN-04, escena_persona_070)
+        valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 24, missed: 9, false_positives: 6, re_alerts: 3, sub_threshold: 0, recall_micro: 0.727273, precision_micro: 0.8, f1_micro: 0.761905, neg_false_positives: 0}
   timeout_s: 900
 salida: e-ovrt_experimental-setup/results/gen2/DEN-04/

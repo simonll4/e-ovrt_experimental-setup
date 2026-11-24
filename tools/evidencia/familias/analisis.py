@@ -32,11 +32,19 @@ from . import Contexto, errores, familia
 # --- DEN-07 ---------------------------------------------------------------------------
 
 
-def _cargar_evals(ctx: Contexto, prueba_id: str) -> dict:
-    """clip -> conteos, como `cargar()` del 96-critica (desde la carpeta de la gen 2)."""
+def _cargar_evals(ctx: Contexto, campana) -> dict:
+    """clip -> conteos, como `cargar()` del 96-critica (desde la carpeta de la gen 2).
+
+    `campana` es el ID de una prueba (su lectura principal) o `{prueba, variante}` (una de sus
+    variantes, que guarda sus evaluaciones en `variantes/<nombre>/evals`)."""
+    prueba_id, variante = (campana, None) if isinstance(campana, str) else (campana["prueba"], campana.get("variante"))
     ctx.corridas_completas(prueba_id)  # exige que la prueba esté completa
+    raiz = ctx.ent.resultados / prueba_id
+    evals = raiz / "variantes" / variante / "evals" if variante else raiz / "evals"
+    if not evals.is_dir():
+        raise FileNotFoundError(f"{prueba_id}: no están las evaluaciones de {variante or 'la lectura principal'} ({evals})")
     out = {}
-    for p in sorted((ctx.ent.resultados / prueba_id / "evals").glob("eval_*.json")):
+    for p in sorted(evals.glob("eval_*.json")):
         e = json.loads(p.read_text(encoding="utf-8"))
         cid = e.get("scenario_id") or p.stem.replace("eval_", "")
         out[cid] = {

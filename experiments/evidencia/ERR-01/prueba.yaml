@@ -1,47 +1,68 @@
 schema: prueba.gen2.v1
 id: ERR-01
-titulo: "Anatomía de las falsas alarmas por sujeto en obra real"
+titulo: "Anatomía de las falsas alarmas por sujeto en obra real, con BoT-SORT y con el asociador anterior"
 informe: ["§17.5.4", "§18.3", "§17.5.7"]
 fase: F5
 familia: analisis
 depende_de: [ALR-07, ALR-08]
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: la campaña principal analiza las falsas alarmas de ALR-08 con BoT-SORT, y una segunda campaña las del
+# asociador propio de la primera versión, con la misma taxonomía. La muestra para la revisión a ciegas se saca de
+# la principal, con otra semilla: hay que revisarla de nuevo. Lo que esta prueba había dado (las 323, firmada
+# idéntica, con su revisión del 2026-10-31) queda archivado (`ERR-01.descartada-…`).
 pregunta: >
-  De las falsas alarmas por sujeto en los 11 clips negativos de obra real, ¿cuántas se deben a
-  cada causa: una persona que no está en la referencia, un atributo no observable, una falta
-  real, el EPP no detectado, el EPP detectado fuera de la región que evalúa la regla, el EPP
-  disputado entre dos personas o detectado de forma intermitente? ¿Cuántas de más agrega la
-  fragmentación de identidad (la misma persona alertada con varios tracks)? ¿Cómo se reparten por
-  tamaño de la persona (en píxeles del cuadro y de la entrada del modelo) y por iluminación?
+  De las falsas alarmas por sujeto en los 11 clips negativos de obra real, ¿cuántas se deben a cada causa:
+  una persona que no está en la referencia, un atributo no observable, una falta real, el EPP no detectado,
+  el EPP detectado fuera de la región que evalúa la regla, el EPP disputado entre dos personas o detectado
+  de forma intermitente? ¿Cuántas de más agrega la fragmentación de identidad? Y al pasar del asociador
+  anterior a BoT-SORT, ¿qué causas bajan y cuáles no?
 gen1:
-  result_id: (piloto 137)
-  doc: operacion/137
+  result_id: (medición de desarrollo del 2026-11-23)
+  doc: operacion/148
   referencia:
     fuente: >
-      docs/operacion/datos/137-sondeo-falsas-alarmas-obra-real/piloto_gen1.py: este mismo código
-      (tools/evidencia/familias/errores.py) sobre las alertas, la traza y las identidades de I2 de la
-      generación 1 (2026-10-29). Cuenta exactamente las 323 del evaluador.
+      docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (err, ERR-01): este mismo código (`tools/evidencia/familias/errores.py`) en la PC de desarrollo,
+      sobre las alertas y la traza de la medición de desarrollo. Las cifras de `asociador_anterior.` son las que
+      esta prueba tenía firmadas antes de la enmienda.
     valores:
-      principal.falsas_alarmas: 323
-      principal.F-sin-persona: 84
-      principal.F-parcial: 15
-      principal.U: 21
+      principal.falsas_alarmas: 137
+      principal.F-sin-persona: 2
+      principal.F-parcial: 1
+      principal.U: 6
       principal.V: 1
-      principal.P-no-detectado: 109
-      principal.P-fuera-region: 0
-      principal.P-disputado: 8
-      principal.P-intermitente: 85
-      principal.alertas_extra_por_fragmentacion: 93
+      principal.P-no-detectado: 49
+      principal.P-fuera-region: 1
+      principal.P-disputado: 0
+      principal.P-intermitente: 77
+      principal.alertas_extra_por_fragmentacion: 38
       principal.discrepancias_reconstruccion: 0
+      asociador_anterior.falsas_alarmas: 323
+      asociador_anterior.F-sin-persona: 84
+      asociador_anterior.F-parcial: 15
+      asociador_anterior.U: 21
+      asociador_anterior.V: 1
+      asociador_anterior.P-no-detectado: 109
+      asociador_anterior.P-fuera-region: 0
+      asociador_anterior.P-disputado: 8
+      asociador_anterior.P-intermitente: 85
+      asociador_anterior.alertas_extra_por_fragmentacion: 93
+      asociador_anterior.discrepancias_reconstruccion: 0
+      contraste.delta_falsas_alarmas: -186
 esperado: >
-  Idéntico al piloto si ALR-07/08 reproducen la generación 1 (doc 133: inferencia bit a bit igual
-  en la Victus) y la identidad que pone la plataforma coincide con la reconstruida en todas las
-  alertas (`discrepancias_reconstruccion` = 0; si no es 0, la prueba lo informa y se revisa a mano).
-  Como el piloto ya miró estas detecciones, esto es un análisis DESCRIPTIVO: el pre-registro fija la
-  taxonomía, las reglas de mayoría y la muestra ANTES de mirar cuadros (VIS-01), no una predicción.
-  Revisión humana: la muestra (hasta 5 por causa, semilla fija) se revisa a ciegas con los cuadros
-  de VIS-01; la concordancia (acuerdo y kappa sobre la causa gruesa) se agrega al resultado cuando
-  `revision_humana.csv` está completo. Una F que la persona ve como persona no es desacuerdo: es una
-  persona que la referencia no anotó, y se informa aparte.
+  Idéntico a la medición de desarrollo. De 323 a 137
+  falsas alarmas. Lo que baja: las alertas sobre algo que no es una persona anotada
+  (99 → 3),
+  el atributo no observable (21 → 6) y el EPP no detectado
+  (109 → 49). Lo que casi no baja: el EPP detectado de
+  forma intermitente (85 → 77). Es el perfil de no
+  juzgar a quien el detector ve mal, no el de asociar mejor.
+  La identidad que pone la plataforma tiene que coincidir con la reconstruida en todas las alertas
+  (`discrepancias_reconstruccion` = 0 en las dos campañas).
+  Es un análisis DESCRIPTIVO: el pre-registro fija la taxonomía, las reglas de mayoría y la muestra, no una predicción.
+  Revisión humana: la muestra (hasta 5 por causa, semilla fija) se revisa a ciegas con los cuadros de VIS-01,
+  asistida por IA y validada por una persona (docs/contexto/REVISION-CIEGA-ASISTIDA.md). La concordancia se
+  agrega al resultado cuando `revision_humana.csv` está completo.
+diferencia_esperada: null
 veredictos_posibles: [identico, equivalente_con_diferencia]
 config:
   taxonomia: doc 137 §3.1 (docstring de tools/evidencia/familias/errores.py)
@@ -56,7 +77,17 @@ receta:
       alertas: {prueba: ALR-08}
       escena: {prueba: ALR-07}
       patrones: cr01_cr02_v2_subject
+      tracker: {type: botsort}
       tamano_entrada: 560
       clips: internet
-  muestra: {campana: principal, por_causa: 5, semilla: 20261029}
+    asociador_anterior:
+      detecciones: ALR-07
+      alertas: {prueba: ALR-08, variante: asociador_anterior}
+      escena: {prueba: ALR-07}
+      patrones: cr01_cr02_v2_subject
+      tracker: {type: simple_iou}
+      tamano_entrada: 560
+      clips: internet
+  contraste: {base: asociador_anterior, comparada: principal}
+  muestra: {campana: principal, por_causa: 5, semilla: 20261123}
 salida: e-ovrt_experimental-setup/results/gen2/ERR-01/

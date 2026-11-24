@@ -338,10 +338,16 @@ def _reused_media_usable(media_summary: dict) -> bool:
 def _replay_input(loaded_input: Any, detections_path: str) -> dict:
     """`input` del replay: el detections.jsonl de la corrida de medios. Conserva
     `track_persons` (identidad por sujeto, doc 89) si la config lo declara; sin
-    eso, el pattern set por sujeto correria sin identidad y en silencio."""
+    eso, el pattern set por sujeto correria sin identidad y en silencio.
+
+    Conserva tambien `tracker` (que algoritmo asigna la identidad, 2026-11-23): sin
+    eso, una prueba que pide BoT-SORT correria con el asociador por defecto y el
+    resultado se atribuiria al tracker equivocado, tambien en silencio."""
     new_input: dict = {"type": "media_jsonl", "path": detections_path}
-    if isinstance(loaded_input, dict) and "track_persons" in loaded_input:
-        new_input["track_persons"] = loaded_input["track_persons"]
+    if isinstance(loaded_input, dict):
+        for clave in ("track_persons", "tracker"):
+            if clave in loaded_input:
+                new_input[clave] = loaded_input[clave]
     return new_input
 
 

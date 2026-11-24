@@ -324,6 +324,9 @@ pruebas:
       "P2/reflective/blanca lisa/cr02": "CR-02 como el guion — P2, frase «reflective vest», remera blanca lisa"
       "P2/reflective/blanca lisa/fraccion_vest": "Fracción de cuadros en que el detector ve un chaleco en el torso (mediana) — P2, frase «reflective vest», remera blanca lisa"
       "P2/reflective/blanca lisa/racha_vest_s": "Racha más larga en que el detector ve un chaleco — P2, frase «reflective vest», remera blanca lisa"
+  RT-10:
+    pregunta: que-se-construyo
+    que_midio: "Si una corrida en vivo leída por sujeto pierde eventos en el bus y si, releída, produce exactamente las mismas alertas con las mismas identidades."
   SEG-01:
     pregunta: obra-real
     que_midio: "Cuántas veces el seguidor le cambia la identidad a una misma persona, en el rodaje y en obra real."

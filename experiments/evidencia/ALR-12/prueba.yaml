@@ -8,6 +8,13 @@ familia: clips
 # Corregido el mismo día, también antes de correr nada: dos datos del texto estaban mal (YOLOE no usa un umbral
 # de caja aparte; YOLOE-26s sí tiene una medición en el banco de imágenes, la línea de base del ajuste fino). La
 # pregunta, la receta y el sentido del pronóstico no cambian.
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: la variante `sujeto` pasa a usar BoT-SORT, el asociador de la plataforma. La lectura por escena no se
+# toca ni se repite la inferencia: se rehace solo esa relectura (`correr ALR-12 --enmienda`), y lo que había dado
+# con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
+# No hay medición de desarrollo: las detecciones de YOLOE-26s están solo en la Victus. Pronóstico, antes de correr:
+# los umbrales de BoT-SORT (0,6 y 0,7) están en la escala de puntajes de otro detector; si YOLOE-26s ve a las
+# personas con menos confianza que GDINO, quedarán más sin juzgar y la lectura por sujeto perderá episodios.
 pregunta: >
   ¿Cuántas falsas alarmas produce YOLOE-26s sobre los 13 clips de obra real, por escena y por sujeto? El
   campeón da 26 por escena (ALR-07) y 323 por sujeto (ALR-08), y la causa más frecuente es el EPP que el
@@ -45,6 +52,6 @@ receta:
   control: {patrones: cr01_cr02_v2, activos: [CR-01, CR-02]}
   variantes:
     - nombre: sujeto
-      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
   timeout_s: 7200  # v06_c01 dura 6 min a 30 fps
 salida: e-ovrt_experimental-setup/results/gen2/ALR-12/

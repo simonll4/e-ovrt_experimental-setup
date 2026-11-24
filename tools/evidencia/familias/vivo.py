@@ -28,7 +28,7 @@ from ..entorno import contenedor_de, docker_compose
 from ..herramientas import escribir_yaml, resumen_control, resumen_media, ruta_video
 from ..huellas import armar_prompts, sha256_archivo
 from ..registro import Carpeta, ahora, escribir_json
-from . import Contexto, familia, preparar_modelo
+from . import Contexto, familia, identidad, preparar_modelo
 from .clips import experiment_id_de, slug_de
 from .imagenes import _correr_medios
 
@@ -87,8 +87,7 @@ def _control_live(ctx: Contexto, receta: dict, nombre: str, *, alert_bus: bool) 
                     "save_summary_json": True},
         "logging": {"level": "INFO"},
     }
-    if spec.get("track_persons"):
-        config["input"]["track_persons"] = True
+    config["input"].update(identidad(spec, nombre))
     if alert_bus:
         config["alert_bus"] = {"enabled": True, "endpoint": "tcp://0.0.0.0:5558", "hwm": 1000,
                                "wait_for_subscriber_ms": 10000}
@@ -160,8 +159,9 @@ def _rt02(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
     objetivo = preparar_modelo(ctx, r, carpeta)
     prompts, constancia = armar_prompts(r["prompts"], ctx.ent.repo)
     clip = r["clip"]
+    base = f"gen2_{prueba.id.lower().replace('-', '')}"  # RT-02 -> gen2_rt02, como siempre
     if not carpeta.corrida_ok("vivo"):
-        nombre = f"gen2_rt02_vivo_{clip}"
+        nombre = f"{base}_vivo_{clip}"
         dir_gen = ctx.ent.generados / prueba.id / nombre
         media_path = escribir_yaml(dir_gen / "media.yaml", {
             "ingest": {"plugin": "video_file", "config": {
@@ -179,16 +179,15 @@ def _rt02(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
         carpeta.guardar_corrida("vivo", reg)
     vivo = carpeta.corrida_ok("vivo")
     if not vivo:
-        raise RuntimeError(f"RT-02: la corrida en vivo falló: {carpeta.corridas()['vivo'].get('error')}")
+        raise RuntimeError(f"{prueba.id}: la corrida en vivo falló: {carpeta.corridas()['vivo'].get('error')}")
     if not carpeta.corrida_ok("relectura"):
-        nombre = f"gen2_rt02_relectura_{clip}"
+        nombre = f"{base}_relectura_{clip}"
         dir_gen = ctx.ent.generados / prueba.id / nombre
         spec = r["control"]
         control_cfg = _control_live(ctx, r, nombre, alert_bus=False)
         control_cfg["run"]["scenario"] = "DBE"
-        control_cfg["input"] = {"type": "media_jsonl", "path": "(la completa el runner de la consola)"}
-        if spec.get("track_persons"):
-            control_cfg["input"]["track_persons"] = True
+        control_cfg["input"] = {"type": "media_jsonl", "path": "(la completa el runner de la consola)",
+                                **identidad(spec, nombre)}
         control_path = escribir_yaml(dir_gen / "control.yaml", control_cfg)
         reg = _lanzar(ctx, prueba, carpeta, nombre, {
             "media": {"service": "media-plane", "config": vivo["media_config"], "mode": "run",
@@ -198,7 +197,7 @@ def _rt02(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
         carpeta.guardar_corrida("relectura", reg)
     relectura = carpeta.corrida_ok("relectura")
     if not relectura:
-        raise RuntimeError(f"RT-02: la relectura falló: {carpeta.corridas()['relectura'].get('error')}")
+        raise RuntimeError(f"{prueba.id}: la relectura falló: {carpeta.corridas()['relectura'].get('error')}")
     a = ctx.ent.control_runs / vivo["control_run_id"]
     b = ctx.ent.control_runs / relectura["control_run_id"]
     comparacion = {}
@@ -211,6 +210,10 @@ def _rt02(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
                 "bus_dropped_events": caidos,
                 "eventos_de_patron": comparacion["pattern_events.jsonl"]["vivo"],
                 "alertas": comparacion["alerts.jsonl"]["vivo"]}
+    if r["control"].get("track_persons"):
+        # Por sujeto, la clave de estado lleva la identidad: cuántas distintas alertaron en vivo.
+        metricas["sujetos_con_alerta"] = len({a.get("subject_key") for a in _leer_jsonl(a / "alerts.jsonl")
+                                              if a.get("event_type") == "alert_event"})
     carpeta.escribir("evals/paridad.json", {"volatiles": VOLATILES, "comparacion": comparacion,
                                             "resumen_control_vivo": resumen_c})
     carpeta.escribir("configuracion.json", {"prompts": constancia, "modelo_cargado": objetivo})
@@ -499,7 +502,7 @@ def _agregar_talert(raiz: Path) -> dict:
             "second_plus": st(resto)}
 
 
-_PRUEBAS = {"RT-01": _rt01, "RT-02": _rt02, "RT-03": _toma, "DIST-01": _dist01}
+_PRUEBAS = {"RT-01": _rt01, "RT-02": _rt02, "RT-03": _toma, "RT-10": _rt02, "DIST-01": _dist01}
 
 
 @familia("vivo")

@@ -6,6 +6,9 @@ fase: F5
 familia: analisis
 depende_de: [ALR-01, ALR-02, ALR-03, ALR-04, ALR-05, ALR-06, ALR-07, ALR-08, DEN-01, DEN-02, DEN-03,
              DEN-04, DEN-05, DEN-06]
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# La receta no cambia, pero sus campañas por sujeto (G1, R2, R4, R6, I2) pasan a ser con BoT-SORT: las conclusiones
+# C1, C6 y C8 se evalúan de nuevo sobre esas alertas (`correr GT-02 --forzar`). Lo anterior queda archivado.
 pregunta: >
   Si los bordes del GT estuvieran corridos hasta ±0,5 / ±1 / ±2 s, ¿en qué fracción de las
   referencias simuladas se sostiene cada conclusión comparativa del informe?

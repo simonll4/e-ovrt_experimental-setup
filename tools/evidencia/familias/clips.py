@@ -36,7 +36,7 @@ from ..herramientas import (
 )
 from ..huellas import armar_prompts, sha256_archivo
 from ..registro import Carpeta, ahora
-from . import Contexto, familia, preparar_modelo
+from . import Contexto, familia, identidad, preparar_modelo
 
 TIMEOUT_S = 3600.0
 TOLERANCIA_STRIDE = 2  # mismo guard que 96-costo-tiempo-real-runner.py
@@ -113,8 +113,7 @@ def _config_control(ctx: Contexto, spec: dict, nombre: str, descripcion: str) ->
     if not patrones.is_file():
         raise FileNotFoundError(f"pattern set inexistente: {patrones}")
     entrada: dict = {"type": "media_jsonl", "path": "(la completa el runner de la consola)"}
-    if spec.get("track_persons"):
-        entrada["track_persons"] = True
+    entrada.update(identidad(spec, nombre))
     config = {
         "run": {"id": None, "scenario": "DBE", "name": nombre, "description": descripcion},
         "input": entrada,
@@ -237,7 +236,11 @@ def correr(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
     origen: dict = {}
     if tipo == "inferencia":
         prompts_payload, constancia_prompts = armar_prompts(r["medios"]["prompts"], ent.repo)
-        if not ctx.reagregar:
+        # El modelo se prepara solo si queda algún clip por inferir. Releer una variante (una enmienda,
+        # o retomar una corrida a la que le faltan variantes) no usa el detector: activar la instancia
+        # cambiaría el modelo cargado en la GPU sin necesidad.
+        falta_inferir = any((carpeta.corridas().get(c) or {}).get("estado") != "ok" for c in clips)
+        if not ctx.reagregar and falta_inferir:
             objetivo = preparar_modelo(ctx, r, carpeta)
     elif tipo in ("reuso", "reumbral"):
         origen = ctx.corridas_completas(r["reusa"])
@@ -248,6 +251,9 @@ def correr(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
         }
     else:
         raise ValueError(f"{prueba.id}: tipo de receta inválido {tipo!r}")
+    if objetivo is None:
+        # Sin inferencia en esta pasada, queda la constancia del modelo con que se infirió.
+        objetivo = (carpeta.leer("configuracion.json") or {}).get("modelo_cargado")
     carpeta.escribir("configuracion.json", {
         "tipo": tipo,
         "clips": clips,

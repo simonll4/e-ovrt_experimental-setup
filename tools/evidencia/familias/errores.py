@@ -144,14 +144,25 @@ def cargar_referencia(xml: Path) -> dict[int, list[tuple]]:
     return por_cuadro
 
 
-def rastrear(detecciones: Path, salida: Path) -> Path:
-    """Identidad por cuadro reconstruida (cacheada: el stream de entrada no cambia)."""
+def rastrear(detecciones: Path, salida: Path, tracker: dict | None = None) -> Path:
+    """Identidad por cuadro reconstruida (cacheada: el stream de entrada no cambia).
+
+    `tracker` es la sección `input.tracker` de la config del control (`{type, params}`); sin ella,
+    el asociador de la plataforma. Tiene que ser el MISMO que el de las alertas que se analizan: si
+    no, la reconstrucción no coincide con el `subject_key` de cada alerta (lo detecta
+    `discrepancias_reconstruccion`). El tipo va en el nombre del archivo cacheado, para que dos
+    asociadores no compartan caché.
+    """
+    from eovrt_control.trackers import DEFAULT_TRACKER
+
+    tipo = (tracker or {}).get("type") or DEFAULT_TRACKER
+    salida = salida.with_name(f"{salida.stem}.{tipo}{salida.suffix}")
     if salida.is_file() and salida.stat().st_mtime >= Path(detecciones).stat().st_mtime:
         return salida
     from eovrt_control.tools.track_detections import track_event_stream
 
     salida.parent.mkdir(parents=True, exist_ok=True)
-    track_event_stream(Path(detecciones), salida)
+    track_event_stream(Path(detecciones), salida, tracker=tipo, **((tracker or {}).get("params") or {}))
     return salida
 
 
@@ -490,7 +501,8 @@ def campana(ctx: Contexto, prueba: Prueba, nombre: str, spec: dict) -> tuple[lis
             continue
         referencia = cargar_referencia(ent.banco / "annotations" / f"{clip}.xml")
         rastreado = rastrear(Path(reg_det["detecciones"]),
-                             ent.trabajo / prueba.id / nombre / "rastreado" / f"{clip}.jsonl")
+                             ent.trabajo / prueba.id / nombre / "rastreado" / f"{clip}.jsonl",
+                             spec.get("tracker"))
         run = ent.control_runs / reg_suj["control_run_id"]
         evaluacion = json.loads((ctx.carpeta(spec["alertas"]["prueba"]).dir / reg_suj["eval"]).read_text())
         contadas = {u["alert_id"] for u in evaluacion.get("unexpected_alerts") or []}
@@ -620,33 +632,69 @@ def _agregar_fragmentacion(por_clip: dict[str, dict]) -> dict:
     }
 
 
+def _sin_provisionales(cuadros: dict[int, dict]) -> tuple[int, int]:
+    """Quita de cada cuadro a las personas con identidad provisional (sin track informado) y
+    devuelve (personas-cuadro, de ellas sin identidad). Una identidad de un solo cuadro no es un
+    track: contarla inflaría los cambios de identidad con algo que el asociador nunca siguió."""
+    from eovrt_control.trackers import is_untracked
+
+    total = sin_identidad = 0
+    for cuadro in cuadros.values():
+        personas = cuadro.get("personas") or {}
+        total += len(personas)
+        for track in [t for t in personas if is_untracked(t)]:
+            del personas[track]
+            sin_identidad += 1
+    return total, sin_identidad
+
+
 def fragmentacion(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
+    """Fragmentación de identidad, por asociador.
+
+    `receta.asociadores` es `{nombre: {type, params}}`. El primero es el de la plataforma y sus
+    métricas van sin prefijo (`rodaje.cobertura`); los demás son contrastes y llevan el nombre
+    adelante (`asociador_anterior.rodaje.cobertura`).
+    """
     r = prueba.receta
     ent = ctx.ent
+    asociadores = r.get("asociadores") or {"plataforma": r.get("tracker")}
     resultados, metricas, resumen_filas = {}, {}, []
     gen1 = (prueba.gen1.get("referencia") or {}).get("valores") or {}
-    for banco, pid in r["bancos"].items():
-        corridas = ctx.corridas_completas(pid)
-        por_clip, por_escenario = {}, defaultdict(dict)
-        for clip in clips_de(ent, "rodaje" if banco == "rodaje" else "internet"):
-            reg = corridas.get(clip)
-            if not reg:
-                raise RuntimeError(f"{prueba.id}: {pid} no tiene la corrida de {clip}")
-            gt_json = json.loads((ent.gt_banco / f"{clip}.json").read_text(encoding="utf-8"))
-            xml = ent.banco / "annotations" / f"{clip}.xml"
-            rastreado = rastrear(Path(reg["detecciones"]), ent.trabajo / prueba.id / banco / f"{clip}.jsonl")
-            res = fragmentacion_clip(cargar_referencia(xml), leer_cuadros(rastreado),
-                                     float(gt_json.get("fps_nominal") or 30), float(r.get("iou", IOU_SEGUIMIENTO)))
-            res["escenario"] = gt_json.get("scenario")
-            res["sha256_referencia"] = sha256_archivo(xml)
-            por_clip[clip] = res
-            por_escenario[res["escenario"]][clip] = res
-        agregado = _agregar_fragmentacion(por_clip)
-        agregado["por_escenario"] = {k: _agregar_fragmentacion(v) for k, v in sorted(por_escenario.items(), key=lambda x: str(x[0]))}
-        resultados[banco] = {"agregado": agregado, "por_clip": por_clip}
-        for k in ("cobertura", "cambios_de_identidad", "cambios_por_persona_minuto", "tracks_por_persona_media"):
-            metricas[f"{banco}.{k}"] = agregado[k]
-            resumen_filas.append({"clave": f"{banco}.{k}", "nombre": f"{k.replace('_', ' ').capitalize()} ({banco})",
-                                  "valor": agregado[k], "unidad": None, "gen1": gen1.get(f"{banco}.{k}")})
+    for orden, (nombre, tracker) in enumerate(asociadores.items()):
+        prefijo = "" if orden == 0 else f"{nombre}."
+        resultados[nombre] = {"asociador": tracker}
+        for banco, pid in r["bancos"].items():
+            corridas = ctx.corridas_completas(pid)
+            por_clip, por_escenario = {}, defaultdict(dict)
+            personas_cuadro = sin_identidad = 0
+            for clip in clips_de(ent, "rodaje" if banco == "rodaje" else "internet"):
+                reg = corridas.get(clip)
+                if not reg:
+                    raise RuntimeError(f"{prueba.id}: {pid} no tiene la corrida de {clip}")
+                gt_json = json.loads((ent.gt_banco / f"{clip}.json").read_text(encoding="utf-8"))
+                xml = ent.banco / "annotations" / f"{clip}.xml"
+                rastreado = rastrear(Path(reg["detecciones"]), ent.trabajo / prueba.id / banco / f"{clip}.jsonl", tracker)
+                cuadros = leer_cuadros(rastreado)
+                total, sin = _sin_provisionales(cuadros)
+                personas_cuadro += total
+                sin_identidad += sin
+                res = fragmentacion_clip(cargar_referencia(xml), cuadros,
+                                         float(gt_json.get("fps_nominal") or 30), float(r.get("iou", IOU_SEGUIMIENTO)))
+                res["escenario"] = gt_json.get("scenario")
+                res["sha256_referencia"] = sha256_archivo(xml)
+                por_clip[clip] = res
+                por_escenario[res["escenario"]][clip] = res
+            agregado = _agregar_fragmentacion(por_clip)
+            agregado["personas_cuadro"] = personas_cuadro
+            agregado["personas_cuadro_sin_identidad"] = sin_identidad
+            agregado["fraccion_sin_identidad"] = round(sin_identidad / personas_cuadro, 4) if personas_cuadro else None
+            agregado["por_escenario"] = {k: _agregar_fragmentacion(v) for k, v in sorted(por_escenario.items(), key=lambda x: str(x[0]))}
+            resultados[nombre][banco] = {"agregado": agregado, "por_clip": por_clip}
+            for k in ("cobertura", "cambios_de_identidad", "cambios_por_persona_minuto", "tracks_por_persona_media",
+                      "fraccion_sin_identidad"):
+                clave = f"{prefijo}{banco}.{k}"
+                metricas[clave] = agregado[k]
+                resumen_filas.append({"clave": clave, "nombre": f"{k.replace('_', ' ').capitalize()} ({banco}, {nombre})",
+                                      "valor": agregado[k], "unidad": None, "gen1": gen1.get(clave)})
     carpeta.escribir("evals/fragmentacion.json", resultados)
     return {"metricas": metricas, "resumen": resumen_filas}

@@ -42,7 +42,7 @@ V2_SHORT = {
 
 def test_el_catalogo_real_carga_y_tiene_las_49_pruebas():
     catalogo = cat.cargar_catalogo(CATALOGO)
-    assert len(catalogo) == 49  # ✎ 2026-11-04: RT-09 (doc 134 §13.18); ✎ 2026-11-12: ALR-11…14 (§13.23)
+    assert len(catalogo) == 50  # ✎ 11-04: RT-09 (doc 134 §13.18); ✎ 11-12: ALR-11…14 (§13.23); ✎ 11-23: RT-10 (§13.24)
     # la enmienda del §13.23 (2026-11-12, después de F7): YOLOE-26s en los bancos de clips y la sensibilidad
     # de la regla a sus umbrales de EPP, sobre las mismas detecciones del campeón (sin re-inferir)
     assert {catalogo[i].receta["instancia"] for i in ("ALR-11", "ALR-12")} == {"mp-yoloe-26s"}
@@ -438,7 +438,7 @@ def test_reuso_relee_las_detecciones_de_la_prueba_de_origen(banco):
     _, carpeta_origen, _ = _correr(banco, {"receta": RECETA_INFERENCIA}, consola)
     origen = carpeta_origen.corridas()
     receta = {"tipo": "reuso", "reusa": "ALR-01", "clips": ["a_p1_c02", "a_p1_c03"],
-              "control": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True}}
+              "control": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}}}
     ruta = _prueba(banco.ws.parent / "cat2" / "ALR-02", "ALR-02", receta=receta, depende_de=["ALR-01"])
     prueba = cat.cargar_prueba(ruta)
     catalogo = {"ALR-01": carpeta_origen.prueba, "ALR-02": prueba}
@@ -452,6 +452,41 @@ def test_reuso_relee_las_detecciones_de_la_prueba_de_origen(banco):
     assert m["runs"]["media"]["reuse_run_id"] == origen["a_p1_c02"]["media_run_id"]
     control = yaml.safe_load(Path(m["runs"]["control"]["config"]).read_text())
     assert control["input"]["track_persons"] is True
+
+
+def test_reuso_pasa_el_asociador_de_la_receta_a_la_config_del_control(banco):
+    """La receta dice con qué asociador se lee por sujeto, y eso es lo que recibe el plano de control."""
+    consola = ConsolaFalsa(banco)
+    _, carpeta_origen, _ = _correr(banco, {"receta": RECETA_INFERENCIA}, consola)
+    receta = {"tipo": "reuso", "reusa": "ALR-01", "clips": ["a_p1_c02"],
+              "control": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"],
+                          "track_persons": True, "tracker": {"type": "bytetrack", "params": {"lost_ms": 1500}}}}
+    ruta = _prueba(banco.ws.parent / "cat_bt" / "SUJ-01", "SUJ-01", receta=receta, depende_de=["ALR-01"])
+    prueba = cat.cargar_prueba(ruta)
+    consola2 = ConsolaFalsa(banco)
+    consola2.n = 50
+    ctx = Contexto(ent=banco, consola=consola2, catalogo={"ALR-01": carpeta_origen.prueba, "SUJ-01": prueba},
+                   avisar=lambda *_: None)
+    carpeta = Carpeta(banco, prueba)
+    carpeta.preparar()
+    assert clips.correr(ctx, prueba, carpeta)["estado"] == "completo"
+    control = yaml.safe_load(Path(consola2.manifiestos[0]["runs"]["control"]["config"]).read_text())
+    assert control["input"]["track_persons"] is True
+    assert control["input"]["tracker"] == {"type": "bytetrack", "params": {"lost_ms": 1500}}
+
+
+def test_la_lectura_por_sujeto_tiene_que_declarar_su_asociador():
+    """Sin `tracker`, la prueba dependería del asociador por defecto del plano de control: si ese
+    valor cambia, el mismo pre-registro mediría otra cosa sin que nada lo diga."""
+    from tools.evidencia.familias import identidad
+
+    assert identidad({"patrones": "cr01_cr02_v2"}, "x") == {}
+    assert identidad({"track_persons": True, "tracker": {"type": "simple_iou"}}, "x") == {
+        "track_persons": True, "tracker": {"type": "simple_iou"}}
+    with pytest.raises(ValueError, match="tiene que declarar su asociador"):
+        identidad({"track_persons": True}, "ALR-02")
+    with pytest.raises(ValueError, match="sin `track_persons`"):
+        identidad({"tracker": {"type": "botsort"}}, "ALR-01")
 
 
 def test_reuso_exige_que_el_origen_este_completo(banco):
@@ -593,7 +628,7 @@ def test_rodaje_importa_las_sesiones_y_las_compara_con_su_guion(tmp_path, monkey
     shutil.copy(REPO / "experiments/evidencia/RT-04/escenas.json", tmp_path / "escenas.json")
     ruta = _prueba(tmp_path / "cat", "RT-04", familia="rodaje", receta={
         "escenas": str(tmp_path / "escenas.json"), "sesiones": str(sesiones),
-        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True},
+        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}},
         "ensayo_demo": {"escena": "DEMO", "cr01_max_s_desde_la_accion": 6.0, "resultado_max_s": 60.0}})
     alerta = {"alert_id": "al-1", "condition_id": "CR-01", "subject_key": "CR-01:oak",
               "first_evidence_unit_id": "u10", "unit_id": "u30"}
@@ -706,7 +741,7 @@ def test_rt05_agrupa_la_exploracion_por_celda_y_rt04_no_la_cuenta(tmp_path, monk
     # RT-04, sobre las mismas sesiones, solo ve la de la demo congelada.
     ruta4 = _prueba(tmp_path / "cat", "RT-04", familia="rodaje", receta={
         "escenas": str(tmp_path / "escenas.json"), "sesiones": str(sesiones),
-        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True},
+        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}},
         "ensayo_demo": {"escena": "DEMO", "cr01_max_s_desde_la_accion": 6.0, "resultado_max_s": 60.0}})
     prueba4 = cat.cargar_prueba(ruta4)
     ctx4 = Contexto(ent=ent, consola=ConsolaSujeto(ent), catalogo={"RT-04": prueba4}, avisar=lambda *_: None)
@@ -760,7 +795,7 @@ def test_una_sesion_con_otro_modo_de_prompts_no_entra_a_ninguna_prueba_del_rodaj
     for pid, chaleco in (("RT-04", "julio"), ("RT-07", "amarillo")):
         prueba = cat.cargar_prueba(_prueba(tmp_path / f"cat_{pid}", pid, familia="rodaje", receta={
             "escenas": str(tmp_path / "escenas.json"), "sesiones": str(sesiones), "chaleco": chaleco,
-            "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True},
+            "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}},
             "ensayo_demo": {"escena": "DEMO", "cr01_max_s_desde_la_accion": 6.0, "resultado_max_s": 60.0}}))
         ctx = Contexto(ent=ent, consola=ConsolaSujeto(ent), catalogo={pid: prueba}, avisar=lambda *_: None)
         carpeta = Carpeta(ent, prueba)
@@ -817,7 +852,7 @@ def test_una_relectura_por_sujeto_fallida_no_se_cuenta_como_resultado(tmp_path, 
     prueba = cat.cargar_prueba(_prueba(tmp_path / "cat", "RT-04", familia="rodaje", receta={
         "escenas": str(tmp_path / "escenas.json"), "sesiones": str(sesiones), "chaleco": "julio",
         "escenas_incluidas": ["P1"],
-        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True}}))
+        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}}}))
     carpeta = Carpeta(ent, prueba)
     carpeta.preparar()
 
@@ -901,7 +936,7 @@ def test_rt06_cuenta_solo_la_camara_ip_por_stream_y_rt04_solo_la_oak_d(tmp_path,
     # RT-04 sobre las mismas sesiones: solo la de la OAK-D.
     ruta4 = _prueba(tmp_path / "cat", "RT-04", familia="rodaje", receta={
         "escenas": str(tmp_path / "escenas.json"), "sesiones": str(sesiones),
-        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True},
+        "sujeto": {"patrones": "cr01_cr02_v2_subject", "activos": ["CR-01", "CR-02"], "track_persons": True, "tracker": {"type": "botsort"}},
         "ensayo_demo": {"escena": "DEMO", "cr01_max_s_desde_la_accion": 6.0, "resultado_max_s": 60.0}})
     prueba4 = cat.cargar_prueba(ruta4)
     ctx4 = Contexto(ent=ent, consola=consola, catalogo={"RT-04": prueba4}, avisar=lambda *_: None)

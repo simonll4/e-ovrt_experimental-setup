@@ -303,7 +303,8 @@ def correr(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
         i, clip = e["orden"], e["clip"]
         if clip not in cache:
             gt = json.loads((ent.gt_banco / f"{clip}.json").read_text(encoding="utf-8"))
-            rastreado = rastrear(Path(detecciones[clip]["detecciones"]), ent.trabajo / prueba.id / "rastreado" / f"{clip}.jsonl")
+            rastreado = rastrear(Path(detecciones[clip]["detecciones"]), ent.trabajo / prueba.id / "rastreado" / f"{clip}.jsonl",
+                                 r.get("tracker"))
             cache = {clip: (gt, leer_cuadros(rastreado), cargar_referencia(ent.banco / "annotations" / f"{clip}.xml"))}
         gt, cuadros, referencia = cache[clip]
         fps = float(gt.get("fps_nominal") or 30)

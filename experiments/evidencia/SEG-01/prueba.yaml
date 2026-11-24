@@ -1,43 +1,79 @@
 schema: prueba.gen2.v1
 id: SEG-01
-titulo: "Fragmentación de identidad del rastreador de la plataforma (47 clips)"
+titulo: "Fragmentación de identidad del asociador de la plataforma (BoT-SORT) y de sus contrastes (47 clips)"
 informe: ["§17.5.7", "§18.6"]
 fase: F5
 familia: analisis
 depende_de: [ALR-01, ALR-07]
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: se mide el asociador de la plataforma, BoT-SORT, y al lado los dos contrastes (el asociador propio de
+# la primera versión y ByteTrack). Se agrega una medida: qué parte de las detecciones de persona queda sin
+# identidad. Lo que esta prueba había dado con el asociador anterior (7,35 identidades por persona en obra real,
+# firmada idéntica) queda archivado y se vuelve a medir acá con el prefijo `asociador_anterior.`.
 pregunta: >
-  Contra las trayectorias de la referencia (CVAT, con las identidades corregidas por la revisión
-  dirigida), ¿cuántas veces el rastreador de la plataforma cambia la identidad de una misma
-  persona, cuántos tracks distintos le asigna y qué fracción de sus cajas cubre? En el rodaje (34
-  clips, por escenario, con los cruces de P7) y en obra real (13 clips).
+  Contra las trayectorias de la referencia (CVAT, con las identidades corregidas por la revisión dirigida),
+  ¿cuántas veces cambia el asociador la identidad de una misma persona, cuántos tracks distintos le asigna,
+  qué fracción de sus cajas cubre y qué parte de las detecciones de persona deja sin identidad? En el rodaje
+  (34 clips) y en obra real (13 clips), para BoT-SORT y para los dos contrastes.
 gen1:
-  result_id: (piloto 137)
-  doc: operacion/137
+  result_id: (medición de desarrollo del 2026-11-23)
+  doc: operacion/148
   referencia:
     fuente: >
-      docs/operacion/datos/137-sondeo-falsas-alarmas-obra-real/piloto_gen1.py: este mismo código
-      sobre las identidades de la generación 1 (rodaje: tracked de G1, doc 89; obra real: tracked de
-      I2, doc 110), con la referencia vigente (2026-10-29).
+      docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (seg): este mismo código (`tools/evidencia/familias/errores.py`) en la PC de desarrollo, sobre las
+      detecciones de ALR-01 y ALR-07 de la Victus. Las cifras de `asociador_anterior.` son las que esta prueba
+      tenía firmadas antes de la enmienda.
     valores:
-      rodaje.cobertura: 0.9873
-      rodaje.cambios_de_identidad: 32
-      rodaje.cambios_por_persona_minuto: 1.5391
-      rodaje.tracks_por_persona_media: 1.6739
-      obra_real.cobertura: 0.8433
-      obra_real.cambios_de_identidad: 2012
-      obra_real.cambios_por_persona_minuto: 22.2021
-      obra_real.tracks_por_persona_media: 7.3455
+      rodaje.cobertura: 0.9797
+      rodaje.cambios_de_identidad: 7
+      rodaje.cambios_por_persona_minuto: 0.3367
+      rodaje.tracks_por_persona_media: 1.1556
+      rodaje.fraccion_sin_identidad: 0.0221
+      obra_real.cobertura: 0.6519
+      obra_real.cambios_de_identidad: 162
+      obra_real.cambios_por_persona_minuto: 1.7876
+      obra_real.tracks_por_persona_media: 2.0621
+      obra_real.fraccion_sin_identidad: 0.4342
+      asociador_anterior.rodaje.cobertura: 0.9873
+      asociador_anterior.rodaje.cambios_de_identidad: 32
+      asociador_anterior.rodaje.cambios_por_persona_minuto: 1.5391
+      asociador_anterior.rodaje.tracks_por_persona_media: 1.6739
+      asociador_anterior.rodaje.fraccion_sin_identidad: 0.0
+      asociador_anterior.obra_real.cobertura: 0.8433
+      asociador_anterior.obra_real.cambios_de_identidad: 2012
+      asociador_anterior.obra_real.cambios_por_persona_minuto: 22.2021
+      asociador_anterior.obra_real.tracks_por_persona_media: 7.3455
+      asociador_anterior.obra_real.fraccion_sin_identidad: 0.0
+      bytetrack.rodaje.cobertura: 0.9802
+      bytetrack.rodaje.cambios_de_identidad: 9
+      bytetrack.rodaje.cambios_por_persona_minuto: 0.4329
+      bytetrack.rodaje.tracks_por_persona_media: 1.2
+      bytetrack.rodaje.fraccion_sin_identidad: 0.0208
+      bytetrack.obra_real.cobertura: 0.7217
+      bytetrack.obra_real.cambios_de_identidad: 210
+      bytetrack.obra_real.cambios_por_persona_minuto: 2.3173
+      bytetrack.obra_real.tracks_por_persona_media: 2.205
+      bytetrack.obra_real.fraccion_sin_identidad: 0.3359
 esperado: >
-  Idéntico al piloto si ALR-01 y ALR-07 reproducen las detecciones de la generación 1. En el piloto
-  los cruces de P7 concentran 24 de los 32 cambios del rodaje.
-  Qué NO es: MOTA, IDF1 ni HOTA. La referencia no garantiza que estén anotadas todas las personas
-  (ERR-01 encontró tracks sin persona de referencia), y esas métricas castigarían como falso
-  positivo a una persona sin anotar. Acá se mide solo sobre las personas anotadas: cobertura,
-  cambios de identidad (A→B a lo largo de los cuadros emparejados) y tracks por persona.
-  Emparejamiento cuadro a cuadro, voraz por IoU descendente, umbral 0,5. MOT17 y OVT-B quedan fuera
-  del alcance y así se declara (doc 137 §4.5).
+  Idéntico a la medición de desarrollo. En obra real, BoT-SORT asigna 2,06
+  identidades por persona contra 7,35 del asociador anterior, y deja sin
+  identidad al 43 % de las detecciones de persona (el anterior, a
+  ninguna). En el rodaje, 1,16 contra 1,67,
+  y el 2 % sin identidad.
+  Una persona sin identidad no cuenta como un track: BoT-SORT no la siguió. Por eso baja la cobertura, que se
+  informa al lado.
+  Qué NO es: MOTA, IDF1 ni HOTA. La referencia no garantiza que estén anotadas todas las personas (ERR-01
+  encontró tracks sin persona de referencia), y esas métricas castigarían como falso positivo a una persona
+  sin anotar. Acá se mide solo sobre las personas anotadas. Emparejamiento cuadro a cuadro, voraz por IoU
+  descendente, umbral 0,5. MOT17 y OVT-B quedan fuera del alcance y así se declara (doc 137 §4.5).
+diferencia_esperada: null
 veredictos_posibles: [identico, equivalente_con_diferencia]
 receta:
   bancos: {rodaje: ALR-01, obra_real: ALR-07}
   iou: 0.5
+  # El primero es el de la plataforma: sus métricas van sin prefijo. Los demás llevan su nombre adelante.
+  asociadores:
+    botsort: {type: botsort}
+    asociador_anterior: {type: simple_iou}
+    bytetrack: {type: bytetrack}
 salida: e-ovrt_experimental-setup/results/gen2/SEG-01/

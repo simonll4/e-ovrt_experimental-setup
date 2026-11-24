@@ -4,6 +4,11 @@ titulo: "Obra real a 800 px: gdino-tiny con caja 0,35, escena y sujeto"
 informe: ["§17.5.4", "§18.3"]
 fase: F3
 familia: clips
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: la variante `sujeto` pasa a usar BoT-SORT, el asociador de la plataforma. La lectura por escena no se
+# toca ni se repite la inferencia: se rehace solo esa relectura (`correr ALR-09 --enmienda`), y lo que había dado
+# con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
+# Medición de desarrollo: 180 falsas alarmas por sujeto en los clips sin infracción (antes, 309).
 pregunta: >
   Con el mismo Grounding DINO tiny a 800 px, ¿cuántas falsas alarmas produce sobre los 13 clips de
   obra real, por escena y por sujeto? Junto con ALR-10 (el campeón a 560 px con el MISMO umbral de
@@ -42,6 +47,9 @@ receta:
   control: {patrones: cr01_cr02_v2, activos: [CR-01, CR-02]}
   variantes:
     - nombre: sujeto
-      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+      gen1:
+        fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-09, sujeto)
+        valores: {episodes_total: 2, episodes_censored: 0, episodes_evaluable: 2, matched: 1, missed: 1, false_positives: 12, re_alerts: 2, sub_threshold: 0, recall_micro: 0.5, precision_micro: 0.076923, f1_micro: 0.133333, neg_false_positives: 180}
   timeout_s: 10800  # v06_c01 dura 6 min a 30 fps; a 800 px la inferencia es ~1,3× la de 560
 salida: e-ovrt_experimental-setup/results/gen2/ALR-09/

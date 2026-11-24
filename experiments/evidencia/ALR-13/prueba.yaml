@@ -6,6 +6,10 @@ fase: F5
 familia: clips
 depende_de: [ALR-01]
 # Enmienda del 2026-11-12 (doc 134 §13.23), escrita y commiteada ANTES de correr: después de F7.
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: las tres variantes por sujeto pasa a usar BoT-SORT, el asociador de la plataforma. La lectura por escena no se
+# toca ni se repite la inferencia: se rehace solo esa relectura (`correr ALR-13 --enmienda`), y lo que había dado
+# con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
 pregunta: >
   En las tomas en vivo del 2026-11-07, exigir más confianza para dar por presente el EPP (casco 0,50 y la
   región de la cabeza al 35 % de la persona en CR-01; chaleco 0,40 en CR-02) llevó de 18 de 27 tomas como
@@ -42,14 +46,23 @@ receta:
   control: {patrones: cr01_cr02_v2_sens_c, activos: [CR-01, CR-02]}
   variantes:
     - nombre: combinada_sujeto
-      control: {patrones: cr01_cr02_v2_sens_c_subject, activos: [CR-01, CR-02], track_persons: true}
+      control: {patrones: cr01_cr02_v2_sens_c_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+      gen1:
+        fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-13, combinada_sujeto)
+        valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 31, missed: 2, false_positives: 9, re_alerts: 3, sub_threshold: 0, recall_micro: 0.939394, precision_micro: 0.775, f1_micro: 0.849315, neg_false_positives: 2}
     - nombre: casco
       control: {patrones: cr01_cr02_v2_sens_casco, activos: [CR-01, CR-02]}
     - nombre: casco_sujeto
-      control: {patrones: cr01_cr02_v2_sens_casco_subject, activos: [CR-01, CR-02], track_persons: true}
+      control: {patrones: cr01_cr02_v2_sens_casco_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+      gen1:
+        fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-13, casco_sujeto)
+        valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 31, missed: 2, false_positives: 3, re_alerts: 7, sub_threshold: 0, recall_micro: 0.939394, precision_micro: 0.911765, f1_micro: 0.925373, neg_false_positives: 0}
     - nombre: chaleco
       control: {patrones: cr01_cr02_v2_sens_chaleco, activos: [CR-01, CR-02]}
     - nombre: chaleco_sujeto
-      control: {patrones: cr01_cr02_v2_sens_chaleco_subject, activos: [CR-01, CR-02], track_persons: true}
+      control: {patrones: cr01_cr02_v2_sens_chaleco_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+      gen1:
+        fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-13, chaleco_sujeto)
+        valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 32, missed: 1, false_positives: 8, re_alerts: 4, sub_threshold: 0, recall_micro: 0.969697, precision_micro: 0.8, f1_micro: 0.876712, neg_false_positives: 2}
   timeout_s: 900
 salida: e-ovrt_experimental-setup/results/gen2/ALR-13/

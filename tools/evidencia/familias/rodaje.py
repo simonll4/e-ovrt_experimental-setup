@@ -68,7 +68,7 @@ from ..catalogo import Prueba
 from ..herramientas import escribir_yaml, resumen_control
 from ..huellas import sha256_archivo
 from ..registro import Carpeta, ahora
-from . import Contexto, familia
+from . import Contexto, familia, identidad
 from .clips import experiment_id_de, slug_de
 from .vivo import _metricas_toma, _stats
 
@@ -358,7 +358,7 @@ def _releer_por_sujeto(ctx: Contexto, prueba: Prueba, carpeta: Carpeta, sesion: 
         "run": {"id": None, "scenario": "DBE", "name": nombre,
                 "description": f"Generación 2, RT-04: {sesion['session_id']} releída por sujeto"},
         "input": {"type": "media_jsonl", "path": "(la completa el runner de la consola)",
-                  "track_persons": bool(spec.get("track_persons"))},
+                  **identidad(spec, nombre)},
         "patterns": {"file": str(patrones), "active_ids": list(spec.get("activos") or ["CR-01", "CR-02"])},
         "outputs": {"base_dir": str(ctx.ent.control_runs), "save_pattern_events_jsonl": True,
                     "save_alerts_jsonl": True, "save_metrics_jsonl": True, "save_errors_jsonl": True,

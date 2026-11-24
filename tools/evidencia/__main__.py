@@ -2,7 +2,7 @@
 
     python -m tools.evidencia lista [--fase F3]
     python -m tools.evidencia verificar [ID|FASE ...]        # sin correr nada
-    python -m tools.evidencia correr ID|FASE|todas [...] [--solo a_p1_c02,...] [--reagregar] [--forzar]
+    python -m tools.evidencia correr ID|FASE|todas [...] [--solo a_p1_c02,...] [--reagregar] [--forzar | --enmienda]
     python -m tools.evidencia vivo RT-03 --toma t1 --config 960x540@5 [--unidades 250]
     python -m tools.evidencia descartar RT-04|...|RT-09 <session_id> --motivo "..." --quien NOMBRE
     python -m tools.evidencia calibrar [--sesion ID] [--aceptar --motivo "..." --quien NOMBRE] [--listar]  # encuadre
@@ -76,6 +76,7 @@ def _contexto(args, catalogo) -> Contexto:
         catalogo=catalogo,
         avisar=_avisar,
         forzar=getattr(args, "forzar", False),
+        enmienda=getattr(args, "enmienda", False),
         solo=[s for s in (getattr(args, "solo", "") or "").split(",") if s] or None,
         reagregar=getattr(args, "reagregar", False),
     )
@@ -194,7 +195,7 @@ def cmd_verificar(args) -> int:
 
 def _correr_una(ctx: Contexto, prueba) -> dict:
     carpeta = Carpeta(ctx.ent, prueba)
-    carpeta.preparar(forzar=ctx.forzar)
+    carpeta.preparar(forzar=ctx.forzar, enmienda=ctx.enmienda)
     objetivo = None
     try:
         objetivo = ctx.consola.objetivo()
@@ -443,6 +444,9 @@ def main(argv=None) -> int:
     p.add_argument("--solo", help="subconjunto de claves (clips, estratos, trabajos) separadas por coma")
     p.add_argument("--reagregar", action="store_true", help="no dispara corridas: re-agrega lo que ya existe")
     p.add_argument("--forzar", action="store_true", help="archiva la carpeta si el pre-registro cambió")
+    p.add_argument("--enmienda", action="store_true",
+                   help="el pre-registro cambió solo en una lectura derivada (variantes, relectura por "
+                        "sujeto): archiva lo que había dado y rehace solo eso")
     p.add_argument("--parar", action="store_true", help="frena en la primera prueba que falle")
     p.set_defaults(f=cmd_correr)
     p = sub.add_parser("vivo", help="una toma de latencia con la OAK-D (RT-03); el rodaje (RT-04) va por rodaje.ps1")
