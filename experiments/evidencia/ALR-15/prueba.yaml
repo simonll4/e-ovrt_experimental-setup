@@ -1,0 +1,52 @@
+schema: prueba.gen2.v1
+id: ALR-15
+titulo: "Alerta por episodio con YOLOE-26x (rodaje), escena y sujeto"
+informe: ["Tabla 53", "§17.5.1", "§17.5.4"]
+fase: F8
+familia: clips
+# Enmienda del 2026-11-24 (doc 134 §13.25; doc 149), escrita y commiteada ANTES de correr: la matriz de perfiles
+# por escenario. El equipo decidió no nombrar un «campeón»: cuatro perfiles (Grounding DINO tiny y base, YOLOE-26s
+# y YOLOE-26x) medidos en cuatro escenarios (imágenes, rodaje guionado, obra real, en vivo). Esta prueba completa
+# una celda vacía de esa matriz. No cambia nada de lo ya medido ni re-elige el perfil operativo.
+pregunta: >
+  ¿Cuántos episodios del rodaje alerta YOLOE-26x, por escena y por sujeto? Es la talla de YOLOE que se midió en
+  imágenes (IMG-03) y en vivo (RT-05), y en el banco de clips solo corrió YOLOE-26s (ALR-11). Mismo banco, misma
+  referencia corregida, mismo prompt set y misma regla que ALR-01, ALR-03 y ALR-11: cambia solo el perfil.
+gen1:
+  result_id: (no corrió)
+  doc: operacion/149
+  relacion: otra_combinacion
+  motivo: >
+    Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con ALR-01 (Grounding DINO tiny,
+    0,841 por escena), ALR-03 (Grounding DINO base, 0,676) y ALR-11 (YOLOE-26s, 0,374), y por sujeto con ALR-02
+    y la variante sujeto de ALR-11, todas leídas con BoT-SORT.
+esperado: >
+  Pronóstico escrito antes de correr (no es evidencia): F1 por escena por debajo de Grounding DINO tiny (0,841).
+  En imágenes YOLOE-26x ve el chaleco con AP 0,241 (IMG-03) contra 0,551 de tiny, y en vivo no vio el chaleco
+  puesto en el 10–19 % de los cuadros (YOLOE-26s: 2–4 %; jornada del 2026-11-07). Por eso no se espera que mejore
+  a YOLOE-26s en CR-02. En CR-01 ve el casco como tiny (AP 0,742 contra 0,735), así que su F1 de CR-01 puede
+  quedar más cerca de tiny que el de YOLOE-26s.
+veredictos_posibles: [otra_combinacion]
+config:
+  modelo: yoloe/yoloe-26x (640 px, confianza 0,25; la misma instancia de RT-05)
+  prompt_set: cr01_cr02_v2_short
+  pattern_set: cr01_cr02_v2 (escena) y cr01_cr02_v2_subject (variante sujeto, BoT-SORT)
+  stride: 1
+receta:
+  tipo: inferencia
+  clips: rodaje
+  instancia: mp-yoloe-26x
+  modelo: yoloe/yoloe-26x
+  medios:
+    stride: 1
+    prompts:
+      set_id: cr01_cr02_v2_short
+      fuente: prompts/cr01_cr02_v2_short.yaml
+      clases: [person, helmet, vest]
+      frozen: {prompts/cr01_cr02_v2_short.yaml: df81fd48b6daf8924b5fb66aa1ce4acc0c880ac6ed8cd1245c6aca1babdb309a}
+  control: {patrones: cr01_cr02_v2, activos: [CR-01, CR-02]}
+  variantes:
+    - nombre: sujeto
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+  timeout_s: 3600
+salida: e-ovrt_experimental-setup/results/gen2/ALR-15/

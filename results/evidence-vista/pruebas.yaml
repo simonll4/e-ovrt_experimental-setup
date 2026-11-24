@@ -55,6 +55,15 @@ pruebas:
   ALR-14:
     pregunta: obra-real
     que_midio: "Qué cuesta en obra real los patrones con umbrales de EPP más exigentes."
+  ALR-15:
+    pregunta: que-agrega
+    que_midio: "Cuántos episodios del rodaje alerta YOLOE-26x, mirando la escena y siguiendo a cada persona, frente a los otros perfiles."
+  ALR-16:
+    pregunta: obra-real
+    que_midio: "Cuántas falsas alarmas da YOLOE-26x en obra real, frente a los otros perfiles."
+  ALR-17:
+    pregunta: obra-real
+    que_midio: "Cuántas falsas alarmas da el contraste base-560 en obra real, frente a los otros perfiles."
   DEN-01:
     pregunta: en-vivo
     que_midio: "Cuánto del resultado por escena sobrevive si el sistema procesa uno de cada siete cuadros."
@@ -137,6 +146,10 @@ pruebas:
       "ap50_vehicle_obra": "AP50 de vehículo, con maquinaria entre las clases pedidas"
       "ap50_vehicle_sin_machinery": "AP50 de vehículo, sin maquinaria entre las clases pedidas"
       "ap50_person_vs_worker_mocs": "AP50 de persona contra los trabajadores anotados de MOCS"
+  EXT-02:
+    pregunta: que-detecta
+    que_midio: "Si agregar una clase sin entrenar funciona también en la otra familia: las mismas clases nuevas que EXT-01, con YOLOE-26x."
+    # Los nombres de sus cifras se agregan al firmarla: el test exige que existan en su resultado.
   GT-01:
     pregunta: confianza
     que_midio: "Si las marcas que anotó el operador al recortar cada toma, antes de la anotación, coinciden con el inicio de los episodios de la referencia."
@@ -196,6 +209,10 @@ pruebas:
       "ap50_vest": "AP50 de chaleco, a 800 px con caja 0,35"
       "ap50_bare_head": "AP50 de cabeza descubierta, a 800 px con caja 0,35"
       "recall_cr01": "Recall de CR-01 por evidencia directa, a 800 px con caja 0,35"
+  IMG-05:
+    pregunta: que-detecta
+    que_midio: "Qué detecta YOLOE-26s sobre el banco de imágenes, por clase y por fuente: el perfil que corrió en los clips y en vivo."
+    # Los nombres de sus cifras se agregan al firmarla: el test exige que existan en su resultado.
   INT-01:
     pregunta: confianza
     que_midio: "Si las imágenes del banco y sus estratos son los mismos con que se midió en la etapa de desarrollo."

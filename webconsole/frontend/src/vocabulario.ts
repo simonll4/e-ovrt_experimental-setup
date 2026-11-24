@@ -32,7 +32,9 @@ export const NOMBRE_DE_PRUEBA: Record<string, string> = {
   'IMG-02': 'Percepción del contraste base-560',
   'IMG-03': 'Percepción de YOLOE-26x',
   'IMG-04': 'Percepción a mayor resolución, con el mismo umbral de caja',
+  'IMG-05': 'Percepción de YOLOE-26s',
   'EXT-01': 'Una clase nueva sin entrenar',
+  'EXT-02': 'Una clase nueva sin entrenar, con YOLOE-26x',
   // Estado por persona (Tabla 52)
   'PER-01': 'Estado por persona en imágenes',
   'PER-02': 'Estado por persona en imágenes, con el contraste base-560',
@@ -52,6 +54,9 @@ export const NOMBRE_DE_PRUEBA: Record<string, string> = {
   'ALR-12': 'Obra real con YOLOE-26s',
   'ALR-13': 'Los patrones con umbrales de EPP más exigentes, en el rodaje',
   'ALR-14': 'Los patrones con umbrales de EPP más exigentes, en obra real',
+  'ALR-15': 'Alerta por episodio con YOLOE-26x',
+  'ALR-16': 'Obra real con YOLOE-26x',
+  'ALR-17': 'Obra real con el contraste base-560',
   // Errores y seguimiento (§17.5.4, §18.3)
   'ERR-01': 'Por qué da falsas alarmas por sujeto en obra real',
   'ERR-02': 'Las falsas alarmas de obra real según la resolución, con caja 0,35',
@@ -76,6 +81,7 @@ export const NOMBRE_DE_PRUEBA: Record<string, string> = {
   'RT-07': 'Rodaje guionado en vivo con otro chaleco',
   'RT-08': 'Otro chaleco, con la cámara IP',
   'RT-09': 'La prenda bajo el chaleco',
+  'RT-10': 'Lectura por sujeto en vivo frente a su relectura',
   'DIST-01': 'Del bus de alertas a la confirmación del canal',
   // Referencia (§17.5.7)
   'GT-01': 'Concordancia entre la marca del operador y la referencia',

@@ -1,0 +1,47 @@
+schema: prueba.gen2.v1
+id: EXT-02
+titulo: "Clase nueva sin entrenar con YOLOE-26x: machinery en obra y máquinas en MOCS"
+informe: ["Tabla 51 (extensibilidad)", "§17.5.1", "§18.2"]
+fase: F8
+familia: clase_nueva
+# Enmienda del 2026-11-24 (doc 134 §13.25; doc 149), escrita y commiteada ANTES de correr: la matriz de perfiles
+# por escenario. El equipo decidió no nombrar un «campeón»: cuatro perfiles (Grounding DINO tiny y base, YOLOE-26s
+# y YOLOE-26x) medidos en cuatro escenarios (imágenes, rodaje guionado, obra real, en vivo). Esta prueba completa
+# una celda vacía de esa matriz. No cambia nada de lo ya medido ni re-elige el perfil operativo.
+pregunta: >
+  Agregar una clase por configuración, sin entrenar, ¿funciona también en la otra familia? Las mismas clases,
+  el mismo prompt set y las mismas imágenes que EXT-01 (Grounding DINO tiny), con YOLOE-26x: cambia solo el
+  perfil. Un perfil por familia alcanza para responderlo (el driver corre una instancia por prueba).
+gen1:
+  result_id: (no corrió)
+  doc: operacion/149
+  relacion: otra_combinacion
+  motivo: >
+    Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con EXT-01 (Grounding DINO tiny:
+    machinery AP50 0,662; vehicle 0,000 con machinery en el caption y 0,026 sin él; person contra Worker de
+    MOCS 0,610).
+esperado: >
+  Sin pronóstico de valor: es la primera medición de una clase nueva con YOLOE. Lo que se lee es si la clase
+  nueva sale con AP distinto de cero sin entrenar, y si se repite el fenómeno de EXT-01 (vehicle no sale cuando
+  machinery está en el texto). YOLOE codifica cada clase por separado, así que esa interferencia entre clases
+  podría no aparecer.
+veredictos_posibles: [otra_combinacion]
+config:
+  modelo: yoloe/yoloe-26x (640 px, confianza 0,25)
+  prompt_set: clase_nueva_v1
+receta:
+  instancia: mp-yoloe-26x
+  modelo: yoloe/yoloe-26x
+  prompts:
+    set_id: clase_nueva_v1
+    fuente: prompts/clase_nueva_v1.yaml
+    frozen: {prompts/clase_nueva_v1.yaml: 3871bca9c1d3e663dfd5475725ae5651c6261569f70bf1003ffcc2d8ab327889}
+  # Las imágenes de obra y MOCS vienen en el paquete privado (no se redistribuyen).
+  corridas:
+    - {id: obra_val, imagenes: datasets/raw/construction_site_safety/valid/images, clases: [person, helmet, vest, machinery, vehicle]}
+    - {id: obra_test, imagenes: datasets/raw/construction_site_safety/test/images, clases: [person, helmet, vest, machinery, vehicle]}
+    - {id: mocs_valid, imagenes: datasets/raw/MOCS/valid, clases: [person, excavator, dump_truck, tower_crane], previews: true}
+    - {id: vehiculo_val, imagenes: datasets/raw/construction_site_safety/valid/images, clases: [person, helmet, vest, vehicle]}
+    - {id: vehiculo_test, imagenes: datasets/raw/construction_site_safety/test/images, clases: [person, helmet, vest, vehicle]}
+  timeout_s: 1800
+salida: e-ovrt_experimental-setup/results/gen2/EXT-02/

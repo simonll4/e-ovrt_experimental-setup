@@ -42,7 +42,7 @@ V2_SHORT = {
 
 def test_el_catalogo_real_carga_y_tiene_las_49_pruebas():
     catalogo = cat.cargar_catalogo(CATALOGO)
-    assert len(catalogo) == 50  # ✎ 11-04: RT-09 (doc 134 §13.18); ✎ 11-12: ALR-11…14 (§13.23); ✎ 11-23: RT-10 (§13.24)
+    assert len(catalogo) == 55  # ✎ 11-04: RT-09 (doc 134 §13.18); ✎ 11-12: ALR-11…14 (§13.23); ✎ 11-23: RT-10 (§13.24); ✎ 11-24: IMG-05, ALR-15…17, EXT-02 (§13.25)
     # la enmienda del §13.23 (2026-11-12, después de F7): YOLOE-26s en los bancos de clips y la sensibilidad
     # de la regla a sus umbrales de EPP, sobre las mismas detecciones del campeón (sin re-inferir)
     assert {catalogo[i].receta["instancia"] for i in ("ALR-11", "ALR-12")} == {"mp-yoloe-26s"}

@@ -143,6 +143,8 @@ equivalencias:
     implementacion: "«campeón» en la campaña; el modelo gdino-tiny-560 y su instancia mp-gdino-tiny-560; el modo de prompts campeon de la demo"
   - termino: Contraste base-560
     implementacion: el modelo gdino-base-560 y su instancia mp-gdino-base-560
+  - termino: Perfil de contraste
+    implementacion: "cualquiera de los perfiles medidos contra el perfil operativo con el mismo material, prompt y regla: gdino-base-560, yoloe-26s y yoloe-26x (instancias mp-gdino-base-560, mp-yoloe-26s y mp-yoloe-26x); en documentos anteriores, «especialista» o «candidato»"
   - termino: Sin casco
     codigo: CR-01
     implementacion: el patrón PR-01; cr01 en los conjuntos de prompts y de reglas

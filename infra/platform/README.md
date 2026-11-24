@@ -125,7 +125,7 @@ En PowerShell (la PC de la demo): `.\infra\platform\plataforma.ps1 [up|estado|co
 `up` verifica en este orden: Docker responde → recursos (`C:` y memoria de la VM de WSL) → núcleo
 (mosquitto, control-plane, distribution, console: arranca los contenedores que existen, crea los que
 faltan y espera `healthy`) → consola → instancia del modelo activa y lista (`--modelo`, default el
-campeón `mp-gdino-tiny-560`) → motor «fresco» (lo pide la demo, F-101.5) → `/api/preflight` y
+perfil operativo `mp-gdino-tiny-560`) → motor «fresco» (lo pide la demo, F-101.5) → `/api/preflight` y
 `/api/demo/preflight`. Termina con un resumen y **exit 0 solo si todo está en verde**; el único aviso
 esperable en la PC de desarrollo es el chequeo del host de la demo (`infra/demo/demo.sh check`), que no bloquea.
 

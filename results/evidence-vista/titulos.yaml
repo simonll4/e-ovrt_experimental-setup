@@ -7,17 +7,17 @@ resultados:
     reclamo: El punto de partida, antes de elegir nada.
   - result_id: bench_imagenes/seleccion_s1
     etiqueta: "seleccion s1"
-    titulo: La selección del campeón (S1)
+    titulo: La selección del perfil operativo (S1)
     # ✎ Corregido: decía «Veinte combinaciones sobre bench_v3». Son DIEZ
     # configuraciones (las 20 corridas del inventario son esas diez por los dos
     # splits) y corrieron sobre el BENCH v2, no sobre bench_v3— el único
     # resultado de imágenes medido sobre bench_v3 es la confirmación B5, que es
     # además de donde sale «robusto a la fuente».
-    reclamo: Diez configuraciones sobre el BENCH v2; gana gdino-tiny-560.
+    reclamo: Diez configuraciones sobre el BENCH v2; el criterio escrito antes fija gdino-tiny-560 como perfil operativo.
   - result_id: bench_imagenes/confirmacion_b5
     etiqueta: "confirmacion b5"
     titulo: Confirmación por estratos (B5)
-    reclamo: El campeón sostiene el resultado en cada una de las tres fuentes por separado.
+    reclamo: gdino-tiny-560 sostiene el resultado en cada una de las tres fuentes por separado.
   - result_id: bench_imagenes/gdino560
     etiqueta: "gdino560"
     titulo: El contraste de resolución, 560 contra 800
@@ -157,7 +157,7 @@ resultados:
   - result_id: realtime/gdino560
     etiqueta: "gdino560"
     titulo: 560 en tiempo real
-    reclamo: Lo que la resolución del campeón cuesta en el camino vivo.
+    reclamo: Lo que la resolución del perfil operativo cuesta en el camino vivo.
   - result_id: realtime/claqueta_reloj_externo
     etiqueta: "claqueta reloj externo"
     titulo: La claqueta con reloj externo

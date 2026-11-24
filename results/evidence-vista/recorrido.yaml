@@ -5,7 +5,7 @@ pasos:
   - n: 1
     titulo: Qué ve el detector sin entrenar
     claim: >
-      El campeón zero-shot sobre 6.477 imágenes de tres fuentes independientes.
+      El perfil operativo, sin entrenar, sobre 6.477 imágenes de tres fuentes independientes.
       La asimetría es estructural: person y helmet sólidas, vest débil, y
       bare_head floja incluso en el contraste base-560, que sólo la detecta
       mejor en una de las tres fuentes.

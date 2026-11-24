@@ -89,6 +89,41 @@ preguntas:
           - nombre: Del bus de alertas a la confirmación del canal
             prueba: DIST-01
             celdas: [{etiqueta: p95, clave: p95_ms, decimales: 1}]
+      # La matriz de perfiles por escenario (docs: operacion/149). No marca un ganador: cada escenario
+      # ordena una cosa distinta. Una celda con raya es una prueba de la enmienda del 2026-11-24 que todavía
+      # no corrió (IMG-05, ALR-15, ALR-16, ALR-17) o la lectura por sujeto de ALR-03, que llega con la
+      # enmienda del asociador; se completa al firmarlas. Las cifras por sujeto son las del asociador de
+      # la plataforma una vez corrida esa enmienda.
+      - titulo: Los perfiles, escenario por escenario
+        informe: "§17.5.1"
+        columnas: [gdino-tiny-560, gdino-base-560, yoloe-26s, yoloe-26x]
+        filas:
+          - nombre: "Imágenes: mAP50"
+            celdas: [{prueba: IMG-01, clave: map50, decimales: 3}, {prueba: IMG-02, clave: map50, decimales: 3}, null, {prueba: IMG-03, clave: map50, decimales: 3}]
+          - nombre: "Imágenes: AP50 de chaleco"
+            celdas: [{prueba: IMG-01, clave: ap50_vest, decimales: 3}, {prueba: IMG-02, clave: ap50_vest, decimales: 3}, null, {prueba: IMG-03, clave: ap50_vest, decimales: 3}]
+          - nombre: "Imágenes: AP50 de cabeza descubierta"
+            celdas: [{prueba: IMG-01, clave: ap50_bare_head, decimales: 3}, {prueba: IMG-02, clave: ap50_bare_head, decimales: 3}, null, {prueba: IMG-03, clave: ap50_bare_head, decimales: 3}]
+          - nombre: "Rodaje guionado: F1 por episodio, escena"
+            celdas: [{prueba: ALR-01, clave: f1, decimales: 3}, {prueba: ALR-03, clave: f1, decimales: 3}, {prueba: ALR-11, clave: f1, decimales: 3}, null]
+          - nombre: "Rodaje guionado: F1 por episodio, sujeto"
+            celdas: [{prueba: ALR-02, clave: f1, decimales: 3}, null, {prueba: ALR-11, variante: sujeto, clave: f1, decimales: 3}, null]
+          - nombre: "Obra real: falsas alarmas por sujeto en los clips sin infracción"
+            celdas: [{prueba: ALR-08, clave: falsas_alarmas, decimales: 0}, null, {prueba: ALR-12, variante: sujeto, clave: falsas_alarmas, decimales: 0}, null]
+          - nombre: "En vivo, OAK-D a 5 fps: tomas con la alerta confirmada"
+            celdas: [[{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.tomas", decimales: 0}]]
+          - nombre: "En vivo, OAK-D a 15 fps: tomas con la alerta confirmada"
+            celdas: [[{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@15.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@15.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@15.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@15.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@15.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@15.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@15.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@15.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@15.tomas", decimales: 0}]]
+          - nombre: "En vivo, OAK-D a 15 fps: cuadros procesados por segundo"
+            celdas: [{prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.fps_efectivos_media", decimales: 2}, {prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@15.fps_efectivos_media", decimales: 2}, {prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@15.fps_efectivos_media", decimales: 2}, {prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@15.fps_efectivos_media", decimales: 2}]
+          - nombre: "En vivo, OAK-D a 5 fps: vidrio → resultado p95 (ms)"
+            celdas: [{prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}, {prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}, {prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}, {prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}]
+        nota: >-
+          La misma plataforma con cuatro perfiles: cambia solo el catálogo del modelo. Ningún perfil gana en
+          todos los escenarios. Cada escenario ordena una cosa distinta: las imágenes, la percepción por clase;
+          el rodaje, las alertas por episodio; obra real, las falsas alarmas; en vivo, la cadencia y la
+          latencia (el acierto en vivo son pocas tomas, de cerca y con una persona). Una raya es una medición
+          pendiente.
     limites:
       - Es un prototipo experimental; no se demostró una solución general de seguridad en obra.
       - Los percentiles de cada tramo pertenecen a relojes distintos y no se suman en una latencia de extremo a extremo.
@@ -99,7 +134,7 @@ preguntas:
     informe: ["§17.5.2", "Tabla 51", "Tabla 55"]
     titular: "mAP50 {map50}; una clase nueva, AP50 {clase_nueva}"
     respuesta: >-
-      Sin entrenar, el perfil operativo detecta personas, cascos, chalecos y cabezas descubiertas
+      Sin entrenar, Grounding DINO tiny, el perfil operativo, detecta personas, cascos, chalecos y cabezas descubiertas
       con mAP50 {map50} sobre el banco de imágenes, y una clase nueva, agregada por configuración,
       llega a AP50 {clase_nueva}.
     cifras:
@@ -114,7 +149,7 @@ preguntas:
           - {nombre: gdino-base-560, prueba: IMG-02, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
           - {nombre: yoloe-26x, prueba: IMG-03, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
           - {nombre: "tiny a 800 px con caja 0,35", prueba: IMG-04, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
-      - titulo: Por clase, con el perfil operativo
+      - titulo: Por clase, con Grounding DINO tiny
         informe: "§17.5.2"
         columnas: [AP50]
         filas:
@@ -126,7 +161,7 @@ preguntas:
       # anota el chaleco. Cada clase se evalúa solo en las fuentes que la anotan (una celda vacía es
       # «no anotada»), y el agregado de arriba pondera esas fuentes por sus cajas de referencia.
       # Análisis: docs, operacion/147.
-      - titulo: Por clase y por fuente, con el perfil operativo
+      - titulo: Por clase y por fuente, con Grounding DINO tiny
         informe: "§17.5.2"
         columnas: [Obra curada, CHV, SHEL5K]
         filas:
@@ -391,6 +426,87 @@ preguntas:
           Los tramos tienen relojes distintos y sus percentiles no se suman. Las alertas en vivo se
           miden desde la consigna que le pide la acción a la persona, con su reacción incluida, no desde
           la primera evidencia.
+      # RT-05: los cuatro perfiles en vivo, con la OAK-D a 960×540 y una persona de cerca (docs: operacion/149).
+      - titulo: Los cuatro perfiles en vivo
+        informe: "§17.5.5"
+        columnas: [Tomas con la alerta confirmada, Cuadros procesados por segundo, Descartados, Vidrio → resultado p95 (ms)]
+        filas:
+          - nombre: "gdino-tiny-560, cámara a 5 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.tomas", decimales: 0}
+              - {clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "gdino-tiny-560, cámara a 15 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.tomas", decimales: 0}
+              - {clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-gdino-tiny-560 @ 960x540@15.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "gdino-base-560, cámara a 5 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-gdino-base-560 @ 960x540@5.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-gdino-base-560 @ 960x540@5.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-gdino-base-560 @ 960x540@5.tomas", decimales: 0}
+              - {clave: "celdas.mp-gdino-base-560 @ 960x540@5.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-gdino-base-560 @ 960x540@5.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-gdino-base-560 @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "gdino-base-560, cámara a 15 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-gdino-base-560 @ 960x540@15.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-gdino-base-560 @ 960x540@15.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-gdino-base-560 @ 960x540@15.tomas", decimales: 0}
+              - {clave: "celdas.mp-gdino-base-560 @ 960x540@15.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-gdino-base-560 @ 960x540@15.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-gdino-base-560 @ 960x540@15.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "yoloe-26s, cámara a 5 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-yoloe-26s @ 960x540@5.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-yoloe-26s @ 960x540@5.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-yoloe-26s @ 960x540@5.tomas", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26s @ 960x540@5.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-yoloe-26s @ 960x540@5.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26s @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "yoloe-26s, cámara a 15 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-yoloe-26s @ 960x540@15.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-yoloe-26s @ 960x540@15.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-yoloe-26s @ 960x540@15.tomas", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26s @ 960x540@15.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-yoloe-26s @ 960x540@15.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26s @ 960x540@15.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "yoloe-26x, cámara a 5 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-yoloe-26x @ 960x540@5.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-yoloe-26x @ 960x540@5.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-yoloe-26x @ 960x540@5.tomas", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26x @ 960x540@5.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-yoloe-26x @ 960x540@5.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26x @ 960x540@5.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+          - nombre: "yoloe-26x, cámara a 15 fps"
+            prueba: RT-05
+            celdas:
+              - - {etiqueta: CR-01, clave: "celdas.mp-yoloe-26x @ 960x540@15.cr01_confirmo", decimales: 0}
+                - {etiqueta: CR-02, clave: "celdas.mp-yoloe-26x @ 960x540@15.cr02_confirmo", decimales: 0}
+                - {etiqueta: de, clave: "celdas.mp-yoloe-26x @ 960x540@15.tomas", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26x @ 960x540@15.fps_efectivos_media", decimales: 2, unidad: ""}
+              - {clave: "celdas.mp-yoloe-26x @ 960x540@15.cuadros_descartados", decimales: 0}
+              - {clave: "celdas.mp-yoloe-26x @ 960x540@15.latencia_por_cuadro.vidrio_a_resultado.p95", decimales: 0}
+        nota: >-
+          Los mismos guiones con cada perfil, una persona cerca de la cámara y el encuadre calibrado. La
+          cadencia y la latencia se sostienen; el acierto son pocas tomas y no ordena perfiles: sobre los
+          clips grabados del rodaje el orden es otro.
     limites:
       - Con pocas tomas por condición, los conteos en vivo son casos, no tasas.
       - La ventaja de otro modelo en las tomas en vivo es de cerca y con una persona; en el rodaje guionado no se sostiene.

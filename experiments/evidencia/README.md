@@ -38,6 +38,7 @@ clip, estrato por estrato).
 | F5 | `ALR-02`, `ALR-05`, `ALR-08`, `ALR-10`, `DEN-02`, `DEN-04`, `DEN-06`, `DEN-07`, `PER-03`, `GT-02`, `ERR-01`, `ERR-02`, `SEG-01`, `VIS-01` | casi no (PER-03 infiere 4 clips cortos) | ~1,5 h (GT-02 es lo largo; `VIS-01` extrae ~50 cuadros con ffmpeg) |
 | F6 | `RT-01`, `RT-02`, `DIST-01` | sí | ~30 min |
 | F7 | `RT-04` (la obra simulada en vivo, toma por toma por `/demo`), `RT-05` (el compromiso entre familias de modelo y cadencias, con la misma escena), `RT-03` (latencia), `RT-06` (el subset del guion con la cámara IP por RTSP; enmienda del 2026-11-01), `RT-07` y `RT-08` (el chaleco amarillo no reflectivo, una persona, con la OAK-D y con la cámara IP; enmiendas del 2026-11-01; corridas el 2026-11-01), `RT-09` (la prenda bajo el chaleco; enmienda del 2026-11-04, va antes de RT-04) — con el equipo, OAK-D y cámara IP (de a una), dos cascos y los dos chalecos reflectantes de julio (RT-07: el amarillo) | sí | una jornada (~14 escenas, ensayos de la demo, la matriz de RT-05, 7 tomas con la cámara IP en sus dos streams (✎ 11-05; antes 13), y ~15 con el chaleco amarillo) |
+| F8 | `IMG-05`, `ALR-15`, `ALR-16`, `ALR-17`, `EXT-02` (la matriz de perfiles por escenario; enmienda del 2026-11-24, doc 134 §13.25) | sí | ~2 h (`ALR-17` con base-560, ~65 min). Usa `mp-yoloe-26s`, `mp-yoloe-26x` y `mp-gdino-base-560`, que ya existen |
 
 F3 y F4 llevan **dos noches**, una por fase (~9 h + ~4 h de GPU, estimadas desde la enmienda del 2026-10-30, que
 regenera los contrastes: `.\evidencia.ps1 -Fondo correr F3` y, la noche siguiente, `correr F4`; el driver retoma
@@ -119,10 +120,34 @@ Dos maneras de rehacer una prueba que ya corrió:
 niega y pide `--forzar`. No carga ningún modelo: si no queda nada por inferir, la instancia activa no
 se toca.
 
+## Enmienda del 2026-11-24: los perfiles, escenario por escenario (doc 134 §13.25)
+
+El equipo decidió no nombrar un «campeón». Hay cuatro perfiles de detector (`gdino-tiny-560`, `gdino-base-560`,
+`yoloe-26s` y `yoloe-26x`) y ninguno gana en todos los escenarios: imágenes, rodaje guionado, obra real y en vivo.
+`gdino-tiny-560` es el **perfil operativo**: el que la plataforma usa por defecto y con que corrió la serie
+principal, fijado con un criterio escrito antes. Es un rol, no un premio. Los otros tres son **perfiles de
+contraste**.
+
+Cinco pruebas nuevas completan la matriz de perfiles por escenario. No piden tomas nuevas ni cambian el driver:
+son las recetas de IMG-03, ALR-11, ALR-12, ALR-07 y EXT-01 con otro perfil.
+
+| Prueba | Qué completa | Instancia | GPU aprox. |
+|---|---|---|---|
+| `IMG-05` | YOLOE-26s en imágenes | `mp-yoloe-26s` | 6 min |
+| `ALR-15` | YOLOE-26x en el rodaje, escena y sujeto | `mp-yoloe-26x` | 20 min |
+| `ALR-16` | YOLOE-26x en obra real, escena y sujeto | `mp-yoloe-26x` | 15 min |
+| `ALR-17` | `gdino-base-560` en obra real, escena y sujeto | `mp-gdino-base-560` | 65 min |
+| `EXT-02` | La clase nueva sin entrenar, con YOLOE-26x | `mp-yoloe-26x` | 2 min |
+
+- Son la fase `F8`: `correr F8` las corre todas, en el mismo viaje a la Victus que la enmienda del asociador.
+  Las lecturas por sujeto declaran BoT-SORT.
+- El catálogo pasa a **55**.
+- Al terminar, volver al perfil operativo: `..\demo\demo.ps1 up` (o `plataforma.ps1 up`).
+
 ## Las pruebas de contraste se regeneran (doc 134 §13.10)
 
 `ALR-03`, `ALR-04`, `ALR-05`, `ALR-06`, `IMG-02`, `IMG-03` y `PER-02` comparan **otra configuración contra el
-campeón**: otro modelo, otra formulación u otra evidencia. Hasta el 2026-10-29 no se regeneraban (doc 134 §13.6).
+perfil operativo** (antes llamado «campeón»): otro modelo, otra formulación u otra evidencia. Hasta el 2026-10-29 no se regeneraban (doc 134 §13.6).
 Desde la enmienda del 2026-10-30 **se corren en la Victus como todas**, dentro de sus fases. El bloque `gen1` de su
 pre-registro queda solo como referencia del veredicto. `GT-02` evalúa las 12 conclusiones, C2–C5 incluidas, sobre
 las alertas de la generación 2.
@@ -184,7 +209,7 @@ demo de la defensa sigue siendo la congelada. Conviene agrupar por motor.
 ```powershell
 .\rodaje.ps1 -Escena DEMO -Chaleco julio -Motor mp-yoloe-26s -Camara 960x540@15
 .\evidencia.ps1 correr RT-05     # importa las sesiones de exploración por celda
-..\demo\demo.ps1 up              # al terminar: de vuelta al campeón
+..\demo\demo.ps1 up              # al terminar: de vuelta al perfil operativo
 ```
 
 Requisito: las cuatro instancias creadas con la imagen actual **antes** de la jornada. Crear o
@@ -239,13 +264,13 @@ difiere de RT-07, la diferencia no se atribuye al sensor (doc 69 §6.0.1).
 ```
 
 **RT-09 (la prenda bajo el chaleco, enmienda del 2026-11-04, doc 134 §13.18; ✎ 2026-11-05, §13.19: más la frase y
-el encuadre).** Va al arrancar la segunda jornada, ANTES de RT-04, con los chalecos de julio, el campeón y una
+el encuadre).** Va al arrancar la segunda jornada, ANTES de RT-04, con los chalecos de julio, el perfil operativo y una
 persona: `P2` ×2 por remera candidata (✎ 2026-11-05: la remera se decide al inicio de la jornada, clara contra
 "negra lisa", la de referencia; regla en doc 144 §5.1), más el modo
-exploratorio `reflective` (el campeón con «reflective vest» en vez de «vest»: P2 ×2 con la negra y P1 ×1) y,
+exploratorio `reflective` (el perfil operativo con «reflective vest» en vez de «vest»: P2 ×2 con la negra y P1 ×1) y,
 opcional, GDINO base por la exploración de RT-05. `correr RT-09` mide el `vest` en el torso con la regla de CR-02
 (fracción y rachas), agrupa por modo × motor × encuadre × escena × remera y propone la remera de RT-04/05/06 solo
-con el campeón calibrado; el equipo la firma en la bitácora. Desde esta jornada, **toda toma declara `-Remera`**, y
+con el perfil operativo calibrado; el equipo la firma en la bitácora. Desde esta jornada, **toda toma declara `-Remera`**, y
 `-Proposito prendas|ensayo` saca la toma de RT-04…RT-08. (La clase distractora «t-shirt» se pensó como segunda parte
 y salió antes de correr: su piloto en datasets duplicó el `vest` falso; doc 141 §4.)
 

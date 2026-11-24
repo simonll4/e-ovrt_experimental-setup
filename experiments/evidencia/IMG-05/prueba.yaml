@@ -1,0 +1,55 @@
+schema: prueba.gen2.v1
+id: IMG-05
+titulo: "Percepción sobre bench_v3: yoloe-26s (contraste)"
+informe: ["Tabla 51", "§17.5.1"]
+fase: F8
+familia: imagenes
+# Enmienda del 2026-11-24 (doc 134 §13.25; doc 149), escrita y commiteada ANTES de correr: la matriz de perfiles
+# por escenario. El equipo decidió no nombrar un «campeón»: cuatro perfiles (Grounding DINO tiny y base, YOLOE-26s
+# y YOLOE-26x) medidos en cuatro escenarios (imágenes, rodaje guionado, obra real, en vivo). Esta prueba completa
+# una celda vacía de esa matriz. No cambia nada de lo ya medido ni re-elige el perfil operativo.
+pregunta: >
+  ¿Qué detecta YOLOE-26s sobre bench_v3, por estrato y agregado? Es el perfil que corrió en el banco de clips
+  (ALR-11, ALR-12) y en vivo (RT-05), y en imágenes la campaña solo midió YOLOE-26x (IMG-03). Mismo banco, mismo
+  prompt set y misma evaluación que IMG-01 a IMG-03: cambia solo el perfil.
+gen1:
+  result_id: (no corrió en la campaña)
+  doc: operacion/120
+  relacion: otra_combinacion
+  motivo: >
+    Combinación nueva para la matriz de perfiles (doc 149). YOLOE-26s se midió sobre bench_v3 en la etapa de
+    desarrollo como línea de base del ajuste fino (doc 120: mAP50 0,4193), con otro camino de evaluación
+    (`finetuning/scripts/evaluate_t1_bench_v3.py`); no es una referencia de identidad.
+esperado: >
+  Pronóstico escrito antes de correr (no es evidencia): cerca de lo medido en la etapa de desarrollo (doc 120):
+  mAP50 alrededor de 0,42; persona 0,78; casco 0,63; chaleco 0,26; cabeza descubierta 0,000. Por debajo de
+  YOLOE-26x (0,442, IMG-03) y de los dos Grounding DINO (0,551 y 0,525). Si la cifra se aparta más de 0,02 de la
+  de desarrollo, el veredicto dice por qué (camino de evaluación distinto).
+veredictos_posibles: [otra_combinacion]
+config:
+  modelo: yoloe/yoloe-26s (640 px, confianza 0,25; la misma instancia de RT-05 y ALR-11/12)
+  prompt_set: cr01_cr02_bench_v2 (person, helmet, vest, bare_head)
+receta:
+  instancia: mp-yoloe-26s
+  modelo: yoloe/yoloe-26s
+  prompts:
+    set_id: cr01_cr02_bench_v2
+    fuente: prompts/cr01_cr02_bench_v2.yaml
+    clases: [person, helmet, vest, bare_head]
+    frozen: {prompts/cr01_cr02_bench_v2.yaml: 9775f75b66aea610882075047a640bbc51176373864a0793fdb15e036b5437e8}
+  clases: [person, helmet, vest, bare_head]
+  estratos:
+    - {id: obra_test, imagenes: datasets/raw/construction_site_safety/test/images,
+       coco: datasets/processed/coco/bench/curated/construction_site_safety_bench_obra_test.json,
+       person_gt: datasets/processed/coco/bench/curated/person_gt_bench_obra.json}
+    - {id: obra_val, imagenes: datasets/raw/construction_site_safety/valid/images,
+       coco: datasets/processed/coco/bench/curated/construction_site_safety_bench_obra_val.json,
+       person_gt: datasets/processed/coco/bench/curated/person_gt_bench_obra.json}
+    - {id: chv, imagenes: datasets/raw/chv/CHV_dataset/images,
+       coco: datasets/processed/coco/bench/curated/bench_stratum_chv.json,
+       person_gt: datasets/processed/coco/bench/curated/person_gt_bench_obra.json}
+    - {id: shel5k, imagenes: "datasets/raw/shel5k/9rcv8mm682-4/Safety Helmet Wearing Dataset/Images",
+       coco: datasets/processed/coco/bench/curated/bench_stratum_shel5k.json,
+       person_gt: datasets/processed/coco/bench/curated/person_gt_shel5k.json}
+  timeout_s: 7200
+salida: e-ovrt_experimental-setup/results/gen2/IMG-05/
