@@ -1,0 +1,62 @@
+{
+  "schema_version": "control.eval.temporal.v1",
+  "scenario_id": "a_p5_c02",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr15_sujeto_a_p5_c02_20261125T205644Z_ea34dc/alerts.jsonl",
+  "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p5_c02.json",
+  "expected_alerts_count": 0,
+  "observed_alerts_count": 3,
+  "matched_alerts_count": 0,
+  "missed_alerts_count": 0,
+  "unexpected_alerts_count": 3,
+  "duplicate_alerts_count": 0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "avg_latency_frames_from_first_evidence": null,
+  "avg_latency_ms_from_first_evidence": null,
+  "re_alerts_count": 0,
+  "sub_threshold_count": 0,
+  "censored_episodes_count": 0,
+  "observed_duration_ms": 52767.0,
+  "far_per_hour": 204.673375,
+  "applicability_state": "not_applicable",
+  "applicability_cause": "negative_clip_no_episodes",
+  "avg_latency_ms_from_episode_start": null,
+  "effective_matching_windows": {},
+  "warnings": [
+    "clip negativo (0 episodios en el GT): precision/recall/F1 no son evaluables (denominador 0) y NO deben promediarse. Lo que si es dato real: 3 falso(s) positivo(s) y far_per_hour — este clip es control de falsos positivos, no de recall."
+  ],
+  "matches": [],
+  "missed_alerts": [],
+  "unexpected_alerts": [
+    {
+      "alert_id": "2d830fc4-4034-5d30-9017-c761874d3391",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:a_p5_c02:subject_002",
+      "frame_index": 265,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "09d27c72-631a-521b-be3b-49818d7d1ac6",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:a_p5_c02:subject_001",
+      "frame_index": 357,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "277e15ad-de33-56df-97e0-0be63ed781ad",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:a_p5_c02:subject_002",
+      "frame_index": 1389,
+      "reason": "outside_all_episode_windows"
+    }
+  ],
+  "censored_episodes": [],
+  "avg_ttfd_ms": null,
+  "avg_sdr": null,
+  "ttfd_by_episode": [],
+  "sdr_by_episode": [],
+  "ttfd_sdr_applicability": "computed",
+  "positive_criterion": "spatial_absence(cr01_cr02_v2_subject) >=1 evidencia",
+  "detections_path": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_205529_dbe_yoloe_1f7579/detections.jsonl"
+}

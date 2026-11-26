@@ -1,7 +1,7 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p1_c05",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr13_chaleco_sujeto_a_p1_c05_20261112T224649Z_69d3bf/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr13_chaleco_sujeto_a_p1_c05_20261125T200744Z_61fbde/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p1_c05.json",
   "expected_alerts_count": 1,
   "observed_alerts_count": 1,

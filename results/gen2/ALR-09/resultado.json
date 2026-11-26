@@ -6,7 +6,7 @@
     "§17.5.4",
     "§18.3"
   ],
-  "generado": "2026-10-30T10:33:22+00:00",
+  "generado": "2026-11-25T20:02:04+00:00",
   "familia": "clips",
   "corridas": {
     "total": 13,
@@ -115,12 +115,7 @@
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "Combinacion nueva (tiny a 800 px, caja 0,35): 27 falsas alarmas por escena y 309 por sujeto; se lee contra ALR-10 en ERR-02",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-10-31T03:24:28+00:00"
-    },
+    "confirmado": null,
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 137 §3.3): la generación 1 no corrió tiny a 800 px sobre obra real. Se compara contra ALR-10, no contra la generación 1. La comparación de resolución del informe (tiny 800 a 0,35 contra tiny-560 a 0,30, doc 130 R-04) estaba confundida con el umbral; acá los dos brazos tienen caja 0,35.\n",
@@ -133,84 +128,84 @@
         "episodes_total": 2,
         "episodes_censored": 0,
         "episodes_evaluable": 2,
-        "matched": 2,
-        "missed": 0,
-        "false_positives": 20,
-        "re_alerts": 6,
+        "matched": 1,
+        "missed": 1,
+        "false_positives": 12,
+        "re_alerts": 2,
         "sub_threshold": 0,
-        "recall_micro": 1.0,
-        "precision_micro": 0.090909,
-        "f1_micro": 0.166667,
-        "neg_false_positives": 309
+        "recall_micro": 0.5,
+        "precision_micro": 0.076923,
+        "f1_micro": 0.133333,
+        "neg_false_positives": 180
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.166667,
+          "valor": 0.133333,
           "unidad": null,
-          "gen1": null
+          "gen1": 0.133333
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.090909,
+          "valor": 0.076923,
           "unidad": null,
-          "gen1": null
+          "gen1": 0.076923
         },
         {
           "clave": "recall",
           "nombre": "Recall",
-          "valor": 1.0,
+          "valor": 0.5,
           "unidad": null,
-          "gen1": null
+          "gen1": 0.5
         },
         {
           "clave": "episodios_evaluables",
           "nombre": "Episodios evaluables",
           "valor": 2,
           "unidad": null,
-          "gen1": null
+          "gen1": 2
         },
         {
           "clave": "aciertos",
           "nombre": "Alertas que acertaron un episodio",
-          "valor": 2,
+          "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "perdidos",
           "nombre": "Episodios sin alerta",
-          "valor": 0,
+          "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 20,
+          "valor": 12,
           "unidad": null,
-          "gen1": null
+          "gen1": 12
         },
         {
           "clave": "falsas_alarmas",
           "nombre": "Falsas alarmas en clips sin infracción",
-          "valor": 309,
+          "valor": 180,
           "unidad": null,
-          "gen1": null
+          "gen1": 180
         },
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 6,
+          "valor": 2,
           "unidad": null,
-          "gen1": null
+          "gen1": 2
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 4.833,
+          "valor": 5.333,
           "unidad": "s",
           "gen1": null
         },
@@ -229,7 +224,23 @@
           "gen1": null
         }
       ],
-      "gen1": null
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-09, sujeto)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 12,
+          "re_alerts": 2,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.076923,
+          "f1_micro": 0.133333,
+          "neg_false_positives": 180
+        }
+      }
     }
   }
 }

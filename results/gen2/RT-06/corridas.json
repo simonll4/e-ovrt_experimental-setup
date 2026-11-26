@@ -11,15 +11,15 @@
       "distribution_run_id": "dist_20261107T200449Z_9de025",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T200542Z_gen2_rt04_sujeto_demo_20261107T200449Z_P1",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T200449Z_P1_20261107T200542Z_a5e3e9",
+        "experiment_id": "exp_20261125T203413Z_gen2_rt04_sujeto_demo_20261107T200449Z_P1",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T200449Z_P1_20261125T203413Z_f45440",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "de0183970ded6f48130ac1468daf45c41785f7365d3f372df99832097edf5659",
+          "control_config": "bb5647e5ae723467cf17ad184751c8d5d069256eca4240f5197c1d80eabab970",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:31+00:00"
+      "importada": "2026-11-25T20:34:16+00:00"
     },
     "demo_20261107T200627Z_P1": {
       "estado": "ok",
@@ -30,15 +30,15 @@
       "distribution_run_id": "dist_20261107T200627Z_b4dadc",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201608Z_gen2_rt04_sujeto_demo_20261107T200627Z_P1",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T200627Z_P1_20261107T201608Z_669c59",
+        "experiment_id": "exp_20261125T203416Z_gen2_rt04_sujeto_demo_20261107T200627Z_P1",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T200627Z_P1_20261125T203416Z_b1d8f6",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "88fe4c5920cc8a62de00aef497a5addca5f978d12ba6d2300ca1c099958daf01",
+          "control_config": "5bf78262d8339417e4c3a39b86b5cd001f145a207066c4e5648a4953f858c73c",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:31+00:00"
+      "importada": "2026-11-25T20:34:19+00:00"
     },
     "demo_20261107T200801Z_P5": {
       "estado": "ok",
@@ -49,15 +49,15 @@
       "distribution_run_id": "dist_20261107T200801Z_bdfe54",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201612Z_gen2_rt04_sujeto_demo_20261107T200801Z_P5",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T200801Z_P5_20261107T201612Z_071380",
-        "segundos": 3.1,
+        "experiment_id": "exp_20261125T203419Z_gen2_rt04_sujeto_demo_20261107T200801Z_P5",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T200801Z_P5_20261125T203420Z_84b38f",
+        "segundos": 3.0,
         "sha256": {
-          "control_config": "2392d4501677b73640e554780694700a9d80e3ba36574cb6e64679f7d0989011",
+          "control_config": "fa3836d0ffa494fa69505358daa248fecf5ad425afae78481fe7ee2c1995f096",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:31+00:00"
+      "importada": "2026-11-25T20:34:23+00:00"
     },
     "demo_20261107T201014Z_P5": {
       "estado": "ok",
@@ -68,15 +68,15 @@
       "distribution_run_id": "dist_20261107T201014Z_f4f79d",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201615Z_gen2_rt04_sujeto_demo_20261107T201014Z_P5",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201014Z_P5_20261107T201615Z_95e5dc",
+        "experiment_id": "exp_20261125T203423Z_gen2_rt04_sujeto_demo_20261107T201014Z_P5",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201014Z_P5_20261125T203423Z_f26029",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "b1e89ea2ba70b675bdf5ec163f6c17a613d80c63def97473a9510f382a9a7870",
+          "control_config": "eed86b8de8168ce17f08d9bbcf82e0355c9d2dff66f2429bed6e275e14063d7a",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:31+00:00"
+      "importada": "2026-11-25T20:34:26+00:00"
     },
     "demo_20261107T201125Z_P2": {
       "estado": "ok",
@@ -87,15 +87,15 @@
       "distribution_run_id": "dist_20261107T201125Z_86bba4",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201618Z_gen2_rt04_sujeto_demo_20261107T201125Z_P2",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201125Z_P2_20261107T201618Z_1de590",
+        "experiment_id": "exp_20261125T203426Z_gen2_rt04_sujeto_demo_20261107T201125Z_P2",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201125Z_P2_20261125T203426Z_a10dcd",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "9d29ab9260ef3a554380a69edaaf63fd88a06d8c1bac6d3439178a06026944bd",
+          "control_config": "1690dd0487cb0c61c519a00de0a506577d24d3bc794041fa632fc53bfed38dac",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:31+00:00"
+      "importada": "2026-11-25T20:34:29+00:00"
     },
     "demo_20261107T201249Z_P2": {
       "estado": "ok",
@@ -106,15 +106,15 @@
       "distribution_run_id": "dist_20261107T201250Z_7c1e8b",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201621Z_gen2_rt04_sujeto_demo_20261107T201249Z_P2",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201249Z_P2_20261107T201621Z_560d5c",
+        "experiment_id": "exp_20261125T203429Z_gen2_rt04_sujeto_demo_20261107T201249Z_P2",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201249Z_P2_20261125T203429Z_69c139",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "dbaa564cf13ece85e346db5b5869b9df92cb9aa724f83d84cb1958ca916d3a0b",
+          "control_config": "6cc9cf8c70426c98f0f874335fe7716369d9b91b9a9b24112e1709df7ac054e1",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:32+00:00"
+      "importada": "2026-11-25T20:34:32+00:00"
     },
     "demo_20261107T201405Z_P1": {
       "estado": "ok",
@@ -125,15 +125,15 @@
       "distribution_run_id": "dist_20261107T201405Z_1b58bd",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201624Z_gen2_rt04_sujeto_demo_20261107T201405Z_P1",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201405Z_P1_20261107T201624Z_2590ed",
+        "experiment_id": "exp_20261125T203432Z_gen2_rt04_sujeto_demo_20261107T201405Z_P1",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201405Z_P1_20261125T203432Z_64f90a",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "ac8483a6ef52ed0ba4cbe12b109ef56db8323b368c3a5728a03bbb26630e86b4",
+          "control_config": "aa929ec111bb5cdac2edc829d70f26de9012d243eb19ececf44780d4f5287743",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:32+00:00"
+      "importada": "2026-11-25T20:34:35+00:00"
     },
     "demo_20261107T201512Z_P2": {
       "estado": "ok",
@@ -142,16 +142,6 @@
       "control_run_id": "control_demo_defensa_20261107T201513Z_c20f1d",
       "media_run_id": "run_20261107_201513_dbe_grounding_dino_859169",
       "distribution_run_id": "dist_20261107T201513Z_7060df",
-      "sujeto": {
-        "estado": "ok",
-        "experiment_id": "exp_20261107T201627Z_gen2_rt04_sujeto_demo_20261107T201512Z_P2",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201512Z_P2_20261107T201627Z_64d93d",
-        "segundos": 3.0,
-        "sha256": {
-          "control_config": "42609c31a70838a40fcfb3f489ce41320f5af3bc53f669622e412c426e14cb76",
-          "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
-        }
-      },
       "importada": "2026-11-07T20:16:30+00:00"
     },
     "demo_20261107T201649Z_P2": {
@@ -163,15 +153,15 @@
       "distribution_run_id": "dist_20261107T201649Z_359fa2",
       "sujeto": {
         "estado": "ok",
-        "experiment_id": "exp_20261107T201752Z_gen2_rt04_sujeto_demo_20261107T201649Z_P2",
-        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201649Z_P2_20261107T201752Z_27449a",
+        "experiment_id": "exp_20261125T203435Z_gen2_rt04_sujeto_demo_20261107T201649Z_P2",
+        "control_run_id": "gen2_rt04_sujeto_demo_20261107T201649Z_P2_20261125T203436Z_692867",
         "segundos": 3.0,
         "sha256": {
-          "control_config": "7d64d978eb6665cd856cc11268b8e2de8320a4d80762309236edaab9d67938ae",
+          "control_config": "434358da467b6d30283edc4f4bc525bbc8900687610c3dc257793fa39a240f4e",
           "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
         }
       },
-      "importada": "2026-11-12T22:35:32+00:00"
+      "importada": "2026-11-25T20:34:39+00:00"
     }
   }
 }

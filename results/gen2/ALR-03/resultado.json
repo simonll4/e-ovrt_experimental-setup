@@ -6,7 +6,7 @@
     "Tabla 53",
     "§17.5.4"
   ],
-  "generado": "2026-10-30T05:30:29+00:00",
+  "generado": "2026-11-25T20:00:31+00:00",
   "familia": "clips",
   "corridas": {
     "total": 34,
@@ -115,12 +115,7 @@
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "base-560 carga su cabeza de cajas entrenada desde el 10-30 (doc 134 13.10 y 13.11); la gen 1 corria sin ella. El pre-registro lo esperaba; faltaba la clave gen1.relacion",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-10-30T21:37:48+00:00"
-    },
+    "confirmado": null,
     "referencia": "docs/operacion/datos/134-piloto-gt02-sensibilidad-bordes/gt02_todas_gt_corregido.json (T2)",
     "propuesto": "a_revisar",
     "motivo": "difiere de la generación 1 y el pre-registro no declara una causa: lo revisa una persona",
@@ -290,5 +285,126 @@
       "a_p6_c02",
       "a_p9_c06"
     ]
+  },
+  "variantes": {
+    "sujeto": {
+      "metricas": {
+        "episodes_total": 33,
+        "episodes_censored": 0,
+        "episodes_evaluable": 33,
+        "matched": 30,
+        "missed": 3,
+        "false_positives": 5,
+        "re_alerts": 3,
+        "sub_threshold": 0,
+        "recall_micro": 0.909091,
+        "precision_micro": 0.857143,
+        "f1_micro": 0.882353,
+        "neg_false_positives": 0
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.882353,
+          "unidad": null,
+          "gen1": 0.882353
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.857143,
+          "unidad": null,
+          "gen1": 0.857143
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.909091,
+          "unidad": null,
+          "gen1": 0.909091
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 33,
+          "unidad": null,
+          "gen1": 33
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 30,
+          "unidad": null,
+          "gen1": 30
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 3,
+          "unidad": null,
+          "gen1": 3
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 5,
+          "unidad": null,
+          "gen1": 5
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 0,
+          "unidad": null,
+          "gen1": 0
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 3,
+          "unidad": null,
+          "gen1": 3
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 4.995,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 248.9935,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 0.810573,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-03, sujeto)",
+        "valores": {
+          "episodes_total": 33,
+          "episodes_censored": 0,
+          "episodes_evaluable": 33,
+          "matched": 30,
+          "missed": 3,
+          "false_positives": 5,
+          "re_alerts": 3,
+          "sub_threshold": 0,
+          "recall_micro": 0.909091,
+          "precision_micro": 0.857143,
+          "f1_micro": 0.882353,
+          "neg_false_positives": 0
+        }
+      }
+    }
   }
 }

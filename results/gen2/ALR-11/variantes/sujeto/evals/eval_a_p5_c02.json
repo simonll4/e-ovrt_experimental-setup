@@ -1,7 +1,7 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p5_c02",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p5_c02_20261112T231720Z_758672/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p5_c02_20261125T200318Z_bbd79f/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p5_c02.json",
   "expected_alerts_count": 0,
   "observed_alerts_count": 4,
@@ -30,30 +30,30 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "11fd151a-653d-5d01-9655-2ed5d67dc1bf",
+      "alert_id": "e3fe4e23-fa6d-5120-a6ab-b2add1fb5f90",
       "condition_id": "CR-02",
       "subject_key": "CR-02:a_p5_c02:subject_001",
       "frame_index": 376,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "11365c4d-4efe-56b7-bf9c-0704012280c8",
+      "alert_id": "16850c09-48da-530e-aedf-37736ac56b68",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p5_c02:subject_008",
-      "frame_index": 831,
+      "subject_key": "CR-02:a_p5_c02:subject_002",
+      "frame_index": 784,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "25d75f25-bc84-5725-9481-90d7aedeeb0b",
+      "alert_id": "9892dcbb-2863-57f6-994b-ea2ead3e8210",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p5_c02:subject_011",
-      "frame_index": 1082,
+      "subject_key": "CR-02:a_p5_c02:subject_001",
+      "frame_index": 899,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "ddea37e9-b286-58cc-aba6-04c112a6aef8",
+      "alert_id": "f41b1cc9-0a45-5ca7-8fbb-45948ee7b188",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p5_c02:subject_014",
+      "subject_key": "CR-02:a_p5_c02:subject_002",
       "frame_index": 1469,
       "reason": "outside_all_episode_windows"
     }

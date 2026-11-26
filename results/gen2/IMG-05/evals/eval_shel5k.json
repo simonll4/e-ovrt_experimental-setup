@@ -1,0 +1,39 @@
+{
+  "type": "perception",
+  "run_id": "run_20261125_224501_dbe_yoloe_9cd350",
+  "benchmark": "bench_stratum_shel5k",
+  "iou_threshold": 0.5,
+  "per_class": [
+    {
+      "class_name": "person",
+      "AP50": 0.7084,
+      "n_gt": 20023,
+      "n_det": 19344
+    },
+    {
+      "class_name": "helmet",
+      "AP50": 0.627,
+      "n_gt": 19252,
+      "n_det": 13252
+    },
+    {
+      "class_name": "vest",
+      "AP50": null,
+      "n_gt": 0,
+      "n_det": 458
+    },
+    {
+      "class_name": "bare_head",
+      "AP50": 0.0,
+      "n_gt": 6120,
+      "n_det": 1
+    }
+  ],
+  "mAP50": 0.4451,
+  "cr01_detection_recall": 0.0,
+  "evaluated_at": "2026-11-25T22:49:42.791120+00:00",
+  "cr01_n_violators": 5248,
+  "cr01_n_detected": 0,
+  "bench_coco": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/coco/bench/curated/bench_stratum_shel5k.json",
+  "person_gt": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/coco/bench/curated/person_gt_shel5k.json"
+}

@@ -1,27 +1,27 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "v01_c02",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr08_v01_c02_20261031T010610Z_d54a6c/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr08_v01_c02_20261125T193457Z_0959a2/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v01_c02.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 12,
+  "observed_alerts_count": 3,
   "matched_alerts_count": 1,
   "missed_alerts_count": 0,
-  "unexpected_alerts_count": 8,
+  "unexpected_alerts_count": 2,
   "duplicate_alerts_count": 0,
-  "precision": 0.111111,
+  "precision": 0.333333,
   "recall": 1.0,
-  "f1": 0.2,
+  "f1": 0.5,
   "avg_latency_frames_from_first_evidence": null,
   "avg_latency_ms_from_first_evidence": null,
-  "re_alerts_count": 3,
+  "re_alerts_count": 0,
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 32767.0,
-  "far_per_hour": 878.933073,
+  "far_per_hour": 219.733268,
   "applicability_state": "computed",
   "applicability_cause": null,
-  "avg_latency_ms_from_episode_start": 4000.0,
+  "avg_latency_ms_from_episode_start": 7700.0,
   "effective_matching_windows": {
     "CR-01": {
       "persistencia_min_ms": 4000.0,
@@ -34,59 +34,17 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "b457a239-8079-5b3a-baff-6d1fce6e396e",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v01_c02:subject_001",
-      "frame_index": 220,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "15fa9c5e-d94f-5d37-8ae7-a8721b1ad73c",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v01_c02:subject_002",
-      "frame_index": 234,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "2bda9f8c-8009-5452-a165-6b61cd953208",
+      "alert_id": "202df6ad-18d5-5181-9732-4872fa7558fd",
       "condition_id": "CR-01",
-      "subject_key": "CR-01:v01_c02:subject_007",
+      "subject_key": "CR-01:v01_c02:subject_001",
       "frame_index": 490,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "d3c9c55e-1da1-5590-b7c6-3aa7a3cc387a",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:v01_c02:subject_017",
-      "frame_index": 636,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "ee4474db-49f1-5c70-888a-280606a6609f",
+      "alert_id": "522ff10d-c362-5e35-981c-cec10f2c8726",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:v01_c02:subject_007",
+      "subject_key": "CR-02:v01_c02:subject_001",
       "frame_index": 664,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "f718cd44-a03a-5cf3-a1f2-52fe904ce151",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v01_c02:subject_017",
-      "frame_index": 726,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "07b870dd-fa77-50d0-8c3b-021c3a939fd4",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:v01_c02:subject_018",
-      "frame_index": 805,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "29b8fbbb-6109-5f9e-af8c-99afe84ca409",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v01_c02:subject_018",
-      "frame_index": 854,
       "reason": "outside_all_episode_windows"
     }
   ],

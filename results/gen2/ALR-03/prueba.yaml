@@ -6,6 +6,11 @@ fase: F3
 familia: clips
 # Enmienda 2026-10-30 (doc 134 §13.10): se regenera en la Victus como todas. El bloque gen1
 # queda solo como referencia del veredicto.
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: se agrega la lectura por sujeto (variante `sujeto`, con BoT-SORT). Toda combinación de evidencia
+# indirecta se lee por escena y por sujeto, y a esta le faltaba la segunda: así la comparación con el campeón se
+# puede hacer en las dos lecturas. La lectura por escena no se toca ni se repite la inferencia
+# (`correr ALR-03 --enmienda`). Medición de desarrollo: F1 0,882 por sujeto.
 pregunta: >
   ¿El especialista en bare_head/vest (base-560) mejora la alerta por episodio frente al campeón,
   con el mismo prompt set y el mismo pattern set?
@@ -44,5 +49,11 @@ receta:
       clases: [person, helmet, vest]
       frozen: {prompts/cr01_cr02_v2_short.yaml: df81fd48b6daf8924b5fb66aa1ce4acc0c880ac6ed8cd1245c6aca1babdb309a}
   control: {patrones: cr01_cr02_v2, activos: [CR-01, CR-02]}
+  variantes:
+    - nombre: sujeto
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+      gen1:
+        fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-03, sujeto)
+        valores: {episodes_total: 33, episodes_censored: 0, episodes_evaluable: 33, matched: 30, missed: 3, false_positives: 5, re_alerts: 3, sub_threshold: 0, recall_micro: 0.909091, precision_micro: 0.857143, f1_micro: 0.882353, neg_false_positives: 0}
   timeout_s: 3600
 salida: e-ovrt_experimental-setup/results/gen2/ALR-03/

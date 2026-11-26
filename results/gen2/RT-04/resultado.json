@@ -6,7 +6,7 @@
     "Tabla 54",
     "§17.5.5"
   ],
-  "generado": "2026-11-12T22:35:25+00:00",
+  "generado": "2026-11-25T20:34:11+00:00",
   "familia": "rodaje",
   "estado": "completo",
   "metricas": {
@@ -361,11 +361,6 @@
     "motivo": "Otra máquina, otra resolución de cámara (960×540 a 5 fps contra 1080p a 30) y todas las escenas, no solo P1–P3. En julio: P1 confirmó CR-01 4 de 4 veces (4,1–4,3 s desde la primera evidencia), P2 no confirmó CR-02 (chaleco falso sobre la remera, F-RT1) y P3 quedó en silencio 2 de 2.\n",
     "referencia": "operacion/71",
     "diferencias": {},
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "Otra máquina y otra cámara que en julio (OAK-D a 960×540 a 5 fps contra 1080p a 30), todas las escenas, los chalecos de julio y dos personas. 23 tomas válidas, 16 como el guion (lo mismo por sujeto), 0 alertas antes de la acción. De la acción a la confirmación (mediana): CR-01 6,2 s, CR-02 13,2 s. Las 7 que no siguieron el guion son confusables del detector documentados toma por toma: el chaleco falso sobre la remera, el casco en la mano o en el torso y la gorra tomada por casco. Los descartes van con su motivo en descartes.json.",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-11-07T21:19:53+00:00"
-    }
+    "confirmado": null
   }
 }

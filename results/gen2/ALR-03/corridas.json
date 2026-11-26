@@ -24,7 +24,30 @@
       "eval": "evals/eval_a_p1_c02.json",
       "unidades": 1123,
       "fps_efectivos": 6.97,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195832Z_gen2_alr03_sujeto_a_p1_c02",
+          "media_run_id": "run_20261030_041049_dbe_grounding_dino_dc01e5",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c02_20261125T195832Z_f66725",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:32+00:00",
+          "fin": "2026-11-25T19:58:35+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c02/control.yaml",
+          "sha256": {
+            "control_config": "3f78cdcc2f4b4528717e5d376fc03bb8273c0b41bd65688adebc3f42b080f107",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "cbd95e9323b2a6b4a88aadf51c8b802e30879c7a34c96a66393447e7365b6dcc",
+            "gt": "e0271e7078b9cd85f8872e7d76b4d85dc1246bbc3e783ea33f2a5746c494bfbf"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_041049_dbe_grounding_dino_dc01e5/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c02.json"
+        }
+      }
     },
     "a_p1_c03": {
       "estado": "ok",
@@ -48,7 +71,30 @@
       "eval": "evals/eval_a_p1_c03.json",
       "unidades": 618,
       "fps_efectivos": 6.96,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195835Z_gen2_alr03_sujeto_a_p1_c03",
+          "media_run_id": "run_20261030_041335_dbe_grounding_dino_d7da14",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c03_20261125T195835Z_caae7c",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:35+00:00",
+          "fin": "2026-11-25T19:58:38+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c03/control.yaml",
+          "sha256": {
+            "control_config": "212ca75cff816357f885577459833a8052f667d5285b1867367de3421a731f4e",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "e6ba3955bfaa9eec1aead8db6256de84577be9c544a45d3a7d19dff9dfbed8d0",
+            "gt": "2c46b2c64c837d64aa72d199f937e5c2298ae60d6698e1a1a541b2f577abf79b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_041335_dbe_grounding_dino_d7da14/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c03.json"
+        }
+      }
     },
     "a_p1_c04": {
       "estado": "ok",
@@ -72,7 +118,30 @@
       "eval": "evals/eval_a_p1_c04.json",
       "unidades": 920,
       "fps_efectivos": 6.97,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195838Z_gen2_alr03_sujeto_a_p1_c04",
+          "media_run_id": "run_20261030_041508_dbe_grounding_dino_11f054",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c04_20261125T195839Z_619faf",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:38+00:00",
+          "fin": "2026-11-25T19:58:41+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c04/control.yaml",
+          "sha256": {
+            "control_config": "5ceeb6a2438ab87a54626b50ac330ced9bb02546d1f8960dccf436e908779aa8",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "508b4ba7a5c9e08b6110aedccf5dc33ff2a7392f550e3d160fb16e09ba23a16c",
+            "gt": "27bdaae2ee2e01cbddf9c387ceeebf5455ead842728615f412f82df317237ba6"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_041508_dbe_grounding_dino_11f054/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c04.json"
+        }
+      }
     },
     "a_p1_c05": {
       "estado": "ok",
@@ -96,7 +165,30 @@
       "eval": "evals/eval_a_p1_c05.json",
       "unidades": 650,
       "fps_efectivos": 6.99,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195842Z_gen2_alr03_sujeto_a_p1_c05",
+          "media_run_id": "run_20261030_041724_dbe_grounding_dino_35f240",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c05_20261125T195842Z_009772",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:42+00:00",
+          "fin": "2026-11-25T19:58:45+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c05/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c05/control.yaml",
+          "sha256": {
+            "control_config": "586f5326fe4784582f42f79217cf699945e5eff17f71b80729ca986c6b3d05ef",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "92ef1218dd237ff39d5a4d524438ae198b4262ab1c99b50568220582866a11dc",
+            "gt": "1e7edccc268461b038c070c5a21e40b5999d7370d07616d6332c9fbd9542931b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_041724_dbe_grounding_dino_35f240/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c05.json"
+        }
+      }
     },
     "a_p1_c06": {
       "estado": "ok",
@@ -120,7 +212,30 @@
       "eval": "evals/eval_a_p1_c06.json",
       "unidades": 755,
       "fps_efectivos": 6.98,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195845Z_gen2_alr03_sujeto_a_p1_c06",
+          "media_run_id": "run_20261030_041900_dbe_grounding_dino_106dcf",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c06_20261125T195845Z_4064b9",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:45+00:00",
+          "fin": "2026-11-25T19:58:48+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c06/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c06/control.yaml",
+          "sha256": {
+            "control_config": "40602ea5500ee1d12b083f04240628cb974373ad4523218db6c4450275f9da08",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "5780ffb2923586ddb6055b2db8f1b4561c24db217ca3d13cd8a7a32d059fbff1",
+            "gt": "5c898406b17693433f202f6645bff25fb7ef962709f4ca0b706340a3e0e0b322"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_041900_dbe_grounding_dino_106dcf/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c06.json"
+        }
+      }
     },
     "a_p1_c07": {
       "estado": "ok",
@@ -144,7 +259,30 @@
       "eval": "evals/eval_a_p1_c07.json",
       "unidades": 615,
       "fps_efectivos": 6.83,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195849Z_gen2_alr03_sujeto_a_p1_c07",
+          "media_run_id": "run_20261030_042051_dbe_grounding_dino_d8d2b3",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c07_20261125T195849Z_41eff6",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:49+00:00",
+          "fin": "2026-11-25T19:58:52+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c07/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c07/control.yaml",
+          "sha256": {
+            "control_config": "fa7a4bb99684b5f5259f4472be4fc59a6fef7e5b8142a42df9ec365b1afbacf3",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "bf87dca9d20869f9f497d21092af95b5d6b01f81e6b2508d8ac0127d6dd1176e",
+            "gt": "b78af400822f755c2c1bf61067255aeb6d1ad44efa478aa257e82c4407041fd4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_042051_dbe_grounding_dino_d8d2b3/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c07.json"
+        }
+      }
     },
     "a_p1_c08": {
       "estado": "ok",
@@ -168,7 +306,30 @@
       "eval": "evals/eval_a_p1_c08.json",
       "unidades": 709,
       "fps_efectivos": 6.92,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195852Z_gen2_alr03_sujeto_a_p1_c08",
+          "media_run_id": "run_20261030_042225_dbe_grounding_dino_f5e4da",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c08_20261125T195852Z_21538c",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:52+00:00",
+          "fin": "2026-11-25T19:58:55+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c08/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c08/control.yaml",
+          "sha256": {
+            "control_config": "07f5152b4b699d33304e643ab5f7e383d731400f2aad315ba0d60222f23a30fa",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "36e9a3fa27e004bd8e846b4e395de8daf522b439b396d44e8063f774eba960fb",
+            "gt": "68a4605053fd443332446c17e4abd0da4674bd08216882f75a18ff37311cc56f"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_042225_dbe_grounding_dino_f5e4da/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c08.json"
+        }
+      }
     },
     "a_p1_c09": {
       "estado": "ok",
@@ -192,7 +353,30 @@
       "eval": "evals/eval_a_p1_c09.json",
       "unidades": 722,
       "fps_efectivos": 7.11,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195856Z_gen2_alr03_sujeto_a_p1_c09",
+          "media_run_id": "run_20261030_042410_dbe_grounding_dino_bc299c",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c09_20261125T195856Z_619733",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:56+00:00",
+          "fin": "2026-11-25T19:58:59+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c09/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c09/control.yaml",
+          "sha256": {
+            "control_config": "551a630063fe214a5334bd308f6894440d092e8b2d6eed0c15168001bf4fec8e",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "622134460435e37c4d34cda79c6a99da12b79e31a61f478b251ef91f5184e926",
+            "gt": "8606bbe8dab1105cc1b1116daee98b37380245c38b974025fa00b5116c046125"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_042410_dbe_grounding_dino_bc299c/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c09.json"
+        }
+      }
     },
     "a_p1_c10": {
       "estado": "ok",
@@ -216,7 +400,30 @@
       "eval": "evals/eval_a_p1_c10.json",
       "unidades": 859,
       "fps_efectivos": 6.93,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195859Z_gen2_alr03_sujeto_a_p1_c10",
+          "media_run_id": "run_20261030_042556_dbe_grounding_dino_4051f2",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c10_20261125T195859Z_a9702a",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:58:59+00:00",
+          "fin": "2026-11-25T19:59:02+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c10/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c10/control.yaml",
+          "sha256": {
+            "control_config": "126e0e2504a782ae894054274c7d6a09a2c6f0e46311df402514124429e89532",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c19de01427c4c0e7429dee677434cdd15046d0d3e1b7a7f5753422818b53fc7a",
+            "gt": "e64d5fa112a50b1f5a5a4be4549ba26c28e9f4a93d27966b55bd41df897a30f6"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_042556_dbe_grounding_dino_4051f2/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c10.json"
+        }
+      }
     },
     "a_p1_c11": {
       "estado": "ok",
@@ -240,7 +447,30 @@
       "eval": "evals/eval_a_p1_c11.json",
       "unidades": 778,
       "fps_efectivos": 6.82,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195903Z_gen2_alr03_sujeto_a_p1_c11",
+          "media_run_id": "run_20261030_042803_dbe_grounding_dino_123eaa",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c11_20261125T195903Z_8246f8",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:03+00:00",
+          "fin": "2026-11-25T19:59:06+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c11/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c11/control.yaml",
+          "sha256": {
+            "control_config": "00e2a544533fb237a750c60fdeb6c4b5b3d99d28f767af74b58f33899b1bc2c6",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "99ba62dbbdc487edac0e885b7f4903d56abcf86fb437f01a1e48e61a7c47b4a0",
+            "gt": "e2c924669d56c1e8a7b5a1f9ca7d44d63f8075b6eaa777bb5fe66e767c8f1f78"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_042803_dbe_grounding_dino_123eaa/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c11.json"
+        }
+      }
     },
     "a_p1_c12": {
       "estado": "ok",
@@ -264,7 +494,30 @@
       "eval": "evals/eval_a_p1_c12.json",
       "unidades": 752,
       "fps_efectivos": 6.87,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195906Z_gen2_alr03_sujeto_a_p1_c12",
+          "media_run_id": "run_20261030_043000_dbe_grounding_dino_5ccc74",
+          "control_run_id": "gen2_alr03_sujeto_a_p1_c12_20261125T195906Z_7c21fc",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:06+00:00",
+          "fin": "2026-11-25T19:59:09+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p1_c12/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p1_c12/control.yaml",
+          "sha256": {
+            "control_config": "1c5d7bb9236a55d12fbca26a5ced750a1994839f213e183aad1cbad6c27641a2",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "95183dbab3e1dc8e704946eafbc7b890da9cd5310a17cd93d1cbed16f0966e8e",
+            "gt": "9e0091abe15a140b985f9c50f08c6f65f8361d5ec34becb2499549a2028d053f"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_043000_dbe_grounding_dino_5ccc74/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p1_c12.json"
+        }
+      }
     },
     "a_p2_c01": {
       "estado": "ok",
@@ -288,7 +541,30 @@
       "eval": "evals/eval_a_p2_c01.json",
       "unidades": 1093,
       "fps_efectivos": 6.9,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195910Z_gen2_alr03_sujeto_a_p2_c01",
+          "media_run_id": "run_20261030_043152_dbe_grounding_dino_962a3e",
+          "control_run_id": "gen2_alr03_sujeto_a_p2_c01_20261125T195910Z_ca6664",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:10+00:00",
+          "fin": "2026-11-25T19:59:13+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p2_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p2_c01/control.yaml",
+          "sha256": {
+            "control_config": "699f8b6a90471ce1bcac2b303c5023879188bd9ec1c225630ca0b719c88104c0",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "5d69e6a5df6dc7f413b456f6fd16f54a73b249f794f7ed27f1ed647de2e5f570",
+            "gt": "5378da264b6c9323e8801e6672cce4ad60548f30b141768c3c661e01fef0e475"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_043152_dbe_grounding_dino_962a3e/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p2_c01.json"
+        }
+      }
     },
     "a_p2_c02": {
       "estado": "ok",
@@ -312,7 +588,30 @@
       "eval": "evals/eval_a_p2_c02.json",
       "unidades": 1145,
       "fps_efectivos": 6.96,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195913Z_gen2_alr03_sujeto_a_p2_c02",
+          "media_run_id": "run_20261030_043434_dbe_grounding_dino_4590ed",
+          "control_run_id": "gen2_alr03_sujeto_a_p2_c02_20261125T195913Z_4f55e4",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:13+00:00",
+          "fin": "2026-11-25T19:59:16+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p2_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p2_c02/control.yaml",
+          "sha256": {
+            "control_config": "fa109762e04c0425fa0fc73fae97a2cc146d207dbb607fc1fd97f26991ad2fc0",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "f927e059e3262ad817169bf8da9b9ffdad6003d3d5887f824e831e0cdc01ae29",
+            "gt": "69774a6dfa5c1eb802cfdd93122231268cc3017d3800d95ea6b7e61a341fd3ec"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_043434_dbe_grounding_dino_4590ed/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p2_c02.json"
+        }
+      }
     },
     "a_p2_c03": {
       "estado": "ok",
@@ -336,7 +635,30 @@
       "eval": "evals/eval_a_p2_c03.json",
       "unidades": 1125,
       "fps_efectivos": 7.0,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195917Z_gen2_alr03_sujeto_a_p2_c03",
+          "media_run_id": "run_20261030_043723_dbe_grounding_dino_8f2ed2",
+          "control_run_id": "gen2_alr03_sujeto_a_p2_c03_20261125T195917Z_86c93d",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:17+00:00",
+          "fin": "2026-11-25T19:59:20+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p2_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p2_c03/control.yaml",
+          "sha256": {
+            "control_config": "828740b2fe282e379ad0a3fd28af90330a49a3e1b93a9e307683be850c884130",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "61b2a16898708aa31202a7d92fc4c82c5f38b0c3b117fd34cac23c90f17a7d67",
+            "gt": "6d8decc8d2a0c893203409bc378d947272ca015bb1a5e9c74510d0e04ee5e552"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_043723_dbe_grounding_dino_8f2ed2/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p2_c03.json"
+        }
+      }
     },
     "a_p2_c04": {
       "estado": "ok",
@@ -360,7 +682,30 @@
       "eval": "evals/eval_a_p2_c04.json",
       "unidades": 1270,
       "fps_efectivos": 7.03,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195920Z_gen2_alr03_sujeto_a_p2_c04",
+          "media_run_id": "run_20261030_044008_dbe_grounding_dino_eb9914",
+          "control_run_id": "gen2_alr03_sujeto_a_p2_c04_20261125T195920Z_47afab",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:20+00:00",
+          "fin": "2026-11-25T19:59:23+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p2_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p2_c04/control.yaml",
+          "sha256": {
+            "control_config": "195dbac0987bcfd49cb0cc41f9a13f733a6ca5b457fe1ae1ce79b9e8373ef3d6",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "268945aac6a4a578a3614d8359b6619aeef8da756c54bd45d45b224b44e98bcd",
+            "gt": "071659427de0178d4a09cc0c85e5fa808e5214811da4de8479fb3e2eded87367"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_044008_dbe_grounding_dino_eb9914/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p2_c04.json"
+        }
+      }
     },
     "a_p2_c05": {
       "estado": "ok",
@@ -384,7 +729,30 @@
       "eval": "evals/eval_a_p2_c05.json",
       "unidades": 1184,
       "fps_efectivos": 7.04,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195924Z_gen2_alr03_sujeto_a_p2_c05",
+          "media_run_id": "run_20261030_044312_dbe_grounding_dino_68e23d",
+          "control_run_id": "gen2_alr03_sujeto_a_p2_c05_20261125T195924Z_fbab77",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:24+00:00",
+          "fin": "2026-11-25T19:59:27+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p2_c05/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p2_c05/control.yaml",
+          "sha256": {
+            "control_config": "d6931f25931a35d2d9b06372d978fe377558d026567e6dd8c4249c4d82eeaa76",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c6f67d47aa9f5ed3b423bdeb029bd9c974f7fdeedf6459eb05ed32a1a35f45f2",
+            "gt": "9c86be7aeaae4d9dba9c871e58d741c28a145eba7d57476e81acf1df8798fdd4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_044312_dbe_grounding_dino_68e23d/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p2_c05.json"
+        }
+      }
     },
     "a_p3_c01": {
       "estado": "ok",
@@ -408,7 +776,30 @@
       "eval": "evals/eval_a_p3_c01.json",
       "unidades": 552,
       "fps_efectivos": 6.95,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195927Z_gen2_alr03_sujeto_a_p3_c01",
+          "media_run_id": "run_20261030_044603_dbe_grounding_dino_09776f",
+          "control_run_id": "gen2_alr03_sujeto_a_p3_c01_20261125T195927Z_5397c3",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:27+00:00",
+          "fin": "2026-11-25T19:59:30+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p3_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p3_c01/control.yaml",
+          "sha256": {
+            "control_config": "9f1deea1d9e18906c7559a35fe4d9fd86e58a89cd448e8d3740bd21de2c49a0b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "867feb20a1919f17dbc6a7a5cd6921f22597caf7e858a88ad6df9f983fcdddb5",
+            "gt": "55a668bcd188bb09929abe31a211bd3106cc7c41893e770535e7a0043f766dfc"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_044603_dbe_grounding_dino_09776f/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p3_c01.json"
+        }
+      }
     },
     "a_p3_c02": {
       "estado": "ok",
@@ -432,7 +823,30 @@
       "eval": "evals/eval_a_p3_c02.json",
       "unidades": 555,
       "fps_efectivos": 6.97,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195930Z_gen2_alr03_sujeto_a_p3_c02",
+          "media_run_id": "run_20261030_044728_dbe_grounding_dino_28e0e8",
+          "control_run_id": "gen2_alr03_sujeto_a_p3_c02_20261125T195931Z_c9d717",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:30+00:00",
+          "fin": "2026-11-25T19:59:34+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p3_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p3_c02/control.yaml",
+          "sha256": {
+            "control_config": "010ce88c37c7f7ca719ea24eaf34325695218f2afd6623748f72a2a123b05792",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "d8ec62a50b0e0467adca443c3bb78655ab7804b56f6d81a18f78358e7cb7fce5",
+            "gt": "9edf2cda8efaf9bd479f951d93c91a8fac16c7c17a7c81c2d1417bcecbfb9601"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_044728_dbe_grounding_dino_28e0e8/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p3_c02.json"
+        }
+      }
     },
     "a_p4_c01": {
       "estado": "ok",
@@ -456,7 +870,30 @@
       "eval": "evals/eval_a_p4_c01.json",
       "unidades": 892,
       "fps_efectivos": 7.07,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195934Z_gen2_alr03_sujeto_a_p4_c01",
+          "media_run_id": "run_20261030_044852_dbe_grounding_dino_d2a22b",
+          "control_run_id": "gen2_alr03_sujeto_a_p4_c01_20261125T195934Z_c7d635",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:34+00:00",
+          "fin": "2026-11-25T19:59:37+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p4_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p4_c01/control.yaml",
+          "sha256": {
+            "control_config": "089d1bb5f1311abddf773087e9e77685f1aafb27255a8c84581c04c793c0b04d",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "dffff6c19f57bd228a05987a146c3e7f92fdb038d70b742d689af00f342b3fc0",
+            "gt": "e600e68f8bc863bc245e04d363b6209ee5d591a492bcc58b1f2f264ea07b0295"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_044852_dbe_grounding_dino_d2a22b/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p4_c01.json"
+        }
+      }
     },
     "a_p4_c02": {
       "estado": "ok",
@@ -480,7 +917,30 @@
       "eval": "evals/eval_a_p4_c02.json",
       "unidades": 950,
       "fps_efectivos": 6.91,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195937Z_gen2_alr03_sujeto_a_p4_c02",
+          "media_run_id": "run_20261030_045102_dbe_grounding_dino_787b0a",
+          "control_run_id": "gen2_alr03_sujeto_a_p4_c02_20261125T195937Z_a9ed01",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:37+00:00",
+          "fin": "2026-11-25T19:59:40+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p4_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p4_c02/control.yaml",
+          "sha256": {
+            "control_config": "35bde99d35ac50005a2b7f32c48139e55b4516297c9eaabd4da6a45d206b276f",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "9b29e6b947d8181561de4e71bfc84c6b2c1d1c53fc208159fcc858dd3ccb0e0e",
+            "gt": "73eeca44fb8b0e36e65925283bbabf87812db2eff4c6b47264f4a4a4a4bacbec"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_045102_dbe_grounding_dino_787b0a/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p4_c02.json"
+        }
+      }
     },
     "a_p5_c01": {
       "estado": "ok",
@@ -504,7 +964,30 @@
       "eval": "evals/eval_a_p5_c01.json",
       "unidades": 1175,
       "fps_efectivos": 6.83,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195941Z_gen2_alr03_sujeto_a_p5_c01",
+          "media_run_id": "run_20261030_045323_dbe_grounding_dino_055b72",
+          "control_run_id": "gen2_alr03_sujeto_a_p5_c01_20261125T195941Z_2a1115",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:41+00:00",
+          "fin": "2026-11-25T19:59:44+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p5_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p5_c01/control.yaml",
+          "sha256": {
+            "control_config": "57226bbce5258b4f107fec7326b6e6bc83f29bb4e30892dec4125187f7d82ef1",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "37119a2407618e0eab994329c599710d436c5a87c29f8f1b848a5bbd56083be9",
+            "gt": "beabb95a49016e3b63ae45e180e55e19640561ec399add4eae10056ee7b9095a"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_045323_dbe_grounding_dino_055b72/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p5_c01.json"
+        }
+      }
     },
     "a_p5_c02": {
       "estado": "ok",
@@ -528,7 +1011,30 @@
       "eval": "evals/eval_a_p5_c02.json",
       "unidades": 1583,
       "fps_efectivos": 6.82,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195944Z_gen2_alr03_sujeto_a_p5_c02",
+          "media_run_id": "run_20261030_045618_dbe_grounding_dino_1e9cae",
+          "control_run_id": "gen2_alr03_sujeto_a_p5_c02_20261125T195944Z_2a29a1",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:44+00:00",
+          "fin": "2026-11-25T19:59:47+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p5_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p5_c02/control.yaml",
+          "sha256": {
+            "control_config": "0510e572b649c21b1376a530cebb3209d0d1fd2f24df14109ffd6c21704ddd4f",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "3af5960df14f4ad6ba731fe683c9e7e9670587c5f4ccd79c32c6ab69423cc72a",
+            "gt": "0ec6a930929f0c5a93c4b950427e16b1171098cc8d2fd2c2c2f6e4d9f812b20b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_045618_dbe_grounding_dino_1e9cae/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p5_c02.json"
+        }
+      }
     },
     "a_p6_c01": {
       "estado": "ok",
@@ -552,7 +1058,30 @@
       "eval": "evals/eval_a_p6_c01.json",
       "unidades": 1296,
       "fps_efectivos": 6.79,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195948Z_gen2_alr03_sujeto_a_p6_c01",
+          "media_run_id": "run_20261030_050014_dbe_grounding_dino_d60613",
+          "control_run_id": "gen2_alr03_sujeto_a_p6_c01_20261125T195948Z_e8139f",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:48+00:00",
+          "fin": "2026-11-25T19:59:51+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p6_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p6_c01/control.yaml",
+          "sha256": {
+            "control_config": "2bdabd0480db4314680f599a36978420ef7ceb11a9821a65028a787e58997992",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "1b78861a00c14bc40dd46f4d36e6215223047ad925ba8a514f4b9d5953e197cc",
+            "gt": "9e13dc0bcfa1960bfd06bc09d30879017465f6df40d2800fc95f785278027e72"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_050014_dbe_grounding_dino_d60613/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p6_c01.json"
+        }
+      }
     },
     "a_p6_c02": {
       "estado": "ok",
@@ -576,7 +1105,30 @@
       "eval": "evals/eval_a_p6_c02.json",
       "unidades": 1695,
       "fps_efectivos": 6.92,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195951Z_gen2_alr03_sujeto_a_p6_c02",
+          "media_run_id": "run_20261030_050327_dbe_grounding_dino_0e96ef",
+          "control_run_id": "gen2_alr03_sujeto_a_p6_c02_20261125T195952Z_bbecde",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:51+00:00",
+          "fin": "2026-11-25T19:59:55+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p6_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p6_c02/control.yaml",
+          "sha256": {
+            "control_config": "a4f6b507629db21e6e18dcd7437729a25260fea265dfd02677fdec2900954f5e",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "b406aa2528cab2b001724f69a98f334361354b67cae181a451cd694fcbba9d87",
+            "gt": "f1abd24550707e3386df4c43c5ccde11f669a1ba3d4a1b375fb4910943882132"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_050327_dbe_grounding_dino_0e96ef/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p6_c02.json"
+        }
+      }
     },
     "a_p7_c01": {
       "estado": "ok",
@@ -600,7 +1152,30 @@
       "eval": "evals/eval_a_p7_c01.json",
       "unidades": 1085,
       "fps_efectivos": 6.9,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195955Z_gen2_alr03_sujeto_a_p7_c01",
+          "media_run_id": "run_20261030_050734_dbe_grounding_dino_13d30f",
+          "control_run_id": "gen2_alr03_sujeto_a_p7_c01_20261125T195955Z_30d21b",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:55+00:00",
+          "fin": "2026-11-25T19:59:58+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p7_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p7_c01/control.yaml",
+          "sha256": {
+            "control_config": "8884d70a4ea522576d25585c226cd46a1986a7b078cedd61479c4687c8c8c0d4",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "aa2e5511edb67fb26fc3ecf066b12c53be787118a71359402b7c51cd93c2eeb4",
+            "gt": "45837d7dc8acb49866f3c6b7f42983c237f23b80401905a7a84176ee684e5630"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_050734_dbe_grounding_dino_13d30f/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p7_c01.json"
+        }
+      }
     },
     "a_p7_c02": {
       "estado": "ok",
@@ -624,7 +1199,30 @@
       "eval": "evals/eval_a_p7_c02.json",
       "unidades": 1013,
       "fps_efectivos": 6.88,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195959Z_gen2_alr03_sujeto_a_p7_c02",
+          "media_run_id": "run_20261030_051014_dbe_grounding_dino_e1b408",
+          "control_run_id": "gen2_alr03_sujeto_a_p7_c02_20261125T195959Z_ebf88f",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:59:59+00:00",
+          "fin": "2026-11-25T20:00:02+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p7_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p7_c02/control.yaml",
+          "sha256": {
+            "control_config": "057d4b0504d0939f77ec50ff72d01314659bab4e21c7cdd5ade18b55ee7b2f18",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "ccf50c26ab61c473cbbc5cdc611cc04d91eaf64646bcfa1edebdfe9a04488874",
+            "gt": "dffb6b6a4931760809f628e33698ea8b78dfbbd3ce84a3fa95a92bef8b83ab4b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_051014_dbe_grounding_dino_e1b408/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p7_c02.json"
+        }
+      }
     },
     "a_p7_c03": {
       "estado": "ok",
@@ -648,7 +1246,30 @@
       "eval": "evals/eval_a_p7_c03.json",
       "unidades": 976,
       "fps_efectivos": 6.82,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200002Z_gen2_alr03_sujeto_a_p7_c03",
+          "media_run_id": "run_20261030_051244_dbe_grounding_dino_80d8e2",
+          "control_run_id": "gen2_alr03_sujeto_a_p7_c03_20261125T200002Z_860041",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:02+00:00",
+          "fin": "2026-11-25T20:00:05+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p7_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p7_c03/control.yaml",
+          "sha256": {
+            "control_config": "4e9c9b4bd62862c773dd87388400d08709208c77980a99e9e7e4aa4e2c164767",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "2e83e653e4482973d988bc0bbef11068d0f712ed383bb7380af5fbc8ab76d573",
+            "gt": "26f4eb26d388393205c9d214d5e92083e841c0c64690953ccf7ee91dcd527d93"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_051244_dbe_grounding_dino_80d8e2/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p7_c03.json"
+        }
+      }
     },
     "a_p7_c04": {
       "estado": "ok",
@@ -672,7 +1293,30 @@
       "eval": "evals/eval_a_p7_c04.json",
       "unidades": 984,
       "fps_efectivos": 6.88,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200006Z_gen2_alr03_sujeto_a_p7_c04",
+          "media_run_id": "run_20261030_051512_dbe_grounding_dino_fcad16",
+          "control_run_id": "gen2_alr03_sujeto_a_p7_c04_20261125T200006Z_3384f1",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:06+00:00",
+          "fin": "2026-11-25T20:00:09+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p7_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p7_c04/control.yaml",
+          "sha256": {
+            "control_config": "a556db97e2193ff17ab33ab3a9fcd6eef2b316089660d6f4d06e76d84fa7b591",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "9ec726e921b6d3f587181ae8b7714a3ff7178381169b1423eee44f529692cf50",
+            "gt": "5a19db1932caef9fa2e8dd034c0bdbeda429289b190f97fc8c5f12594c24eb58"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_051512_dbe_grounding_dino_fcad16/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p7_c04.json"
+        }
+      }
     },
     "a_p8_c01": {
       "estado": "ok",
@@ -696,7 +1340,30 @@
       "eval": "evals/eval_a_p8_c01.json",
       "unidades": 1415,
       "fps_efectivos": 6.91,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200009Z_gen2_alr03_sujeto_a_p8_c01",
+          "media_run_id": "run_20261030_051740_dbe_grounding_dino_a90143",
+          "control_run_id": "gen2_alr03_sujeto_a_p8_c01_20261125T200009Z_ea9f10",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:09+00:00",
+          "fin": "2026-11-25T20:00:12+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p8_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p8_c01/control.yaml",
+          "sha256": {
+            "control_config": "57802c75b41055e8a897f5bcdcecd4cdaa48f84c409406dca38f2bb9d31895e5",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "5277d42eb8fd6a72c7f26d70f02112625e34e58b449137524d8ba240be43e0f6",
+            "gt": "f386f23b7a446835d571029701b94a378ed7c6a67eb15647912baecc1d69f66e"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_051740_dbe_grounding_dino_a90143/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p8_c01.json"
+        }
+      }
     },
     "a_p9_c01": {
       "estado": "ok",
@@ -720,7 +1387,30 @@
       "eval": "evals/eval_a_p9_c01.json",
       "unidades": 798,
       "fps_efectivos": 6.88,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200013Z_gen2_alr03_sujeto_a_p9_c01",
+          "media_run_id": "run_20261030_052107_dbe_grounding_dino_baa179",
+          "control_run_id": "gen2_alr03_sujeto_a_p9_c01_20261125T200013Z_b22ebb",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:13+00:00",
+          "fin": "2026-11-25T20:00:16+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p9_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p9_c01/control.yaml",
+          "sha256": {
+            "control_config": "d5a3d3849fb90da7ee5030452e45a5a89349bf93d699394b2ebaf2c38c58cac1",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "64edd06ab21f1b3f77ebab778f12781a8ad85d9c7d197b4dc73e64ef42f97f48",
+            "gt": "6d2004cbae89d5e961301e3e20b1772abc1609950ef2ecda8122b22b7660c3b2"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_052107_dbe_grounding_dino_baa179/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p9_c01.json"
+        }
+      }
     },
     "a_p9_c02": {
       "estado": "ok",
@@ -744,7 +1434,30 @@
       "eval": "evals/eval_a_p9_c02.json",
       "unidades": 770,
       "fps_efectivos": 6.9,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200016Z_gen2_alr03_sujeto_a_p9_c02",
+          "media_run_id": "run_20261030_052308_dbe_grounding_dino_7a7051",
+          "control_run_id": "gen2_alr03_sujeto_a_p9_c02_20261125T200016Z_9ce2c5",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:16+00:00",
+          "fin": "2026-11-25T20:00:19+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p9_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p9_c02/control.yaml",
+          "sha256": {
+            "control_config": "a6618f7c532243d99527e36853c5dbf21b5ba6190153b013e39de3c987ecc3c9",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "57152292793c522d570143a7d5ec13d63c66c7a4f6a94a63125147fa70eec373",
+            "gt": "6cdfbede63cb80ec1f808e347c719f0b195ab8e2d97814f1f7372e989ee9bfef"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_052308_dbe_grounding_dino_7a7051/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p9_c02.json"
+        }
+      }
     },
     "a_p9_c03": {
       "estado": "ok",
@@ -768,7 +1481,30 @@
       "eval": "evals/eval_a_p9_c03.json",
       "unidades": 707,
       "fps_efectivos": 6.76,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200019Z_gen2_alr03_sujeto_a_p9_c03",
+          "media_run_id": "run_20261030_052502_dbe_grounding_dino_37c521",
+          "control_run_id": "gen2_alr03_sujeto_a_p9_c03_20261125T200020Z_2c471c",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:20+00:00",
+          "fin": "2026-11-25T20:00:23+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p9_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p9_c03/control.yaml",
+          "sha256": {
+            "control_config": "0128332ff23e38411b98c7f5fb558bb32162c3cdbb95b32ef5d5a2e873d478fb",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "91b104725c5dd010dd2647bb20b1f4d86ae065a355494a412f2f179fe5a72cb8",
+            "gt": "122594ce446e980fe7840c5ff119282b3579f157e9866893a85f7c2dc1be9cd0"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_052502_dbe_grounding_dino_37c521/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p9_c03.json"
+        }
+      }
     },
     "a_p9_c06": {
       "estado": "ok",
@@ -792,7 +1528,30 @@
       "eval": "evals/eval_a_p9_c06.json",
       "unidades": 737,
       "fps_efectivos": 6.86,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200023Z_gen2_alr03_sujeto_a_p9_c06",
+          "media_run_id": "run_20261030_052651_dbe_grounding_dino_78fa65",
+          "control_run_id": "gen2_alr03_sujeto_a_p9_c06_20261125T200023Z_c7f2c7",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:23+00:00",
+          "fin": "2026-11-25T20:00:26+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p9_c06/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p9_c06/control.yaml",
+          "sha256": {
+            "control_config": "710152c1da664728c0d9d8eff548d0f5183bfefb0b54fe0299347e549dca35c9",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "95fdb2d5d0930f96993aa0386799816921f6d66a1049fc807349574892f834f9",
+            "gt": "813cd3bc99f16d57d26bb894b95150c9376ec814f14241e37f3d05485bd73286"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_052651_dbe_grounding_dino_78fa65/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p9_c06.json"
+        }
+      }
     },
     "a_p9_c08": {
       "estado": "ok",
@@ -816,7 +1575,30 @@
       "eval": "evals/eval_a_p9_c08.json",
       "unidades": 681,
       "fps_efectivos": 6.77,
-      "modelo": "grounding_dino"
+      "modelo": "grounding_dino",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T200026Z_gen2_alr03_sujeto_a_p9_c08",
+          "media_run_id": "run_20261030_052842_dbe_grounding_dino_c06fa6",
+          "control_run_id": "gen2_alr03_sujeto_a_p9_c08_20261125T200026Z_3d81ca",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T20:00:26+00:00",
+          "fin": "2026-11-25T20:00:29+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_a_p9_c08/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-03/gen2_alr03_sujeto_a_p9_c08/control.yaml",
+          "sha256": {
+            "control_config": "3264e3b05204fe4e3cb6c2d83b90f3a343be04b230ab9dc2cb77586497f30453",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "5cc5b145bd69609cecbb47a49a42da0a4c7fec9112363b576b2fcab134a6907b",
+            "gt": "dc6230c5fce8aedff5f0c0eaee01140ec0fe89b5c8feaf19098f6bd207f72869"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_052842_dbe_grounding_dino_c06fa6/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_a_p9_c08.json"
+        }
+      }
     }
   }
 }

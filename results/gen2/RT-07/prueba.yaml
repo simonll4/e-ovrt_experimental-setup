@@ -49,7 +49,11 @@ receta:
   chaleco: amarillo
   tomas_minimas: {P1: 2, P2: 3, P6: 1, DEMO: 3}
   sesiones: defensa/sesiones
-  sujeto: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+  # Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+  # La relectura por sujeto de cada toma pasa a usar BoT-SORT, el asociador de la plataforma. Las tomas, sus
+  # descartes y la lectura por escena no se tocan: se rehace solo la relectura (`correr RT-07 --enmienda`), y lo
+  # que había dado con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
+  sujeto: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
   ensayo_demo:
     escena: DEMO
     cr01_max_s_desde_la_accion: 6.0

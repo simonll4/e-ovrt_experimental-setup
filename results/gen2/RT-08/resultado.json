@@ -6,7 +6,7 @@
     "Tabla 54",
     "§17.5.5"
   ],
-  "generado": "2026-11-12T22:35:38+00:00",
+  "generado": "2026-11-25T20:35:30+00:00",
   "familia": "rodaje",
   "estado": "completo",
   "metricas": {
@@ -345,11 +345,6 @@
     "motivo": "En julio la cámara IP solo grabó (9 tomas a 15 fps, bitrate bajo) y nunca corrió en vivo por la plataforma; además, los chalecos eran reflectantes. No hay una cifra de julio con la que comparar 1:1.\n",
     "referencia": "operacion/71",
     "diferencias": {},
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "El mismo chaleco con la camara IP en los dos streams, 6 tomas: P1 3/3 como el guion, P2 0/3 por F-RT1 (vest falso 76-95 %, mas debil que con la OAK-D); CR-01 como el guion en 6/6; principal a 6,3-6,7 fps. Sin par en julio (doc 140)",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-11-07T05:10:40+00:00"
-    }
+    "confirmado": null
   }
 }

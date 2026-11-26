@@ -1,73 +1,66 @@
 {
-  "falsas_alarmas": 323,
+  "falsas_alarmas": 137,
   "por_causa": {
-    "F-sin-persona": 84,
-    "F-parcial": 15,
-    "U": 21,
+    "F-sin-persona": 2,
+    "F-parcial": 1,
+    "U": 6,
     "V": 1,
-    "P-no-detectado": 109,
-    "P-fuera-region": 0,
-    "P-disputado": 8,
-    "P-intermitente": 85
+    "P-no-detectado": 49,
+    "P-fuera-region": 1,
+    "P-disputado": 0,
+    "P-intermitente": 77
   },
   "por_causa_gruesa": {
-    "tiene_epp": 202,
-    "no_juzgable": 21,
-    "sin_persona": 99,
-    "falta_real": 1
+    "tiene_epp": 127,
+    "no_juzgable": 6,
+    "falta_real": 1,
+    "sin_persona": 3
   },
   "fragmentacion": {
-    "alertas_sobre_personas_reales": 224,
-    "pares_persona_condicion": 131,
-    "factor": 1.7099,
-    "alertas_extra": 93,
-    "pares_con_mas_de_una_alerta": 59
+    "alertas_sobre_personas_reales": 134,
+    "pares_persona_condicion": 96,
+    "factor": 1.3958,
+    "alertas_extra": 38,
+    "pares_con_mas_de_una_alerta": 28
   },
-  "solapadas": 37,
+  "solapadas": 22,
   "por_banda": {
     "0-80": {
-      "U": 3,
-      "P-no-detectado": 10
+      "U": 1,
+      "P-intermitente": 1
     },
     "120-220": {
-      "P-no-detectado": 54,
-      "P-intermitente": 47,
-      "U": 13,
-      "F-parcial": 3,
-      "F-sin-persona": 5,
-      "V": 1,
-      "P-disputado": 3
+      "P-no-detectado": 32,
+      "P-intermitente": 43,
+      "U": 3,
+      "V": 1
     },
     "220-320": {
-      "P-intermitente": 27,
-      "U": 5,
-      "P-no-detectado": 15,
-      "F-sin-persona": 4,
-      "P-disputado": 4
+      "P-intermitente": 29,
+      "U": 2,
+      "P-no-detectado": 10,
+      "P-fuera-region": 1
     },
     "80-120": {
-      "P-intermitente": 11,
-      "P-no-detectado": 30,
-      "F-sin-persona": 3,
-      "P-disputado": 1
+      "P-intermitente": 4,
+      "P-no-detectado": 7
     },
     "sin_persona": {
-      "F-sin-persona": 72,
-      "F-parcial": 12
+      "F-sin-persona": 2,
+      "F-parcial": 1
     }
   },
   "por_iluminacion": {
     "diurna": {
-      "P-no-detectado": 108,
-      "P-intermitente": 83,
-      "U": 20,
-      "F-parcial": 15,
-      "F-sin-persona": 83,
+      "P-no-detectado": 48,
+      "P-intermitente": 75,
+      "U": 5,
       "V": 1,
-      "P-disputado": 8
+      "F-sin-persona": 2,
+      "P-fuera-region": 1,
+      "F-parcial": 1
     },
     "nocturna": {
-      "F-sin-persona": 1,
       "P-intermitente": 2,
       "U": 1,
       "P-no-detectado": 1
@@ -75,63 +68,48 @@
   },
   "por_clip": {
     "v01_c01": {
-      "P-no-detectado": 11,
-      "P-intermitente": 3,
+      "P-no-detectado": 3,
+      "P-intermitente": 2,
       "U": 1
     },
     "v02_c01": {
-      "P-intermitente": 3,
-      "F-parcial": 1
+      "P-intermitente": 2
     },
     "v03_c01": {
-      "P-intermitente": 1,
-      "F-sin-persona": 1
+      "P-intermitente": 1
     },
     "v03_c02": {
-      "F-sin-persona": 18,
-      "U": 1,
+      "P-intermitente": 1,
       "P-no-detectado": 1
     },
     "v04_c02": {
-      "F-sin-persona": 1,
-      "P-intermitente": 1,
+      "P-intermitente": 2,
       "U": 1,
       "P-no-detectado": 1
     },
-    "v04_c03": {
-      "P-intermitente": 1
-    },
     "v05_c01": {
-      "F-sin-persona": 18,
-      "P-intermitente": 1,
-      "P-no-detectado": 3,
+      "P-intermitente": 2,
+      "P-no-detectado": 1,
       "V": 1
     },
     "v06_c01": {
-      "P-no-detectado": 71,
-      "F-sin-persona": 32,
-      "U": 11,
-      "P-intermitente": 58,
-      "F-parcial": 10,
-      "P-disputado": 8
+      "P-no-detectado": 40,
+      "P-intermitente": 51,
+      "F-sin-persona": 2,
+      "U": 2,
+      "P-fuera-region": 1
     },
     "v07_c01": {
-      "P-intermitente": 11,
-      "P-no-detectado": 7,
-      "U": 2,
-      "F-sin-persona": 2
+      "P-intermitente": 9,
+      "P-no-detectado": 2
     },
     "v09_c01": {
-      "P-no-detectado": 9,
-      "P-intermitente": 6,
-      "U": 1,
-      "F-sin-persona": 6
+      "P-intermitente": 7,
+      "P-no-detectado": 1
     },
     "v10_c01": {
-      "F-sin-persona": 6,
-      "U": 4,
-      "P-no-detectado": 6,
-      "F-parcial": 4
+      "F-parcial": 1,
+      "U": 2
     }
   },
   "exposicion": {
@@ -139,9 +117,9 @@
     "clip_horas": 0.2367
   },
   "tasas": {
-    "sujeto_por_persona_hora": 224.121,
+    "sujeto_por_persona_hora": 95.061,
     "escena_por_clip_hora": 109.825,
-    "sujeto_por_clip_hora": 1364.361
+    "sujeto_por_clip_hora": 578.692
   },
   "falsas_alarmas_escena": 26,
   "discrepancias_reconstruccion": 0

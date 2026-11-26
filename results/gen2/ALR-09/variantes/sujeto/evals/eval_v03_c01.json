@@ -1,13 +1,13 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "v03_c01",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr09_sujeto_v03_c01_20261030T092121Z_91ae0b/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr09_sujeto_v03_c01_20261125T200044Z_33860f/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v03_c01.json",
   "expected_alerts_count": 0,
-  "observed_alerts_count": 0,
+  "observed_alerts_count": 1,
   "matched_alerts_count": 0,
   "missed_alerts_count": 0,
-  "unexpected_alerts_count": 0,
+  "unexpected_alerts_count": 1,
   "duplicate_alerts_count": 0,
   "precision": 0.0,
   "recall": 0.0,
@@ -18,17 +18,25 @@
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 22000.0,
-  "far_per_hour": 0.0,
+  "far_per_hour": 163.636364,
   "applicability_state": "not_applicable",
   "applicability_cause": "negative_clip_no_episodes",
   "avg_latency_ms_from_episode_start": null,
   "effective_matching_windows": {},
   "warnings": [
-    "clip negativo (0 episodios en el GT): precision/recall/F1 no son evaluables (denominador 0) y NO deben promediarse. Lo que si es dato real: 0 falso(s) positivo(s) y far_per_hour — este clip es control de falsos positivos, no de recall."
+    "clip negativo (0 episodios en el GT): precision/recall/F1 no son evaluables (denominador 0) y NO deben promediarse. Lo que si es dato real: 1 falso(s) positivo(s) y far_per_hour — este clip es control de falsos positivos, no de recall."
   ],
   "matches": [],
   "missed_alerts": [],
-  "unexpected_alerts": [],
+  "unexpected_alerts": [
+    {
+      "alert_id": "e2fa48b0-848a-5adf-90ff-8bd11d040e81",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v03_c01:subject_001",
+      "frame_index": 300,
+      "reason": "outside_all_episode_windows"
+    }
+  ],
   "censored_episodes": [],
   "avg_ttfd_ms": null,
   "avg_sdr": null,

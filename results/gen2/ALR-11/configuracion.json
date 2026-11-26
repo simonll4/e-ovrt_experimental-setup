@@ -84,7 +84,10 @@
           "CR-01",
           "CR-02"
         ],
-        "track_persons": true
+        "track_persons": true,
+        "tracker": {
+          "type": "botsort"
+        }
       }
     }
   ],

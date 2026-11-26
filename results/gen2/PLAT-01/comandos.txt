@@ -11,3 +11,4 @@
 [2026-11-18T13:24:14+00:00] python -m tools.evidencia correr PLAT-01
 [2026-11-18T13:25:55+00:00] python -m tools.evidencia correr PLAT-01
 [2026-11-18T13:26:12+00:00] veredicto confirmado: identico (equipo E-OVRT-VDP): Consola de evidencia cerrada (revision del 2026-11-17 y nombres sin ambiguedad del 2026-11-18); motor de reglas y distribucion recreados desde su etiqueta, sin reconstruir; infraestructura declarada sin cambios; la version anterior queda en PLAT-01.etapa-6
+[2026-11-25T19:24:21+00:00] python -m tools.evidencia correr PLAT-01

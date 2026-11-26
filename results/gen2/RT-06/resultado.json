@@ -7,7 +7,7 @@
     "§17.5.5",
     "§17.3.10"
   ],
-  "generado": "2026-11-12T22:35:32+00:00",
+  "generado": "2026-11-25T20:34:39+00:00",
   "familia": "rodaje",
   "estado": "completo",
   "metricas": {
@@ -354,11 +354,6 @@
     "motivo": "En julio la cámara IP solo GRABÓ: 9 tomas (P1-a, P1-b, P1-c ×2, P2-a, P4-a, P5-a, P7-b, P9-a) a 15 fps y con bitrate bajo (caveat del doc 71). No corrió en vivo por la plataforma, así que no hay una cifra de julio con la que comparar 1:1. Acá corre en vivo, en la plataforma en contenedores, en otra máquina y con los dos streams de la cámara (el secundario, 768×432 a 10 fps, y el principal, 1920×1080 a 15).\n",
     "referencia": "operacion/71",
     "diferencias": {},
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "En julio la camara IP solo grabo; ahora corrio en vivo por la plataforma. Fueron 8 tomas (stream secundario 6, principal 2), 7 como el guion, lo mismo por sujeto. La que no siguio el guion es E5 (P5, las dos personas muy juntas, secundario): CR-01 antes de la accion porque la caja de una persona se agranda y su casco cae fuera de la region de la cabeza, y CR-02 antes de la accion porque su chaleco, en 0,47 e intermitente, deja cuadros sueltos sin chaleco que sostienen el candidato hasta confirmar (el mismo mecanismo que la CR-02 falsa de D25). Una toma descartada por causa fisica.",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-11-12T23:04:52+00:00"
-    }
+    "confirmado": null
   }
 }

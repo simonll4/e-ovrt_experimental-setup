@@ -1,0 +1,48 @@
+schema: prueba.gen2.v1
+id: ALR-17
+titulo: "Obra real con gdino-base-560 (13 clips de internet), escena y sujeto"
+informe: ["§17.5.1", "§17.5.4", "§18.3"]
+fase: F8
+familia: clips
+# Enmienda del 2026-11-24 (doc 134 §13.25; doc 149), escrita y commiteada ANTES de correr: la matriz de perfiles
+# por escenario. El equipo decidió no nombrar un «campeón»: cuatro perfiles (Grounding DINO tiny y base, YOLOE-26s
+# y YOLOE-26x) medidos en cuatro escenarios (imágenes, rodaje guionado, obra real, en vivo). Esta prueba completa
+# una celda vacía de esa matriz. No cambia nada de lo ya medido ni re-elige el perfil operativo.
+pregunta: >
+  ¿Cuántas falsas alarmas produce Grounding DINO base sobre los 13 clips de obra real, por escena y por sujeto?
+  Base corrió en el rodaje (ALR-03) y en vivo (RT-05), pero no en obra real. Mismo material, mismo prompt set y
+  misma regla que ALR-07/08 (Grounding DINO tiny): cambia solo el perfil.
+gen1:
+  result_id: (no corrió)
+  doc: operacion/149
+  relacion: otra_combinacion
+  motivo: >
+    Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con ALR-07/ALR-08 (Grounding DINO
+    tiny), ALR-12 (YOLOE-26s) y ALR-16 (YOLOE-26x), por sujeto con BoT-SORT.
+esperado: >
+  Pronóstico escrito antes de correr (no es evidencia): por sujeto, más falsas alarmas de CR-01 que Grounding
+  DINO tiny, porque base ve peor el casco (AP 0,420 contra 0,735 en bench_v3; IMG-01 e IMG-02) y la causa más
+  frecuente en obra real es el EPP no detectado (ERR-01). En CR-02 no se espera una diferencia clara: el chaleco
+  no se distingue entre los dos en ninguna fuente (doc 147). Por escena, en el piso (22).
+veredictos_posibles: [otra_combinacion]
+config:
+  modelo: grounding-dino/gdino-base-560 (560 px, caja 0,30, texto 0,25; la misma instancia de ALR-03 y RT-05)
+  prompt_set: cr01_cr02_v2_short
+  pattern_set: cr01_cr02_v2 (escena) y cr01_cr02_v2_subject (variante sujeto, BoT-SORT)
+receta:
+  tipo: inferencia
+  clips: internet
+  instancia: mp-gdino-base-560
+  modelo: grounding-dino/gdino-base-560
+  medios:
+    prompts:
+      set_id: cr01_cr02_v2_short
+      fuente: prompts/cr01_cr02_v2_short.yaml
+      clases: [person, helmet, vest]
+      frozen: {prompts/cr01_cr02_v2_short.yaml: df81fd48b6daf8924b5fb66aa1ce4acc0c880ac6ed8cd1245c6aca1babdb309a}
+  control: {patrones: cr01_cr02_v2, activos: [CR-01, CR-02]}
+  variantes:
+    - nombre: sujeto
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+  timeout_s: 7200  # v06_c01 dura 6 min a 30 fps
+salida: e-ovrt_experimental-setup/results/gen2/ALR-17/

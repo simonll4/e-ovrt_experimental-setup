@@ -2,12 +2,14 @@ run:
   id: null
   scenario: DBE
   name: gen2_den02_a_p1_c02
-  description: 'Generación 2, DEN-02: Densidad de evidencia: sujeto, stride 7 (R2)
-    — a_p1_c02'
+  description: 'Generación 2, DEN-02: Densidad de evidencia: por sujeto con BoT-SORT,
+    1 de cada 7 cuadros (4,29 fps; R2) — a_p1_c02'
 input:
   type: media_jsonl
   path: (la completa el runner de la consola)
   track_persons: true
+  tracker:
+    type: botsort
 patterns:
   file: $EOVRT_WORKSPACE/e-ovrt_control-plane/configs/patterns/cr01_cr02_v2_subject.yaml
   active_ids:

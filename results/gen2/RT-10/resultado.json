@@ -1,0 +1,49 @@
+{
+  "schema": "resultado.gen2.v1",
+  "id": "RT-10",
+  "titulo": "Lectura por sujeto en vivo: 0 pérdidas y paridad vivo ↔ relectura con BoT-SORT",
+  "informe": [
+    "§17.5.5",
+    "Tabla 54"
+  ],
+  "generado": "2026-11-25T20:38:28+00:00",
+  "familia": "vivo",
+  "estado": "completo",
+  "metricas": {
+    "paridad": true,
+    "bus_dropped_events": 0,
+    "eventos_de_patron": 159,
+    "alertas": 2,
+    "sujetos_con_alerta": 2
+  },
+  "resumen": [
+    {
+      "clave": "paridad",
+      "nombre": "Vivo y relectura producen los mismos eventos y alertas",
+      "valor": "sí",
+      "unidad": null,
+      "gen1": "sí"
+    },
+    {
+      "clave": "bus_dropped_events",
+      "nombre": "Eventos perdidos en el bus",
+      "valor": 0,
+      "unidad": null,
+      "gen1": 0
+    },
+    {
+      "clave": "alertas",
+      "nombre": "Alertas de la corrida",
+      "valor": 2,
+      "unidad": null,
+      "gen1": null
+    }
+  ],
+  "veredicto": {
+    "confirmado": null,
+    "referencia": "El criterio es el de RT-02 (doc 37: eventos y alertas idénticos salvo los identificadores de corrida, y 0 pérdidas). El asociador es determinista y procesa en orden de llegada, así que la paridad tiene que darse.\n",
+    "propuesto": "identico",
+    "motivo": "los 2 campos coinciden con la generación 1",
+    "diferencias": {}
+  }
+}

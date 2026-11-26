@@ -1,0 +1,113 @@
+{
+  "schema": "corridas.gen2.v1",
+  "prueba": "EXT-02",
+  "corridas": {
+    "obra_val": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224202Z_gen2_ext02_obra_val",
+      "media_run_id": "run_20261125_224202_dbe_yoloe_52aa79",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:42:02+00:00",
+      "fin": "2026-11-25T22:42:14+00:00",
+      "segundos": 12.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/EXT-02/gen2_ext02_obra_val/media.yaml",
+      "sha256": {
+        "media_config": "152844fe85fda86e5bfb36aafafdc26bf7a316a9020013f0c9fc322377c3ff71"
+      },
+      "unidades": 114,
+      "detecciones_totales": 247,
+      "por_clase": {
+        "person": 139,
+        "helmet": 69,
+        "machinery": 21,
+        "vehicle": 12,
+        "vest": 6
+      }
+    },
+    "obra_test": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224214Z_gen2_ext02_obra_test",
+      "media_run_id": "run_20261125_224215_dbe_yoloe_89ed3a",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:42:15+00:00",
+      "fin": "2026-11-25T22:42:21+00:00",
+      "segundos": 6.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/EXT-02/gen2_ext02_obra_test/media.yaml",
+      "sha256": {
+        "media_config": "319743a032de591134504e89fe70369df77aa36ea051abf93438385ea59763d6"
+      },
+      "unidades": 82,
+      "detecciones_totales": 270,
+      "por_clase": {
+        "person": 148,
+        "helmet": 92,
+        "machinery": 14,
+        "vehicle": 11,
+        "vest": 5
+      }
+    },
+    "mocs_valid": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224221Z_gen2_ext02_mocs_valid",
+      "media_run_id": "run_20261125_224221_dbe_yoloe_b076c5",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:42:21+00:00",
+      "fin": "2026-11-25T22:42:33+00:00",
+      "segundos": 12.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/EXT-02/gen2_ext02_mocs_valid/media.yaml",
+      "sha256": {
+        "media_config": "0dee8c3b5f41d533606cc41de97394dcc9889412a3f361e721ce4a5ff294d926"
+      },
+      "unidades": 151,
+      "detecciones_totales": 492,
+      "por_clase": {
+        "person": 412,
+        "tower_crane": 50,
+        "excavator": 22,
+        "dump_truck": 8
+      }
+    },
+    "vehiculo_val": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224233Z_gen2_ext02_vehiculo_val",
+      "media_run_id": "run_20261125_224233_dbe_yoloe_69eedb",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:42:33+00:00",
+      "fin": "2026-11-25T22:42:45+00:00",
+      "segundos": 12.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/EXT-02/gen2_ext02_vehiculo_val/media.yaml",
+      "sha256": {
+        "media_config": "945ee311c10416d4199818795dd7df5657abc0b8a320b3fd39258a90916cb19b"
+      },
+      "unidades": 114,
+      "detecciones_totales": 227,
+      "por_clase": {
+        "person": 139,
+        "helmet": 69,
+        "vehicle": 13,
+        "vest": 6
+      }
+    },
+    "vehiculo_test": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224245Z_gen2_ext02_vehiculo_test",
+      "media_run_id": "run_20261125_224245_dbe_yoloe_7d6578",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:42:45+00:00",
+      "fin": "2026-11-25T22:42:54+00:00",
+      "segundos": 9.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/EXT-02/gen2_ext02_vehiculo_test/media.yaml",
+      "sha256": {
+        "media_config": "a9fbbe7c9b1ac5e1c066f358d43abf365bc0bf7737dcfce8013154f3be8fb1e5"
+      },
+      "unidades": 82,
+      "detecciones_totales": 259,
+      "por_clase": {
+        "person": 148,
+        "helmet": 92,
+        "vehicle": 14,
+        "vest": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "schema_version": "control.eval.temporal.v1",
+  "scenario_id": "v06_c01",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr17_sujeto_v06_c01_20261125T223044Z_77d952/alerts.jsonl",
+  "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v06_c01.json",
+  "expected_alerts_count": 0,
+  "observed_alerts_count": 64,
+  "matched_alerts_count": 0,
+  "missed_alerts_count": 0,
+  "unexpected_alerts_count": 64,
+  "duplicate_alerts_count": 0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "avg_latency_frames_from_first_evidence": null,
+  "avg_latency_ms_from_first_evidence": null,
+  "re_alerts_count": 0,
+  "sub_threshold_count": 0,
+  "censored_episodes_count": 0,
+  "observed_duration_ms": 369567.0,
+  "far_per_hour": 623.432287,
+  "applicability_state": "not_applicable",
+  "applicability_cause": "negative_clip_no_episodes",
+  "avg_latency_ms_from_episode_start": null,
+  "effective_matching_windows": {},
+  "warnings": [
+    "clip negativo (0 episodios en el GT): precision/recall/F1 no son evaluables (denominador 0) y NO deben promediarse. Lo que si es dato real: 64 falso(s) positivo(s) y far_per_hour — este clip es control de falsos positivos, no de recall."
+  ],
+  "matches": [],
+  "missed_alerts": [],
+  "unexpected_alerts": [
+    {
+      "alert_id": "4ffebc7a-7d76-529b-a853-43231a728b5c",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_001",
+      "frame_index": 210,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "a173910f-b6e3-516d-ac6c-9755fca3a344",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_004",
+      "frame_index": 234,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "38f83eb3-4d56-5bc7-99a9-1ac8a488fa85",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_002",
+      "frame_index": 248,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "0c3cbad6-9915-5687-8dcc-89c483a2e5fc",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_004",
+      "frame_index": 249,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "d6079be5-e080-5da2-bdf2-584c1aa0f526",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_006",
+      "frame_index": 296,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "0496a83d-a29e-5df7-931d-ae4efd9405bb",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_007",
+      "frame_index": 321,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "a176ae52-1000-5cf6-bd35-9d00f5d673a5",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_010",
+      "frame_index": 504,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "666dbe45-254e-5e6c-940f-2a5af6115367",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_007",
+      "frame_index": 656,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "c557ded5-12e4-5b8b-87a5-788f12ec92f3",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_009",
+      "frame_index": 755,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "065943fe-2635-5227-87af-854fe4b4bb76",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_005",
+      "frame_index": 769,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "1e72419c-8c3d-5460-99da-b6ae2bb66d40",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_014",
+      "frame_index": 1088,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "d2c462c1-6e64-5209-9649-2cd84bedff43",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_017",
+      "frame_index": 1401,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "2d9a1ec6-cd56-52e3-ad3f-47779e4ebabf",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_021",
+      "frame_index": 1660,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "e899ca6c-c3fb-5f7e-96b0-aaa91e61a0ed",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_021",
+      "frame_index": 1691,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "b61dedd3-1e16-5c81-afcf-d36a24c9d7b8",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_022",
+      "frame_index": 1692,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "6df6727a-0424-5773-b175-21b12e2d6453",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_023",
+      "frame_index": 1693,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "0f447f06-de83-5cc1-85ca-d66860031022",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_024",
+      "frame_index": 2027,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "fa9ab4a3-4140-5714-acc1-e31aa82c94a4",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_023",
+      "frame_index": 2033,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "ddcf9bf8-30cd-58ce-a9d4-e1c3efb74ce9",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_029",
+      "frame_index": 2819,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "782c8b76-8998-5c30-a1e6-7e1ce97aeb6e",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_031",
+      "frame_index": 2865,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "4832c8f8-c109-5d2c-a637-9c9e12333a9b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_021",
+      "frame_index": 3029,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "2be354e6-03fa-5f4d-ac47-46116f1f054b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_028",
+      "frame_index": 3089,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "22c1ff95-f247-5c89-9603-aac13265c5ea",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_030",
+      "frame_index": 3540,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "518db4df-e925-5533-b279-af1b958dbd3d",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_036",
+      "frame_index": 3597,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "4a5d49f7-9004-5ec2-acc3-5e20991009cb",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_037",
+      "frame_index": 3660,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "52095336-6c2d-5829-899c-8d22ed9525f4",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_038",
+      "frame_index": 3836,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "1e8c2230-c139-5ec7-9a98-7b7bbeb7fc91",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_040",
+      "frame_index": 4066,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "db239c8c-1ea0-5821-ba33-7a90949725b7",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_043",
+      "frame_index": 4133,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "b0714de2-e4fb-5e0a-adba-15cbc7d9a731",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_030",
+      "frame_index": 4443,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "11d41020-ea92-5086-941e-b200d264f2d9",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_038",
+      "frame_index": 4449,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "cdde9499-6f6e-5faf-93f3-7063dbced18b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_041",
+      "frame_index": 4459,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "2ba43ad9-c83b-5dd6-93c2-a650e441e0c8",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_044",
+      "frame_index": 4481,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "6a07b125-3419-5340-8ddc-c91f718cff5e",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_040",
+      "frame_index": 4498,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "58d299fd-c7db-5be9-b9c6-9a9f24a36c27",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_036",
+      "frame_index": 4527,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "6be0cefe-cd00-5b16-90a5-61e17d76ee4b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_045",
+      "frame_index": 4717,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "617ca8ca-8867-5c79-bbd0-91639259b769",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_046",
+      "frame_index": 4719,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "8803d934-39b4-5c39-bfb8-7be41b9d3be0",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_051",
+      "frame_index": 4976,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "b31e8c88-42a6-5c80-b534-847b3203194c",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_047",
+      "frame_index": 5059,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "ff217640-56f5-55bd-82db-886a03c53393",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_052",
+      "frame_index": 5067,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "644041f7-73ce-55a7-990e-88adc360fd16",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_051",
+      "frame_index": 5076,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "9e32eec7-6d96-56b9-9ac4-5ae826647698",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_050",
+      "frame_index": 5094,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "a6ebd251-c7a5-5002-9df6-53b6900f3a5b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_054",
+      "frame_index": 5293,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "594fa284-d402-573a-b6ec-4c9669aeef74",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_047",
+      "frame_index": 5397,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "777fcb64-162f-54e3-83cf-d7f63dc5645b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_044",
+      "frame_index": 6009,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "1ec34714-8d32-5bd4-85e7-ff900a0f1b5c",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_063",
+      "frame_index": 6587,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "aa3cb87c-dd76-54d5-b0a7-ddf1e115096e",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_065",
+      "frame_index": 6760,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "f5a3d3c6-94f1-5dc2-9a9b-c90560aa1bd7",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_067",
+      "frame_index": 6771,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "4532391b-bbc4-535e-b3f0-e5ae411d8621",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_065",
+      "frame_index": 6772,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "1a0f9e9f-8759-57fa-a65a-a98ab492ccc1",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_067",
+      "frame_index": 7550,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "cf4ae8bb-7647-551c-ad5b-26bf8381c70b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_068",
+      "frame_index": 7577,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "db2caca7-9a1d-563b-ac01-9a775b86f2f7",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_069",
+      "frame_index": 7746,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "4d32b5f4-d983-55b7-ba73-f97818e85c7f",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_070",
+      "frame_index": 7844,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "4618c0ab-4a31-5679-ab76-419e5eee77a7",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_069",
+      "frame_index": 8046,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "528e1e43-11a9-583d-9df4-084f425d42aa",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_071",
+      "frame_index": 8073,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "5ec9fbb4-a928-58a1-b7ef-8f992dd22561",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_071",
+      "frame_index": 8129,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "07b245da-d98e-53e5-bcad-bf15562c0c78",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:v06_c01:subject_070",
+      "frame_index": 8253,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "84e4e73b-fd9c-54b7-a6c4-d7a2293b4126",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_072",
+      "frame_index": 8588,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "ba11afd3-675e-5af0-8c73-86f4f017380e",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_059",
+      "frame_index": 8593,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "75b688da-da30-5375-8e71-cae446a85586",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_059",
+      "frame_index": 9276,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "f6562f5c-2c8b-5ac3-a7ae-f221d2fc7e1b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_079",
+      "frame_index": 9641,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "4de19e8a-4c71-5735-905b-3689ce468f85",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_080",
+      "frame_index": 9836,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "c70c2de6-33d8-5871-a5ae-7422df5c2616",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_083",
+      "frame_index": 10444,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "07acfb9d-fa51-5241-a7ec-6df2f6a4e29b",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_072",
+      "frame_index": 10516,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "5b5dc845-2b09-56d0-a721-4dccf623b84c",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:v06_c01:subject_085",
+      "frame_index": 10518,
+      "reason": "outside_all_episode_windows"
+    }
+  ],
+  "censored_episodes": [],
+  "avg_ttfd_ms": null,
+  "avg_sdr": null,
+  "ttfd_by_episode": [],
+  "sdr_by_episode": [],
+  "ttfd_sdr_applicability": "computed",
+  "positive_criterion": "spatial_absence(cr01_cr02_v2_subject) >=1 evidencia",
+  "detections_path": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_220225_dbe_grounding_dino_6381e1/detections.jsonl"
+}

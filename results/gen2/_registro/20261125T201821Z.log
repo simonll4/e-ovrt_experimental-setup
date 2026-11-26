@@ -1,0 +1,28 @@
+== DEN-07 — Lo que aporta la identidad y lo que cuesta la densidad, con remuestreo pareado por clip
+   DEN-07: {"estado": "completo", "veredicto": "identico"}
+== ERR-01 — Anatomía de las falsas alarmas por sujeto en obra real, con BoT-SORT y con el asociador anterior
+   ERR-01: {"estado": "completo", "veredicto": "identico"}
+== ERR-02 — ¿La resolución explica las falsas alarmas? Anatomía a 560 px contra 800 px (caja 0,35)
+   ERR-02: {"estado": "completo", "veredicto": "otra_combinacion"}
+== GT-02 — Sensibilidad de cada conclusión a los bordes de la referencia
+    aviso: no está el piloto de la generación 1 (docs/operacion/datos/134-piloto-gt02-sensibilidad-bordes/gt02_todas_gt_corregido.json); la columna gen 1 queda vacía
+    [T1] V1 ok · F1 0.84058 · FP neg 0
+    [G1] V1 ok · F1 0.955224 · FP neg 0
+    [T2] V1 ok · F1 0.676056 · FP neg 0
+    [D1] V1 ok · F1 0.162162 · FP neg 2
+    [H1] V1 ok · F1 0.325 · FP neg 2
+    [B1] V1 ok · F1 0.371428 · FP neg 1
+    [R1] V1 ok · F1 0.746269 · FP neg 0
+    [R2] V1 ok · F1 0.84375 · FP neg 0
+    [R3] V1 ok · F1 0.71875 · FP neg 0
+    [R4] V1 ok · F1 0.819672 · FP neg 0
+    [R5] V1 ok · F1 0.615385 · FP neg 0
+    [R6] V1 ok · F1 0.7 · FP neg 0
+    [I1] V1 ok · F1 0.333333 · FP neg 26
+    [I2] V1 ok · F1 0.142857 · FP neg 137
+    J500: {'C1_G1>T1': 1.0, 'C2_T1>=T2': 1.0, 'C3_D1_prec<0.5': 1.0, 'C4_T1>H1': 1.0, 'C5_T1>B1': 1.0, 'C6_R2>R1': 1.0, 'C6_R4>R3': 1.0, 'C6_R6>R5': 1.0, 'C7_T1>=R1': 0.9822, 'C7_R1>R3': 0.7312, 'C7_R3>R5': 1.0, 'C8_I1_FPneg<I2_FPneg': 1.0}
+    J1000: {'C1_G1>T1': 0.993, 'C2_T1>=T2': 0.9998, 'C3_D1_prec<0.5': 1.0, 'C4_T1>H1': 1.0, 'C5_T1>B1': 1.0, 'C6_R2>R1': 1.0, 'C6_R4>R3': 1.0, 'C6_R6>R5': 1.0, 'C7_T1>=R1': 0.646, 'C7_R1>R3': 0.7726, 'C7_R3>R5': 0.9926, 'C8_I1_FPneg<I2_FPneg': 1.0}
+    J2000: {'C1_G1>T1': 0.9494, 'C2_T1>=T2': 0.9994, 'C3_D1_prec<0.5': 1.0, 'C4_T1>H1': 1.0, 'C5_T1>B1': 1.0, 'C6_R2>R1': 0.9674, 'C6_R4>R3': 0.9978, 'C6_R6>R5': 0.9948, 'C7_T1>=R1': 0.744, 'C7_R1>R3': 0.8422, 'C7_R3>R5': 0.6106, 'C8_I1_FPneg<I2_FPneg': 1.0}
+   GT-02: {"estado": "completo", "veredicto": "otra_combinacion"}
+== SEG-01 — Fragmentación de identidad del asociador de la plataforma (BoT-SORT) y de sus contrastes (47 clips)
+   SEG-01: {"estado": "completo", "veredicto": "identico"}

@@ -1,5 +1,136 @@
 {
   "principal": {
+    "falsas_alarmas": 137,
+    "por_causa": {
+      "F-sin-persona": 2,
+      "F-parcial": 1,
+      "U": 6,
+      "V": 1,
+      "P-no-detectado": 49,
+      "P-fuera-region": 1,
+      "P-disputado": 0,
+      "P-intermitente": 77
+    },
+    "por_causa_gruesa": {
+      "tiene_epp": 127,
+      "no_juzgable": 6,
+      "falta_real": 1,
+      "sin_persona": 3
+    },
+    "fragmentacion": {
+      "alertas_sobre_personas_reales": 134,
+      "pares_persona_condicion": 96,
+      "factor": 1.3958,
+      "alertas_extra": 38,
+      "pares_con_mas_de_una_alerta": 28
+    },
+    "solapadas": 22,
+    "por_banda": {
+      "0-80": {
+        "U": 1,
+        "P-intermitente": 1
+      },
+      "120-220": {
+        "P-no-detectado": 32,
+        "P-intermitente": 43,
+        "U": 3,
+        "V": 1
+      },
+      "220-320": {
+        "P-intermitente": 29,
+        "U": 2,
+        "P-no-detectado": 10,
+        "P-fuera-region": 1
+      },
+      "80-120": {
+        "P-intermitente": 4,
+        "P-no-detectado": 7
+      },
+      "sin_persona": {
+        "F-sin-persona": 2,
+        "F-parcial": 1
+      }
+    },
+    "por_iluminacion": {
+      "diurna": {
+        "P-no-detectado": 48,
+        "P-intermitente": 75,
+        "U": 5,
+        "V": 1,
+        "F-sin-persona": 2,
+        "P-fuera-region": 1,
+        "F-parcial": 1
+      },
+      "nocturna": {
+        "P-intermitente": 2,
+        "U": 1,
+        "P-no-detectado": 1
+      }
+    },
+    "por_clip": {
+      "v01_c01": {
+        "P-no-detectado": 3,
+        "P-intermitente": 2,
+        "U": 1
+      },
+      "v02_c01": {
+        "P-intermitente": 2
+      },
+      "v03_c01": {
+        "P-intermitente": 1
+      },
+      "v03_c02": {
+        "P-intermitente": 1,
+        "P-no-detectado": 1
+      },
+      "v04_c02": {
+        "P-intermitente": 2,
+        "U": 1,
+        "P-no-detectado": 1
+      },
+      "v05_c01": {
+        "P-intermitente": 2,
+        "P-no-detectado": 1,
+        "V": 1
+      },
+      "v06_c01": {
+        "P-no-detectado": 40,
+        "P-intermitente": 51,
+        "F-sin-persona": 2,
+        "U": 2,
+        "P-fuera-region": 1
+      },
+      "v07_c01": {
+        "P-intermitente": 9,
+        "P-no-detectado": 2
+      },
+      "v09_c01": {
+        "P-intermitente": 7,
+        "P-no-detectado": 1
+      },
+      "v10_c01": {
+        "F-parcial": 1,
+        "U": 2
+      }
+    },
+    "exposicion": {
+      "persona_horas": 1.4412,
+      "clip_horas": 0.2367
+    },
+    "tasas": {
+      "sujeto_por_persona_hora": 95.061,
+      "escena_por_clip_hora": 109.825,
+      "sujeto_por_clip_hora": 578.692
+    },
+    "falsas_alarmas_escena": 26,
+    "discrepancias_reconstruccion": 0
+  },
+  "revision_humana": {
+    "estado": "pendiente",
+    "revisadas": 0,
+    "de": 20
+  },
+  "asociador_anterior": {
     "falsas_alarmas": 323,
     "por_causa": {
       "F-sin-persona": 84,
@@ -147,25 +278,41 @@
     "falsas_alarmas_escena": 26,
     "discrepancias_reconstruccion": 0
   },
-  "revision_humana": {
-    "estado": "completa",
-    "revisadas": 31,
-    "de": 31,
-    "acuerdo": 0.8387,
-    "kappa": 0.7332,
-    "matriz": {
-      "falta_real|tiene_epp": 1,
-      "no_juzgable|no_juzgable": 3,
-      "no_juzgable|tiene_epp": 2,
-      "sin_persona|sin_persona": 9,
-      "sin_persona|tiene_epp": 1,
-      "tiene_epp|no_juzgable": 1,
-      "tiene_epp|tiene_epp": 14
+  "contraste": {
+    "base": "asociador_anterior",
+    "comparada": "principal",
+    "delta_falsas_alarmas": -186,
+    "delta_por_causa": {
+      "F-sin-persona": -82,
+      "F-parcial": -14,
+      "U": -15,
+      "V": 0,
+      "P-no-detectado": -60,
+      "P-fuera-region": 1,
+      "P-disputado": -8,
+      "P-intermitente": -8
     },
-    "f_que_son_persona": 1,
-    "f_revisadas": 10,
-    "asistida_por_ia": true,
-    "con_propuesta_ia": 31,
-    "cambios_de_la_persona": 2
+    "p_no_detectado_por_banda": {
+      "0-80": [
+        10,
+        0
+      ],
+      "120-220": [
+        54,
+        32
+      ],
+      "220-320": [
+        15,
+        10
+      ],
+      "80-120": [
+        30,
+        7
+      ],
+      "sin_persona": [
+        0,
+        0
+      ]
+    }
   }
 }

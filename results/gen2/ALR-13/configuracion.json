@@ -54,7 +54,27 @@
           "CR-01",
           "CR-02"
         ],
-        "track_persons": true
+        "track_persons": true,
+        "tracker": {
+          "type": "botsort"
+        }
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-13, combinada_sujeto)",
+        "valores": {
+          "episodes_total": 33,
+          "episodes_censored": 0,
+          "episodes_evaluable": 33,
+          "matched": 31,
+          "missed": 2,
+          "false_positives": 9,
+          "re_alerts": 3,
+          "sub_threshold": 0,
+          "recall_micro": 0.939394,
+          "precision_micro": 0.775,
+          "f1_micro": 0.849315,
+          "neg_false_positives": 2
+        }
       }
     },
     {
@@ -75,7 +95,27 @@
           "CR-01",
           "CR-02"
         ],
-        "track_persons": true
+        "track_persons": true,
+        "tracker": {
+          "type": "botsort"
+        }
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-13, casco_sujeto)",
+        "valores": {
+          "episodes_total": 33,
+          "episodes_censored": 0,
+          "episodes_evaluable": 33,
+          "matched": 31,
+          "missed": 2,
+          "false_positives": 3,
+          "re_alerts": 7,
+          "sub_threshold": 0,
+          "recall_micro": 0.939394,
+          "precision_micro": 0.911765,
+          "f1_micro": 0.925373,
+          "neg_false_positives": 0
+        }
       }
     },
     {
@@ -96,7 +136,27 @@
           "CR-01",
           "CR-02"
         ],
-        "track_persons": true
+        "track_persons": true,
+        "tracker": {
+          "type": "botsort"
+        }
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-13, chaleco_sujeto)",
+        "valores": {
+          "episodes_total": 33,
+          "episodes_censored": 0,
+          "episodes_evaluable": 33,
+          "matched": 32,
+          "missed": 1,
+          "false_positives": 8,
+          "re_alerts": 4,
+          "sub_threshold": 0,
+          "recall_micro": 0.969697,
+          "precision_micro": 0.8,
+          "f1_micro": 0.876712,
+          "neg_false_positives": 2
+        }
       }
     }
   ],

@@ -1,6 +1,6 @@
 schema_version: experiment.manifest.v1
 slug: gen2_alr08
-experiment_id: exp_20261031T010607Z_gen2_alr08_v01_c01
+experiment_id: exp_20261125T193443Z_gen2_alr08_v01_c01
 runs:
   media:
     service: media-plane
@@ -15,5 +15,5 @@ sequencing: media_first
 clip_id: v01_c01
 ground_truth: $EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v01_c01.json
 timeout_s: 1800.0
-changes: generación 2 — prueba ALR-08 (Obra real (estrato B), granularidad por sujeto
-  (I2))
+changes: 'generación 2 — prueba ALR-08 (Obra real por sujeto: los 13 clips con el
+  asociador de la plataforma (BoT-SORT) y sus contrastes)'

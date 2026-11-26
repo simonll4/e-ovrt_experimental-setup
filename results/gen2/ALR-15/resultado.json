@@ -1,0 +1,231 @@
+{
+  "schema": "resultado.gen2.v1",
+  "id": "ALR-15",
+  "titulo": "Alerta por episodio con YOLOE-26x (rodaje), escena y sujeto",
+  "informe": [
+    "Tabla 53",
+    "§17.5.1",
+    "§17.5.4"
+  ],
+  "generado": "2026-11-25T21:07:13+00:00",
+  "familia": "clips",
+  "corridas": {
+    "total": 34,
+    "ok": 34
+  },
+  "pendientes": [],
+  "estado": "completo",
+  "metricas": {
+    "episodes_total": 33,
+    "episodes_censored": 0,
+    "episodes_evaluable": 33,
+    "matched": 16,
+    "missed": 17,
+    "false_positives": 41,
+    "re_alerts": 0,
+    "sub_threshold": 0,
+    "recall_micro": 0.484848,
+    "precision_micro": 0.280702,
+    "f1_micro": 0.355556,
+    "neg_false_positives": 6
+  },
+  "resumen": [
+    {
+      "clave": "f1",
+      "nombre": "F1 por episodio (micro)",
+      "valor": 0.355556,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "precision",
+      "nombre": "Precisión",
+      "valor": 0.280702,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "recall",
+      "nombre": "Recall",
+      "valor": 0.484848,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "episodios_evaluables",
+      "nombre": "Episodios evaluables",
+      "valor": 33,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "aciertos",
+      "nombre": "Alertas que acertaron un episodio",
+      "valor": 16,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "perdidos",
+      "nombre": "Episodios sin alerta",
+      "valor": 17,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "falsas_alarmas_en_positivos",
+      "nombre": "Falsas alarmas en clips con episodios",
+      "valor": 41,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "falsas_alarmas",
+      "nombre": "Falsas alarmas en clips sin infracción",
+      "valor": 6,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "re_alertas",
+      "nombre": "Re-alertas (no son falsas alarmas)",
+      "valor": 0,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "t_alert_s",
+      "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+      "valor": 3.925,
+      "unidad": "s",
+      "gen1": null
+    },
+    {
+      "clave": "ttfd_ms",
+      "nombre": "Tiempo hasta la primera detección",
+      "valor": 25.660167,
+      "unidad": "ms",
+      "gen1": null
+    },
+    {
+      "clave": "sdr",
+      "nombre": "Proporción de detección sostenida (SDR)",
+      "valor": 0.946249,
+      "unidad": null,
+      "gen1": null
+    }
+  ],
+  "veredicto": {
+    "confirmado": null,
+    "referencia": null,
+    "propuesto": "otra_combinacion",
+    "motivo": "Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con ALR-01 (Grounding DINO tiny, 0,841 por escena), ALR-03 (Grounding DINO base, 0,676) y ALR-11 (YOLOE-26s, 0,374), y por sujeto con ALR-02 y la variante sujeto de ALR-11, todas leídas con BoT-SORT.\n",
+    "diferencias": {}
+  },
+  "por_clip_vs_gen1_publicada": null,
+  "variantes": {
+    "sujeto": {
+      "metricas": {
+        "episodes_total": 33,
+        "episodes_censored": 0,
+        "episodes_evaluable": 33,
+        "matched": 20,
+        "missed": 13,
+        "false_positives": 42,
+        "re_alerts": 2,
+        "sub_threshold": 0,
+        "recall_micro": 0.606061,
+        "precision_micro": 0.322581,
+        "f1_micro": 0.421053,
+        "neg_false_positives": 7
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.421053,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.322581,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.606061,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 33,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 20,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 13,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 42,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 7,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 2,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 3.972,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 25.660167,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 0.946249,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "gen1": null
+    }
+  }
+}

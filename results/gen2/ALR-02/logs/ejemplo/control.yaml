@@ -2,12 +2,14 @@ run:
   id: null
   scenario: DBE
   name: gen2_alr02_a_p1_c02
-  description: 'Generación 2, ALR-02: Alerta por episodio, granularidad por sujeto
-    (G1) — a_p1_c02'
+  description: 'Generación 2, ALR-02: Alerta por episodio, por sujeto: el rodaje con
+    el asociador de la plataforma (BoT-SORT) y sus contrastes — a_p1_c02'
 input:
   type: media_jsonl
   path: (la completa el runner de la consola)
   track_persons: true
+  tracker:
+    type: botsort
 patterns:
   file: $EOVRT_WORKSPACE/e-ovrt_control-plane/configs/patterns/cr01_cr02_v2_subject.yaml
   active_ids:

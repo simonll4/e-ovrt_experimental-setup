@@ -1,0 +1,119 @@
+{
+  "schema": "resultado.gen2.v1",
+  "id": "EXT-02",
+  "titulo": "Clase nueva sin entrenar con YOLOE-26x: machinery en obra y máquinas en MOCS",
+  "informe": [
+    "Tabla 51 (extensibilidad)",
+    "§17.5.1",
+    "§18.2"
+  ],
+  "generado": "2026-11-25T22:42:56+00:00",
+  "familia": "clase_nueva",
+  "estado": "completo",
+  "metricas": {
+    "ap50_machinery_obra": 0.2406,
+    "ap50_vehicle_obra": 0.0909,
+    "ap50_vehicle_sin_machinery": 0.0909,
+    "ap50_person_vs_worker_mocs": 0.7057,
+    "mocs_excavator_imgs@0.50": 3,
+    "mocs_dump_truck_imgs@0.50": 2,
+    "mocs_tower_crane_imgs@0.50": 21
+  },
+  "resumen": [
+    {
+      "clave": "ap50_machinery_obra",
+      "nombre": "AP50 machinery (obra, 147 imgs, clase jamás configurada)",
+      "valor": 0.2406,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_vehicle_obra",
+      "nombre": "AP50 vehicle (obra, con machinery en el caption)",
+      "valor": 0.0909,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_vehicle_sin_machinery",
+      "nombre": "AP50 vehicle (obra, sin machinery en el caption)",
+      "valor": 0.0909,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_person_vs_worker_mocs",
+      "nombre": "AP50 person contra Worker (MOCS valid, 151 imgs)",
+      "valor": 0.7057,
+      "unidad": null,
+      "gen1": null
+    }
+  ],
+  "puntajes": {
+    "bench_obra/machinery": {
+      "class": "machinery",
+      "AP50": 0.2406,
+      "n_gt": 99,
+      "n_det": 34,
+      "n_tp": 28,
+      "n_fp": 6,
+      "recall": 0.2828,
+      "precision": 0.8235
+    },
+    "bench_obra/vehicle": {
+      "class": "vehicle",
+      "AP50": 0.0909,
+      "n_gt": 76,
+      "n_det": 22,
+      "n_tp": 6,
+      "n_fp": 16,
+      "recall": 0.0789,
+      "precision": 0.2727
+    },
+    "bench_obra/vehicle_sin_machinery": {
+      "class": "vehicle",
+      "AP50": 0.0909,
+      "n_gt": 76,
+      "n_det": 26,
+      "n_tp": 6,
+      "n_fp": 20,
+      "recall": 0.0789,
+      "precision": 0.2308
+    },
+    "mocs/person_vs_worker": {
+      "class": "person",
+      "AP50": 0.7057,
+      "n_gt": 507,
+      "n_det": 412,
+      "n_tp": 358,
+      "n_fp": 54,
+      "recall": 0.7061,
+      "precision": 0.8689
+    },
+    "mocs/maquinas_sin_gt": {
+      "imgs_total": 151,
+      "excavator": {
+        "imgs_con_deteccion@0.30": 14,
+        "imgs_con_deteccion@0.50": 3,
+        "total_detecciones": 22
+      },
+      "dump_truck": {
+        "imgs_con_deteccion@0.30": 5,
+        "imgs_con_deteccion@0.50": 2,
+        "total_detecciones": 8
+      },
+      "tower_crane": {
+        "imgs_con_deteccion@0.30": 29,
+        "imgs_con_deteccion@0.50": 21,
+        "total_detecciones": 50
+      }
+    }
+  },
+  "veredicto": {
+    "confirmado": null,
+    "referencia": null,
+    "propuesto": "otra_combinacion",
+    "motivo": "Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con EXT-01 (Grounding DINO tiny: machinery AP50 0,662; vehicle 0,000 con machinery en el caption y 0,026 sin él; person contra Worker de MOCS 0,610).\n",
+    "diferencias": {}
+  }
+}

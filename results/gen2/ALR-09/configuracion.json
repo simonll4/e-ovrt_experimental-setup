@@ -63,7 +63,27 @@
           "CR-01",
           "CR-02"
         ],
-        "track_persons": true
+        "track_persons": true,
+        "tracker": {
+          "type": "botsort"
+        }
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-09, sujeto)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 12,
+          "re_alerts": 2,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.076923,
+          "f1_micro": 0.133333,
+          "neg_false_positives": 180
+        }
       }
     }
   ],

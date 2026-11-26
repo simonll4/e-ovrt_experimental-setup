@@ -1,56 +1,68 @@
 {
   "schema": "resultado.gen2.v1",
   "id": "ERR-01",
-  "titulo": "Anatomía de las falsas alarmas por sujeto en obra real",
+  "titulo": "Anatomía de las falsas alarmas por sujeto en obra real, con BoT-SORT y con el asociador anterior",
   "informe": [
     "§17.5.4",
     "§18.3",
     "§17.5.7"
   ],
-  "generado": "2026-10-31T03:03:33+00:00",
+  "generado": "2026-11-25T20:19:40+00:00",
   "familia": "analisis",
   "estado": "completo",
   "metricas": {
-    "principal.falsas_alarmas": 323,
-    "principal.F-sin-persona": 84,
-    "principal.F-parcial": 15,
-    "principal.U": 21,
+    "principal.falsas_alarmas": 137,
+    "principal.F-sin-persona": 2,
+    "principal.F-parcial": 1,
+    "principal.U": 6,
     "principal.V": 1,
-    "principal.P-no-detectado": 109,
-    "principal.P-fuera-region": 0,
-    "principal.P-disputado": 8,
-    "principal.P-intermitente": 85,
-    "principal.alertas_extra_por_fragmentacion": 93,
-    "principal.discrepancias_reconstruccion": 0
+    "principal.P-no-detectado": 49,
+    "principal.P-fuera-region": 1,
+    "principal.P-disputado": 0,
+    "principal.P-intermitente": 77,
+    "principal.alertas_extra_por_fragmentacion": 38,
+    "principal.discrepancias_reconstruccion": 0,
+    "asociador_anterior.falsas_alarmas": 323,
+    "asociador_anterior.F-sin-persona": 84,
+    "asociador_anterior.F-parcial": 15,
+    "asociador_anterior.U": 21,
+    "asociador_anterior.V": 1,
+    "asociador_anterior.P-no-detectado": 109,
+    "asociador_anterior.P-fuera-region": 0,
+    "asociador_anterior.P-disputado": 8,
+    "asociador_anterior.P-intermitente": 85,
+    "asociador_anterior.alertas_extra_por_fragmentacion": 93,
+    "asociador_anterior.discrepancias_reconstruccion": 0,
+    "contraste.delta_falsas_alarmas": -186
   },
   "resumen": [
     {
       "clave": "principal.falsas_alarmas",
       "nombre": "Falsas alarmas por sujeto en negativos (principal)",
-      "valor": 323,
+      "valor": 137,
       "unidad": null,
-      "gen1": 323
+      "gen1": 137
     },
     {
       "clave": "principal.F-sin-persona",
       "nombre": "… causa F-sin-persona (principal)",
-      "valor": 84,
+      "valor": 2,
       "unidad": null,
-      "gen1": 84
+      "gen1": 2
     },
     {
       "clave": "principal.F-parcial",
       "nombre": "… causa F-parcial (principal)",
-      "valor": 15,
+      "valor": 1,
       "unidad": null,
-      "gen1": 15
+      "gen1": 1
     },
     {
       "clave": "principal.U",
       "nombre": "… causa U (principal)",
-      "valor": 21,
+      "valor": 6,
       "unidad": null,
-      "gen1": 21
+      "gen1": 6
     },
     {
       "clave": "principal.V",
@@ -62,34 +74,104 @@
     {
       "clave": "principal.P-no-detectado",
       "nombre": "… causa P-no-detectado (principal)",
-      "valor": 109,
+      "valor": 49,
       "unidad": null,
-      "gen1": 109
+      "gen1": 49
     },
     {
       "clave": "principal.P-fuera-region",
       "nombre": "… causa P-fuera-region (principal)",
+      "valor": 1,
+      "unidad": null,
+      "gen1": 1
+    },
+    {
+      "clave": "principal.P-disputado",
+      "nombre": "… causa P-disputado (principal)",
       "valor": 0,
       "unidad": null,
       "gen1": 0
     },
     {
-      "clave": "principal.P-disputado",
-      "nombre": "… causa P-disputado (principal)",
+      "clave": "principal.P-intermitente",
+      "nombre": "… causa P-intermitente (principal)",
+      "valor": 77,
+      "unidad": null,
+      "gen1": 77
+    },
+    {
+      "clave": "principal.alertas_extra_por_fragmentacion",
+      "nombre": "Alertas de más por fragmentación de identidad (principal)",
+      "valor": 38,
+      "unidad": null,
+      "gen1": 38
+    },
+    {
+      "clave": "asociador_anterior.falsas_alarmas",
+      "nombre": "Falsas alarmas por sujeto en negativos (asociador_anterior)",
+      "valor": 323,
+      "unidad": null,
+      "gen1": 323
+    },
+    {
+      "clave": "asociador_anterior.F-sin-persona",
+      "nombre": "… causa F-sin-persona (asociador_anterior)",
+      "valor": 84,
+      "unidad": null,
+      "gen1": 84
+    },
+    {
+      "clave": "asociador_anterior.F-parcial",
+      "nombre": "… causa F-parcial (asociador_anterior)",
+      "valor": 15,
+      "unidad": null,
+      "gen1": 15
+    },
+    {
+      "clave": "asociador_anterior.U",
+      "nombre": "… causa U (asociador_anterior)",
+      "valor": 21,
+      "unidad": null,
+      "gen1": 21
+    },
+    {
+      "clave": "asociador_anterior.V",
+      "nombre": "… causa V (asociador_anterior)",
+      "valor": 1,
+      "unidad": null,
+      "gen1": 1
+    },
+    {
+      "clave": "asociador_anterior.P-no-detectado",
+      "nombre": "… causa P-no-detectado (asociador_anterior)",
+      "valor": 109,
+      "unidad": null,
+      "gen1": 109
+    },
+    {
+      "clave": "asociador_anterior.P-fuera-region",
+      "nombre": "… causa P-fuera-region (asociador_anterior)",
+      "valor": 0,
+      "unidad": null,
+      "gen1": 0
+    },
+    {
+      "clave": "asociador_anterior.P-disputado",
+      "nombre": "… causa P-disputado (asociador_anterior)",
       "valor": 8,
       "unidad": null,
       "gen1": 8
     },
     {
-      "clave": "principal.P-intermitente",
-      "nombre": "… causa P-intermitente (principal)",
+      "clave": "asociador_anterior.P-intermitente",
+      "nombre": "… causa P-intermitente (asociador_anterior)",
       "valor": 85,
       "unidad": null,
       "gen1": 85
     },
     {
-      "clave": "principal.alertas_extra_por_fragmentacion",
-      "nombre": "Alertas de más por fragmentación de identidad (principal)",
+      "clave": "asociador_anterior.alertas_extra_por_fragmentacion",
+      "nombre": "Alertas de más por fragmentación de identidad (asociador_anterior)",
       "valor": 93,
       "unidad": null,
       "gen1": 93
@@ -97,6 +179,137 @@
   ],
   "anatomia": {
     "principal": {
+      "falsas_alarmas": 137,
+      "por_causa": {
+        "F-sin-persona": 2,
+        "F-parcial": 1,
+        "U": 6,
+        "V": 1,
+        "P-no-detectado": 49,
+        "P-fuera-region": 1,
+        "P-disputado": 0,
+        "P-intermitente": 77
+      },
+      "por_causa_gruesa": {
+        "tiene_epp": 127,
+        "no_juzgable": 6,
+        "falta_real": 1,
+        "sin_persona": 3
+      },
+      "fragmentacion": {
+        "alertas_sobre_personas_reales": 134,
+        "pares_persona_condicion": 96,
+        "factor": 1.3958,
+        "alertas_extra": 38,
+        "pares_con_mas_de_una_alerta": 28
+      },
+      "solapadas": 22,
+      "por_banda": {
+        "0-80": {
+          "U": 1,
+          "P-intermitente": 1
+        },
+        "120-220": {
+          "P-no-detectado": 32,
+          "P-intermitente": 43,
+          "U": 3,
+          "V": 1
+        },
+        "220-320": {
+          "P-intermitente": 29,
+          "U": 2,
+          "P-no-detectado": 10,
+          "P-fuera-region": 1
+        },
+        "80-120": {
+          "P-intermitente": 4,
+          "P-no-detectado": 7
+        },
+        "sin_persona": {
+          "F-sin-persona": 2,
+          "F-parcial": 1
+        }
+      },
+      "por_iluminacion": {
+        "diurna": {
+          "P-no-detectado": 48,
+          "P-intermitente": 75,
+          "U": 5,
+          "V": 1,
+          "F-sin-persona": 2,
+          "P-fuera-region": 1,
+          "F-parcial": 1
+        },
+        "nocturna": {
+          "P-intermitente": 2,
+          "U": 1,
+          "P-no-detectado": 1
+        }
+      },
+      "por_clip": {
+        "v01_c01": {
+          "P-no-detectado": 3,
+          "P-intermitente": 2,
+          "U": 1
+        },
+        "v02_c01": {
+          "P-intermitente": 2
+        },
+        "v03_c01": {
+          "P-intermitente": 1
+        },
+        "v03_c02": {
+          "P-intermitente": 1,
+          "P-no-detectado": 1
+        },
+        "v04_c02": {
+          "P-intermitente": 2,
+          "U": 1,
+          "P-no-detectado": 1
+        },
+        "v05_c01": {
+          "P-intermitente": 2,
+          "P-no-detectado": 1,
+          "V": 1
+        },
+        "v06_c01": {
+          "P-no-detectado": 40,
+          "P-intermitente": 51,
+          "F-sin-persona": 2,
+          "U": 2,
+          "P-fuera-region": 1
+        },
+        "v07_c01": {
+          "P-intermitente": 9,
+          "P-no-detectado": 2
+        },
+        "v09_c01": {
+          "P-intermitente": 7,
+          "P-no-detectado": 1
+        },
+        "v10_c01": {
+          "F-parcial": 1,
+          "U": 2
+        }
+      },
+      "exposicion": {
+        "persona_horas": 1.4412,
+        "clip_horas": 0.2367
+      },
+      "tasas": {
+        "sujeto_por_persona_hora": 95.061,
+        "escena_por_clip_hora": 109.825,
+        "sujeto_por_clip_hora": 578.692
+      },
+      "falsas_alarmas_escena": 26,
+      "discrepancias_reconstruccion": 0
+    },
+    "revision_humana": {
+      "estado": "pendiente",
+      "revisadas": 0,
+      "de": 20
+    },
+    "asociador_anterior": {
       "falsas_alarmas": 323,
       "por_causa": {
         "F-sin-persona": 84,
@@ -244,38 +457,49 @@
       "falsas_alarmas_escena": 26,
       "discrepancias_reconstruccion": 0
     },
-    "revision_humana": {
-      "estado": "completa",
-      "revisadas": 31,
-      "de": 31,
-      "acuerdo": 0.8387,
-      "kappa": 0.7332,
-      "matriz": {
-        "falta_real|tiene_epp": 1,
-        "no_juzgable|no_juzgable": 3,
-        "no_juzgable|tiene_epp": 2,
-        "sin_persona|sin_persona": 9,
-        "sin_persona|tiene_epp": 1,
-        "tiene_epp|no_juzgable": 1,
-        "tiene_epp|tiene_epp": 14
+    "contraste": {
+      "base": "asociador_anterior",
+      "comparada": "principal",
+      "delta_falsas_alarmas": -186,
+      "delta_por_causa": {
+        "F-sin-persona": -82,
+        "F-parcial": -14,
+        "U": -15,
+        "V": 0,
+        "P-no-detectado": -60,
+        "P-fuera-region": 1,
+        "P-disputado": -8,
+        "P-intermitente": -8
       },
-      "f_que_son_persona": 1,
-      "f_revisadas": 10,
-      "asistida_por_ia": true,
-      "con_propuesta_ia": 31,
-      "cambios_de_la_persona": 2
+      "p_no_detectado_por_banda": {
+        "0-80": [
+          10,
+          0
+        ],
+        "120-220": [
+          54,
+          32
+        ],
+        "220-320": [
+          15,
+          10
+        ],
+        "80-120": [
+          30,
+          7
+        ],
+        "sin_persona": [
+          0,
+          0
+        ]
+      }
     }
   },
   "veredicto": {
-    "confirmado": {
-      "valor": "identico",
-      "motivo": "Las 323 falsas alarmas por sujeto, por causa, iguales al piloto; revision ciega de 31 cuadros asistida por IA y validada por una persona: acuerdo 0,839, kappa 0,733, 2 cambios de la persona (Claude solo: 24 de 31)",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-10-31T03:24:51+00:00"
-    },
-    "referencia": "docs/operacion/datos/137-sondeo-falsas-alarmas-obra-real/piloto_gen1.py: este mismo código (tools/evidencia/familias/errores.py) sobre las alertas, la traza y las identidades de I2 de la generación 1 (2026-10-29). Cuenta exactamente las 323 del evaluador.\n",
+    "confirmado": null,
+    "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (err, ERR-01): este mismo código (`tools/evidencia/familias/errores.py`) en la PC de desarrollo, sobre las alertas y la traza de la medición de desarrollo. Las cifras de `asociador_anterior.` son las que esta prueba tenía firmadas antes de la enmienda.\n",
     "propuesto": "identico",
-    "motivo": "los 11 campos coinciden con la generación 1",
+    "motivo": "los 23 campos coinciden con la generación 1",
     "diferencias": {}
   }
 }

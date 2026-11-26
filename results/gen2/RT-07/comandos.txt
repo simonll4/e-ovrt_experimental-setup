@@ -21,3 +21,14 @@
 [2026-11-07T05:09:57+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T203803Z_DEMO/manifest.yaml
 [2026-11-07T05:10:38+00:00] veredicto confirmado: otra_combinacion (equipo E-OVRT-VDP): Chaleco amarillo sin bandas, OAK-D, 9 tomas: puesto se reconoce (P1 2/2 sin CR-02 en falso); al sacarlo CR-02 no alerto en 0/7 por el vest falso sobre la remera negra (F-RT1, 99-100 % de los cuadros); CR-01 como el guion en 9/9. Sin par en julio (doc 140)
 [2026-11-12T22:35:33+00:00] python -m tools.evidencia correr RT-03 RT-04 RT-05 RT-06 RT-07 RT-08 RT-09 --reagregar
+[2026-11-25T20:34:39+00:00] --enmienda: `sujeto` se rehace (9 registros retirados). Lo anterior quedó en enmiendas/2026-11-25T203439+0000/
+[2026-11-25T20:34:40+00:00] python -m tools.evidencia correr RT-04 RT-06 RT-07 RT-08 --enmienda
+[2026-11-25T20:34:40+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T194310Z_P1/manifest.yaml
+[2026-11-25T20:34:43+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T194602Z_P1/manifest.yaml
+[2026-11-25T20:34:47+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T194950Z_P2/manifest.yaml
+[2026-11-25T20:34:50+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T195513Z_P2/manifest.yaml
+[2026-11-25T20:34:53+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T195749Z_P2/manifest.yaml
+[2026-11-25T20:34:56+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T202547Z_P6/manifest.yaml
+[2026-11-25T20:34:59+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T203219Z_DEMO/manifest.yaml
+[2026-11-25T20:35:03+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T203535Z_DEMO/manifest.yaml
+[2026-11-25T20:35:06+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-07/gen2_rt04_sujeto_demo_20261101T203803Z_DEMO/manifest.yaml

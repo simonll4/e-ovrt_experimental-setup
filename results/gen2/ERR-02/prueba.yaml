@@ -5,6 +5,12 @@ informe: ["§17.5.4", "§18.3"]
 fase: F5
 familia: analisis
 depende_de: [ALR-09, ALR-10]
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: las lecturas por sujeto de ALR-09 y ALR-10 pasan a ser con BoT-SORT, el asociador de la plataforma, y
+# la identidad se reconstruye con él. Lo que esta prueba había dado con el asociador anterior (309 contra 355,
+# firmada) queda archivado (`ERR-02.descartada-…`). Medición de desarrollo, que la Victus tiene que reproducir
+# (docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json, err, ERR-02): a 560 px 179 falsas alarmas y a 800 px 180
+# (EPP no detectado: 78 y 90); diferencia +1.
 pregunta: >
   Con la taxonomía de ERR-01 aplicada a ALR-10 (560 px) y ALR-09 (800 px), los dos con caja 0,35,
   ¿cuántas falsas alarmas por sujeto cambian y de qué causa? En particular, ¿bajan las del EPP no
@@ -14,6 +20,32 @@ gen1:
   doc: operacion/137
   relacion: otra_combinacion
   motivo: "Combinación nueva (doc 137 §3.3): depende de ALR-09 y ALR-10, que tampoco corrieron en la generación 1."
+  referencia:
+    fuente: docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (err, ERR-02), medición de desarrollo del 2026-11-23 con BoT-SORT
+    valores:
+      r560.falsas_alarmas: 179
+      r560.F-sin-persona: 2
+      r560.F-parcial: 1
+      r560.U: 5
+      r560.V: 1
+      r560.P-no-detectado: 78
+      r560.P-fuera-region: 0
+      r560.P-disputado: 1
+      r560.P-intermitente: 91
+      r560.alertas_extra_por_fragmentacion: 57
+      r560.discrepancias_reconstruccion: 0
+      r800.falsas_alarmas: 180
+      r800.F-sin-persona: 0
+      r800.F-parcial: 2
+      r800.U: 14
+      r800.V: 1
+      r800.P-no-detectado: 90
+      r800.P-fuera-region: 0
+      r800.P-disputado: 0
+      r800.P-intermitente: 73
+      r800.alertas_extra_por_fragmentacion: 56
+      r800.discrepancias_reconstruccion: 0
+      contraste.delta_falsas_alarmas: 1
 esperado: >
   Sin cifra pre-registrada. Lectura fijada de antemano: la resolución «pesa» si a 800 px bajan las
   P-no-detectado de las bandas de menos de 120 px de alto (en el cuadro) sin que suban las F
@@ -24,6 +56,7 @@ receta:
     r560:
       detecciones: ALR-10
       alertas: {prueba: ALR-10, variante: sujeto}
+      tracker: {type: botsort}
       escena: {prueba: ALR-10}
       patrones: cr01_cr02_v2_subject
       tamano_entrada: 560
@@ -31,6 +64,7 @@ receta:
     r800:
       detecciones: ALR-09
       alertas: {prueba: ALR-09, variante: sujeto}
+      tracker: {type: botsort}
       escena: {prueba: ALR-09}
       patrones: cr01_cr02_v2_subject
       tamano_entrada: 800

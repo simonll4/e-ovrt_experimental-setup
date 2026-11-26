@@ -23,8 +23,105 @@
       "CR-01",
       "CR-02"
     ],
-    "track_persons": true
+    "track_persons": true,
+    "tracker": {
+      "type": "botsort"
+    }
   },
-  "variantes": [],
+  "variantes": [
+    {
+      "nombre": "asociador_anterior",
+      "control": {
+        "patrones": "cr01_cr02_v2_subject",
+        "activos": [
+          "CR-01",
+          "CR-02"
+        ],
+        "track_persons": true,
+        "tracker": {
+          "type": "simple_iou"
+        }
+      },
+      "gen1": {
+        "fuente": "esta prueba antes de la enmienda (firmada idéntica el 2026-10-31); recalculada en docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 2,
+          "missed": 0,
+          "false_positives": 17,
+          "re_alerts": 8,
+          "sub_threshold": 0,
+          "recall_micro": 1.0,
+          "precision_micro": 0.105263,
+          "f1_micro": 0.190476,
+          "neg_false_positives": 323
+        }
+      }
+    },
+    {
+      "nombre": "bytetrack",
+      "control": {
+        "patrones": "cr01_cr02_v2_subject",
+        "activos": [
+          "CR-01",
+          "CR-02"
+        ],
+        "track_persons": true,
+        "tracker": {
+          "type": "bytetrack"
+        }
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-08, bytetrack)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 10,
+          "re_alerts": 1,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.090909,
+          "f1_micro": 0.153846,
+          "neg_false_positives": 176
+        }
+      }
+    },
+    {
+      "nombre": "asociador_anterior_persona_070",
+      "control": {
+        "patrones": "cr01_cr02_v2_sens_persona070_subject",
+        "activos": [
+          "CR-01",
+          "CR-02"
+        ],
+        "track_persons": true,
+        "tracker": {
+          "type": "simple_iou"
+        }
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-08, asociador_anterior_persona_070)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 6,
+          "re_alerts": 1,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.142857,
+          "f1_micro": 0.222222,
+          "neg_false_positives": 74
+        }
+      }
+    }
+  ],
   "stride": 1
 }

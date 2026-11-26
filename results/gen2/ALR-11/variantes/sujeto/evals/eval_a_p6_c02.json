@@ -1,36 +1,36 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p6_c02",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p6_c02_20261112T231901Z_443596/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p6_c02_20261125T200325Z_bc3866/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p6_c02.json",
   "expected_alerts_count": 2,
-  "observed_alerts_count": 7,
-  "matched_alerts_count": 2,
-  "missed_alerts_count": 0,
+  "observed_alerts_count": 2,
+  "matched_alerts_count": 1,
+  "missed_alerts_count": 1,
   "unexpected_alerts_count": 1,
   "duplicate_alerts_count": 0,
-  "precision": 0.666667,
-  "recall": 1.0,
-  "f1": 0.8,
+  "precision": 0.5,
+  "recall": 0.5,
+  "f1": 0.5,
   "avg_latency_frames_from_first_evidence": null,
   "avg_latency_ms_from_first_evidence": null,
-  "re_alerts_count": 4,
+  "re_alerts_count": 0,
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 56500.0,
   "far_per_hour": 63.716814,
   "applicability_state": "computed",
   "applicability_cause": null,
-  "avg_latency_ms_from_episode_start": 6233.33,
+  "avg_latency_ms_from_episode_start": 4100.33,
   "effective_matching_windows": {
-    "CR-02": {
-      "persistencia_min_ms": 7000.0,
-      "t_alert_max_ms": 20000.0,
-      "origin": "gt_provenance"
-    },
     "CR-01": {
       "persistencia_min_ms": 4000.0,
       "t_alert_max_ms": 10000.0,
+      "origin": "gt_provenance"
+    },
+    "CR-02": {
+      "persistencia_min_ms": 7000.0,
+      "t_alert_max_ms": 20000.0,
       "origin": "gt_provenance"
     }
   },
@@ -39,10 +39,10 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "d28141a8-ce94-58d6-891c-64d82cd755b4",
+      "alert_id": "ab334c87-639f-5233-b85a-990abb9a9a91",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p6_c02:subject_010",
-      "frame_index": 1486,
+      "subject_key": "CR-02:a_p6_c02:subject_001",
+      "frame_index": 449,
       "reason": "outside_all_episode_windows"
     }
   ],

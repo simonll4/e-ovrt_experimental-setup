@@ -1,7 +1,7 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "v03_c01",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr10_sujeto_v03_c01_20261031T010748Z_c653d6/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr10_sujeto_v03_c01_20261125T200536Z_13a6a6/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v03_c01.json",
   "expected_alerts_count": 0,
   "observed_alerts_count": 1,
@@ -30,10 +30,10 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "6d930fa9-32b2-59cd-94cd-bb56f57bd39b",
+      "alert_id": "58422990-158c-5d5b-91c2-9fc399210e65",
       "condition_id": "CR-01",
-      "subject_key": "CR-01:v03_c01:subject_003",
-      "frame_index": 363,
+      "subject_key": "CR-01:v03_c01:subject_001",
+      "frame_index": 304,
       "reason": "outside_all_episode_windows"
     }
   ],

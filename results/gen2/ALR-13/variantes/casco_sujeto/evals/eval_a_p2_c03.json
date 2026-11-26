@@ -1,7 +1,7 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p2_c03",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr13_casco_sujeto_a_p2_c03_20261112T225006Z_81e307/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr13_casco_sujeto_a_p2_c03_20261125T200924Z_236793/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p2_c03.json",
   "expected_alerts_count": 1,
   "observed_alerts_count": 1,

@@ -1,13 +1,13 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p7_c02",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr13_combinada_sujeto_a_p7_c02_20261112T225405Z_6c104c/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr13_combinada_sujeto_a_p7_c02_20261125T201126Z_c3e266/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p7_c02.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 3,
+  "observed_alerts_count": 2,
   "matched_alerts_count": 0,
   "missed_alerts_count": 1,
-  "unexpected_alerts_count": 3,
+  "unexpected_alerts_count": 2,
   "duplicate_alerts_count": 0,
   "precision": 0.0,
   "recall": 0.0,
@@ -18,7 +18,7 @@
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 33767.0,
-  "far_per_hour": 319.838896,
+  "far_per_hour": 213.225931,
   "applicability_state": "computed",
   "applicability_cause": null,
   "avg_latency_ms_from_episode_start": null,
@@ -34,24 +34,17 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "45eea28c-2fd7-54f1-9a00-a71e68cbfb34",
+      "alert_id": "51b8a5ed-2bf2-5a0a-aa5b-45f747647c9e",
       "condition_id": "CR-01",
-      "subject_key": "CR-01:a_p7_c02:subject_016",
+      "subject_key": "CR-01:a_p7_c02:subject_003",
       "frame_index": 517,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "88c9842b-ca92-5519-bf0e-c3237fb03bc4",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:a_p7_c02:subject_020",
-      "frame_index": 734,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "f5b6b230-1153-5a0f-a0e2-034e16d52a5a",
+      "alert_id": "cc3a0089-3c55-5063-a468-dc8dd4e13cd3",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p7_c02:subject_020",
-      "frame_index": 782,
+      "subject_key": "CR-02:a_p7_c02:subject_006",
+      "frame_index": 969,
       "reason": "outside_all_episode_windows"
     }
   ],

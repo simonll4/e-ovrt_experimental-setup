@@ -1,13 +1,13 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p7_c03",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_den06_a_p7_c03_20261031T011456Z_079940/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_den06_a_p7_c03_20261125T195620Z_79bd6f/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p7_c03.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 1,
+  "observed_alerts_count": 2,
   "matched_alerts_count": 0,
   "missed_alerts_count": 1,
-  "unexpected_alerts_count": 1,
+  "unexpected_alerts_count": 2,
   "duplicate_alerts_count": 0,
   "precision": 0.0,
   "recall": 0.0,
@@ -18,7 +18,7 @@
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 32533.0,
-  "far_per_hour": 110.656871,
+  "far_per_hour": 221.313743,
   "applicability_state": "computed",
   "applicability_cause": null,
   "avg_latency_ms_from_episode_start": null,
@@ -34,10 +34,17 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "e26c3de6-04e1-522a-a09b-77ae2ad067ce",
+      "alert_id": "4a11cad3-73f1-584b-80e5-4083a9f56dfc",
       "condition_id": "CR-01",
-      "subject_key": "CR-01:a_p7_c03:subject_006",
+      "subject_key": "CR-01:a_p7_c03:subject_004",
       "frame_index": 520,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "f1081524-2086-5afa-8707-aa9179a91d38",
+      "condition_id": "CR-01",
+      "subject_key": "CR-01:a_p7_c03:subject_002",
+      "frame_index": 728,
       "reason": "outside_all_episode_windows"
     }
   ],

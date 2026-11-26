@@ -1,0 +1,60 @@
+{
+  "bench_obra/machinery": {
+    "class": "machinery",
+    "AP50": 0.2406,
+    "n_gt": 99,
+    "n_det": 34,
+    "n_tp": 28,
+    "n_fp": 6,
+    "recall": 0.2828,
+    "precision": 0.8235
+  },
+  "bench_obra/vehicle": {
+    "class": "vehicle",
+    "AP50": 0.0909,
+    "n_gt": 76,
+    "n_det": 22,
+    "n_tp": 6,
+    "n_fp": 16,
+    "recall": 0.0789,
+    "precision": 0.2727
+  },
+  "bench_obra/vehicle_sin_machinery": {
+    "class": "vehicle",
+    "AP50": 0.0909,
+    "n_gt": 76,
+    "n_det": 26,
+    "n_tp": 6,
+    "n_fp": 20,
+    "recall": 0.0789,
+    "precision": 0.2308
+  },
+  "mocs/person_vs_worker": {
+    "class": "person",
+    "AP50": 0.7057,
+    "n_gt": 507,
+    "n_det": 412,
+    "n_tp": 358,
+    "n_fp": 54,
+    "recall": 0.7061,
+    "precision": 0.8689
+  },
+  "mocs/maquinas_sin_gt": {
+    "imgs_total": 151,
+    "excavator": {
+      "imgs_con_deteccion@0.30": 14,
+      "imgs_con_deteccion@0.50": 3,
+      "total_detecciones": 22
+    },
+    "dump_truck": {
+      "imgs_con_deteccion@0.30": 5,
+      "imgs_con_deteccion@0.50": 2,
+      "total_detecciones": 8
+    },
+    "tower_crane": {
+      "imgs_con_deteccion@0.30": 29,
+      "imgs_con_deteccion@0.50": 21,
+      "total_detecciones": 50
+    }
+  }
+}

@@ -1,27 +1,27 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "v01_c02",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr10_sujeto_v01_c02_20261031T010734Z_6e798b/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr10_sujeto_v01_c02_20261125T200529Z_ad8d7d/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v01_c02.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 8,
+  "observed_alerts_count": 2,
   "matched_alerts_count": 1,
   "missed_alerts_count": 0,
-  "unexpected_alerts_count": 3,
+  "unexpected_alerts_count": 1,
   "duplicate_alerts_count": 0,
-  "precision": 0.25,
+  "precision": 0.5,
   "recall": 1.0,
-  "f1": 0.4,
+  "f1": 0.666667,
   "avg_latency_frames_from_first_evidence": null,
   "avg_latency_ms_from_first_evidence": null,
-  "re_alerts_count": 4,
+  "re_alerts_count": 0,
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 32767.0,
-  "far_per_hour": 329.599902,
+  "far_per_hour": 109.866634,
   "applicability_state": "computed",
   "applicability_cause": null,
-  "avg_latency_ms_from_episode_start": 4000.0,
+  "avg_latency_ms_from_episode_start": 7700.0,
   "effective_matching_windows": {
     "CR-01": {
       "persistencia_min_ms": 4000.0,
@@ -34,24 +34,10 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "410195f6-ab9d-51d0-a113-948d6cec4e77",
+      "alert_id": "34d3f0ff-974a-5b96-af2e-a2b87104cb5b",
       "condition_id": "CR-02",
       "subject_key": "CR-02:v01_c02:subject_001",
-      "frame_index": 218,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "210cb460-b68d-56d3-ac0a-94e39f4cc67b",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v01_c02:subject_009",
       "frame_index": 664,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "59bb8b8f-dc84-51ae-bad3-e4d8b0ec039d",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:v01_c02:subject_025",
-      "frame_index": 954,
       "reason": "outside_all_episode_windows"
     }
   ],

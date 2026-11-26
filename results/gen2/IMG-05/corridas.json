@@ -1,0 +1,90 @@
+{
+  "schema": "corridas.gen2.v1",
+  "prueba": "IMG-05",
+  "corridas": {
+    "obra_test": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224319Z_gen2_img05_obra_test",
+      "media_run_id": "run_20261125_224319_dbe_yoloe_2ecbe7",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:43:19+00:00",
+      "fin": "2026-11-25T22:43:28+00:00",
+      "segundos": 9.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/IMG-05/gen2_img05_obra_test/media.yaml",
+      "sha256": {
+        "media_config": "4bc851129702772b62989b8911d26b08c1304ea4f61b6ed1b80ebad10f65586a"
+      },
+      "unidades": 82,
+      "detecciones_totales": 224,
+      "por_clase": {
+        "person": 130,
+        "helmet": 80,
+        "vest": 9,
+        "bare_head": 5
+      }
+    },
+    "obra_val": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224328Z_gen2_img05_obra_val",
+      "media_run_id": "run_20261125_224328_dbe_yoloe_bab925",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:43:28+00:00",
+      "fin": "2026-11-25T22:43:37+00:00",
+      "segundos": 9.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/IMG-05/gen2_img05_obra_val/media.yaml",
+      "sha256": {
+        "media_config": "c1b67f679d87238532386975f01253140a01b934a39531a4a48f6e345f96eb02"
+      },
+      "unidades": 114,
+      "detecciones_totales": 196,
+      "por_clase": {
+        "person": 132,
+        "helmet": 53,
+        "vest": 10,
+        "bare_head": 1
+      }
+    },
+    "chv": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224337Z_gen2_img05_chv",
+      "media_run_id": "run_20261125_224337_dbe_yoloe_718db2",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:43:37+00:00",
+      "fin": "2026-11-25T22:45:01+00:00",
+      "segundos": 84.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/IMG-05/gen2_img05_chv/media.yaml",
+      "sha256": {
+        "media_config": "2275bfe74afb994c02c843ce03bff8f01a8da233c3fada5e0860107af940ee3b"
+      },
+      "unidades": 1330,
+      "detecciones_totales": 8286,
+      "por_clase": {
+        "person": 4062,
+        "helmet": 3397,
+        "vest": 820,
+        "bare_head": 7
+      }
+    },
+    "shel5k": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T224501Z_gen2_img05_shel5k",
+      "media_run_id": "run_20261125_224501_dbe_yoloe_9cd350",
+      "media_status": "succeeded",
+      "inicio": "2026-11-25T22:45:01+00:00",
+      "fin": "2026-11-25T22:49:40+00:00",
+      "segundos": 279.2,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/IMG-05/gen2_img05_shel5k/media.yaml",
+      "sha256": {
+        "media_config": "708c7f349edca21b463cdc6a58cd5b275968b1784c8e1a713195b2ea5a07185c"
+      },
+      "unidades": 5000,
+      "detecciones_totales": 33055,
+      "por_clase": {
+        "person": 19344,
+        "helmet": 13252,
+        "vest": 458,
+        "bare_head": 1
+      }
+    }
+  }
+}

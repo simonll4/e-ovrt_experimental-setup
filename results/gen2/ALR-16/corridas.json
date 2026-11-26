@@ -1,0 +1,617 @@
+{
+  "schema": "corridas.gen2.v1",
+  "prueba": "ALR-16",
+  "corridas": {
+    "v01_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T210714Z_gen2_alr16_v01_c01",
+      "media_run_id": "run_20261125_210715_dbe_yoloe_944ac5",
+      "control_run_id": "gen2_alr16_v01_c01_20261125T210805Z_7bed2d",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:07:15+00:00",
+      "fin": "2026-11-25T21:08:09+00:00",
+      "segundos": 54.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v01_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v01_c01/control.yaml",
+      "sha256": {
+        "control_config": "032109ccb309f252700c4201440d4c8a2d53f75e5501ea73d69c740088e13502",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "5f4e4c0deadc368b44ce5fb581aee328823d33302a544a55e508f1a7bd72ae37",
+        "gt": "79b5b7c160b142d3a1a5a2d34ddbcec9f40d7860b6ebbd6d12a42049d937a6ef"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_210715_dbe_yoloe_944ac5/detections.jsonl",
+      "eval": "evals/eval_v01_c01.json",
+      "unidades": 1116,
+      "fps_efectivos": 22.66,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T210809Z_gen2_alr16_sujeto_v01_c01",
+          "media_run_id": "run_20261125_210715_dbe_yoloe_944ac5",
+          "control_run_id": "gen2_alr16_sujeto_v01_c01_20261125T210809Z_b42dc5",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:08:09+00:00",
+          "fin": "2026-11-25T21:08:12+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v01_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v01_c01/control.yaml",
+          "sha256": {
+            "control_config": "6aba94e93a89016a55cc56f32f0cc2f1d8e31a0951c7470b8f0aa6494b1d6d41",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "5f4e4c0deadc368b44ce5fb581aee328823d33302a544a55e508f1a7bd72ae37",
+            "gt": "79b5b7c160b142d3a1a5a2d34ddbcec9f40d7860b6ebbd6d12a42049d937a6ef"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_210715_dbe_yoloe_944ac5/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v01_c01.json"
+        }
+      }
+    },
+    "v01_c02": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T210813Z_gen2_alr16_v01_c02",
+      "media_run_id": "run_20261125_210813_dbe_yoloe_17b48e",
+      "control_run_id": "gen2_alr16_v01_c02_20261125T210855Z_93929a",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:08:13+00:00",
+      "fin": "2026-11-25T21:08:58+00:00",
+      "segundos": 45.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v01_c02/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v01_c02/control.yaml",
+      "sha256": {
+        "control_config": "3431480a02b32614f700d36ace9e6608dbca5277a7b8e6e15e425c86dc5abf83",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "59cee59316fe79594254c032a1a7b5b43ca94a14d80ab0109962a6fb79c743ef",
+        "gt": "6189a28fefe9b9ba18dac03cbcb7c6242bc739f60cdf0d93ceadbf4201bdc55e"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_210813_dbe_yoloe_17b48e/detections.jsonl",
+      "eval": "evals/eval_v01_c02.json",
+      "unidades": 983,
+      "fps_efectivos": 23.36,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T210858Z_gen2_alr16_sujeto_v01_c02",
+          "media_run_id": "run_20261125_210813_dbe_yoloe_17b48e",
+          "control_run_id": "gen2_alr16_sujeto_v01_c02_20261125T210858Z_39cffd",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:08:58+00:00",
+          "fin": "2026-11-25T21:09:01+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v01_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v01_c02/control.yaml",
+          "sha256": {
+            "control_config": "284afc69cac82f5bbe105fcca535ddc98d214f36443891aa23dbae1fd51f5b0d",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "59cee59316fe79594254c032a1a7b5b43ca94a14d80ab0109962a6fb79c743ef",
+            "gt": "6189a28fefe9b9ba18dac03cbcb7c6242bc739f60cdf0d93ceadbf4201bdc55e"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_210813_dbe_yoloe_17b48e/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v01_c02.json"
+        }
+      }
+    },
+    "v02_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T210902Z_gen2_alr16_v02_c01",
+      "media_run_id": "run_20261125_210902_dbe_yoloe_98e01a",
+      "control_run_id": "gen2_alr16_v02_c01_20261125T211008Z_ae4844",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:09:02+00:00",
+      "fin": "2026-11-25T21:10:11+00:00",
+      "segundos": 69.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v02_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v02_c01/control.yaml",
+      "sha256": {
+        "control_config": "c4ac35e4022a9f6ce7f40d61580db6b844cdc82e57217330a32a4ac58666aad9",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "be205528e44b523ac9c42698edb614278bfe46aa5d741b7ab4b56594f73f5426",
+        "gt": "f69e10075fa168970f220b2551f25843a9bf501af050420938bc06a5d0fda511"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_210902_dbe_yoloe_98e01a/detections.jsonl",
+      "eval": "evals/eval_v02_c01.json",
+      "unidades": 1467,
+      "fps_efectivos": 22.14,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211011Z_gen2_alr16_sujeto_v02_c01",
+          "media_run_id": "run_20261125_210902_dbe_yoloe_98e01a",
+          "control_run_id": "gen2_alr16_sujeto_v02_c01_20261125T211011Z_2fa533",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:10:11+00:00",
+          "fin": "2026-11-25T21:10:14+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v02_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v02_c01/control.yaml",
+          "sha256": {
+            "control_config": "747020dc800e74f79b25d79c9129f33070d0e6ebcc5ee13d98c56ca912f03bd1",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "be205528e44b523ac9c42698edb614278bfe46aa5d741b7ab4b56594f73f5426",
+            "gt": "f69e10075fa168970f220b2551f25843a9bf501af050420938bc06a5d0fda511"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_210902_dbe_yoloe_98e01a/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v02_c01.json"
+        }
+      }
+    },
+    "v03_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211015Z_gen2_alr16_v03_c01",
+      "media_run_id": "run_20261125_211015_dbe_yoloe_eeba41",
+      "control_run_id": "gen2_alr16_v03_c01_20261125T211046Z_050673",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:10:15+00:00",
+      "fin": "2026-11-25T21:10:48+00:00",
+      "segundos": 33.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v03_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v03_c01/control.yaml",
+      "sha256": {
+        "control_config": "ade8eaaeae253fd3e4db6cd67d05099b0fd3c6f83a725ca2d34dc25fe48e6c93",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "c7c826b27f7a07e4aef9eb0be8f769ec3327c18dfdf294effd99cc889316e1bc",
+        "gt": "84e87f14738ff4d50185ca08d26484fc89b63222e07dd78bb967446344933b1b"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211015_dbe_yoloe_eeba41/detections.jsonl",
+      "eval": "evals/eval_v03_c01.json",
+      "unidades": 660,
+      "fps_efectivos": 21.22,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211048Z_gen2_alr16_sujeto_v03_c01",
+          "media_run_id": "run_20261125_211015_dbe_yoloe_eeba41",
+          "control_run_id": "gen2_alr16_sujeto_v03_c01_20261125T211048Z_c1f290",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:10:48+00:00",
+          "fin": "2026-11-25T21:10:51+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v03_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v03_c01/control.yaml",
+          "sha256": {
+            "control_config": "8971fed95d1ba9697f4f7c59abe7dcec93a9c29d534e45a44d67bba22e0ca3fc",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c7c826b27f7a07e4aef9eb0be8f769ec3327c18dfdf294effd99cc889316e1bc",
+            "gt": "84e87f14738ff4d50185ca08d26484fc89b63222e07dd78bb967446344933b1b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211015_dbe_yoloe_eeba41/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v03_c01.json"
+        }
+      }
+    },
+    "v03_c02": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211052Z_gen2_alr16_v03_c02",
+      "media_run_id": "run_20261125_211052_dbe_yoloe_1a9f9e",
+      "control_run_id": "gen2_alr16_v03_c02_20261125T211310Z_38288c",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:10:52+00:00",
+      "fin": "2026-11-25T21:13:13+00:00",
+      "segundos": 141.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v03_c02/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v03_c02/control.yaml",
+      "sha256": {
+        "control_config": "628aa4e7db8a86663f75e283d24cea5c23e0890b26d5790822c29ecce0ff7211",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "24fa66c003a1792ea8e2d8b9db92c25c545cd68dbe3211108216ce8c75b1a043",
+        "gt": "eb275c2b737e1ab035b60972b15d376fd392adabe94f930bc968df0b3b084b31"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211052_dbe_yoloe_1a9f9e/detections.jsonl",
+      "eval": "evals/eval_v03_c02.json",
+      "unidades": 3147,
+      "fps_efectivos": 22.81,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211314Z_gen2_alr16_sujeto_v03_c02",
+          "media_run_id": "run_20261125_211052_dbe_yoloe_1a9f9e",
+          "control_run_id": "gen2_alr16_sujeto_v03_c02_20261125T211314Z_a918d9",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:13:14+00:00",
+          "fin": "2026-11-25T21:13:17+00:00",
+          "segundos": 3.1,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v03_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v03_c02/control.yaml",
+          "sha256": {
+            "control_config": "aed0de260fc6edb08fdec37e1b4f60cd4d071040f3feebd0d0c1086cd8f94490",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "24fa66c003a1792ea8e2d8b9db92c25c545cd68dbe3211108216ce8c75b1a043",
+            "gt": "eb275c2b737e1ab035b60972b15d376fd392adabe94f930bc968df0b3b084b31"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211052_dbe_yoloe_1a9f9e/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v03_c02.json"
+        }
+      }
+    },
+    "v04_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211317Z_gen2_alr16_v04_c01",
+      "media_run_id": "run_20261125_211317_dbe_yoloe_e30c27",
+      "control_run_id": "gen2_alr16_v04_c01_20261125T211344Z_222f66",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:13:17+00:00",
+      "fin": "2026-11-25T21:13:47+00:00",
+      "segundos": 30.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c01/control.yaml",
+      "sha256": {
+        "control_config": "6fedb178fbd884696dd80b5cd5a8d96ac4be25c97e84c2c8fbd59a7acf0a77ad",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "c46b369f6b27f685d9cd2b9fb71223c61cf1e6d4400e30623446eaa72673c105",
+        "gt": "47d8f4be724518865e9484e5e55dd0a7012a8ad1682f7b3de19286c914535d73"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211317_dbe_yoloe_e30c27/detections.jsonl",
+      "eval": "evals/eval_v04_c01.json",
+      "unidades": 572,
+      "fps_efectivos": 21.16,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211348Z_gen2_alr16_sujeto_v04_c01",
+          "media_run_id": "run_20261125_211317_dbe_yoloe_e30c27",
+          "control_run_id": "gen2_alr16_sujeto_v04_c01_20261125T211348Z_32f171",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:13:48+00:00",
+          "fin": "2026-11-25T21:13:51+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v04_c01/control.yaml",
+          "sha256": {
+            "control_config": "12fd13277fde73d7c733c8ed8e81ffc70027108e00783fd3425ff68deb7bd862",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c46b369f6b27f685d9cd2b9fb71223c61cf1e6d4400e30623446eaa72673c105",
+            "gt": "47d8f4be724518865e9484e5e55dd0a7012a8ad1682f7b3de19286c914535d73"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211317_dbe_yoloe_e30c27/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v04_c01.json"
+        }
+      }
+    },
+    "v04_c02": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211351Z_gen2_alr16_v04_c02",
+      "media_run_id": "run_20261125_211351_dbe_yoloe_b5c8e3",
+      "control_run_id": "gen2_alr16_v04_c02_20261125T211429Z_37b906",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:13:51+00:00",
+      "fin": "2026-11-25T21:14:33+00:00",
+      "segundos": 42.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c02/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c02/control.yaml",
+      "sha256": {
+        "control_config": "a4ac1259f260995e602aa3fdcc22043b85e62a3e98f0f336fab6e3f91692e0a2",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "680d626e9dbfe45c000fc9217464aefe0cd61d5d47ff7dc1b2557870997feb76",
+        "gt": "efdd9534978e4ab627dfa9afea453a8abb6d160983a8b207ce99556ffd8d0bdb"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211351_dbe_yoloe_b5c8e3/detections.jsonl",
+      "eval": "evals/eval_v04_c02.json",
+      "unidades": 840,
+      "fps_efectivos": 22.57,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211434Z_gen2_alr16_sujeto_v04_c02",
+          "media_run_id": "run_20261125_211351_dbe_yoloe_b5c8e3",
+          "control_run_id": "gen2_alr16_sujeto_v04_c02_20261125T211434Z_a8afc6",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:14:34+00:00",
+          "fin": "2026-11-25T21:14:37+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v04_c02/control.yaml",
+          "sha256": {
+            "control_config": "745b07d85e532d9e02c8cb045d991b233c2a710bd1785bddfc8ca02793444015",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "680d626e9dbfe45c000fc9217464aefe0cd61d5d47ff7dc1b2557870997feb76",
+            "gt": "efdd9534978e4ab627dfa9afea453a8abb6d160983a8b207ce99556ffd8d0bdb"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211351_dbe_yoloe_b5c8e3/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v04_c02.json"
+        }
+      }
+    },
+    "v04_c03": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211437Z_gen2_alr16_v04_c03",
+      "media_run_id": "run_20261125_211437_dbe_yoloe_3d3b2f",
+      "control_run_id": "gen2_alr16_v04_c03_20261125T211522Z_c261e7",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:14:37+00:00",
+      "fin": "2026-11-25T21:15:25+00:00",
+      "segundos": 48.0,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c03/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c03/control.yaml",
+      "sha256": {
+        "control_config": "39f5f8c5869ed90205d60754112fd25e13d3d7a10fdf0e440b65718fcaaf8b06",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "78509cb4b9160623c4836b774098c26f97e7ee567d37bdd1ddf6039fdb16449f",
+        "gt": "47cb95498650dd98c4094eb631a4175f9738668ea8520a37f4f14027564ba324"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211437_dbe_yoloe_3d3b2f/detections.jsonl",
+      "eval": "evals/eval_v04_c03.json",
+      "unidades": 964,
+      "fps_efectivos": 22.26,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211526Z_gen2_alr16_sujeto_v04_c03",
+          "media_run_id": "run_20261125_211437_dbe_yoloe_3d3b2f",
+          "control_run_id": "gen2_alr16_sujeto_v04_c03_20261125T211526Z_1e4177",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:15:26+00:00",
+          "fin": "2026-11-25T21:15:29+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v04_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v04_c03/control.yaml",
+          "sha256": {
+            "control_config": "c170bf009b7f12b15f56f6f96448c3a17d0a0fee6e784f82ce59e904675dd73a",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "78509cb4b9160623c4836b774098c26f97e7ee567d37bdd1ddf6039fdb16449f",
+            "gt": "47cb95498650dd98c4094eb631a4175f9738668ea8520a37f4f14027564ba324"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211437_dbe_yoloe_3d3b2f/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v04_c03.json"
+        }
+      }
+    },
+    "v05_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211529Z_gen2_alr16_v05_c01",
+      "media_run_id": "run_20261125_211529_dbe_yoloe_b136b6",
+      "control_run_id": "gen2_alr16_v05_c01_20261125T211713Z_9ba88c",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:15:29+00:00",
+      "fin": "2026-11-25T21:17:15+00:00",
+      "segundos": 105.5,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v05_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v05_c01/control.yaml",
+      "sha256": {
+        "control_config": "2bb1d1046cf15048213d9e2520691a1c0bbcd95205b247b41aca06b8473f52c8",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "3cf57bcf2dca6a52d822122513a190a7435cec77e7146087958c8b82be033cfd",
+        "gt": "c8ade0359b1790e284e51ed10939023b4d84cba16b71a3e71c4a3e1b19852f5d"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211529_dbe_yoloe_b136b6/detections.jsonl",
+      "eval": "evals/eval_v05_c01.json",
+      "unidades": 2355,
+      "fps_efectivos": 22.9,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T211715Z_gen2_alr16_sujeto_v05_c01",
+          "media_run_id": "run_20261125_211529_dbe_yoloe_b136b6",
+          "control_run_id": "gen2_alr16_sujeto_v05_c01_20261125T211716Z_8d7263",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:17:15+00:00",
+          "fin": "2026-11-25T21:17:19+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v05_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v05_c01/control.yaml",
+          "sha256": {
+            "control_config": "91f261e212d8d7cf5d71c893c4a2598c5c853645120cee5f518ae8c784028d28",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "3cf57bcf2dca6a52d822122513a190a7435cec77e7146087958c8b82be033cfd",
+            "gt": "c8ade0359b1790e284e51ed10939023b4d84cba16b71a3e71c4a3e1b19852f5d"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211529_dbe_yoloe_b136b6/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v05_c01.json"
+        }
+      }
+    },
+    "v06_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T211719Z_gen2_alr16_v06_c01",
+      "media_run_id": "run_20261125_211719_dbe_yoloe_e266c1",
+      "control_run_id": "gen2_alr16_v06_c01_20261125T212532Z_542c63",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:17:19+00:00",
+      "fin": "2026-11-25T21:25:42+00:00",
+      "segundos": 502.4,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v06_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v06_c01/control.yaml",
+      "sha256": {
+        "control_config": "43b12251d0a52490db4142335e7667e4c08cf701ccd1da888114cdb5204db240",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "8aed1918531471c991ce0b6bbc0b65d7f991f4d82cdeadf2a324b992576e1068",
+        "gt": "431ede94325aaf43ecfc1fab84b19f8c88223f484e741095becd6fb54322f5a4"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211719_dbe_yoloe_e266c1/detections.jsonl",
+      "eval": "evals/eval_v06_c01.json",
+      "unidades": 11087,
+      "fps_efectivos": 22.56,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T212547Z_gen2_alr16_sujeto_v06_c01",
+          "media_run_id": "run_20261125_211719_dbe_yoloe_e266c1",
+          "control_run_id": "gen2_alr16_sujeto_v06_c01_20261125T212547Z_e3006f",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:25:47+00:00",
+          "fin": "2026-11-25T21:26:16+00:00",
+          "segundos": 29.1,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v06_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v06_c01/control.yaml",
+          "sha256": {
+            "control_config": "75218b6d5cb442f3bc27797a4752a0a4f4e9f8c972d266742c305d8881759027",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "8aed1918531471c991ce0b6bbc0b65d7f991f4d82cdeadf2a324b992576e1068",
+            "gt": "431ede94325aaf43ecfc1fab84b19f8c88223f484e741095becd6fb54322f5a4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_211719_dbe_yoloe_e266c1/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v06_c01.json"
+        }
+      }
+    },
+    "v07_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T212622Z_gen2_alr16_v07_c01",
+      "media_run_id": "run_20261125_212622_dbe_yoloe_4b052e",
+      "control_run_id": "gen2_alr16_v07_c01_20261125T212659Z_e69c6d",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:26:22+00:00",
+      "fin": "2026-11-25T21:27:01+00:00",
+      "segundos": 39.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v07_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v07_c01/control.yaml",
+      "sha256": {
+        "control_config": "74fc5c733049d01dbfa75172672c0409a76f469e095e0abf4234bb0cb99ff861",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "bb732759e43d4db63b634ad328cbeaed361c1c88542925dd3f2fb99dcce50f4a",
+        "gt": "166b58ac832758959e8482172d9c5c5fa54429837170787f3362a21d7ccf39a2"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_212622_dbe_yoloe_4b052e/detections.jsonl",
+      "eval": "evals/eval_v07_c01.json",
+      "unidades": 806,
+      "fps_efectivos": 21.85,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T212701Z_gen2_alr16_sujeto_v07_c01",
+          "media_run_id": "run_20261125_212622_dbe_yoloe_4b052e",
+          "control_run_id": "gen2_alr16_sujeto_v07_c01_20261125T212701Z_040854",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:27:01+00:00",
+          "fin": "2026-11-25T21:27:04+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v07_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v07_c01/control.yaml",
+          "sha256": {
+            "control_config": "6781857b34320a0301074d0935a0351eb26e5e68680d0b28f4f65833a189fa8d",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "bb732759e43d4db63b634ad328cbeaed361c1c88542925dd3f2fb99dcce50f4a",
+            "gt": "166b58ac832758959e8482172d9c5c5fa54429837170787f3362a21d7ccf39a2"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_212622_dbe_yoloe_4b052e/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v07_c01.json"
+        }
+      }
+    },
+    "v09_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T212705Z_gen2_alr16_v09_c01",
+      "media_run_id": "run_20261125_212705_dbe_yoloe_026925",
+      "control_run_id": "gen2_alr16_v09_c01_20261125T212804Z_cff7ad",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:27:05+00:00",
+      "fin": "2026-11-25T21:28:08+00:00",
+      "segundos": 63.1,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v09_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v09_c01/control.yaml",
+      "sha256": {
+        "control_config": "b1f2f3d735acb59711973ba432071e3504e0897ae50e6a37768aac1ec1aa3ed4",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "0159f4960c7296824b12354ba758cd911055ab5cb6b721484f5e14a7613ec20b",
+        "gt": "17fbc4faa669412a7775c8289c4cc0379fb3f24702a27d567b121ff17d15e6ba"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_212705_dbe_yoloe_026925/detections.jsonl",
+      "eval": "evals/eval_v09_c01.json",
+      "unidades": 1355,
+      "fps_efectivos": 22.89,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T212809Z_gen2_alr16_sujeto_v09_c01",
+          "media_run_id": "run_20261125_212705_dbe_yoloe_026925",
+          "control_run_id": "gen2_alr16_sujeto_v09_c01_20261125T212809Z_da85d3",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:28:09+00:00",
+          "fin": "2026-11-25T21:28:12+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v09_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v09_c01/control.yaml",
+          "sha256": {
+            "control_config": "32861743be55166a523d8a5cb3d92b88ed059b1a25e5b14358e36f7b1440397a",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "0159f4960c7296824b12354ba758cd911055ab5cb6b721484f5e14a7613ec20b",
+            "gt": "17fbc4faa669412a7775c8289c4cc0379fb3f24702a27d567b121ff17d15e6ba"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_212705_dbe_yoloe_026925/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v09_c01.json"
+        }
+      }
+    },
+    "v10_c01": {
+      "estado": "ok",
+      "experiment_id": "exp_20261125T212812Z_gen2_alr16_v10_c01",
+      "media_run_id": "run_20261125_212812_dbe_yoloe_870b60",
+      "control_run_id": "gen2_alr16_v10_c01_20261125T212932Z_a7b6a5",
+      "media_status": "succeeded",
+      "control_status": "succeeded",
+      "inicio": "2026-11-25T21:28:12+00:00",
+      "fin": "2026-11-25T21:29:34+00:00",
+      "segundos": 81.3,
+      "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v10_c01/media.yaml",
+      "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v10_c01/control.yaml",
+      "sha256": {
+        "control_config": "931d4d29c989a2544c207351d796683d3fcf6b61bd130a7f36a7cb105bfadac9",
+        "patrones": "4f80f5d3b4e78046f8a033044475a667cd0aed930cfeca05295cf63a323570e8",
+        "media_config": "efe4f4b82dbfff554c883da031436f6039e794da060134b9c59b4d27aba598bc",
+        "gt": "73fa628329a3e09378e45cf16957b0d98b3a028260ccf83e7aaab4b77f9e479c"
+      },
+      "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_212812_dbe_yoloe_870b60/detections.jsonl",
+      "eval": "evals/eval_v10_c01.json",
+      "unidades": 1771,
+      "fps_efectivos": 22.47,
+      "modelo": "yoloe",
+      "variantes": {
+        "sujeto": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T212934Z_gen2_alr16_sujeto_v10_c01",
+          "media_run_id": "run_20261125_212812_dbe_yoloe_870b60",
+          "control_run_id": "gen2_alr16_sujeto_v10_c01_20261125T212934Z_ce78a9",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T21:29:34+00:00",
+          "fin": "2026-11-25T21:29:37+00:00",
+          "segundos": 3.1,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_v10_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/ALR-16/gen2_alr16_sujeto_v10_c01/control.yaml",
+          "sha256": {
+            "control_config": "84d91b1f92b0bb2acc80f797ea97a1cf4369b1c27c4f45c5bb0d8ea84a1411a4",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "efe4f4b82dbfff554c883da031436f6039e794da060134b9c59b4d27aba598bc",
+            "gt": "73fa628329a3e09378e45cf16957b0d98b3a028260ccf83e7aaab4b77f9e479c"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261125_212812_dbe_yoloe_870b60/detections.jsonl",
+          "eval": "variantes/sujeto/evals/eval_v10_c01.json"
+        }
+      }
+    }
+  }
+}

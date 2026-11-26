@@ -6,7 +6,7 @@
     "§17.5.4",
     "§18.3"
   ],
-  "generado": "2026-11-12T23:40:07+00:00",
+  "generado": "2026-11-25T20:05:24+00:00",
   "familia": "clips",
   "corridas": {
     "total": 13,
@@ -115,12 +115,7 @@
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "Combinacion nueva: YOLOE-26s sobre los 13 clips de obra real, con el mismo prompt set y la misma regla que ALR-07 y ALR-08. Falsas alarmas en los 11 clips sin infraccion: 23 por escena (el campeon: 26) y 375 por sujeto (el campeon: 323). El pronostico (mas falsas alarmas que el campeon) se cumple por sujeto y FALLA por escena. Por escena la cifra no ordena: en todas las lecturas de obra real (ALR-07, 09, 10, 12 y 14) los 11 clips disparan CR-01 y CR-02 al menos una vez (piso de 22), y lo que varia de 23 a 27 son alertas repetidas en uno a tres clips. Por sujeto lo que sube es CR-01 (207 contra 152); CR-02 queda igual (168 contra 171), y el pronostico daba como causa el chaleco.",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-11-13T02:16:36+00:00"
-    },
+    "confirmado": null,
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 145 §5, A4): YOLOE nunca corrió sobre obra real. Se compara con ALR-07/ALR-08 (el campeón) y con ALR-09/ALR-10 (resolución y umbral de caja).\n",
@@ -135,26 +130,26 @@
         "episodes_evaluable": 2,
         "matched": 2,
         "missed": 0,
-        "false_positives": 14,
-        "re_alerts": 8,
+        "false_positives": 10,
+        "re_alerts": 1,
         "sub_threshold": 0,
         "recall_micro": 1.0,
-        "precision_micro": 0.125,
-        "f1_micro": 0.222222,
-        "neg_false_positives": 375
+        "precision_micro": 0.166667,
+        "f1_micro": 0.285715,
+        "neg_false_positives": 223
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.222222,
+          "valor": 0.285715,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.125,
+          "valor": 0.166667,
           "unidad": null,
           "gen1": null
         },
@@ -189,28 +184,28 @@
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 14,
+          "valor": 10,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "falsas_alarmas",
           "nombre": "Falsas alarmas en clips sin infracción",
-          "valor": 375,
+          "valor": 223,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 8,
+          "valor": 1,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 4.5,
+          "valor": 8.95,
           "unidad": "s",
           "gen1": null
         },

@@ -1,10 +1,10 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "v04_c01",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr12_sujeto_v04_c01_20261112T232918Z_9d5db5/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr12_sujeto_v04_c01_20261125T200424Z_418623/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v04_c01.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 14,
+  "observed_alerts_count": 10,
   "matched_alerts_count": 1,
   "missed_alerts_count": 0,
   "unexpected_alerts_count": 8,
@@ -14,14 +14,14 @@
   "f1": 0.2,
   "avg_latency_frames_from_first_evidence": null,
   "avg_latency_ms_from_first_evidence": null,
-  "re_alerts_count": 5,
+  "re_alerts_count": 1,
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 19067.0,
   "far_per_hour": 1510.463104,
   "applicability_state": "computed",
   "applicability_cause": null,
-  "avg_latency_ms_from_episode_start": 4566.33,
+  "avg_latency_ms_from_episode_start": 9599.67,
   "effective_matching_windows": {
     "CR-01": {
       "persistencia_min_ms": 4000.0,
@@ -34,59 +34,59 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "7879fccd-1a21-5984-b332-d6102bf17661",
+      "alert_id": "de69bd0b-7e01-5ba0-bd03-0a95fb5e0f62",
       "condition_id": "CR-01",
       "subject_key": "CR-01:v04_c01:subject_001",
       "frame_index": 120,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "70b0c308-917c-5ce4-a5dc-82bf1700f236",
+      "alert_id": "b02545f0-a052-5ccb-ba21-3c7d2095a4ef",
       "condition_id": "CR-01",
       "subject_key": "CR-01:v04_c01:subject_003",
       "frame_index": 120,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "10f5fb3a-86c4-54d0-adca-3dff3d967bc1",
+      "alert_id": "b98f91c8-1544-5f9c-ac7b-853e7327a26d",
       "condition_id": "CR-01",
-      "subject_key": "CR-01:v04_c01:subject_008",
-      "frame_index": 141,
+      "subject_key": "CR-01:v04_c01:subject_004",
+      "frame_index": 146,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "aa27daab-79f6-5576-9a52-d48e1b9fd8b9",
+      "alert_id": "fe894e60-5ad6-589b-bea6-640088bbfe68",
       "condition_id": "CR-02",
       "subject_key": "CR-02:v04_c01:subject_001",
       "frame_index": 210,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "09900f27-954c-5d70-83a2-386ff67b7d0c",
+      "alert_id": "1a11a263-543a-5432-8407-af8f27d74b85",
       "condition_id": "CR-02",
       "subject_key": "CR-02:v04_c01:subject_002",
       "frame_index": 210,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "572d9fe4-a951-5705-95b8-e05a10bd5128",
+      "alert_id": "ed6beae3-e457-588e-abee-4b2e50ea490f",
       "condition_id": "CR-02",
       "subject_key": "CR-02:v04_c01:subject_003",
-      "frame_index": 229,
+      "frame_index": 210,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "70b70f0f-782b-5ef5-b324-051b41aba844",
+      "alert_id": "2b9412eb-f480-5937-a883-c993e83a1036",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:v04_c01:subject_013",
-      "frame_index": 328,
+      "subject_key": "CR-02:v04_c01:subject_004",
+      "frame_index": 232,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "a1a0c163-1c03-5d6f-b189-64eaf558c1f7",
+      "alert_id": "eeaead31-7a87-5211-a320-d731250a7dd4",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:v04_c01:subject_015",
-      "frame_index": 374,
+      "subject_key": "CR-02:v04_c01:subject_007",
+      "frame_index": 556,
       "reason": "outside_all_episode_windows"
     }
   ],

@@ -5,6 +5,9 @@ informe: ["§17.5.4", "§18.3", "Anexo E"]
 fase: F5
 familia: figuras
 depende_de: [ALR-01, ALR-02, ALR-07, ALR-08, ERR-01]
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Los cuadros se vuelven a dibujar con las alertas por sujeto de BoT-SORT (ALR-02, ALR-08) y con la muestra nueva de
+# ERR-01 (`correr VIS-01 --forzar`). Los anteriores quedan archivados; los cuadros siguen fuera de git.
 pregunta: >
   ¿Cómo se ven, sobre el cuadro, un acierto y un fallo del sistema: las cajas predichas con su
   puntaje, el track de cada persona, la región que evalúa la regla y la referencia?
@@ -28,6 +31,7 @@ esperado: >
 veredictos_posibles: [otra_combinacion]
 receta:
   patrones: cr01_cr02_v2_subject  # la región que se dibuja (es la misma en el pattern set de escena)
+  tracker: {type: botsort}  # con qué asociador se reconstruye la identidad que se dibuja
   detecciones: {rodaje: ALR-01, obra_real: ALR-07}
   rodaje: {pruebas: {escena: ALR-01, sujeto: ALR-02}, exitos_de: sujeto}
   obra_real: {muestra_de: ERR-01, pruebas: {sujeto: ALR-08}, exitos_de: sujeto}

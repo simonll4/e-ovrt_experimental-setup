@@ -1,0 +1,92 @@
+{
+  "demo_20261107T200449Z_P1": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T200542Z_gen2_rt04_sujeto_demo_20261107T200449Z_P1",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T200449Z_P1_20261107T200542Z_a5e3e9",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "de0183970ded6f48130ac1468daf45c41785f7365d3f372df99832097edf5659",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T200627Z_P1": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201608Z_gen2_rt04_sujeto_demo_20261107T200627Z_P1",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T200627Z_P1_20261107T201608Z_669c59",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "88fe4c5920cc8a62de00aef497a5addca5f978d12ba6d2300ca1c099958daf01",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T200801Z_P5": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201612Z_gen2_rt04_sujeto_demo_20261107T200801Z_P5",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T200801Z_P5_20261107T201612Z_071380",
+    "segundos": 3.1,
+    "sha256": {
+      "control_config": "2392d4501677b73640e554780694700a9d80e3ba36574cb6e64679f7d0989011",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T201014Z_P5": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201615Z_gen2_rt04_sujeto_demo_20261107T201014Z_P5",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T201014Z_P5_20261107T201615Z_95e5dc",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "b1e89ea2ba70b675bdf5ec163f6c17a613d80c63def97473a9510f382a9a7870",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T201125Z_P2": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201618Z_gen2_rt04_sujeto_demo_20261107T201125Z_P2",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T201125Z_P2_20261107T201618Z_1de590",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "9d29ab9260ef3a554380a69edaaf63fd88a06d8c1bac6d3439178a06026944bd",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T201249Z_P2": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201621Z_gen2_rt04_sujeto_demo_20261107T201249Z_P2",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T201249Z_P2_20261107T201621Z_560d5c",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "dbaa564cf13ece85e346db5b5869b9df92cb9aa724f83d84cb1958ca916d3a0b",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T201405Z_P1": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201624Z_gen2_rt04_sujeto_demo_20261107T201405Z_P1",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T201405Z_P1_20261107T201624Z_2590ed",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "ac8483a6ef52ed0ba4cbe12b109ef56db8323b368c3a5728a03bbb26630e86b4",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T201512Z_P2": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201627Z_gen2_rt04_sujeto_demo_20261107T201512Z_P2",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T201512Z_P2_20261107T201627Z_64d93d",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "42609c31a70838a40fcfb3f489ce41320f5af3bc53f669622e412c426e14cb76",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  },
+  "demo_20261107T201649Z_P2": {
+    "estado": "ok",
+    "experiment_id": "exp_20261107T201752Z_gen2_rt04_sujeto_demo_20261107T201649Z_P2",
+    "control_run_id": "gen2_rt04_sujeto_demo_20261107T201649Z_P2_20261107T201752Z_27449a",
+    "segundos": 3.0,
+    "sha256": {
+      "control_config": "7d64d978eb6665cd856cc11268b8e2de8320a4d80762309236edaab9d67938ae",
+      "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391"
+    }
+  }
+}

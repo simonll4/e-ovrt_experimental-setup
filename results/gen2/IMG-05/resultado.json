@@ -1,0 +1,203 @@
+{
+  "schema": "resultado.gen2.v1",
+  "id": "IMG-05",
+  "titulo": "Percepción sobre bench_v3: yoloe-26s (contraste)",
+  "informe": [
+    "Tabla 51",
+    "§17.5.1"
+  ],
+  "generado": "2026-11-25T22:49:43+00:00",
+  "familia": "imagenes",
+  "estado": "completo",
+  "metricas": {
+    "mAP50": 0.425806,
+    "ap50_person": 0.720695,
+    "ap50_helmet": 0.654171,
+    "ap50_vest": 0.328358,
+    "ap50_bare_head": 0.0,
+    "recall_cr01": 0.000188,
+    "n_violadores_cr01": 5308,
+    "obra_test.person": 0.6293,
+    "obra_test.person.n_gt": 135,
+    "obra_test.helmet": 0.6256,
+    "obra_test.helmet.n_gt": 83,
+    "obra_test.vest": 0.1705,
+    "obra_test.vest.n_gt": 38,
+    "obra_test.bare_head": 0.0,
+    "obra_test.bare_head.n_gt": 26,
+    "obra_test.cr01_recall": 0.04,
+    "obra_val.person": 0.6229,
+    "obra_val.person.n_gt": 127,
+    "obra_val.helmet": 0.6166,
+    "obra_val.helmet.n_gt": 76,
+    "obra_val.vest": 0.2727,
+    "obra_val.vest.n_gt": 41,
+    "obra_val.bare_head": 0.0,
+    "obra_val.bare_head.n_gt": 35,
+    "obra_val.cr01_recall": 0.0,
+    "chv.person": 0.7904,
+    "chv.person.n_gt": 3887,
+    "chv.helmet": 0.8035,
+    "chv.helmet.n_gt": 3538,
+    "chv.vest": 0.333,
+    "chv.vest.n_gt": 1784,
+    "chv.bare_head": null,
+    "chv.bare_head.n_gt": 0,
+    "chv.cr01_recall": null,
+    "shel5k.person": 0.7084,
+    "shel5k.person.n_gt": 20023,
+    "shel5k.helmet": 0.627,
+    "shel5k.helmet.n_gt": 19252,
+    "shel5k.vest": null,
+    "shel5k.vest.n_gt": 0,
+    "shel5k.bare_head": 0.0,
+    "shel5k.bare_head.n_gt": 6120,
+    "shel5k.cr01_recall": 0.0
+  },
+  "resumen": [
+    {
+      "clave": "map50",
+      "nombre": "mAP50 ponderado (bench_v3, 6.477 imágenes)",
+      "valor": 0.425806,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_person",
+      "nombre": "AP50 person (ponderado por n_gt)",
+      "valor": 0.720695,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_helmet",
+      "nombre": "AP50 helmet (ponderado por n_gt)",
+      "valor": 0.654171,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_vest",
+      "nombre": "AP50 vest (ponderado por n_gt)",
+      "valor": 0.328358,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "ap50_bare_head",
+      "nombre": "AP50 bare_head (ponderado por n_gt)",
+      "valor": 0.0,
+      "unidad": null,
+      "gen1": null
+    },
+    {
+      "clave": "recall_cr01",
+      "nombre": "Recall CR-01 por la vía directa (bare_head)",
+      "valor": 0.000188,
+      "unidad": null,
+      "gen1": null,
+      "n": 5308
+    }
+  ],
+  "por_estrato": {
+    "obra_test": {
+      "mAP50": 0.3564,
+      "cr01_recall": 0.04,
+      "cr01_n_violators": 25,
+      "por_clase": {
+        "person": {
+          "AP50": 0.6293,
+          "n_gt": 135
+        },
+        "helmet": {
+          "AP50": 0.6256,
+          "n_gt": 83
+        },
+        "vest": {
+          "AP50": 0.1705,
+          "n_gt": 38
+        },
+        "bare_head": {
+          "AP50": 0.0,
+          "n_gt": 26
+        }
+      }
+    },
+    "obra_val": {
+      "mAP50": 0.378,
+      "cr01_recall": 0.0,
+      "cr01_n_violators": 35,
+      "por_clase": {
+        "person": {
+          "AP50": 0.6229,
+          "n_gt": 127
+        },
+        "helmet": {
+          "AP50": 0.6166,
+          "n_gt": 76
+        },
+        "vest": {
+          "AP50": 0.2727,
+          "n_gt": 41
+        },
+        "bare_head": {
+          "AP50": 0.0,
+          "n_gt": 35
+        }
+      }
+    },
+    "chv": {
+      "mAP50": 0.6423,
+      "cr01_recall": null,
+      "cr01_n_violators": 0,
+      "por_clase": {
+        "person": {
+          "AP50": 0.7904,
+          "n_gt": 3887
+        },
+        "helmet": {
+          "AP50": 0.8035,
+          "n_gt": 3538
+        },
+        "vest": {
+          "AP50": 0.333,
+          "n_gt": 1784
+        },
+        "bare_head": {
+          "AP50": null,
+          "n_gt": 0
+        }
+      }
+    },
+    "shel5k": {
+      "mAP50": 0.4451,
+      "cr01_recall": 0.0,
+      "cr01_n_violators": 5248,
+      "por_clase": {
+        "person": {
+          "AP50": 0.7084,
+          "n_gt": 20023
+        },
+        "helmet": {
+          "AP50": 0.627,
+          "n_gt": 19252
+        },
+        "vest": {
+          "AP50": null,
+          "n_gt": 0
+        },
+        "bare_head": {
+          "AP50": 0.0,
+          "n_gt": 6120
+        }
+      }
+    }
+  },
+  "veredicto": {
+    "confirmado": null,
+    "referencia": null,
+    "propuesto": "otra_combinacion",
+    "motivo": "Combinación nueva para la matriz de perfiles (doc 149). YOLOE-26s se midió sobre bench_v3 en la etapa de desarrollo como línea de base del ajuste fino (doc 120: mAP50 0,4193), con otro camino de evaluación (`finetuning/scripts/evaluate_t1_bench_v3.py`); no es una referencia de identidad.\n",
+    "diferencias": {}
+  }
+}

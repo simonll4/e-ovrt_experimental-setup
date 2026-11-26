@@ -1,13 +1,13 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "v02_c01",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr10_sujeto_v02_c01_20261031T010741Z_eefc58/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr10_sujeto_v02_c01_20261125T200533Z_1e5fc4/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/v02_c01.json",
   "expected_alerts_count": 0,
-  "observed_alerts_count": 7,
+  "observed_alerts_count": 4,
   "matched_alerts_count": 0,
   "missed_alerts_count": 0,
-  "unexpected_alerts_count": 7,
+  "unexpected_alerts_count": 4,
   "duplicate_alerts_count": 0,
   "precision": 0.0,
   "recall": 0.0,
@@ -18,64 +18,43 @@
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 48900.0,
-  "far_per_hour": 515.337423,
+  "far_per_hour": 294.478528,
   "applicability_state": "not_applicable",
   "applicability_cause": "negative_clip_no_episodes",
   "avg_latency_ms_from_episode_start": null,
   "effective_matching_windows": {},
   "warnings": [
-    "clip negativo (0 episodios en el GT): precision/recall/F1 no son evaluables (denominador 0) y NO deben promediarse. Lo que si es dato real: 7 falso(s) positivo(s) y far_per_hour — este clip es control de falsos positivos, no de recall."
+    "clip negativo (0 episodios en el GT): precision/recall/F1 no son evaluables (denominador 0) y NO deben promediarse. Lo que si es dato real: 4 falso(s) positivo(s) y far_per_hour — este clip es control de falsos positivos, no de recall."
   ],
   "matches": [],
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "4f037019-4237-5f15-81ff-0fa215200c0f",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:v02_c01:subject_002",
-      "frame_index": 211,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "4b8c4da6-67de-50a7-9e8e-15eedea0d735",
+      "alert_id": "043cb19e-b2a8-52be-9aff-730c705158a9",
       "condition_id": "CR-02",
       "subject_key": "CR-02:v02_c01:subject_003",
       "frame_index": 221,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "ae790309-a181-5874-a8f9-1f2ecb3e22ae",
+      "alert_id": "1b51b0c3-2b87-5749-a239-842cec58bfa7",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:v02_c01:subject_011",
-      "frame_index": 363,
+      "subject_key": "CR-02:v02_c01:subject_002",
+      "frame_index": 223,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "11c045aa-2d20-523b-8af1-4a748e927624",
+      "alert_id": "15270489-2826-5b1c-b752-ab099793125f",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:v02_c01:subject_016",
-      "frame_index": 430,
+      "subject_key": "CR-02:v02_c01:subject_008",
+      "frame_index": 485,
       "reason": "outside_all_episode_windows"
     },
     {
-      "alert_id": "24bb3fa9-41c1-5ee2-82a0-0e3b9bd684c7",
+      "alert_id": "7bb87dcd-9b74-5555-960f-13a2bf2c6c97",
       "condition_id": "CR-02",
-      "subject_key": "CR-02:v02_c01:subject_018",
-      "frame_index": 473,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "cc0d407e-6638-5ec5-8435-c7aa959fd9a1",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v02_c01:subject_019",
-      "frame_index": 498,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "136bcfb8-ab66-5cd3-962f-4d142e5fbe5c",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:v02_c01:subject_053",
-      "frame_index": 933,
+      "subject_key": "CR-02:v02_c01:subject_015",
+      "frame_index": 859,
       "reason": "outside_all_episode_windows"
     }
   ],

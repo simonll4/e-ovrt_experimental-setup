@@ -7,7 +7,7 @@
     "§17.5.4",
     "§17.5.5"
   ],
-  "generado": "2026-11-12T23:24:50+00:00",
+  "generado": "2026-11-25T20:04:05+00:00",
   "familia": "clips",
   "corridas": {
     "total": 34,
@@ -116,12 +116,7 @@
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "Combinacion nueva: YOLOE-26s sobre los 34 clips del rodaje, con la misma referencia, el mismo prompt set y la misma regla que ALR-01. Por escena F1 0,374: acierta 17 de 33 episodios, con 41 falsas alarmas en clips con episodios y 7 en los 4 clips sin infraccion (el campeon, ALR-01: 0,841, 29 de 33, 7 y 0; GDINO base, ALR-03: 0,676). Por sujeto F1 0,525: 26 de 33, con 40 y 8 (el campeon, ALR-02: 0,899, 31 de 33, 5 y 0). El pronostico (por debajo del campeon) se cumple. Por escena hay al menos una falsa alarma en 32 de los 34 clips (el campeon: 7) y 30 de las 48 son de CR-02. Lo que dio en vivo de cerca y con una persona (RT-05, 6 de 6 tomas como el guion) no se sostiene en este banco.",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-11-13T02:16:36+00:00"
-    },
+    "confirmado": null,
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 145 §5, A4): YOLOE nunca corrió sobre el banco de clips. Se compara con ALR-01 (el campeón: F1 0,841 por escena) y ALR-03 (GDINO base: 0,676), y por sujeto con ALR-02 (0,899).\n",
@@ -134,35 +129,35 @@
         "episodes_total": 33,
         "episodes_censored": 0,
         "episodes_evaluable": 33,
-        "matched": 26,
-        "missed": 7,
-        "false_positives": 40,
-        "re_alerts": 24,
-        "sub_threshold": 0,
-        "recall_micro": 0.787879,
-        "precision_micro": 0.393939,
-        "f1_micro": 0.525252,
+        "matched": 23,
+        "missed": 10,
+        "false_positives": 37,
+        "re_alerts": 2,
+        "sub_threshold": 1,
+        "recall_micro": 0.69697,
+        "precision_micro": 0.383333,
+        "f1_micro": 0.494623,
         "neg_false_positives": 8
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.525252,
+          "valor": 0.494623,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.393939,
+          "valor": 0.383333,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "recall",
           "nombre": "Recall",
-          "valor": 0.787879,
+          "valor": 0.69697,
           "unidad": null,
           "gen1": null
         },
@@ -176,21 +171,21 @@
         {
           "clave": "aciertos",
           "nombre": "Alertas que acertaron un episodio",
-          "valor": 26,
+          "valor": 23,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "perdidos",
           "nombre": "Episodios sin alerta",
-          "valor": 7,
+          "valor": 10,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 40,
+          "valor": 37,
           "unidad": null,
           "gen1": null
         },
@@ -204,14 +199,14 @@
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 24,
+          "valor": 2,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 5.272,
+          "valor": 4.639,
           "unidad": "s",
           "gen1": null
         },

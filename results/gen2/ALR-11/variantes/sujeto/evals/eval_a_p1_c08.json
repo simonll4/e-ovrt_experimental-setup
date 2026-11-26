@@ -1,13 +1,13 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p1_c08",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p1_c08_20261112T230829Z_dc6282/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p1_c08_20261125T200226Z_fe2728/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p1_c08.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 2,
+  "observed_alerts_count": 1,
   "matched_alerts_count": 0,
   "missed_alerts_count": 1,
-  "unexpected_alerts_count": 2,
+  "unexpected_alerts_count": 1,
   "duplicate_alerts_count": 0,
   "precision": 0.0,
   "recall": 0.0,
@@ -18,7 +18,7 @@
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 23633.0,
-  "far_per_hour": 304.65874,
+  "far_per_hour": 152.32937,
   "applicability_state": "computed",
   "applicability_cause": null,
   "avg_latency_ms_from_episode_start": null,
@@ -34,17 +34,10 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "459b663c-737d-5a63-bca7-caaf62045ef7",
+      "alert_id": "e8ff3501-ebbb-5d10-a880-e1b24cfd718d",
       "condition_id": "CR-01",
       "subject_key": "CR-01:a_p1_c08:subject_001",
       "frame_index": 194,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "0988e3d2-d5d8-56fc-b202-49d466bce082",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:a_p1_c08:subject_005",
-      "frame_index": 648,
       "reason": "outside_all_episode_windows"
     }
   ],

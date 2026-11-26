@@ -1,27 +1,27 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p7_c04",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p7_c04_20261112T232135Z_3de8eb/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_alr11_sujeto_a_p7_c04_20261125T200339Z_1e5d6b/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p7_c04.json",
   "expected_alerts_count": 1,
-  "observed_alerts_count": 9,
+  "observed_alerts_count": 3,
   "matched_alerts_count": 1,
   "missed_alerts_count": 0,
-  "unexpected_alerts_count": 5,
+  "unexpected_alerts_count": 2,
   "duplicate_alerts_count": 0,
-  "precision": 0.166667,
+  "precision": 0.333333,
   "recall": 1.0,
-  "f1": 0.285715,
+  "f1": 0.5,
   "avg_latency_frames_from_first_evidence": null,
   "avg_latency_ms_from_first_evidence": null,
-  "re_alerts_count": 3,
+  "re_alerts_count": 0,
   "sub_threshold_count": 0,
   "censored_episodes_count": 0,
   "observed_duration_ms": 32800.0,
-  "far_per_hour": 548.780488,
+  "far_per_hour": 219.512195,
   "applicability_state": "computed",
   "applicability_cause": null,
-  "avg_latency_ms_from_episode_start": 5566.33,
+  "avg_latency_ms_from_episode_start": 3566.33,
   "effective_matching_windows": {
     "CR-01": {
       "persistencia_min_ms": 4000.0,
@@ -34,38 +34,17 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "3fe3e7d6-542f-5a5c-a188-c14856311dcf",
+      "alert_id": "d7988cd6-fe65-5bea-8d30-039771646746",
+      "condition_id": "CR-02",
+      "subject_key": "CR-02:a_p7_c04:subject_002",
+      "frame_index": 232,
+      "reason": "outside_all_episode_windows"
+    },
+    {
+      "alert_id": "8b666228-02de-5177-99f1-6875ce86119f",
       "condition_id": "CR-02",
       "subject_key": "CR-02:a_p7_c04:subject_001",
-      "frame_index": 262,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "66f1a0d7-4cea-52f5-9d81-ff4f9d70a509",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p7_c04:subject_005",
       "frame_index": 608,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "ac32c7d7-8c41-56c7-890f-89517b49bbbc",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p7_c04:subject_006",
-      "frame_index": 645,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "24ba30f3-1428-59f4-a711-0023cbf64a8d",
-      "condition_id": "CR-02",
-      "subject_key": "CR-02:a_p7_c04:subject_007",
-      "frame_index": 704,
-      "reason": "outside_all_episode_windows"
-    },
-    {
-      "alert_id": "739bb608-85e3-5352-8e8e-f4d0475f3f10",
-      "condition_id": "CR-01",
-      "subject_key": "CR-01:a_p7_c04:subject_008",
-      "frame_index": 939,
       "reason": "outside_all_episode_windows"
     }
   ],

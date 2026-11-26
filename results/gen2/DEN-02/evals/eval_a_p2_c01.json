@@ -1,7 +1,7 @@
 {
   "schema_version": "control.eval.temporal.v1",
   "scenario_id": "a_p2_c01",
-  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_den02_a_p2_c01_20261031T011015Z_cf8386/alerts.jsonl",
+  "alerts_path": "$EOVRT_WORKSPACE/e-ovrt_control-plane/runs/gen2_den02_a_p2_c01_20261125T194216Z_9f97e2/alerts.jsonl",
   "ground_truth_path": "$EOVRT_WORKSPACE/e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p2_c01.json",
   "expected_alerts_count": 1,
   "observed_alerts_count": 1,
@@ -34,7 +34,7 @@
   "missed_alerts": [],
   "unexpected_alerts": [
     {
-      "alert_id": "d1f15072-6d9b-5c64-8956-52a89bfb4f5a",
+      "alert_id": "b3e2f87a-a790-54f6-9490-86db5d8933c6",
       "condition_id": "CR-02",
       "subject_key": "CR-02:a_p2_c01:subject_001",
       "frame_index": 728,

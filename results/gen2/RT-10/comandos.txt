@@ -1,0 +1,3 @@
+[2026-11-25T20:36:15+00:00] python -m tools.evidencia correr RT-10
+[2026-11-25T20:36:15+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-10/gen2_rt10_vivo_a_p7_c03/manifest.yaml
+[2026-11-25T20:38:24+00:00] POST /api/experiments/run  manifiesto=$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/RT-10/gen2_rt10_relectura_a_p7_c03/manifest.yaml

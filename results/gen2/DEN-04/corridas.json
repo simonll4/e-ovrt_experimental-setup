@@ -4,717 +4,2213 @@
   "corridas": {
     "a_p1_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011133Z_gen2_den04_a_p1_c02",
+      "experiment_id": "exp_20261125T194611Z_gen2_den04_a_p1_c02",
       "media_run_id": "run_20261030_215148_dbe_grounding_dino_ce001a",
-      "control_run_id": "gen2_den04_a_p1_c02_20261031T011134Z_e72e21",
+      "control_run_id": "gen2_den04_a_p1_c02_20261125T194611Z_78c1a6",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:34+00:00",
-      "fin": "2026-10-31T01:11:37+00:00",
+      "inicio": "2026-11-25T19:46:11+00:00",
+      "fin": "2026-11-25T19:46:14+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c02/control.yaml",
       "sha256": {
-        "control_config": "811274aaa7176eb9541455c350e555f38a96b4a9ab04c6e823a00c346fba02fd",
+        "control_config": "0220fe7709ee98f50fa8b7dafae4288a13b17550d50991b1c67e518b72e5644a",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "e8282b454e509ed2d245f8f9c765a3e93b3ab90e90172e8edd1a3bd578dfef2a",
         "gt": "e0271e7078b9cd85f8872e7d76b4d85dc1246bbc3e783ea33f2a5746c494bfbf"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215148_dbe_grounding_dino_ce001a/detections.jsonl",
-      "eval": "evals/eval_a_p1_c02.json"
+      "eval": "evals/eval_a_p1_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194615Z_gen2_den04_asociador_anterior_a_p1_c02",
+          "media_run_id": "run_20261030_215148_dbe_grounding_dino_ce001a",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c02_20261125T194615Z_b6d124",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:15+00:00",
+          "fin": "2026-11-25T19:46:18+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c02/control.yaml",
+          "sha256": {
+            "control_config": "50d991800fa7e764ec3b549c449f74a85b5de601cc054ef41baa91d705d038ee",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "e8282b454e509ed2d245f8f9c765a3e93b3ab90e90172e8edd1a3bd578dfef2a",
+            "gt": "e0271e7078b9cd85f8872e7d76b4d85dc1246bbc3e783ea33f2a5746c494bfbf"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215148_dbe_grounding_dino_ce001a/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194618Z_gen2_den04_escena_persona_070_a_p1_c02",
+          "media_run_id": "run_20261030_215148_dbe_grounding_dino_ce001a",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c02_20261125T194618Z_37c8b0",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:18+00:00",
+          "fin": "2026-11-25T19:46:21+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c02/control.yaml",
+          "sha256": {
+            "control_config": "655a15f5cdc19816ae1bd46aa1ee23d20380624569f978abceca0f8680a17e33",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "e8282b454e509ed2d245f8f9c765a3e93b3ab90e90172e8edd1a3bd578dfef2a",
+            "gt": "e0271e7078b9cd85f8872e7d76b4d85dc1246bbc3e783ea33f2a5746c494bfbf"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215148_dbe_grounding_dino_ce001a/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c02.json"
+        }
+      }
     },
     "a_p1_c03": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011137Z_gen2_den04_a_p1_c03",
+      "experiment_id": "exp_20261125T194621Z_gen2_den04_a_p1_c03",
       "media_run_id": "run_20261030_215204_dbe_grounding_dino_368d99",
-      "control_run_id": "gen2_den04_a_p1_c03_20261031T011137Z_a87c9a",
+      "control_run_id": "gen2_den04_a_p1_c03_20261125T194621Z_b0f5a4",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:37+00:00",
-      "fin": "2026-10-31T01:11:40+00:00",
+      "inicio": "2026-11-25T19:46:21+00:00",
+      "fin": "2026-11-25T19:46:24+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c03/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c03/control.yaml",
       "sha256": {
-        "control_config": "02aeb916365985e6f04cf50294557d1c67a72c65dfcf75c2c90226bdb03613a5",
+        "control_config": "b03c7e940fb2c54cc67820c18ad6d2caca4f538b977984262e024d3defcbfd52",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "2189e6f65e017285d9b3ac3663a66873cb9eb6ed796cb41e5935a02092e6f4e2",
         "gt": "2c46b2c64c837d64aa72d199f937e5c2298ae60d6698e1a1a541b2f577abf79b"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215204_dbe_grounding_dino_368d99/detections.jsonl",
-      "eval": "evals/eval_a_p1_c03.json"
+      "eval": "evals/eval_a_p1_c03.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194625Z_gen2_den04_asociador_anterior_a_p1_c03",
+          "media_run_id": "run_20261030_215204_dbe_grounding_dino_368d99",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c03_20261125T194625Z_3aeed6",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:25+00:00",
+          "fin": "2026-11-25T19:46:28+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c03/control.yaml",
+          "sha256": {
+            "control_config": "3f7889d07a48399930332936c6354ce8bbbb0c90b51c2571a070024ed1a0e466",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "2189e6f65e017285d9b3ac3663a66873cb9eb6ed796cb41e5935a02092e6f4e2",
+            "gt": "2c46b2c64c837d64aa72d199f937e5c2298ae60d6698e1a1a541b2f577abf79b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215204_dbe_grounding_dino_368d99/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c03.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194628Z_gen2_den04_escena_persona_070_a_p1_c03",
+          "media_run_id": "run_20261030_215204_dbe_grounding_dino_368d99",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c03_20261125T194628Z_66b50e",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:28+00:00",
+          "fin": "2026-11-25T19:46:31+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c03/control.yaml",
+          "sha256": {
+            "control_config": "be85b969f830e8eed1507d64fba744e628a16037116ef90aa24be855954c54fe",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "2189e6f65e017285d9b3ac3663a66873cb9eb6ed796cb41e5935a02092e6f4e2",
+            "gt": "2c46b2c64c837d64aa72d199f937e5c2298ae60d6698e1a1a541b2f577abf79b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215204_dbe_grounding_dino_368d99/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c03.json"
+        }
+      }
     },
     "a_p1_c04": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011140Z_gen2_den04_a_p1_c04",
+      "experiment_id": "exp_20261125T194631Z_gen2_den04_a_p1_c04",
       "media_run_id": "run_20261030_215213_dbe_grounding_dino_cc8f5f",
-      "control_run_id": "gen2_den04_a_p1_c04_20261031T011140Z_ce594d",
+      "control_run_id": "gen2_den04_a_p1_c04_20261125T194631Z_0d2857",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:40+00:00",
-      "fin": "2026-10-31T01:11:43+00:00",
+      "inicio": "2026-11-25T19:46:31+00:00",
+      "fin": "2026-11-25T19:46:34+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c04/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c04/control.yaml",
       "sha256": {
-        "control_config": "a0dbf3171abd001197fec4fc3f0956f84bbaad97c56d118b1c164d165c18ac05",
+        "control_config": "0abf37cadd1cb78c5f849aed3f3f0f7a4a22f953bfba571d0378a8a533de0c43",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "57947371e7658dccc8c77ac1abcc32d842c4801cef552772296453ac33ce4e66",
         "gt": "27bdaae2ee2e01cbddf9c387ceeebf5455ead842728615f412f82df317237ba6"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215213_dbe_grounding_dino_cc8f5f/detections.jsonl",
-      "eval": "evals/eval_a_p1_c04.json"
+      "eval": "evals/eval_a_p1_c04.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194635Z_gen2_den04_asociador_anterior_a_p1_c04",
+          "media_run_id": "run_20261030_215213_dbe_grounding_dino_cc8f5f",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c04_20261125T194635Z_6807c4",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:35+00:00",
+          "fin": "2026-11-25T19:46:38+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c04/control.yaml",
+          "sha256": {
+            "control_config": "a71501d8189c49644e421485ac035d29553e397be2d4db3d7f4ae4ebd5ade32d",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "57947371e7658dccc8c77ac1abcc32d842c4801cef552772296453ac33ce4e66",
+            "gt": "27bdaae2ee2e01cbddf9c387ceeebf5455ead842728615f412f82df317237ba6"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215213_dbe_grounding_dino_cc8f5f/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c04.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194638Z_gen2_den04_escena_persona_070_a_p1_c04",
+          "media_run_id": "run_20261030_215213_dbe_grounding_dino_cc8f5f",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c04_20261125T194638Z_0d3d9a",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:38+00:00",
+          "fin": "2026-11-25T19:46:41+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c04/control.yaml",
+          "sha256": {
+            "control_config": "f83c68d28dcb0489a28988cf9f04168f599fb4ec8a448618435aff3f9ccc1076",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "57947371e7658dccc8c77ac1abcc32d842c4801cef552772296453ac33ce4e66",
+            "gt": "27bdaae2ee2e01cbddf9c387ceeebf5455ead842728615f412f82df317237ba6"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215213_dbe_grounding_dino_cc8f5f/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c04.json"
+        }
+      }
     },
     "a_p1_c05": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011144Z_gen2_den04_a_p1_c05",
+      "experiment_id": "exp_20261125T194642Z_gen2_den04_a_p1_c05",
       "media_run_id": "run_20261030_215225_dbe_grounding_dino_f0c7e0",
-      "control_run_id": "gen2_den04_a_p1_c05_20261031T011144Z_2d7671",
+      "control_run_id": "gen2_den04_a_p1_c05_20261125T194642Z_803459",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:44+00:00",
-      "fin": "2026-10-31T01:11:47+00:00",
+      "inicio": "2026-11-25T19:46:42+00:00",
+      "fin": "2026-11-25T19:46:45+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c05/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c05/control.yaml",
       "sha256": {
-        "control_config": "92dd10aff6430f5d9e93ae80a0693bed21006de76f4dae275669ce38d087106c",
+        "control_config": "83642e8014e8c990d18847221c61c17be45da77c563f5b2eb3acdd17d02b20dc",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "321fd9ec8f4f2742c3fc8654a4569aa838757184e69ea8dd4ec0d6879f9ab30d",
         "gt": "1e7edccc268461b038c070c5a21e40b5999d7370d07616d6332c9fbd9542931b"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215225_dbe_grounding_dino_f0c7e0/detections.jsonl",
-      "eval": "evals/eval_a_p1_c05.json"
+      "eval": "evals/eval_a_p1_c05.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194645Z_gen2_den04_asociador_anterior_a_p1_c05",
+          "media_run_id": "run_20261030_215225_dbe_grounding_dino_f0c7e0",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c05_20261125T194645Z_77c899",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:45+00:00",
+          "fin": "2026-11-25T19:46:48+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c05/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c05/control.yaml",
+          "sha256": {
+            "control_config": "356a9c447690cb9af9f8cf5692ce8ea0edac91bb9ee66a6b3106b53710f15f5c",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "321fd9ec8f4f2742c3fc8654a4569aa838757184e69ea8dd4ec0d6879f9ab30d",
+            "gt": "1e7edccc268461b038c070c5a21e40b5999d7370d07616d6332c9fbd9542931b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215225_dbe_grounding_dino_f0c7e0/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c05.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194648Z_gen2_den04_escena_persona_070_a_p1_c05",
+          "media_run_id": "run_20261030_215225_dbe_grounding_dino_f0c7e0",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c05_20261125T194648Z_c01fd4",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:48+00:00",
+          "fin": "2026-11-25T19:46:51+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c05/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c05/control.yaml",
+          "sha256": {
+            "control_config": "1b51ae1b5b037eda22d6081ed4bc112479ad2bf33556e5cbdf8f350080516f66",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "321fd9ec8f4f2742c3fc8654a4569aa838757184e69ea8dd4ec0d6879f9ab30d",
+            "gt": "1e7edccc268461b038c070c5a21e40b5999d7370d07616d6332c9fbd9542931b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215225_dbe_grounding_dino_f0c7e0/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c05.json"
+        }
+      }
     },
     "a_p1_c06": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011147Z_gen2_den04_a_p1_c06",
+      "experiment_id": "exp_20261125T194652Z_gen2_den04_a_p1_c06",
       "media_run_id": "run_20261030_215235_dbe_grounding_dino_193bea",
-      "control_run_id": "gen2_den04_a_p1_c06_20261031T011147Z_c80b5d",
+      "control_run_id": "gen2_den04_a_p1_c06_20261125T194652Z_1b7405",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:47+00:00",
-      "fin": "2026-10-31T01:11:50+00:00",
+      "inicio": "2026-11-25T19:46:52+00:00",
+      "fin": "2026-11-25T19:46:55+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c06/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c06/control.yaml",
       "sha256": {
-        "control_config": "6b3173bf631deb5e2ed44ffc084c2d7995213514b2954e6ea940baa12430e3d2",
+        "control_config": "2b1c214582f5bd5742449f8e461da102d57e8c020087aa20996bd7c4e846b882",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "0aa2a500ec8d7a9540ae3eb52d468fe29d32357b1a667d065d8786b03948fc7c",
         "gt": "5c898406b17693433f202f6645bff25fb7ef962709f4ca0b706340a3e0e0b322"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215235_dbe_grounding_dino_193bea/detections.jsonl",
-      "eval": "evals/eval_a_p1_c06.json"
+      "eval": "evals/eval_a_p1_c06.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194655Z_gen2_den04_asociador_anterior_a_p1_c06",
+          "media_run_id": "run_20261030_215235_dbe_grounding_dino_193bea",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c06_20261125T194655Z_99fda9",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:55+00:00",
+          "fin": "2026-11-25T19:46:58+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c06/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c06/control.yaml",
+          "sha256": {
+            "control_config": "c503479c2bd266606fc70ed699532e10c22c0b79094d0fc3b73aec5ac5dfba88",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "0aa2a500ec8d7a9540ae3eb52d468fe29d32357b1a667d065d8786b03948fc7c",
+            "gt": "5c898406b17693433f202f6645bff25fb7ef962709f4ca0b706340a3e0e0b322"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215235_dbe_grounding_dino_193bea/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c06.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194658Z_gen2_den04_escena_persona_070_a_p1_c06",
+          "media_run_id": "run_20261030_215235_dbe_grounding_dino_193bea",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c06_20261125T194658Z_44b9dc",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:46:58+00:00",
+          "fin": "2026-11-25T19:47:01+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c06/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c06/control.yaml",
+          "sha256": {
+            "control_config": "68c8381d444770b523b0f1c440920e20847a95a562b30199bf062c8ee3b5f28c",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "0aa2a500ec8d7a9540ae3eb52d468fe29d32357b1a667d065d8786b03948fc7c",
+            "gt": "5c898406b17693433f202f6645bff25fb7ef962709f4ca0b706340a3e0e0b322"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215235_dbe_grounding_dino_193bea/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c06.json"
+        }
+      }
     },
     "a_p1_c07": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011150Z_gen2_den04_a_p1_c07",
+      "experiment_id": "exp_20261125T194702Z_gen2_den04_a_p1_c07",
       "media_run_id": "run_20261030_215247_dbe_grounding_dino_961c5e",
-      "control_run_id": "gen2_den04_a_p1_c07_20261031T011150Z_71c9e5",
+      "control_run_id": "gen2_den04_a_p1_c07_20261125T194702Z_1d11e6",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:50+00:00",
-      "fin": "2026-10-31T01:11:53+00:00",
+      "inicio": "2026-11-25T19:47:02+00:00",
+      "fin": "2026-11-25T19:47:05+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c07/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c07/control.yaml",
       "sha256": {
-        "control_config": "b0ff305827ea9e9a919514512f7479bcf4835806de7931870e9100920a70af5a",
+        "control_config": "abb5a12af524d23fcbe9d7cf8a9d39874cf4221b1d9278c2b37d39e946e55e5e",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "541883bb53594e956c4e9ea4cc5b5dd6cbbb7524532e1a6cc215367d875bd2b1",
         "gt": "b78af400822f755c2c1bf61067255aeb6d1ad44efa478aa257e82c4407041fd4"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215247_dbe_grounding_dino_961c5e/detections.jsonl",
-      "eval": "evals/eval_a_p1_c07.json"
+      "eval": "evals/eval_a_p1_c07.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194705Z_gen2_den04_asociador_anterior_a_p1_c07",
+          "media_run_id": "run_20261030_215247_dbe_grounding_dino_961c5e",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c07_20261125T194705Z_620173",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:05+00:00",
+          "fin": "2026-11-25T19:47:08+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c07/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c07/control.yaml",
+          "sha256": {
+            "control_config": "635b766a0f127f3d144f955d5be2bc7ac79986efbf132f45fb0fe4973103c54b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "541883bb53594e956c4e9ea4cc5b5dd6cbbb7524532e1a6cc215367d875bd2b1",
+            "gt": "b78af400822f755c2c1bf61067255aeb6d1ad44efa478aa257e82c4407041fd4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215247_dbe_grounding_dino_961c5e/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c07.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194708Z_gen2_den04_escena_persona_070_a_p1_c07",
+          "media_run_id": "run_20261030_215247_dbe_grounding_dino_961c5e",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c07_20261125T194708Z_414362",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:08+00:00",
+          "fin": "2026-11-25T19:47:11+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c07/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c07/control.yaml",
+          "sha256": {
+            "control_config": "a20055483385fa96f6eb29d014ab64e81b54cf0a0ddf7b03a13b3c7d9b1f6d43",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "541883bb53594e956c4e9ea4cc5b5dd6cbbb7524532e1a6cc215367d875bd2b1",
+            "gt": "b78af400822f755c2c1bf61067255aeb6d1ad44efa478aa257e82c4407041fd4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215247_dbe_grounding_dino_961c5e/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c07.json"
+        }
+      }
     },
     "a_p1_c08": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011153Z_gen2_den04_a_p1_c08",
+      "experiment_id": "exp_20261125T194712Z_gen2_den04_a_p1_c08",
       "media_run_id": "run_20261030_215257_dbe_grounding_dino_1ff740",
-      "control_run_id": "gen2_den04_a_p1_c08_20261031T011153Z_cc7e73",
+      "control_run_id": "gen2_den04_a_p1_c08_20261125T194712Z_556143",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:53+00:00",
-      "fin": "2026-10-31T01:11:56+00:00",
+      "inicio": "2026-11-25T19:47:12+00:00",
+      "fin": "2026-11-25T19:47:15+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c08/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c08/control.yaml",
       "sha256": {
-        "control_config": "efd02968b1d64a20c2fb767e739bd708ce8c299cffc38581e75918d69abaaad7",
+        "control_config": "b3355179c683c94abaee95199bc8a191c493efbcf7ea55881c11d896ed480237",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "0ed6178c784749928cf5afa1b70b9857021b183915298ef95b229c4c94c9f4ad",
         "gt": "68a4605053fd443332446c17e4abd0da4674bd08216882f75a18ff37311cc56f"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215257_dbe_grounding_dino_1ff740/detections.jsonl",
-      "eval": "evals/eval_a_p1_c08.json"
+      "eval": "evals/eval_a_p1_c08.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194715Z_gen2_den04_asociador_anterior_a_p1_c08",
+          "media_run_id": "run_20261030_215257_dbe_grounding_dino_1ff740",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c08_20261125T194715Z_7da2a8",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:15+00:00",
+          "fin": "2026-11-25T19:47:18+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c08/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c08/control.yaml",
+          "sha256": {
+            "control_config": "0289caacd46b5c106db9111c11b6510a25ff4132ca0fe24e4841de7869437dd9",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "0ed6178c784749928cf5afa1b70b9857021b183915298ef95b229c4c94c9f4ad",
+            "gt": "68a4605053fd443332446c17e4abd0da4674bd08216882f75a18ff37311cc56f"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215257_dbe_grounding_dino_1ff740/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c08.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194719Z_gen2_den04_escena_persona_070_a_p1_c08",
+          "media_run_id": "run_20261030_215257_dbe_grounding_dino_1ff740",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c08_20261125T194719Z_056057",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:19+00:00",
+          "fin": "2026-11-25T19:47:22+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c08/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c08/control.yaml",
+          "sha256": {
+            "control_config": "1d14d06b0e0b6251c94ef18565e00c5b9c405abea66e668898cf03259f1ef4fb",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "0ed6178c784749928cf5afa1b70b9857021b183915298ef95b229c4c94c9f4ad",
+            "gt": "68a4605053fd443332446c17e4abd0da4674bd08216882f75a18ff37311cc56f"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215257_dbe_grounding_dino_1ff740/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c08.json"
+        }
+      }
     },
     "a_p1_c09": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011157Z_gen2_den04_a_p1_c09",
+      "experiment_id": "exp_20261125T194722Z_gen2_den04_a_p1_c09",
       "media_run_id": "run_20261030_215309_dbe_grounding_dino_17c3a9",
-      "control_run_id": "gen2_den04_a_p1_c09_20261031T011157Z_29ee35",
+      "control_run_id": "gen2_den04_a_p1_c09_20261125T194722Z_bd6c57",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:11:57+00:00",
-      "fin": "2026-10-31T01:12:00+00:00",
+      "inicio": "2026-11-25T19:47:22+00:00",
+      "fin": "2026-11-25T19:47:25+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c09/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c09/control.yaml",
       "sha256": {
-        "control_config": "74fdca130990bcdf6d20a68e592e21df7152bf7ccd0ebf2881c017f1257e20e5",
+        "control_config": "3973b73a2c31542b61e677d807b5f441058759e52f388964cf643ccce723b64c",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "654e369d253effc1737b30bb023e13218a5fe32b8edd7918a81fdd135370430e",
         "gt": "8606bbe8dab1105cc1b1116daee98b37380245c38b974025fa00b5116c046125"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215309_dbe_grounding_dino_17c3a9/detections.jsonl",
-      "eval": "evals/eval_a_p1_c09.json"
+      "eval": "evals/eval_a_p1_c09.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194725Z_gen2_den04_asociador_anterior_a_p1_c09",
+          "media_run_id": "run_20261030_215309_dbe_grounding_dino_17c3a9",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c09_20261125T194725Z_b653ad",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:25+00:00",
+          "fin": "2026-11-25T19:47:28+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c09/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c09/control.yaml",
+          "sha256": {
+            "control_config": "d8c309d02717d602fe4310d9cf4caa2fe06d1d341b2ec1f516996308487fbbb8",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "654e369d253effc1737b30bb023e13218a5fe32b8edd7918a81fdd135370430e",
+            "gt": "8606bbe8dab1105cc1b1116daee98b37380245c38b974025fa00b5116c046125"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215309_dbe_grounding_dino_17c3a9/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c09.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194729Z_gen2_den04_escena_persona_070_a_p1_c09",
+          "media_run_id": "run_20261030_215309_dbe_grounding_dino_17c3a9",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c09_20261125T194729Z_986aac",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:29+00:00",
+          "fin": "2026-11-25T19:47:32+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c09/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c09/control.yaml",
+          "sha256": {
+            "control_config": "6b9707c055e5cde31d401d53f2a24b80cbb0330b0159c7ecfe0aed1930657220",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "654e369d253effc1737b30bb023e13218a5fe32b8edd7918a81fdd135370430e",
+            "gt": "8606bbe8dab1105cc1b1116daee98b37380245c38b974025fa00b5116c046125"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215309_dbe_grounding_dino_17c3a9/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c09.json"
+        }
+      }
     },
     "a_p1_c10": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011200Z_gen2_den04_a_p1_c10",
+      "experiment_id": "exp_20261125T194732Z_gen2_den04_a_p1_c10",
       "media_run_id": "run_20261030_215321_dbe_grounding_dino_a4f22d",
-      "control_run_id": "gen2_den04_a_p1_c10_20261031T011200Z_724661",
+      "control_run_id": "gen2_den04_a_p1_c10_20261125T194732Z_9d0395",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:00+00:00",
-      "fin": "2026-10-31T01:12:03+00:00",
+      "inicio": "2026-11-25T19:47:32+00:00",
+      "fin": "2026-11-25T19:47:35+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c10/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c10/control.yaml",
       "sha256": {
-        "control_config": "0782968ee8cfcf52b3fdd2b199b6a972800f23a10f11c5137dac59349680de2a",
+        "control_config": "096d7cab348daad3fcc6ac611a8f089b889c41ac4a28f42244dc6b6cb8c15a9d",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "55a888bf4dfe79c674c0dfe2d64a4e294135d51a39c3f03c72f1bc8bbe68391d",
         "gt": "e64d5fa112a50b1f5a5a4be4549ba26c28e9f4a93d27966b55bd41df897a30f6"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215321_dbe_grounding_dino_a4f22d/detections.jsonl",
-      "eval": "evals/eval_a_p1_c10.json"
+      "eval": "evals/eval_a_p1_c10.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194735Z_gen2_den04_asociador_anterior_a_p1_c10",
+          "media_run_id": "run_20261030_215321_dbe_grounding_dino_a4f22d",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c10_20261125T194735Z_7800ca",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:35+00:00",
+          "fin": "2026-11-25T19:47:38+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c10/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c10/control.yaml",
+          "sha256": {
+            "control_config": "cfc7d7872f0c7e7e4c4c1f8a87e9ef29764f377fe08789c32184a01712747168",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "55a888bf4dfe79c674c0dfe2d64a4e294135d51a39c3f03c72f1bc8bbe68391d",
+            "gt": "e64d5fa112a50b1f5a5a4be4549ba26c28e9f4a93d27966b55bd41df897a30f6"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215321_dbe_grounding_dino_a4f22d/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c10.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194739Z_gen2_den04_escena_persona_070_a_p1_c10",
+          "media_run_id": "run_20261030_215321_dbe_grounding_dino_a4f22d",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c10_20261125T194739Z_cde817",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:39+00:00",
+          "fin": "2026-11-25T19:47:42+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c10/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c10/control.yaml",
+          "sha256": {
+            "control_config": "84e09d47c665dd24d208a2997042a06a1b92968a3c2f6702dac4b5c3641df9cd",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "55a888bf4dfe79c674c0dfe2d64a4e294135d51a39c3f03c72f1bc8bbe68391d",
+            "gt": "e64d5fa112a50b1f5a5a4be4549ba26c28e9f4a93d27966b55bd41df897a30f6"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215321_dbe_grounding_dino_a4f22d/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c10.json"
+        }
+      }
     },
     "a_p1_c11": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011203Z_gen2_den04_a_p1_c11",
+      "experiment_id": "exp_20261125T194742Z_gen2_den04_a_p1_c11",
       "media_run_id": "run_20261030_215334_dbe_grounding_dino_c845be",
-      "control_run_id": "gen2_den04_a_p1_c11_20261031T011203Z_8666d9",
+      "control_run_id": "gen2_den04_a_p1_c11_20261125T194742Z_eebf21",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:03+00:00",
-      "fin": "2026-10-31T01:12:06+00:00",
+      "inicio": "2026-11-25T19:47:42+00:00",
+      "fin": "2026-11-25T19:47:45+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c11/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c11/control.yaml",
       "sha256": {
-        "control_config": "32584de1ee34adc45cce83557ef642e3448f7604279611de7f5de5eb8c32f68c",
+        "control_config": "45ac7009d49dc94bf22bde7f45847fe6f20fd2abcff6c31e09efed3aa61096cf",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "f00ac205a0733ec8f6541c4ac49fc77f0fb776ee527de256ab2491d878ee4f02",
         "gt": "e2c924669d56c1e8a7b5a1f9ca7d44d63f8075b6eaa777bb5fe66e767c8f1f78"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215334_dbe_grounding_dino_c845be/detections.jsonl",
-      "eval": "evals/eval_a_p1_c11.json"
+      "eval": "evals/eval_a_p1_c11.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194746Z_gen2_den04_asociador_anterior_a_p1_c11",
+          "media_run_id": "run_20261030_215334_dbe_grounding_dino_c845be",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c11_20261125T194746Z_ff9693",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:46+00:00",
+          "fin": "2026-11-25T19:47:49+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c11/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c11/control.yaml",
+          "sha256": {
+            "control_config": "d40dbecf609d85d8c7fef98fdc353ab11f2e12f8b601ff487fe1c75d6cda12a8",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "f00ac205a0733ec8f6541c4ac49fc77f0fb776ee527de256ab2491d878ee4f02",
+            "gt": "e2c924669d56c1e8a7b5a1f9ca7d44d63f8075b6eaa777bb5fe66e767c8f1f78"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215334_dbe_grounding_dino_c845be/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c11.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194749Z_gen2_den04_escena_persona_070_a_p1_c11",
+          "media_run_id": "run_20261030_215334_dbe_grounding_dino_c845be",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c11_20261125T194749Z_5be4b4",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:49+00:00",
+          "fin": "2026-11-25T19:47:52+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c11/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c11/control.yaml",
+          "sha256": {
+            "control_config": "400712ec6828a6019f366d28725cc224db467579bed05108ec643b1eddbdf68b",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "f00ac205a0733ec8f6541c4ac49fc77f0fb776ee527de256ab2491d878ee4f02",
+            "gt": "e2c924669d56c1e8a7b5a1f9ca7d44d63f8075b6eaa777bb5fe66e767c8f1f78"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215334_dbe_grounding_dino_c845be/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c11.json"
+        }
+      }
     },
     "a_p1_c12": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011207Z_gen2_den04_a_p1_c12",
+      "experiment_id": "exp_20261125T194752Z_gen2_den04_a_p1_c12",
       "media_run_id": "run_20261030_215346_dbe_grounding_dino_5c71dd",
-      "control_run_id": "gen2_den04_a_p1_c12_20261031T011207Z_ff8628",
+      "control_run_id": "gen2_den04_a_p1_c12_20261125T194752Z_1aa0a5",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:07+00:00",
-      "fin": "2026-10-31T01:12:10+00:00",
+      "inicio": "2026-11-25T19:47:52+00:00",
+      "fin": "2026-11-25T19:47:55+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c12/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p1_c12/control.yaml",
       "sha256": {
-        "control_config": "0a1407145e227b1e9712ffb3567d5f651ceb075415ecbd371e42917e6f74149a",
+        "control_config": "0490a515cbeec978849bad4472c735cec53bb9683fdb2919c4fbdf2d81d84652",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "1804ff7947ec0697927c7a7e6c78c4242b2533306050143a2b0cfeb642f72343",
         "gt": "9e0091abe15a140b985f9c50f08c6f65f8361d5ec34becb2499549a2028d053f"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215346_dbe_grounding_dino_5c71dd/detections.jsonl",
-      "eval": "evals/eval_a_p1_c12.json"
+      "eval": "evals/eval_a_p1_c12.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194756Z_gen2_den04_asociador_anterior_a_p1_c12",
+          "media_run_id": "run_20261030_215346_dbe_grounding_dino_5c71dd",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p1_c12_20261125T194756Z_028be9",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:56+00:00",
+          "fin": "2026-11-25T19:47:59+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c12/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p1_c12/control.yaml",
+          "sha256": {
+            "control_config": "0d19fe6e720511da52d4fa2777a5432c639d62b27a0cc4df88924bcf183941fb",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "1804ff7947ec0697927c7a7e6c78c4242b2533306050143a2b0cfeb642f72343",
+            "gt": "9e0091abe15a140b985f9c50f08c6f65f8361d5ec34becb2499549a2028d053f"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215346_dbe_grounding_dino_5c71dd/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p1_c12.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194759Z_gen2_den04_escena_persona_070_a_p1_c12",
+          "media_run_id": "run_20261030_215346_dbe_grounding_dino_5c71dd",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p1_c12_20261125T194759Z_4c8901",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:47:59+00:00",
+          "fin": "2026-11-25T19:48:02+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p1_c12/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p1_c12/control.yaml",
+          "sha256": {
+            "control_config": "a733f2aea8cf8a8b7cdc451cbae0c105ba241f42f063b5efe9e7394f2329d746",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "1804ff7947ec0697927c7a7e6c78c4242b2533306050143a2b0cfeb642f72343",
+            "gt": "9e0091abe15a140b985f9c50f08c6f65f8361d5ec34becb2499549a2028d053f"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215346_dbe_grounding_dino_5c71dd/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p1_c12.json"
+        }
+      }
     },
     "a_p2_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011210Z_gen2_den04_a_p2_c01",
+      "experiment_id": "exp_20261125T194802Z_gen2_den04_a_p2_c01",
       "media_run_id": "run_20261030_215358_dbe_grounding_dino_fe35fc",
-      "control_run_id": "gen2_den04_a_p2_c01_20261031T011210Z_f52db7",
+      "control_run_id": "gen2_den04_a_p2_c01_20261125T194802Z_1f64a3",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:10+00:00",
-      "fin": "2026-10-31T01:12:13+00:00",
+      "inicio": "2026-11-25T19:48:02+00:00",
+      "fin": "2026-11-25T19:48:05+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p2_c01/control.yaml",
       "sha256": {
-        "control_config": "3b9462fded64c98c64e8579bd8ccb26cfab9d5422e24bd799449e372cdbec37a",
+        "control_config": "05a455a372f5bff70e0557bb124252ab4198b09696ec6a75362d159c373a7aff",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "dd72a1da843c1443c1abafd03048a0ae183f9c7b9624d3f8ff7756f99f186e4b",
         "gt": "5378da264b6c9323e8801e6672cce4ad60548f30b141768c3c661e01fef0e475"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215358_dbe_grounding_dino_fe35fc/detections.jsonl",
-      "eval": "evals/eval_a_p2_c01.json"
+      "eval": "evals/eval_a_p2_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194806Z_gen2_den04_asociador_anterior_a_p2_c01",
+          "media_run_id": "run_20261030_215358_dbe_grounding_dino_fe35fc",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p2_c01_20261125T194806Z_b597cd",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:06+00:00",
+          "fin": "2026-11-25T19:48:09+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p2_c01/control.yaml",
+          "sha256": {
+            "control_config": "4ea06ac77ed6e5632c86868b7622df37b0d082ea40cebe15a5c74e2452bb7e21",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "dd72a1da843c1443c1abafd03048a0ae183f9c7b9624d3f8ff7756f99f186e4b",
+            "gt": "5378da264b6c9323e8801e6672cce4ad60548f30b141768c3c661e01fef0e475"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215358_dbe_grounding_dino_fe35fc/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p2_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194809Z_gen2_den04_escena_persona_070_a_p2_c01",
+          "media_run_id": "run_20261030_215358_dbe_grounding_dino_fe35fc",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p2_c01_20261125T194809Z_c3e2ad",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:09+00:00",
+          "fin": "2026-11-25T19:48:12+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p2_c01/control.yaml",
+          "sha256": {
+            "control_config": "2a6f2e86c2e183a405b5df443edcdd090d3a26759b7f9848de00bf269d8963b0",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "dd72a1da843c1443c1abafd03048a0ae183f9c7b9624d3f8ff7756f99f186e4b",
+            "gt": "5378da264b6c9323e8801e6672cce4ad60548f30b141768c3c661e01fef0e475"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215358_dbe_grounding_dino_fe35fc/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p2_c01.json"
+        }
+      }
     },
     "a_p2_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011213Z_gen2_den04_a_p2_c02",
+      "experiment_id": "exp_20261125T194813Z_gen2_den04_a_p2_c02",
       "media_run_id": "run_20261030_215414_dbe_grounding_dino_60c4d4",
-      "control_run_id": "gen2_den04_a_p2_c02_20261031T011213Z_df8a7d",
+      "control_run_id": "gen2_den04_a_p2_c02_20261125T194813Z_6d4dbf",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:13+00:00",
-      "fin": "2026-10-31T01:12:16+00:00",
+      "inicio": "2026-11-25T19:48:13+00:00",
+      "fin": "2026-11-25T19:48:16+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p2_c02/control.yaml",
       "sha256": {
-        "control_config": "04720faa202bd2d15514ca2e2ab96ccaec73c8d63aa22516a4d9c5111ec96389",
+        "control_config": "bf57f62d76688219077d9a5abc8e68b2cdf7f5831ca797842d99709ec29bd421",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "11fd34235dc18e177ce7df5ecae1335de4b919cdcf2c9945e60be4aab1c8139c",
         "gt": "69774a6dfa5c1eb802cfdd93122231268cc3017d3800d95ea6b7e61a341fd3ec"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215414_dbe_grounding_dino_60c4d4/detections.jsonl",
-      "eval": "evals/eval_a_p2_c02.json"
+      "eval": "evals/eval_a_p2_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194816Z_gen2_den04_asociador_anterior_a_p2_c02",
+          "media_run_id": "run_20261030_215414_dbe_grounding_dino_60c4d4",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p2_c02_20261125T194816Z_382c5a",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:16+00:00",
+          "fin": "2026-11-25T19:48:19+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p2_c02/control.yaml",
+          "sha256": {
+            "control_config": "c5f4846e2fccdc0e93007f1d45cb8d5724a0ce09e05915ea3eb1b1ccab9c0d4b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "11fd34235dc18e177ce7df5ecae1335de4b919cdcf2c9945e60be4aab1c8139c",
+            "gt": "69774a6dfa5c1eb802cfdd93122231268cc3017d3800d95ea6b7e61a341fd3ec"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215414_dbe_grounding_dino_60c4d4/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p2_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194819Z_gen2_den04_escena_persona_070_a_p2_c02",
+          "media_run_id": "run_20261030_215414_dbe_grounding_dino_60c4d4",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p2_c02_20261125T194819Z_9e0170",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:19+00:00",
+          "fin": "2026-11-25T19:48:22+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p2_c02/control.yaml",
+          "sha256": {
+            "control_config": "76ef42d62e79426354af6e65c4507ee988995e73396c84b3bbff6a27249acce2",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "11fd34235dc18e177ce7df5ecae1335de4b919cdcf2c9945e60be4aab1c8139c",
+            "gt": "69774a6dfa5c1eb802cfdd93122231268cc3017d3800d95ea6b7e61a341fd3ec"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215414_dbe_grounding_dino_60c4d4/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p2_c02.json"
+        }
+      }
     },
     "a_p2_c03": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011217Z_gen2_den04_a_p2_c03",
+      "experiment_id": "exp_20261125T194823Z_gen2_den04_a_p2_c03",
       "media_run_id": "run_20261030_215429_dbe_grounding_dino_94a81a",
-      "control_run_id": "gen2_den04_a_p2_c03_20261031T011217Z_e9bc78",
+      "control_run_id": "gen2_den04_a_p2_c03_20261125T194823Z_7e84f7",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:17+00:00",
-      "fin": "2026-10-31T01:12:20+00:00",
+      "inicio": "2026-11-25T19:48:23+00:00",
+      "fin": "2026-11-25T19:48:26+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c03/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p2_c03/control.yaml",
       "sha256": {
-        "control_config": "8405a66b8d1478b306e393f3b665fae3aea104dfe108fd45248233d16d8c04fc",
+        "control_config": "21affba069ad16882f8be0dda551a3a269517df37c8003e0a02e32b854ca1958",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "4a47c6d824ae9be88fef616d851d8aeadce6becaf2d7fb77760cc001cc12d435",
         "gt": "6d8decc8d2a0c893203409bc378d947272ca015bb1a5e9c74510d0e04ee5e552"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215429_dbe_grounding_dino_94a81a/detections.jsonl",
-      "eval": "evals/eval_a_p2_c03.json"
+      "eval": "evals/eval_a_p2_c03.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194826Z_gen2_den04_asociador_anterior_a_p2_c03",
+          "media_run_id": "run_20261030_215429_dbe_grounding_dino_94a81a",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p2_c03_20261125T194826Z_b44ce7",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:26+00:00",
+          "fin": "2026-11-25T19:48:29+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p2_c03/control.yaml",
+          "sha256": {
+            "control_config": "d3ebc983c85a2697e949d42d11e7eba60d1b99f041a733afb75223c9ab16d06f",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "4a47c6d824ae9be88fef616d851d8aeadce6becaf2d7fb77760cc001cc12d435",
+            "gt": "6d8decc8d2a0c893203409bc378d947272ca015bb1a5e9c74510d0e04ee5e552"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215429_dbe_grounding_dino_94a81a/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p2_c03.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194829Z_gen2_den04_escena_persona_070_a_p2_c03",
+          "media_run_id": "run_20261030_215429_dbe_grounding_dino_94a81a",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p2_c03_20261125T194830Z_fac2ac",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:29+00:00",
+          "fin": "2026-11-25T19:48:33+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p2_c03/control.yaml",
+          "sha256": {
+            "control_config": "4b70204d91681b149b28556b74fae2c9aa949aae2f710c4b37525665f119bdb9",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "4a47c6d824ae9be88fef616d851d8aeadce6becaf2d7fb77760cc001cc12d435",
+            "gt": "6d8decc8d2a0c893203409bc378d947272ca015bb1a5e9c74510d0e04ee5e552"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215429_dbe_grounding_dino_94a81a/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p2_c03.json"
+        }
+      }
     },
     "a_p2_c04": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011220Z_gen2_den04_a_p2_c04",
+      "experiment_id": "exp_20261125T194833Z_gen2_den04_a_p2_c04",
       "media_run_id": "run_20261030_215445_dbe_grounding_dino_8facf4",
-      "control_run_id": "gen2_den04_a_p2_c04_20261031T011220Z_d7e6cf",
+      "control_run_id": "gen2_den04_a_p2_c04_20261125T194833Z_2f572c",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:20+00:00",
-      "fin": "2026-10-31T01:12:23+00:00",
+      "inicio": "2026-11-25T19:48:33+00:00",
+      "fin": "2026-11-25T19:48:36+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c04/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p2_c04/control.yaml",
       "sha256": {
-        "control_config": "eab47e84812c1923108e138ee03b1385becb18832c276076a0e14249eb0c0d8d",
+        "control_config": "a1ffad0a15ffef5391be777649e41b18706bbd7420cb3c872c13c7e3bbee0324",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "58c6666e7859e5e3beee05befd60a33cd401871d15709c8e04c023588210b2a3",
         "gt": "071659427de0178d4a09cc0c85e5fa808e5214811da4de8479fb3e2eded87367"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215445_dbe_grounding_dino_8facf4/detections.jsonl",
-      "eval": "evals/eval_a_p2_c04.json"
+      "eval": "evals/eval_a_p2_c04.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194836Z_gen2_den04_asociador_anterior_a_p2_c04",
+          "media_run_id": "run_20261030_215445_dbe_grounding_dino_8facf4",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p2_c04_20261125T194836Z_1c9de0",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:36+00:00",
+          "fin": "2026-11-25T19:48:39+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p2_c04/control.yaml",
+          "sha256": {
+            "control_config": "971251f86ba03f12fa5e7472fe710c79e54bd649d9e733aab87fbafad0454497",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "58c6666e7859e5e3beee05befd60a33cd401871d15709c8e04c023588210b2a3",
+            "gt": "071659427de0178d4a09cc0c85e5fa808e5214811da4de8479fb3e2eded87367"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215445_dbe_grounding_dino_8facf4/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p2_c04.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194840Z_gen2_den04_escena_persona_070_a_p2_c04",
+          "media_run_id": "run_20261030_215445_dbe_grounding_dino_8facf4",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p2_c04_20261125T194840Z_83804d",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:40+00:00",
+          "fin": "2026-11-25T19:48:43+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p2_c04/control.yaml",
+          "sha256": {
+            "control_config": "6f4a7eb44feb2be4ef7e4659256f6b8204860a1a6b2cc3817f57b963663f50d3",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "58c6666e7859e5e3beee05befd60a33cd401871d15709c8e04c023588210b2a3",
+            "gt": "071659427de0178d4a09cc0c85e5fa808e5214811da4de8479fb3e2eded87367"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215445_dbe_grounding_dino_8facf4/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p2_c04.json"
+        }
+      }
     },
     "a_p2_c05": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011224Z_gen2_den04_a_p2_c05",
+      "experiment_id": "exp_20261125T194843Z_gen2_den04_a_p2_c05",
       "media_run_id": "run_20261030_215500_dbe_grounding_dino_667cbc",
-      "control_run_id": "gen2_den04_a_p2_c05_20261031T011224Z_1063ab",
+      "control_run_id": "gen2_den04_a_p2_c05_20261125T194843Z_6c4358",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:24+00:00",
-      "fin": "2026-10-31T01:12:27+00:00",
+      "inicio": "2026-11-25T19:48:43+00:00",
+      "fin": "2026-11-25T19:48:46+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c05/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p2_c05/control.yaml",
       "sha256": {
-        "control_config": "9fcedfb9ce6eea9d6f99ae3ee29a33479cafcf2b1a76f6bdf60023f2e04813f7",
+        "control_config": "1ef7da31077b258b151c6e85ae6a3ae3c3821d7ab121c8b79d08589f07211e9e",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "38a0205fe1c2033099e5ddf6d756fb40abb1b5ec6d19981294641cf1572ede5e",
         "gt": "9c86be7aeaae4d9dba9c871e58d741c28a145eba7d57476e81acf1df8798fdd4"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215500_dbe_grounding_dino_667cbc/detections.jsonl",
-      "eval": "evals/eval_a_p2_c05.json"
+      "eval": "evals/eval_a_p2_c05.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194846Z_gen2_den04_asociador_anterior_a_p2_c05",
+          "media_run_id": "run_20261030_215500_dbe_grounding_dino_667cbc",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p2_c05_20261125T194846Z_624e62",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:46+00:00",
+          "fin": "2026-11-25T19:48:49+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c05/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p2_c05/control.yaml",
+          "sha256": {
+            "control_config": "539e4ba8704ce5619bd788dc20452239d40cbd687baee6bdd63286af90cccc19",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "38a0205fe1c2033099e5ddf6d756fb40abb1b5ec6d19981294641cf1572ede5e",
+            "gt": "9c86be7aeaae4d9dba9c871e58d741c28a145eba7d57476e81acf1df8798fdd4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215500_dbe_grounding_dino_667cbc/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p2_c05.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194850Z_gen2_den04_escena_persona_070_a_p2_c05",
+          "media_run_id": "run_20261030_215500_dbe_grounding_dino_667cbc",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p2_c05_20261125T194850Z_46fc84",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:50+00:00",
+          "fin": "2026-11-25T19:48:53+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p2_c05/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p2_c05/control.yaml",
+          "sha256": {
+            "control_config": "b83f2c41eb67babe3497b6fae5440b0f4a6f1742c64152b6d549d2024b04c563",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "38a0205fe1c2033099e5ddf6d756fb40abb1b5ec6d19981294641cf1572ede5e",
+            "gt": "9c86be7aeaae4d9dba9c871e58d741c28a145eba7d57476e81acf1df8798fdd4"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215500_dbe_grounding_dino_667cbc/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p2_c05.json"
+        }
+      }
     },
     "a_p3_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011227Z_gen2_den04_a_p3_c01",
+      "experiment_id": "exp_20261125T194853Z_gen2_den04_a_p3_c01",
       "media_run_id": "run_20261030_215515_dbe_grounding_dino_196a07",
-      "control_run_id": "gen2_den04_a_p3_c01_20261031T011227Z_b8b321",
+      "control_run_id": "gen2_den04_a_p3_c01_20261125T194853Z_d395ae",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:27+00:00",
-      "fin": "2026-10-31T01:12:30+00:00",
+      "inicio": "2026-11-25T19:48:53+00:00",
+      "fin": "2026-11-25T19:48:56+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p3_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p3_c01/control.yaml",
       "sha256": {
-        "control_config": "a162db14f6f28dc110ab85ec41b0a66b45bc8ee4443f4dda2e64d696e7e1da1c",
+        "control_config": "a9b6e7feec849e1b853576b70ec5ab43cf776594cdd7f5c759f255699be7ad16",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "bc0bd6c1eeefc6db44e32e035e9d706366ba371cd64df91b3876111fd841ad5a",
         "gt": "55a668bcd188bb09929abe31a211bd3106cc7c41893e770535e7a0043f766dfc"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215515_dbe_grounding_dino_196a07/detections.jsonl",
-      "eval": "evals/eval_a_p3_c01.json"
+      "eval": "evals/eval_a_p3_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194856Z_gen2_den04_asociador_anterior_a_p3_c01",
+          "media_run_id": "run_20261030_215515_dbe_grounding_dino_196a07",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p3_c01_20261125T194856Z_2551b3",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:48:56+00:00",
+          "fin": "2026-11-25T19:48:59+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p3_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p3_c01/control.yaml",
+          "sha256": {
+            "control_config": "a79e9692cca5e83be9bf36413d9181875c2c42d37bfe51c2176290c8235141e1",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "bc0bd6c1eeefc6db44e32e035e9d706366ba371cd64df91b3876111fd841ad5a",
+            "gt": "55a668bcd188bb09929abe31a211bd3106cc7c41893e770535e7a0043f766dfc"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215515_dbe_grounding_dino_196a07/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p3_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194900Z_gen2_den04_escena_persona_070_a_p3_c01",
+          "media_run_id": "run_20261030_215515_dbe_grounding_dino_196a07",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p3_c01_20261125T194900Z_8d785b",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:00+00:00",
+          "fin": "2026-11-25T19:49:03+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p3_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p3_c01/control.yaml",
+          "sha256": {
+            "control_config": "5e8e9582b7bee66105c8b5eae5729010474b1bf5c8aa8b227891d88b0741de8f",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "bc0bd6c1eeefc6db44e32e035e9d706366ba371cd64df91b3876111fd841ad5a",
+            "gt": "55a668bcd188bb09929abe31a211bd3106cc7c41893e770535e7a0043f766dfc"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215515_dbe_grounding_dino_196a07/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p3_c01.json"
+        }
+      }
     },
     "a_p3_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011231Z_gen2_den04_a_p3_c02",
+      "experiment_id": "exp_20261125T194903Z_gen2_den04_a_p3_c02",
       "media_run_id": "run_20261030_215525_dbe_grounding_dino_13a819",
-      "control_run_id": "gen2_den04_a_p3_c02_20261031T011231Z_c35e64",
+      "control_run_id": "gen2_den04_a_p3_c02_20261125T194903Z_937484",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:31+00:00",
-      "fin": "2026-10-31T01:12:34+00:00",
+      "inicio": "2026-11-25T19:49:03+00:00",
+      "fin": "2026-11-25T19:49:06+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p3_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p3_c02/control.yaml",
       "sha256": {
-        "control_config": "5939053794d672ea4a69f7bf5b64430123e31133e92c22e107f32fb121a2c0b5",
+        "control_config": "4b7c9a73f62652e79e1ca5fcf26c7041423031a086ab3dd94dcfb222f6bebfe9",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "f6a9ed2cd476b0356a74eccdcd5941c5d0ee83d30b99457b546fd180fe5f0ecb",
         "gt": "9edf2cda8efaf9bd479f951d93c91a8fac16c7c17a7c81c2d1417bcecbfb9601"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215525_dbe_grounding_dino_13a819/detections.jsonl",
-      "eval": "evals/eval_a_p3_c02.json"
+      "eval": "evals/eval_a_p3_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194906Z_gen2_den04_asociador_anterior_a_p3_c02",
+          "media_run_id": "run_20261030_215525_dbe_grounding_dino_13a819",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p3_c02_20261125T194907Z_c41758",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:06+00:00",
+          "fin": "2026-11-25T19:49:10+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p3_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p3_c02/control.yaml",
+          "sha256": {
+            "control_config": "d4c0c58e78e38e6da17bc62de6b49fb6ee58caa3ae2728239521cc9a066e4ce6",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "f6a9ed2cd476b0356a74eccdcd5941c5d0ee83d30b99457b546fd180fe5f0ecb",
+            "gt": "9edf2cda8efaf9bd479f951d93c91a8fac16c7c17a7c81c2d1417bcecbfb9601"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215525_dbe_grounding_dino_13a819/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p3_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194910Z_gen2_den04_escena_persona_070_a_p3_c02",
+          "media_run_id": "run_20261030_215525_dbe_grounding_dino_13a819",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p3_c02_20261125T194910Z_390d91",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:10+00:00",
+          "fin": "2026-11-25T19:49:13+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p3_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p3_c02/control.yaml",
+          "sha256": {
+            "control_config": "0bc8d1468716e16ca0b7f6d71511b8ce1c1b28645bca5f6921d349bcdb2130f6",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "f6a9ed2cd476b0356a74eccdcd5941c5d0ee83d30b99457b546fd180fe5f0ecb",
+            "gt": "9edf2cda8efaf9bd479f951d93c91a8fac16c7c17a7c81c2d1417bcecbfb9601"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215525_dbe_grounding_dino_13a819/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p3_c02.json"
+        }
+      }
     },
     "a_p4_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011234Z_gen2_den04_a_p4_c01",
+      "experiment_id": "exp_20261125T194913Z_gen2_den04_a_p4_c01",
       "media_run_id": "run_20261030_215534_dbe_grounding_dino_a02114",
-      "control_run_id": "gen2_den04_a_p4_c01_20261031T011234Z_6737af",
+      "control_run_id": "gen2_den04_a_p4_c01_20261125T194913Z_5dcb86",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:34+00:00",
-      "fin": "2026-10-31T01:12:37+00:00",
+      "inicio": "2026-11-25T19:49:13+00:00",
+      "fin": "2026-11-25T19:49:16+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p4_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p4_c01/control.yaml",
       "sha256": {
-        "control_config": "b5e0a8e6628d422f69c8276ec88ebb35229b8cc3d99218aab4139a589d692d92",
+        "control_config": "f112053209bd0bfb88afee2b96ef6d7d5cedca72ff80b636e5ac229742d6b1ae",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "4b798f36c2387c097564f222c64db2b0a847761450330fc355b94767207687a1",
         "gt": "e600e68f8bc863bc245e04d363b6209ee5d591a492bcc58b1f2f264ea07b0295"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215534_dbe_grounding_dino_a02114/detections.jsonl",
-      "eval": "evals/eval_a_p4_c01.json"
+      "eval": "evals/eval_a_p4_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194917Z_gen2_den04_asociador_anterior_a_p4_c01",
+          "media_run_id": "run_20261030_215534_dbe_grounding_dino_a02114",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p4_c01_20261125T194917Z_eaab6d",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:17+00:00",
+          "fin": "2026-11-25T19:49:20+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p4_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p4_c01/control.yaml",
+          "sha256": {
+            "control_config": "0ecfc85fa0f543f75571e714a217f915ad3a6c6ca0781c46c06a4415a787386e",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "4b798f36c2387c097564f222c64db2b0a847761450330fc355b94767207687a1",
+            "gt": "e600e68f8bc863bc245e04d363b6209ee5d591a492bcc58b1f2f264ea07b0295"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215534_dbe_grounding_dino_a02114/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p4_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194920Z_gen2_den04_escena_persona_070_a_p4_c01",
+          "media_run_id": "run_20261030_215534_dbe_grounding_dino_a02114",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p4_c01_20261125T194920Z_b6f78f",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:20+00:00",
+          "fin": "2026-11-25T19:49:23+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p4_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p4_c01/control.yaml",
+          "sha256": {
+            "control_config": "459ecc351b68e2c300f1ffec64aa28cdcd8940b78649891c7e2ac343063cc776",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "4b798f36c2387c097564f222c64db2b0a847761450330fc355b94767207687a1",
+            "gt": "e600e68f8bc863bc245e04d363b6209ee5d591a492bcc58b1f2f264ea07b0295"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215534_dbe_grounding_dino_a02114/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p4_c01.json"
+        }
+      }
     },
     "a_p4_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011237Z_gen2_den04_a_p4_c02",
+      "experiment_id": "exp_20261125T194923Z_gen2_den04_a_p4_c02",
       "media_run_id": "run_20261030_215547_dbe_grounding_dino_c7ddeb",
-      "control_run_id": "gen2_den04_a_p4_c02_20261031T011237Z_312dfb",
+      "control_run_id": "gen2_den04_a_p4_c02_20261125T194923Z_abc064",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:37+00:00",
-      "fin": "2026-10-31T01:12:40+00:00",
+      "inicio": "2026-11-25T19:49:23+00:00",
+      "fin": "2026-11-25T19:49:26+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p4_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p4_c02/control.yaml",
       "sha256": {
-        "control_config": "42bbcbbfe109ef66889988a5f3ec76abfb7d8024d63930be4d5784f3f2aebc7e",
+        "control_config": "7a5961fc6b937b8f7681d7eb5c939f7ee64afac5cb584e1e04d00befd9570b83",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "9cd20518af1c92ba2c25c3b62be27b4ed78f75481f2a653f07ef6a079d372642",
         "gt": "73eeca44fb8b0e36e65925283bbabf87812db2eff4c6b47264f4a4a4a4bacbec"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215547_dbe_grounding_dino_c7ddeb/detections.jsonl",
-      "eval": "evals/eval_a_p4_c02.json"
+      "eval": "evals/eval_a_p4_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194927Z_gen2_den04_asociador_anterior_a_p4_c02",
+          "media_run_id": "run_20261030_215547_dbe_grounding_dino_c7ddeb",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p4_c02_20261125T194927Z_1c92fa",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:27+00:00",
+          "fin": "2026-11-25T19:49:30+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p4_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p4_c02/control.yaml",
+          "sha256": {
+            "control_config": "660b7623a615d40d07c2ee02f05082bdabdc367b39669f2a5c93c8b4c0a9fb92",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "9cd20518af1c92ba2c25c3b62be27b4ed78f75481f2a653f07ef6a079d372642",
+            "gt": "73eeca44fb8b0e36e65925283bbabf87812db2eff4c6b47264f4a4a4a4bacbec"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215547_dbe_grounding_dino_c7ddeb/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p4_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194930Z_gen2_den04_escena_persona_070_a_p4_c02",
+          "media_run_id": "run_20261030_215547_dbe_grounding_dino_c7ddeb",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p4_c02_20261125T194930Z_5278e6",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:30+00:00",
+          "fin": "2026-11-25T19:49:33+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p4_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p4_c02/control.yaml",
+          "sha256": {
+            "control_config": "95f49167305a42670076e45957066be5def1fed790b672086696e851437490f2",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "9cd20518af1c92ba2c25c3b62be27b4ed78f75481f2a653f07ef6a079d372642",
+            "gt": "73eeca44fb8b0e36e65925283bbabf87812db2eff4c6b47264f4a4a4a4bacbec"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215547_dbe_grounding_dino_c7ddeb/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p4_c02.json"
+        }
+      }
     },
     "a_p5_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011241Z_gen2_den04_a_p5_c01",
+      "experiment_id": "exp_20261125T194933Z_gen2_den04_a_p5_c01",
       "media_run_id": "run_20261030_215559_dbe_grounding_dino_0bacb1",
-      "control_run_id": "gen2_den04_a_p5_c01_20261031T011241Z_8e56c4",
+      "control_run_id": "gen2_den04_a_p5_c01_20261125T194933Z_afe70f",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:41+00:00",
-      "fin": "2026-10-31T01:12:44+00:00",
+      "inicio": "2026-11-25T19:49:33+00:00",
+      "fin": "2026-11-25T19:49:36+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p5_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p5_c01/control.yaml",
       "sha256": {
-        "control_config": "09721720c572ce6dc5ef575461abd1cf224518db1ce04c295e9a4b4b5d809774",
+        "control_config": "61212203f6fefd737b5eaf42a41923f53785aaf3a882c8c0419d352d01c6a049",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "cc00fb086e637bae8d72528f17898f7a730d9544ddf0f1fc481552e3ca0f7c69",
         "gt": "beabb95a49016e3b63ae45e180e55e19640561ec399add4eae10056ee7b9095a"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215559_dbe_grounding_dino_0bacb1/detections.jsonl",
-      "eval": "evals/eval_a_p5_c01.json"
+      "eval": "evals/eval_a_p5_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194937Z_gen2_den04_asociador_anterior_a_p5_c01",
+          "media_run_id": "run_20261030_215559_dbe_grounding_dino_0bacb1",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p5_c01_20261125T194937Z_4f101c",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:37+00:00",
+          "fin": "2026-11-25T19:49:40+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p5_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p5_c01/control.yaml",
+          "sha256": {
+            "control_config": "a6d385017f41865578f477d98ebc10ee9b7962bb07c8a18d769dbc3b5033bd0d",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "cc00fb086e637bae8d72528f17898f7a730d9544ddf0f1fc481552e3ca0f7c69",
+            "gt": "beabb95a49016e3b63ae45e180e55e19640561ec399add4eae10056ee7b9095a"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215559_dbe_grounding_dino_0bacb1/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p5_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194940Z_gen2_den04_escena_persona_070_a_p5_c01",
+          "media_run_id": "run_20261030_215559_dbe_grounding_dino_0bacb1",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p5_c01_20261125T194940Z_e386fb",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:40+00:00",
+          "fin": "2026-11-25T19:49:43+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p5_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p5_c01/control.yaml",
+          "sha256": {
+            "control_config": "3064bddcbc9ef5b407d1e4aaa3c12273c885d09600afaf9505a3b965617b97e8",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "cc00fb086e637bae8d72528f17898f7a730d9544ddf0f1fc481552e3ca0f7c69",
+            "gt": "beabb95a49016e3b63ae45e180e55e19640561ec399add4eae10056ee7b9095a"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215559_dbe_grounding_dino_0bacb1/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p5_c01.json"
+        }
+      }
     },
     "a_p5_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011244Z_gen2_den04_a_p5_c02",
+      "experiment_id": "exp_20261125T194943Z_gen2_den04_a_p5_c02",
       "media_run_id": "run_20261030_215614_dbe_grounding_dino_7f9653",
-      "control_run_id": "gen2_den04_a_p5_c02_20261031T011244Z_e5f9f2",
+      "control_run_id": "gen2_den04_a_p5_c02_20261125T194944Z_9025f7",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:44+00:00",
-      "fin": "2026-10-31T01:12:47+00:00",
+      "inicio": "2026-11-25T19:49:44+00:00",
+      "fin": "2026-11-25T19:49:47+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p5_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p5_c02/control.yaml",
       "sha256": {
-        "control_config": "582916d19175b364f70d4666da0fa6583df33780f6b91f9e4a496d85da7531dc",
+        "control_config": "9f942df05aead789aa49f871a6b93047a263b2bbddc7ceed90e5bae699b9e95c",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "c4d7734be03dbc5111303f03b54f26e813c415001b1b156d22a53434fe30c641",
         "gt": "0ec6a930929f0c5a93c4b950427e16b1171098cc8d2fd2c2c2f6e4d9f812b20b"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215614_dbe_grounding_dino_7f9653/detections.jsonl",
-      "eval": "evals/eval_a_p5_c02.json"
+      "eval": "evals/eval_a_p5_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194947Z_gen2_den04_asociador_anterior_a_p5_c02",
+          "media_run_id": "run_20261030_215614_dbe_grounding_dino_7f9653",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p5_c02_20261125T194947Z_9c1f33",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:47+00:00",
+          "fin": "2026-11-25T19:49:50+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p5_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p5_c02/control.yaml",
+          "sha256": {
+            "control_config": "d72091d13d52418611b158fb882c222189584efae1331a3f2111c3282fd48436",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c4d7734be03dbc5111303f03b54f26e813c415001b1b156d22a53434fe30c641",
+            "gt": "0ec6a930929f0c5a93c4b950427e16b1171098cc8d2fd2c2c2f6e4d9f812b20b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215614_dbe_grounding_dino_7f9653/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p5_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194950Z_gen2_den04_escena_persona_070_a_p5_c02",
+          "media_run_id": "run_20261030_215614_dbe_grounding_dino_7f9653",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p5_c02_20261125T194950Z_1f091e",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:50+00:00",
+          "fin": "2026-11-25T19:49:53+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p5_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p5_c02/control.yaml",
+          "sha256": {
+            "control_config": "484a2f193c745e9e34682a29b1d571c6ecffe9ff9666e595c2a2f733a1f231f2",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "c4d7734be03dbc5111303f03b54f26e813c415001b1b156d22a53434fe30c641",
+            "gt": "0ec6a930929f0c5a93c4b950427e16b1171098cc8d2fd2c2c2f6e4d9f812b20b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215614_dbe_grounding_dino_7f9653/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p5_c02.json"
+        }
+      }
     },
     "a_p6_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011248Z_gen2_den04_a_p6_c01",
+      "experiment_id": "exp_20261125T194954Z_gen2_den04_a_p6_c01",
       "media_run_id": "run_20261030_215633_dbe_grounding_dino_736526",
-      "control_run_id": "gen2_den04_a_p6_c01_20261031T011248Z_507869",
+      "control_run_id": "gen2_den04_a_p6_c01_20261125T194954Z_0ac5ba",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:48+00:00",
-      "fin": "2026-10-31T01:12:51+00:00",
+      "inicio": "2026-11-25T19:49:54+00:00",
+      "fin": "2026-11-25T19:49:57+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p6_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p6_c01/control.yaml",
       "sha256": {
-        "control_config": "625a084711f2081e5c8add53b4190a733af50b2642eadbe93ff2c1e2bb821d99",
+        "control_config": "deda7151240c9fcc3ba9982d77ff3760aa3e71d08adf7f0ff9966ba45cb057e2",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "eee978028bb0b9104c2960f8a14861836e9cbf7e9705b1dd133b8022ffff4828",
         "gt": "9e13dc0bcfa1960bfd06bc09d30879017465f6df40d2800fc95f785278027e72"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215633_dbe_grounding_dino_736526/detections.jsonl",
-      "eval": "evals/eval_a_p6_c01.json"
+      "eval": "evals/eval_a_p6_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T194957Z_gen2_den04_asociador_anterior_a_p6_c01",
+          "media_run_id": "run_20261030_215633_dbe_grounding_dino_736526",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p6_c01_20261125T194957Z_fdfc7c",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:49:57+00:00",
+          "fin": "2026-11-25T19:50:00+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p6_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p6_c01/control.yaml",
+          "sha256": {
+            "control_config": "e8f3484b09dda85b891d9d03056a89fa41b2af5f7a1dc65d6714b9f8d4323d8b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "eee978028bb0b9104c2960f8a14861836e9cbf7e9705b1dd133b8022ffff4828",
+            "gt": "9e13dc0bcfa1960bfd06bc09d30879017465f6df40d2800fc95f785278027e72"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215633_dbe_grounding_dino_736526/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p6_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195000Z_gen2_den04_escena_persona_070_a_p6_c01",
+          "media_run_id": "run_20261030_215633_dbe_grounding_dino_736526",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p6_c01_20261125T195000Z_df95aa",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:00+00:00",
+          "fin": "2026-11-25T19:50:03+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p6_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p6_c01/control.yaml",
+          "sha256": {
+            "control_config": "073da112e522740dabfbe5792c1c801dddebc0e433dc3f38208373f606f7ba26",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "eee978028bb0b9104c2960f8a14861836e9cbf7e9705b1dd133b8022ffff4828",
+            "gt": "9e13dc0bcfa1960bfd06bc09d30879017465f6df40d2800fc95f785278027e72"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215633_dbe_grounding_dino_736526/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p6_c01.json"
+        }
+      }
     },
     "a_p6_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011251Z_gen2_den04_a_p6_c02",
+      "experiment_id": "exp_20261125T195004Z_gen2_den04_a_p6_c02",
       "media_run_id": "run_20261030_215648_dbe_grounding_dino_e41681",
-      "control_run_id": "gen2_den04_a_p6_c02_20261031T011251Z_97441a",
+      "control_run_id": "gen2_den04_a_p6_c02_20261125T195004Z_a482ef",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:51+00:00",
-      "fin": "2026-10-31T01:12:54+00:00",
+      "inicio": "2026-11-25T19:50:04+00:00",
+      "fin": "2026-11-25T19:50:07+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p6_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p6_c02/control.yaml",
       "sha256": {
-        "control_config": "002442c976731417a33dc1350d19c0145846e11981e0d178761039049773f029",
+        "control_config": "bd4a2ae412dec64b7a79086fe3f1fa9ea57186f0d371cf4a8e231a9eaed2c99f",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "b0394f5ff86cc1a94bac180405fe763e1b8c12e3a579621cc97841bb72151cce",
         "gt": "f1abd24550707e3386df4c43c5ccde11f669a1ba3d4a1b375fb4910943882132"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215648_dbe_grounding_dino_e41681/detections.jsonl",
-      "eval": "evals/eval_a_p6_c02.json"
+      "eval": "evals/eval_a_p6_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195007Z_gen2_den04_asociador_anterior_a_p6_c02",
+          "media_run_id": "run_20261030_215648_dbe_grounding_dino_e41681",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p6_c02_20261125T195007Z_5d8a7c",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:07+00:00",
+          "fin": "2026-11-25T19:50:10+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p6_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p6_c02/control.yaml",
+          "sha256": {
+            "control_config": "994c04dfb638cdd1624615d3af210de7bad9f24aa0eca7a694fe8a4a6464e39a",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "b0394f5ff86cc1a94bac180405fe763e1b8c12e3a579621cc97841bb72151cce",
+            "gt": "f1abd24550707e3386df4c43c5ccde11f669a1ba3d4a1b375fb4910943882132"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215648_dbe_grounding_dino_e41681/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p6_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195010Z_gen2_den04_escena_persona_070_a_p6_c02",
+          "media_run_id": "run_20261030_215648_dbe_grounding_dino_e41681",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p6_c02_20261125T195010Z_26243d",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:10+00:00",
+          "fin": "2026-11-25T19:50:13+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p6_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p6_c02/control.yaml",
+          "sha256": {
+            "control_config": "b084f8e30ffa643a74ce8a29f07f410d1ff38ef5ebd9182a5f269ee158d827c7",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "b0394f5ff86cc1a94bac180405fe763e1b8c12e3a579621cc97841bb72151cce",
+            "gt": "f1abd24550707e3386df4c43c5ccde11f669a1ba3d4a1b375fb4910943882132"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215648_dbe_grounding_dino_e41681/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p6_c02.json"
+        }
+      }
     },
     "a_p7_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011254Z_gen2_den04_a_p7_c01",
+      "experiment_id": "exp_20261125T195014Z_gen2_den04_a_p7_c01",
       "media_run_id": "run_20261030_215710_dbe_grounding_dino_7e3d6b",
-      "control_run_id": "gen2_den04_a_p7_c01_20261031T011254Z_e9c5c7",
+      "control_run_id": "gen2_den04_a_p7_c01_20261125T195014Z_602a1a",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:54+00:00",
-      "fin": "2026-10-31T01:12:57+00:00",
+      "inicio": "2026-11-25T19:50:14+00:00",
+      "fin": "2026-11-25T19:50:17+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p7_c01/control.yaml",
       "sha256": {
-        "control_config": "5f5364933fe7395c8e3c34cba2f8be11314b1c4fadcb33692952846ee46055fd",
+        "control_config": "627e9df8762ebf0375368f73dec0c61fbe9c6b1bace3df76ae913d37d74197b0",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "85b217d18b0b9a942cca3bfee9b3c966a23bf0565977457890eb9d03c294f5aa",
         "gt": "45837d7dc8acb49866f3c6b7f42983c237f23b80401905a7a84176ee684e5630"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215710_dbe_grounding_dino_7e3d6b/detections.jsonl",
-      "eval": "evals/eval_a_p7_c01.json"
+      "eval": "evals/eval_a_p7_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195017Z_gen2_den04_asociador_anterior_a_p7_c01",
+          "media_run_id": "run_20261030_215710_dbe_grounding_dino_7e3d6b",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p7_c01_20261125T195017Z_aa2d66",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:17+00:00",
+          "fin": "2026-11-25T19:50:20+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p7_c01/control.yaml",
+          "sha256": {
+            "control_config": "6ef51e198de6b4903c7a539a67a897a6483163eb354c27797ee733d51e3c6257",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "85b217d18b0b9a942cca3bfee9b3c966a23bf0565977457890eb9d03c294f5aa",
+            "gt": "45837d7dc8acb49866f3c6b7f42983c237f23b80401905a7a84176ee684e5630"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215710_dbe_grounding_dino_7e3d6b/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p7_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195021Z_gen2_den04_escena_persona_070_a_p7_c01",
+          "media_run_id": "run_20261030_215710_dbe_grounding_dino_7e3d6b",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p7_c01_20261125T195021Z_01a8ba",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:21+00:00",
+          "fin": "2026-11-25T19:50:24+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p7_c01/control.yaml",
+          "sha256": {
+            "control_config": "4ca97f79b05c901a3d49be74e9a293e84c17206d3733cb730f6ba70db1369098",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "85b217d18b0b9a942cca3bfee9b3c966a23bf0565977457890eb9d03c294f5aa",
+            "gt": "45837d7dc8acb49866f3c6b7f42983c237f23b80401905a7a84176ee684e5630"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215710_dbe_grounding_dino_7e3d6b/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p7_c01.json"
+        }
+      }
     },
     "a_p7_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011258Z_gen2_den04_a_p7_c02",
+      "experiment_id": "exp_20261125T195024Z_gen2_den04_a_p7_c02",
       "media_run_id": "run_20261030_215725_dbe_grounding_dino_abd068",
-      "control_run_id": "gen2_den04_a_p7_c02_20261031T011258Z_07432f",
+      "control_run_id": "gen2_den04_a_p7_c02_20261125T195024Z_466784",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:12:58+00:00",
-      "fin": "2026-10-31T01:13:01+00:00",
+      "inicio": "2026-11-25T19:50:24+00:00",
+      "fin": "2026-11-25T19:50:27+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p7_c02/control.yaml",
       "sha256": {
-        "control_config": "3d09fc7aa8deca51e520df600d6443362579a38c13fbf4b2cbeeed5af6506de3",
+        "control_config": "35660116af244b80656f050df268a8820ee188e5baa9a545cde43c211fd9c356",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "e59fcea2db7032d8435b2e28e197767ded026abd6bbacd06edba3269bb10a506",
         "gt": "dffb6b6a4931760809f628e33698ea8b78dfbbd3ce84a3fa95a92bef8b83ab4b"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215725_dbe_grounding_dino_abd068/detections.jsonl",
-      "eval": "evals/eval_a_p7_c02.json"
+      "eval": "evals/eval_a_p7_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195027Z_gen2_den04_asociador_anterior_a_p7_c02",
+          "media_run_id": "run_20261030_215725_dbe_grounding_dino_abd068",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p7_c02_20261125T195027Z_437388",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:27+00:00",
+          "fin": "2026-11-25T19:50:30+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p7_c02/control.yaml",
+          "sha256": {
+            "control_config": "fce7bde7cc35b9425948649fd34e9a4a731d071ea3cc881c3a9cb982a706acb5",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "e59fcea2db7032d8435b2e28e197767ded026abd6bbacd06edba3269bb10a506",
+            "gt": "dffb6b6a4931760809f628e33698ea8b78dfbbd3ce84a3fa95a92bef8b83ab4b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215725_dbe_grounding_dino_abd068/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p7_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195031Z_gen2_den04_escena_persona_070_a_p7_c02",
+          "media_run_id": "run_20261030_215725_dbe_grounding_dino_abd068",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p7_c02_20261125T195031Z_7c8a91",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:31+00:00",
+          "fin": "2026-11-25T19:50:34+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p7_c02/control.yaml",
+          "sha256": {
+            "control_config": "86147fdfc7f339c073ebfb2a387f85fddd1cfec4b39f3ddc81a84d40012d8fa4",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "e59fcea2db7032d8435b2e28e197767ded026abd6bbacd06edba3269bb10a506",
+            "gt": "dffb6b6a4931760809f628e33698ea8b78dfbbd3ce84a3fa95a92bef8b83ab4b"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215725_dbe_grounding_dino_abd068/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p7_c02.json"
+        }
+      }
     },
     "a_p7_c03": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011301Z_gen2_den04_a_p7_c03",
+      "experiment_id": "exp_20261125T195034Z_gen2_den04_a_p7_c03",
       "media_run_id": "run_20261030_215737_dbe_grounding_dino_f7512b",
-      "control_run_id": "gen2_den04_a_p7_c03_20261031T011301Z_21929f",
+      "control_run_id": "gen2_den04_a_p7_c03_20261125T195034Z_32cc78",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:01+00:00",
-      "fin": "2026-10-31T01:13:04+00:00",
+      "inicio": "2026-11-25T19:50:34+00:00",
+      "fin": "2026-11-25T19:50:37+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c03/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p7_c03/control.yaml",
       "sha256": {
-        "control_config": "a5bac9ec6fa72229e7fa636610e57baa547d00e96d04108a4779f1c6a68802ad",
+        "control_config": "7bb221f1df2a61105ca4bed830b11066fd7bd2cbe431cb72b88face3332af426",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "c628bb61b3c254581eccb26ee364278ca5601cdcdb19d51456396e22e6ab313a",
         "gt": "26f4eb26d388393205c9d214d5e92083e841c0c64690953ccf7ee91dcd527d93"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215737_dbe_grounding_dino_f7512b/detections.jsonl",
-      "eval": "evals/eval_a_p7_c03.json"
+      "eval": "evals/eval_a_p7_c03.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195037Z_gen2_den04_asociador_anterior_a_p7_c03",
+          "media_run_id": "run_20261030_215737_dbe_grounding_dino_f7512b",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p7_c03_20261125T195037Z_d11c5e",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:37+00:00",
+          "fin": "2026-11-25T19:50:40+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p7_c03/control.yaml",
+          "sha256": {
+            "control_config": "2fa0b0c4d4771c9e85c457b6995d5e678a6a79151cfe276f2bf135c8d0d18c5b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c628bb61b3c254581eccb26ee364278ca5601cdcdb19d51456396e22e6ab313a",
+            "gt": "26f4eb26d388393205c9d214d5e92083e841c0c64690953ccf7ee91dcd527d93"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215737_dbe_grounding_dino_f7512b/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p7_c03.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195041Z_gen2_den04_escena_persona_070_a_p7_c03",
+          "media_run_id": "run_20261030_215737_dbe_grounding_dino_f7512b",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p7_c03_20261125T195041Z_21f20a",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:41+00:00",
+          "fin": "2026-11-25T19:50:44+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p7_c03/control.yaml",
+          "sha256": {
+            "control_config": "19b2b1abe18c7c3d49c2c4bfa5f1bba2c06430ce77a18f36822d31b2c041b881",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "c628bb61b3c254581eccb26ee364278ca5601cdcdb19d51456396e22e6ab313a",
+            "gt": "26f4eb26d388393205c9d214d5e92083e841c0c64690953ccf7ee91dcd527d93"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215737_dbe_grounding_dino_f7512b/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p7_c03.json"
+        }
+      }
     },
     "a_p7_c04": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011304Z_gen2_den04_a_p7_c04",
+      "experiment_id": "exp_20261125T195044Z_gen2_den04_a_p7_c04",
       "media_run_id": "run_20261030_215750_dbe_grounding_dino_9a0bc4",
-      "control_run_id": "gen2_den04_a_p7_c04_20261031T011304Z_e39bb1",
+      "control_run_id": "gen2_den04_a_p7_c04_20261125T195044Z_e6be18",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:04+00:00",
-      "fin": "2026-10-31T01:13:07+00:00",
+      "inicio": "2026-11-25T19:50:44+00:00",
+      "fin": "2026-11-25T19:50:47+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c04/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p7_c04/control.yaml",
       "sha256": {
-        "control_config": "cf04950eb4702e67ba0b0c21b332f481c378bc7b03bd0993e2a2c555a765c2e0",
+        "control_config": "96e4acb33b1964fc4e97e102abf6549c3915bbd664ae2c8e20e9c664646e94bf",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "f1f77f0ef917cbc47333928375d83a166dc1c46de4fc7b95cfa3e12a02977236",
         "gt": "5a19db1932caef9fa2e8dd034c0bdbeda429289b190f97fc8c5f12594c24eb58"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215750_dbe_grounding_dino_9a0bc4/detections.jsonl",
-      "eval": "evals/eval_a_p7_c04.json"
+      "eval": "evals/eval_a_p7_c04.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195047Z_gen2_den04_asociador_anterior_a_p7_c04",
+          "media_run_id": "run_20261030_215750_dbe_grounding_dino_9a0bc4",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p7_c04_20261125T195048Z_17a9b6",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:48+00:00",
+          "fin": "2026-11-25T19:50:51+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p7_c04/control.yaml",
+          "sha256": {
+            "control_config": "85fb0f4e4302e46b9428fbbdcb0ef97e331bda4bfc036dbff36dbcc649f3f481",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "f1f77f0ef917cbc47333928375d83a166dc1c46de4fc7b95cfa3e12a02977236",
+            "gt": "5a19db1932caef9fa2e8dd034c0bdbeda429289b190f97fc8c5f12594c24eb58"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215750_dbe_grounding_dino_9a0bc4/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p7_c04.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195051Z_gen2_den04_escena_persona_070_a_p7_c04",
+          "media_run_id": "run_20261030_215750_dbe_grounding_dino_9a0bc4",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p7_c04_20261125T195051Z_11f0de",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:51+00:00",
+          "fin": "2026-11-25T19:50:54+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p7_c04/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p7_c04/control.yaml",
+          "sha256": {
+            "control_config": "b75865e14b92fb6d5ab87effbe80ab317fb110edf151da2113e6be0461c279ae",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "f1f77f0ef917cbc47333928375d83a166dc1c46de4fc7b95cfa3e12a02977236",
+            "gt": "5a19db1932caef9fa2e8dd034c0bdbeda429289b190f97fc8c5f12594c24eb58"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215750_dbe_grounding_dino_9a0bc4/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p7_c04.json"
+        }
+      }
     },
     "a_p8_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011308Z_gen2_den04_a_p8_c01",
+      "experiment_id": "exp_20261125T195054Z_gen2_den04_a_p8_c01",
       "media_run_id": "run_20261030_215802_dbe_grounding_dino_89a47e",
-      "control_run_id": "gen2_den04_a_p8_c01_20261031T011308Z_37b80f",
+      "control_run_id": "gen2_den04_a_p8_c01_20261125T195054Z_3953c9",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:08+00:00",
-      "fin": "2026-10-31T01:13:11+00:00",
+      "inicio": "2026-11-25T19:50:54+00:00",
+      "fin": "2026-11-25T19:50:57+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p8_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p8_c01/control.yaml",
       "sha256": {
-        "control_config": "2aa86613ccb44945d3cdb1cd2407f0b311dfbd5744bdf7eabd0ce2b13071dae0",
+        "control_config": "c520616b5a0805537939e931920be0d1007507f794e8e8e38956f9585eed25e9",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "91d8c64f9ab7ccfea06a61ea085a8fad3f736a54b4031ab665e01753a449866a",
         "gt": "f386f23b7a446835d571029701b94a378ed7c6a67eb15647912baecc1d69f66e"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215802_dbe_grounding_dino_89a47e/detections.jsonl",
-      "eval": "evals/eval_a_p8_c01.json"
+      "eval": "evals/eval_a_p8_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195058Z_gen2_den04_asociador_anterior_a_p8_c01",
+          "media_run_id": "run_20261030_215802_dbe_grounding_dino_89a47e",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p8_c01_20261125T195058Z_86c9a0",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:50:58+00:00",
+          "fin": "2026-11-25T19:51:01+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p8_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p8_c01/control.yaml",
+          "sha256": {
+            "control_config": "a3eb36ed96fabc0d5a01299063a7016538a3e0bdf54297e8160f6b0591a54184",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "91d8c64f9ab7ccfea06a61ea085a8fad3f736a54b4031ab665e01753a449866a",
+            "gt": "f386f23b7a446835d571029701b94a378ed7c6a67eb15647912baecc1d69f66e"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215802_dbe_grounding_dino_89a47e/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p8_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195101Z_gen2_den04_escena_persona_070_a_p8_c01",
+          "media_run_id": "run_20261030_215802_dbe_grounding_dino_89a47e",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p8_c01_20261125T195101Z_6c2962",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:01+00:00",
+          "fin": "2026-11-25T19:51:04+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p8_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p8_c01/control.yaml",
+          "sha256": {
+            "control_config": "b525583cc6274eef05fc735386fdbc30cc22517fd1b467b041d73868658ca6a2",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "91d8c64f9ab7ccfea06a61ea085a8fad3f736a54b4031ab665e01753a449866a",
+            "gt": "f386f23b7a446835d571029701b94a378ed7c6a67eb15647912baecc1d69f66e"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215802_dbe_grounding_dino_89a47e/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p8_c01.json"
+        }
+      }
     },
     "a_p9_c01": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011311Z_gen2_den04_a_p9_c01",
+      "experiment_id": "exp_20261125T195104Z_gen2_den04_a_p9_c01",
       "media_run_id": "run_20261030_215820_dbe_grounding_dino_4058ec",
-      "control_run_id": "gen2_den04_a_p9_c01_20261031T011311Z_b857a1",
+      "control_run_id": "gen2_den04_a_p9_c01_20261125T195104Z_ecd7b1",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:11+00:00",
-      "fin": "2026-10-31T01:13:14+00:00",
+      "inicio": "2026-11-25T19:51:04+00:00",
+      "fin": "2026-11-25T19:51:07+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c01/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p9_c01/control.yaml",
       "sha256": {
-        "control_config": "9f1d4ea8cbba738c4fb4eab22e446e1d9aa71fe805e2d433e55020a2d1dce076",
+        "control_config": "ba07584fcfb5c16c7f5393d1f203a9301a08382be8deefc93afcc96c2994aa08",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "d8f30f973ceaee5c50e14855422be697bbd8e65dc58f26a69f8160b1454049d6",
         "gt": "6d2004cbae89d5e961301e3e20b1772abc1609950ef2ecda8122b22b7660c3b2"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215820_dbe_grounding_dino_4058ec/detections.jsonl",
-      "eval": "evals/eval_a_p9_c01.json"
+      "eval": "evals/eval_a_p9_c01.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195108Z_gen2_den04_asociador_anterior_a_p9_c01",
+          "media_run_id": "run_20261030_215820_dbe_grounding_dino_4058ec",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p9_c01_20261125T195108Z_84a90d",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:08+00:00",
+          "fin": "2026-11-25T19:51:11+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p9_c01/control.yaml",
+          "sha256": {
+            "control_config": "692152fb5bb38078104f88c50615d8ca436a2f5231781c2b4e3607ff3a486ec8",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "d8f30f973ceaee5c50e14855422be697bbd8e65dc58f26a69f8160b1454049d6",
+            "gt": "6d2004cbae89d5e961301e3e20b1772abc1609950ef2ecda8122b22b7660c3b2"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215820_dbe_grounding_dino_4058ec/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p9_c01.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195111Z_gen2_den04_escena_persona_070_a_p9_c01",
+          "media_run_id": "run_20261030_215820_dbe_grounding_dino_4058ec",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p9_c01_20261125T195111Z_a4a153",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:11+00:00",
+          "fin": "2026-11-25T19:51:14+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c01/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p9_c01/control.yaml",
+          "sha256": {
+            "control_config": "7c20f0f13e43e7f505f31d227c493a3efecf0d457a8be8505801ae1b781173b4",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "d8f30f973ceaee5c50e14855422be697bbd8e65dc58f26a69f8160b1454049d6",
+            "gt": "6d2004cbae89d5e961301e3e20b1772abc1609950ef2ecda8122b22b7660c3b2"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215820_dbe_grounding_dino_4058ec/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p9_c01.json"
+        }
+      }
     },
     "a_p9_c02": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011314Z_gen2_den04_a_p9_c02",
+      "experiment_id": "exp_20261125T195114Z_gen2_den04_a_p9_c02",
       "media_run_id": "run_20261030_215833_dbe_grounding_dino_e3b64d",
-      "control_run_id": "gen2_den04_a_p9_c02_20261031T011314Z_43857a",
+      "control_run_id": "gen2_den04_a_p9_c02_20261125T195114Z_f77dea",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:14+00:00",
-      "fin": "2026-10-31T01:13:17+00:00",
+      "inicio": "2026-11-25T19:51:14+00:00",
+      "fin": "2026-11-25T19:51:17+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c02/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p9_c02/control.yaml",
       "sha256": {
-        "control_config": "b2a3dac6c63f5d375e5d31f4f0578da2103f32c5218ebcfa2c266efac4fae739",
+        "control_config": "55887860e35eb1cafa7fcfb7989080132691356b918d8e8819cdcc5ead9f1dc6",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "c04f43fda0390f8f69d2a6ce915472e8d6dd867a3b1a2387f5a9481e6f211aa5",
         "gt": "6cdfbede63cb80ec1f808e347c719f0b195ab8e2d97814f1f7372e989ee9bfef"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215833_dbe_grounding_dino_e3b64d/detections.jsonl",
-      "eval": "evals/eval_a_p9_c02.json"
+      "eval": "evals/eval_a_p9_c02.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195118Z_gen2_den04_asociador_anterior_a_p9_c02",
+          "media_run_id": "run_20261030_215833_dbe_grounding_dino_e3b64d",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p9_c02_20261125T195118Z_ca71e2",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:18+00:00",
+          "fin": "2026-11-25T19:51:21+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p9_c02/control.yaml",
+          "sha256": {
+            "control_config": "889b3d1ce0086f94642758b3be9cca0a6896bdd0af49b51c3ad89ea2779abb53",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "c04f43fda0390f8f69d2a6ce915472e8d6dd867a3b1a2387f5a9481e6f211aa5",
+            "gt": "6cdfbede63cb80ec1f808e347c719f0b195ab8e2d97814f1f7372e989ee9bfef"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215833_dbe_grounding_dino_e3b64d/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p9_c02.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195121Z_gen2_den04_escena_persona_070_a_p9_c02",
+          "media_run_id": "run_20261030_215833_dbe_grounding_dino_e3b64d",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p9_c02_20261125T195121Z_7e06ff",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:21+00:00",
+          "fin": "2026-11-25T19:51:24+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c02/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p9_c02/control.yaml",
+          "sha256": {
+            "control_config": "c90a2d61a05f187a9d44d1cb759edeff981a621b68b0b2161c67480be78b08ef",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "c04f43fda0390f8f69d2a6ce915472e8d6dd867a3b1a2387f5a9481e6f211aa5",
+            "gt": "6cdfbede63cb80ec1f808e347c719f0b195ab8e2d97814f1f7372e989ee9bfef"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215833_dbe_grounding_dino_e3b64d/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p9_c02.json"
+        }
+      }
     },
     "a_p9_c03": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011318Z_gen2_den04_a_p9_c03",
+      "experiment_id": "exp_20261125T195125Z_gen2_den04_a_p9_c03",
       "media_run_id": "run_20261030_215845_dbe_grounding_dino_e96156",
-      "control_run_id": "gen2_den04_a_p9_c03_20261031T011318Z_6beac6",
+      "control_run_id": "gen2_den04_a_p9_c03_20261125T195125Z_08f9bb",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:18+00:00",
-      "fin": "2026-10-31T01:13:21+00:00",
+      "inicio": "2026-11-25T19:51:25+00:00",
+      "fin": "2026-11-25T19:51:28+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c03/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p9_c03/control.yaml",
       "sha256": {
-        "control_config": "e4256351c0a3cb66e24a9c0f81e3bc1e7d1300ee9c14add6e477f9d12d768da5",
+        "control_config": "78cef27db07d1edcffdeab25ee84be4f88ba9b07d0eb6bd2c232ac36626f5fff",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "0e667724936a24a604c21cddc21e34028a630bab289bde05dde874bda3b4db41",
         "gt": "122594ce446e980fe7840c5ff119282b3579f157e9866893a85f7c2dc1be9cd0"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215845_dbe_grounding_dino_e96156/detections.jsonl",
-      "eval": "evals/eval_a_p9_c03.json"
+      "eval": "evals/eval_a_p9_c03.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195128Z_gen2_den04_asociador_anterior_a_p9_c03",
+          "media_run_id": "run_20261030_215845_dbe_grounding_dino_e96156",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p9_c03_20261125T195128Z_57011b",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:28+00:00",
+          "fin": "2026-11-25T19:51:31+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p9_c03/control.yaml",
+          "sha256": {
+            "control_config": "cbe161e3a10ee9ad92262c0965f22a15fa47be3e1042e53f574f4401f44b1c0b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "0e667724936a24a604c21cddc21e34028a630bab289bde05dde874bda3b4db41",
+            "gt": "122594ce446e980fe7840c5ff119282b3579f157e9866893a85f7c2dc1be9cd0"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215845_dbe_grounding_dino_e96156/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p9_c03.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195131Z_gen2_den04_escena_persona_070_a_p9_c03",
+          "media_run_id": "run_20261030_215845_dbe_grounding_dino_e96156",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p9_c03_20261125T195131Z_fb528a",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:31+00:00",
+          "fin": "2026-11-25T19:51:34+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c03/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p9_c03/control.yaml",
+          "sha256": {
+            "control_config": "d77bec947c8e6705947dce6b08e1fee49808666dc9453252e319e6f4e6ae8549",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "0e667724936a24a604c21cddc21e34028a630bab289bde05dde874bda3b4db41",
+            "gt": "122594ce446e980fe7840c5ff119282b3579f157e9866893a85f7c2dc1be9cd0"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215845_dbe_grounding_dino_e96156/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p9_c03.json"
+        }
+      }
     },
     "a_p9_c06": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011321Z_gen2_den04_a_p9_c06",
+      "experiment_id": "exp_20261125T195135Z_gen2_den04_a_p9_c06",
       "media_run_id": "run_20261030_215855_dbe_grounding_dino_23bb0d",
-      "control_run_id": "gen2_den04_a_p9_c06_20261031T011321Z_b89c02",
+      "control_run_id": "gen2_den04_a_p9_c06_20261125T195135Z_aaa739",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:21+00:00",
-      "fin": "2026-10-31T01:13:24+00:00",
+      "inicio": "2026-11-25T19:51:35+00:00",
+      "fin": "2026-11-25T19:51:38+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c06/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p9_c06/control.yaml",
       "sha256": {
-        "control_config": "8d3791f5b39cd926ff109b26cd50c081b3250144c7f912c82b29e3bf1ee59967",
+        "control_config": "95ffc035a47554b988cfa35964ebe0dd86fddbd934af7dcd8c12ca9f67fc309a",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "075c80b759a0963d1b962601d98ebce64adffccf35428cb2cbca39dfbe2d0b3d",
         "gt": "813cd3bc99f16d57d26bb894b95150c9376ec814f14241e37f3d05485bd73286"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215855_dbe_grounding_dino_23bb0d/detections.jsonl",
-      "eval": "evals/eval_a_p9_c06.json"
+      "eval": "evals/eval_a_p9_c06.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195138Z_gen2_den04_asociador_anterior_a_p9_c06",
+          "media_run_id": "run_20261030_215855_dbe_grounding_dino_23bb0d",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p9_c06_20261125T195138Z_33bcdb",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:38+00:00",
+          "fin": "2026-11-25T19:51:41+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c06/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p9_c06/control.yaml",
+          "sha256": {
+            "control_config": "69ca9996f845d7436956c9c94e39ca471894a69c18954fc4b77486c39f43119b",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "075c80b759a0963d1b962601d98ebce64adffccf35428cb2cbca39dfbe2d0b3d",
+            "gt": "813cd3bc99f16d57d26bb894b95150c9376ec814f14241e37f3d05485bd73286"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215855_dbe_grounding_dino_23bb0d/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p9_c06.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195141Z_gen2_den04_escena_persona_070_a_p9_c06",
+          "media_run_id": "run_20261030_215855_dbe_grounding_dino_23bb0d",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p9_c06_20261125T195141Z_38d2f3",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:41+00:00",
+          "fin": "2026-11-25T19:51:44+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c06/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p9_c06/control.yaml",
+          "sha256": {
+            "control_config": "7c9e65d62c8181a1edfd8c9d400c0f3851bd5a5492eb73f4b6aba0e5087ada98",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "075c80b759a0963d1b962601d98ebce64adffccf35428cb2cbca39dfbe2d0b3d",
+            "gt": "813cd3bc99f16d57d26bb894b95150c9376ec814f14241e37f3d05485bd73286"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215855_dbe_grounding_dino_23bb0d/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p9_c06.json"
+        }
+      }
     },
     "a_p9_c08": {
       "estado": "ok",
-      "experiment_id": "exp_20261031T011324Z_gen2_den04_a_p9_c08",
+      "experiment_id": "exp_20261125T195145Z_gen2_den04_a_p9_c08",
       "media_run_id": "run_20261030_215907_dbe_grounding_dino_2b3e2f",
-      "control_run_id": "gen2_den04_a_p9_c08_20261031T011324Z_260d40",
+      "control_run_id": "gen2_den04_a_p9_c08_20261125T195145Z_70dc44",
       "media_status": "succeeded",
       "control_status": "succeeded",
-      "inicio": "2026-10-31T01:13:24+00:00",
-      "fin": "2026-10-31T01:13:27+00:00",
+      "inicio": "2026-11-25T19:51:45+00:00",
+      "fin": "2026-11-25T19:51:48+00:00",
       "segundos": 3.0,
       "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c08/media.yaml",
       "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_a_p9_c08/control.yaml",
       "sha256": {
-        "control_config": "0ebd5e329b71841dd688dbb085c2f8b7ad56ebd7e1692bc50f8eafa6fb801ea2",
+        "control_config": "50e27970ae4b48a79b7ab07f58f416d357f0ff5ecae8e7551cfebea751b6d696",
         "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
         "media_config": "7211d337428b50f803e2b89dd66b3dcfb4141815e30f01e7cd0a51eb5b214c2d",
         "gt": "dc6230c5fce8aedff5f0c0eaee01140ec0fe89b5c8feaf19098f6bd207f72869"
       },
       "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215907_dbe_grounding_dino_2b3e2f/detections.jsonl",
-      "eval": "evals/eval_a_p9_c08.json"
+      "eval": "evals/eval_a_p9_c08.json",
+      "variantes": {
+        "asociador_anterior": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195148Z_gen2_den04_asociador_anterior_a_p9_c08",
+          "media_run_id": "run_20261030_215907_dbe_grounding_dino_2b3e2f",
+          "control_run_id": "gen2_den04_asociador_anterior_a_p9_c08_20261125T195148Z_a29b0d",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:48+00:00",
+          "fin": "2026-11-25T19:51:51+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c08/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_asociador_anterior_a_p9_c08/control.yaml",
+          "sha256": {
+            "control_config": "99f259e9662592888d80e61c31cac4c9fb5f91badb87c9ce7f10cc73286a273e",
+            "patrones": "0b88e5cd159ba49676f7723fe34d48c81f1b9a6b2ecb9c973e076570d164a391",
+            "media_config": "7211d337428b50f803e2b89dd66b3dcfb4141815e30f01e7cd0a51eb5b214c2d",
+            "gt": "dc6230c5fce8aedff5f0c0eaee01140ec0fe89b5c8feaf19098f6bd207f72869"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215907_dbe_grounding_dino_2b3e2f/detections.jsonl",
+          "eval": "variantes/asociador_anterior/evals/eval_a_p9_c08.json"
+        },
+        "escena_persona_070": {
+          "estado": "ok",
+          "experiment_id": "exp_20261125T195152Z_gen2_den04_escena_persona_070_a_p9_c08",
+          "media_run_id": "run_20261030_215907_dbe_grounding_dino_2b3e2f",
+          "control_run_id": "gen2_den04_escena_persona_070_a_p9_c08_20261125T195152Z_bc2d9b",
+          "media_status": "succeeded",
+          "control_status": "succeeded",
+          "inicio": "2026-11-25T19:51:52+00:00",
+          "fin": "2026-11-25T19:51:55+00:00",
+          "segundos": 3.0,
+          "media_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-03/gen2_den03_a_p9_c08/media.yaml",
+          "control_config": "$EOVRT_WORKSPACE/e-ovrt_experimental-setup/runs/evidencia/_generados/DEN-04/gen2_den04_escena_persona_070_a_p9_c08/control.yaml",
+          "sha256": {
+            "control_config": "1d3bec172b3d412e79b227ae313bd5b78131f1dd4f73851e337528e198a1c54f",
+            "patrones": "3cd05aef8e9ac509e9b45810d913311718e0b0286b1be947b60f3694393d6579",
+            "media_config": "7211d337428b50f803e2b89dd66b3dcfb4141815e30f01e7cd0a51eb5b214c2d",
+            "gt": "dc6230c5fce8aedff5f0c0eaee01140ec0fe89b5c8feaf19098f6bd207f72869"
+          },
+          "detecciones": "$EOVRT_WORKSPACE/e-ovrt_media-plane/runs/run_20261030_215907_dbe_grounding_dino_2b3e2f/detections.jsonl",
+          "eval": "variantes/escena_persona_070/evals/eval_a_p9_c08.json"
+        }
+      }
     }
   }
 }

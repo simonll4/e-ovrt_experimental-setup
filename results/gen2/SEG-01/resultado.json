@@ -1,92 +1,263 @@
 {
   "schema": "resultado.gen2.v1",
   "id": "SEG-01",
-  "titulo": "Fragmentación de identidad del rastreador de la plataforma (47 clips)",
+  "titulo": "Fragmentación de identidad del asociador de la plataforma (BoT-SORT) y de sus contrastes (47 clips)",
   "informe": [
     "§17.5.7",
     "§18.6"
   ],
-  "generado": "2026-10-31T01:28:22+00:00",
+  "generado": "2026-11-25T20:30:55+00:00",
   "familia": "analisis",
   "estado": "completo",
   "metricas": {
-    "rodaje.cobertura": 0.9873,
-    "rodaje.cambios_de_identidad": 32,
-    "rodaje.cambios_por_persona_minuto": 1.5391,
-    "rodaje.tracks_por_persona_media": 1.6739,
-    "obra_real.cobertura": 0.8433,
-    "obra_real.cambios_de_identidad": 2012,
-    "obra_real.cambios_por_persona_minuto": 22.2021,
-    "obra_real.tracks_por_persona_media": 7.3455
+    "rodaje.cobertura": 0.9797,
+    "rodaje.cambios_de_identidad": 7,
+    "rodaje.cambios_por_persona_minuto": 0.3367,
+    "rodaje.tracks_por_persona_media": 1.1556,
+    "rodaje.fraccion_sin_identidad": 0.0221,
+    "obra_real.cobertura": 0.6519,
+    "obra_real.cambios_de_identidad": 162,
+    "obra_real.cambios_por_persona_minuto": 1.7876,
+    "obra_real.tracks_por_persona_media": 2.0621,
+    "obra_real.fraccion_sin_identidad": 0.4342,
+    "asociador_anterior.rodaje.cobertura": 0.9873,
+    "asociador_anterior.rodaje.cambios_de_identidad": 32,
+    "asociador_anterior.rodaje.cambios_por_persona_minuto": 1.5391,
+    "asociador_anterior.rodaje.tracks_por_persona_media": 1.6739,
+    "asociador_anterior.rodaje.fraccion_sin_identidad": 0.0,
+    "asociador_anterior.obra_real.cobertura": 0.8433,
+    "asociador_anterior.obra_real.cambios_de_identidad": 2012,
+    "asociador_anterior.obra_real.cambios_por_persona_minuto": 22.2021,
+    "asociador_anterior.obra_real.tracks_por_persona_media": 7.3455,
+    "asociador_anterior.obra_real.fraccion_sin_identidad": 0.0,
+    "bytetrack.rodaje.cobertura": 0.9802,
+    "bytetrack.rodaje.cambios_de_identidad": 9,
+    "bytetrack.rodaje.cambios_por_persona_minuto": 0.4329,
+    "bytetrack.rodaje.tracks_por_persona_media": 1.2,
+    "bytetrack.rodaje.fraccion_sin_identidad": 0.0208,
+    "bytetrack.obra_real.cobertura": 0.7217,
+    "bytetrack.obra_real.cambios_de_identidad": 210,
+    "bytetrack.obra_real.cambios_por_persona_minuto": 2.3173,
+    "bytetrack.obra_real.tracks_por_persona_media": 2.205,
+    "bytetrack.obra_real.fraccion_sin_identidad": 0.3359
   },
   "resumen": [
     {
       "clave": "rodaje.cobertura",
-      "nombre": "Cobertura (rodaje)",
+      "nombre": "Cobertura (rodaje, botsort)",
+      "valor": 0.9797,
+      "unidad": null,
+      "gen1": 0.9797
+    },
+    {
+      "clave": "rodaje.cambios_de_identidad",
+      "nombre": "Cambios de identidad (rodaje, botsort)",
+      "valor": 7,
+      "unidad": null,
+      "gen1": 7
+    },
+    {
+      "clave": "rodaje.cambios_por_persona_minuto",
+      "nombre": "Cambios por persona minuto (rodaje, botsort)",
+      "valor": 0.3367,
+      "unidad": null,
+      "gen1": 0.3367
+    },
+    {
+      "clave": "rodaje.tracks_por_persona_media",
+      "nombre": "Tracks por persona media (rodaje, botsort)",
+      "valor": 1.1556,
+      "unidad": null,
+      "gen1": 1.1556
+    },
+    {
+      "clave": "rodaje.fraccion_sin_identidad",
+      "nombre": "Fraccion sin identidad (rodaje, botsort)",
+      "valor": 0.0221,
+      "unidad": null,
+      "gen1": 0.0221
+    },
+    {
+      "clave": "obra_real.cobertura",
+      "nombre": "Cobertura (obra_real, botsort)",
+      "valor": 0.6519,
+      "unidad": null,
+      "gen1": 0.6519
+    },
+    {
+      "clave": "obra_real.cambios_de_identidad",
+      "nombre": "Cambios de identidad (obra_real, botsort)",
+      "valor": 162,
+      "unidad": null,
+      "gen1": 162
+    },
+    {
+      "clave": "obra_real.cambios_por_persona_minuto",
+      "nombre": "Cambios por persona minuto (obra_real, botsort)",
+      "valor": 1.7876,
+      "unidad": null,
+      "gen1": 1.7876
+    },
+    {
+      "clave": "obra_real.tracks_por_persona_media",
+      "nombre": "Tracks por persona media (obra_real, botsort)",
+      "valor": 2.0621,
+      "unidad": null,
+      "gen1": 2.0621
+    },
+    {
+      "clave": "obra_real.fraccion_sin_identidad",
+      "nombre": "Fraccion sin identidad (obra_real, botsort)",
+      "valor": 0.4342,
+      "unidad": null,
+      "gen1": 0.4342
+    },
+    {
+      "clave": "asociador_anterior.rodaje.cobertura",
+      "nombre": "Cobertura (rodaje, asociador_anterior)",
       "valor": 0.9873,
       "unidad": null,
       "gen1": 0.9873
     },
     {
-      "clave": "rodaje.cambios_de_identidad",
-      "nombre": "Cambios de identidad (rodaje)",
+      "clave": "asociador_anterior.rodaje.cambios_de_identidad",
+      "nombre": "Cambios de identidad (rodaje, asociador_anterior)",
       "valor": 32,
       "unidad": null,
       "gen1": 32
     },
     {
-      "clave": "rodaje.cambios_por_persona_minuto",
-      "nombre": "Cambios por persona minuto (rodaje)",
+      "clave": "asociador_anterior.rodaje.cambios_por_persona_minuto",
+      "nombre": "Cambios por persona minuto (rodaje, asociador_anterior)",
       "valor": 1.5391,
       "unidad": null,
       "gen1": 1.5391
     },
     {
-      "clave": "rodaje.tracks_por_persona_media",
-      "nombre": "Tracks por persona media (rodaje)",
+      "clave": "asociador_anterior.rodaje.tracks_por_persona_media",
+      "nombre": "Tracks por persona media (rodaje, asociador_anterior)",
       "valor": 1.6739,
       "unidad": null,
       "gen1": 1.6739
     },
     {
-      "clave": "obra_real.cobertura",
-      "nombre": "Cobertura (obra_real)",
+      "clave": "asociador_anterior.rodaje.fraccion_sin_identidad",
+      "nombre": "Fraccion sin identidad (rodaje, asociador_anterior)",
+      "valor": 0.0,
+      "unidad": null,
+      "gen1": 0.0
+    },
+    {
+      "clave": "asociador_anterior.obra_real.cobertura",
+      "nombre": "Cobertura (obra_real, asociador_anterior)",
       "valor": 0.8433,
       "unidad": null,
       "gen1": 0.8433
     },
     {
-      "clave": "obra_real.cambios_de_identidad",
-      "nombre": "Cambios de identidad (obra_real)",
+      "clave": "asociador_anterior.obra_real.cambios_de_identidad",
+      "nombre": "Cambios de identidad (obra_real, asociador_anterior)",
       "valor": 2012,
       "unidad": null,
       "gen1": 2012
     },
     {
-      "clave": "obra_real.cambios_por_persona_minuto",
-      "nombre": "Cambios por persona minuto (obra_real)",
+      "clave": "asociador_anterior.obra_real.cambios_por_persona_minuto",
+      "nombre": "Cambios por persona minuto (obra_real, asociador_anterior)",
       "valor": 22.2021,
       "unidad": null,
       "gen1": 22.2021
     },
     {
-      "clave": "obra_real.tracks_por_persona_media",
-      "nombre": "Tracks por persona media (obra_real)",
+      "clave": "asociador_anterior.obra_real.tracks_por_persona_media",
+      "nombre": "Tracks por persona media (obra_real, asociador_anterior)",
       "valor": 7.3455,
       "unidad": null,
       "gen1": 7.3455
+    },
+    {
+      "clave": "asociador_anterior.obra_real.fraccion_sin_identidad",
+      "nombre": "Fraccion sin identidad (obra_real, asociador_anterior)",
+      "valor": 0.0,
+      "unidad": null,
+      "gen1": 0.0
+    },
+    {
+      "clave": "bytetrack.rodaje.cobertura",
+      "nombre": "Cobertura (rodaje, bytetrack)",
+      "valor": 0.9802,
+      "unidad": null,
+      "gen1": 0.9802
+    },
+    {
+      "clave": "bytetrack.rodaje.cambios_de_identidad",
+      "nombre": "Cambios de identidad (rodaje, bytetrack)",
+      "valor": 9,
+      "unidad": null,
+      "gen1": 9
+    },
+    {
+      "clave": "bytetrack.rodaje.cambios_por_persona_minuto",
+      "nombre": "Cambios por persona minuto (rodaje, bytetrack)",
+      "valor": 0.4329,
+      "unidad": null,
+      "gen1": 0.4329
+    },
+    {
+      "clave": "bytetrack.rodaje.tracks_por_persona_media",
+      "nombre": "Tracks por persona media (rodaje, bytetrack)",
+      "valor": 1.2,
+      "unidad": null,
+      "gen1": 1.2
+    },
+    {
+      "clave": "bytetrack.rodaje.fraccion_sin_identidad",
+      "nombre": "Fraccion sin identidad (rodaje, bytetrack)",
+      "valor": 0.0208,
+      "unidad": null,
+      "gen1": 0.0208
+    },
+    {
+      "clave": "bytetrack.obra_real.cobertura",
+      "nombre": "Cobertura (obra_real, bytetrack)",
+      "valor": 0.7217,
+      "unidad": null,
+      "gen1": 0.7217
+    },
+    {
+      "clave": "bytetrack.obra_real.cambios_de_identidad",
+      "nombre": "Cambios de identidad (obra_real, bytetrack)",
+      "valor": 210,
+      "unidad": null,
+      "gen1": 210
+    },
+    {
+      "clave": "bytetrack.obra_real.cambios_por_persona_minuto",
+      "nombre": "Cambios por persona minuto (obra_real, bytetrack)",
+      "valor": 2.3173,
+      "unidad": null,
+      "gen1": 2.3173
+    },
+    {
+      "clave": "bytetrack.obra_real.tracks_por_persona_media",
+      "nombre": "Tracks por persona media (obra_real, bytetrack)",
+      "valor": 2.205,
+      "unidad": null,
+      "gen1": 2.205
+    },
+    {
+      "clave": "bytetrack.obra_real.fraccion_sin_identidad",
+      "nombre": "Fraccion sin identidad (obra_real, bytetrack)",
+      "valor": 0.3359,
+      "unidad": null,
+      "gen1": 0.3359
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "identico",
-      "motivo": "Coincide con la referencia del pre-registro valor por valor (revisado el 2026-10-31 sobre el zip de results/gen2; doc 134 13.12)",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-10-31T03:24:24+00:00"
-    },
-    "referencia": "docs/operacion/datos/137-sondeo-falsas-alarmas-obra-real/piloto_gen1.py: este mismo código sobre las identidades de la generación 1 (rodaje: tracked de G1, doc 89; obra real: tracked de I2, doc 110), con la referencia vigente (2026-10-29).\n",
+    "confirmado": null,
+    "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (seg): este mismo código (`tools/evidencia/familias/errores.py`) en la PC de desarrollo, sobre las detecciones de ALR-01 y ALR-07 de la Victus. Las cifras de `asociador_anterior.` son las que esta prueba tenía firmadas antes de la enmienda.\n",
     "propuesto": "identico",
-    "motivo": "los 8 campos coinciden con la generación 1",
+    "motivo": "los 30 campos coinciden con la generación 1",
     "diferencias": {}
   }
 }

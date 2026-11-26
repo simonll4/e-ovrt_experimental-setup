@@ -1,0 +1,40 @@
+schema: prueba.gen2.v1
+id: RT-10
+titulo: "Lectura por sujeto en vivo: 0 pérdidas y paridad vivo ↔ relectura con BoT-SORT"
+informe: ["§17.5.5", "Tabla 54"]
+fase: F6
+familia: vivo
+# Prueba nueva. Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Por qué: la demo y las tomas en vivo corren por escena, y la lectura por sujeto de esas tomas se hace releyendo
+# las detecciones guardadas (RT-04, RT-06, RT-07, RT-08). RT-02 mide que releer da lo mismo que haber corrido en
+# vivo, pero por escena. Esta prueba lo mide por sujeto, con el asociador de la plataforma.
+pregunta: >
+  Una corrida en vivo por el bus, leída por sujeto con BoT-SORT (el control suscripto antes que medios),
+  ¿pierde eventos? Y releída offline sobre las mismas detecciones, ¿produce exactamente los mismos eventos y
+  las mismas alertas, con las mismas identidades?
+gen1:
+  result_id: (no corrió)
+  doc: operacion/148
+  referencia:
+    fuente: >
+      El criterio es el de RT-02 (doc 37: eventos y alertas idénticos salvo los identificadores de corrida, y 0
+      pérdidas). El asociador es determinista y procesa en orden de llegada, así que la paridad tiene que darse.
+    valores: {paridad: true, bus_dropped_events: 0}
+esperado: >
+  Paridad sí y 0 eventos perdidos. El clip tiene dos personas que se cruzan (`a_p7_c03`, 32,5 s, un episodio
+  CR-01): la identidad cambia durante el cruce, y tiene que cambiar igual en vivo y en la relectura. Si la
+  paridad falla, la relectura por sujeto de las tomas en vivo no vale como lectura en vivo, y hay que decirlo.
+  Qué NO mide: la latencia de la lectura por sujeto en vivo. El asociador cuesta menos de un milisegundo por
+  cuadro (doc 148 §6).
+veredictos_posibles: [identico]
+receta:
+  instancia: mp-gdino-tiny-560
+  modelo: grounding-dino/gdino-tiny-560
+  clip: a_p7_c03  # dos personas que se cruzan: la identidad cambia durante la corrida
+  prompts:
+    set_id: cr01_cr02_v2_short
+    fuente: prompts/cr01_cr02_v2_short.yaml
+    clases: [person, helmet, vest]
+    frozen: {prompts/cr01_cr02_v2_short.yaml: df81fd48b6daf8924b5fb66aa1ce4acc0c880ac6ed8cd1245c6aca1babdb309a}
+  control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
+salida: e-ovrt_experimental-setup/results/gen2/RT-10/

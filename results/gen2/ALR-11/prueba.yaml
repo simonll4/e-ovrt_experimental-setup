@@ -8,6 +8,13 @@ familia: clips
 # Corregido el mismo día, también antes de correr nada: tres datos del texto estaban mal (YOLOE no usa un umbral
 # de caja aparte; YOLOE-26s sí tiene una medición en el banco de imágenes, la línea de base del ajuste fino; GDINO
 # a 15 fps procesó 4,9–5,7, no «entre 5 y 6»). La pregunta, la receta y el sentido del pronóstico no cambian.
+# Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+# Qué cambia: la variante `sujeto` pasa a usar BoT-SORT, el asociador de la plataforma. La lectura por escena no se
+# toca ni se repite la inferencia: se rehace solo esa relectura (`correr ALR-11 --enmienda`), y lo que había dado
+# con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
+# No hay medición de desarrollo: las detecciones de YOLOE-26s están solo en la Victus. Pronóstico, antes de correr:
+# los umbrales de BoT-SORT (0,6 y 0,7) están en la escala de puntajes de otro detector; si YOLOE-26s ve a las
+# personas con menos confianza que GDINO, quedarán más sin juzgar y la lectura por sujeto perderá episodios.
 pregunta: >
   En vivo, de cerca y con una persona (RT-05), YOLOE-26s fue el único motor que procesó los 15 cuadros
   por segundo de la cámara, y salió como el guion en 6 de 6 tomas. ¿Se sostiene sobre los 34 clips del
@@ -49,6 +56,6 @@ receta:
   control: {patrones: cr01_cr02_v2, activos: [CR-01, CR-02]}
   variantes:
     - nombre: sujeto
-      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+      control: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
   timeout_s: 3600
 salida: e-ovrt_experimental-setup/results/gen2/ALR-11/

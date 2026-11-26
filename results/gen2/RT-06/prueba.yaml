@@ -83,6 +83,10 @@ receta:
     principal:  {ruta: /Streaming/Channels/1, etiqueta: "cámara IP, 1920×1080 a 15 fps",
                  tomas_minimas: {P1: 1, P2: 1}}
   sesiones: defensa/sesiones
-  sujeto: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true}
+  # Enmienda del 2026-11-23 (ADR-021; doc 134 §13.24), escrita antes de correr en la Victus.
+  # La relectura por sujeto de cada toma pasa a usar BoT-SORT, el asociador de la plataforma. Las tomas, sus
+  # descartes y la lectura por escena no se tocan: se rehace solo la relectura (`correr RT-06 --enmienda`), y lo
+  # que había dado con el asociador anterior queda en `enmiendas/` dentro de la carpeta del resultado.
+  sujeto: {patrones: cr01_cr02_v2_subject, activos: [CR-01, CR-02], track_persons: true, tracker: {type: botsort}}
   timeout_s: 900
 salida: e-ovrt_experimental-setup/results/gen2/RT-06/

@@ -1,6 +1,6 @@
 {
   "schema": "indice.gen2.v1",
-  "generado": "2026-11-18T13:26:12+00:00",
+  "generado": "2026-11-25T22:49:44+00:00",
   "pruebas": [
     {
       "id": "GT-01",
@@ -296,7 +296,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-18T13:25:57+00:00"
+      "generado": "2026-11-25T19:24:22+00:00"
     },
     {
       "id": "ALR-01",
@@ -414,8 +414,8 @@
       "estado": "completo",
       "corridas_ok": 34,
       "corridas": 34,
-      "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "veredicto": "a_revisar",
+      "confirmado": false,
       "titulo": "Alerta por episodio, escena, gdino-base-560 (T2)",
       "informe": [
         "Tabla 53",
@@ -512,7 +512,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-30T05:30:29+00:00"
+      "generado": "2026-11-25T20:00:31+00:00"
     },
     {
       "id": "ALR-04",
@@ -847,7 +847,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Obra real a 800 px: gdino-tiny con caja 0,35, escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -945,7 +945,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-30T10:33:22+00:00"
+      "generado": "2026-11-25T20:02:04+00:00"
     },
     {
       "id": "ALR-11",
@@ -956,7 +956,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Alerta por episodio con YOLOE-26s (rodaje), escena y sujeto",
       "informe": [
         "Tabla 53",
@@ -1055,7 +1055,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T23:24:50+00:00"
+      "generado": "2026-11-25T20:04:05+00:00"
     },
     {
       "id": "ALR-12",
@@ -1066,7 +1066,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Obra real con YOLOE-26s (13 clips de internet), escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -1164,7 +1164,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T23:40:07+00:00"
+      "generado": "2026-11-25T20:05:24+00:00"
     },
     {
       "id": "DEN-01",
@@ -1949,38 +1949,38 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Alerta por episodio, granularidad por sujeto (G1)",
+      "confirmado": false,
+      "titulo": "Alerta por episodio, por sujeto: el rodaje con el asociador de la plataforma (BoT-SORT) y sus contrastes",
       "informe": [
         "Tabla 53",
         "§17.5.4"
       ],
-      "pregunta": "Con las MISMAS detecciones de ALR-01, ¿cuánto cambia el resultado si el motor sostiene la violación por sujeto (identidad de la plataforma) en vez de por escena?\n",
+      "pregunta": "Con las MISMAS detecciones de ALR-01, ¿cuánto cambia el resultado si el motor sostiene la falta por persona, con la identidad que asigna BoT-SORT? ¿Y cuánto de ese cambio se debe al asociador, cuánto a que el asociador no juzga a las personas que el detector ve con poca confianza, y cuánto a sostener la falta por persona en vez de por cámara?\n",
       "gen1": {
-        "result_id": "g1_gdinotiny560_v2short_subject",
-        "doc": "operacion/89"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.898551,
+          "valor": 0.955224,
           "unidad": null,
-          "gen1": 0.898551
+          "gen1": 0.955224
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.861111,
+          "valor": 0.941176,
           "unidad": null,
-          "gen1": 0.861111
+          "gen1": 0.941176
         },
         {
           "clave": "recall",
           "nombre": "Recall",
-          "valor": 0.939394,
+          "valor": 0.969697,
           "unidad": null,
-          "gen1": 0.939394
+          "gen1": 0.969697
         },
         {
           "clave": "episodios_evaluables",
@@ -1992,23 +1992,23 @@
         {
           "clave": "aciertos",
           "nombre": "Alertas que acertaron un episodio",
-          "valor": 31,
+          "valor": 32,
           "unidad": null,
-          "gen1": 31
+          "gen1": 32
         },
         {
           "clave": "perdidos",
           "nombre": "Episodios sin alerta",
-          "valor": 2,
+          "valor": 1,
           "unidad": null,
-          "gen1": 2
+          "gen1": 1
         },
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 5,
+          "valor": 2,
           "unidad": null,
-          "gen1": 5
+          "gen1": 2
         },
         {
           "clave": "falsas_alarmas",
@@ -2020,14 +2020,14 @@
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 11,
+          "valor": 8,
           "unidad": null,
-          "gen1": 11
+          "gen1": 8
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 5.375,
+          "valor": 5.346,
           "unidad": "s",
           "gen1": null
         },
@@ -2046,7 +2046,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:04:03+00:00"
+      "generado": "2026-11-25T19:34:41+00:00"
     },
     {
       "id": "ALR-05",
@@ -2165,38 +2165,38 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Obra real (estrato B), granularidad por sujeto (I2)",
+      "confirmado": false,
+      "titulo": "Obra real por sujeto: los 13 clips con el asociador de la plataforma (BoT-SORT) y sus contrastes",
       "informe": [
-        "Tabla 53",
-        "§17.5.4"
+        "§17.5.4",
+        "§18.3"
       ],
-      "pregunta": "Con las MISMAS detecciones de ALR-07, ¿qué pasa con las falsas alarmas en obra real cuando el motor sostiene la violación por sujeto?\n",
+      "pregunta": "En obra real, con varias personas a la vez, por escena la cifra está en su piso (ALR-07: los 11 clips sin infracción disparan las dos condiciones). Con las MISMAS detecciones, ¿cuántas falsas alarmas da la lectura por sujeto con BoT-SORT, y a cuántas personas deja sin juzgar para darlas?\n",
       "gen1": {
-        "result_id": "i2_gdinotiny560_v2short_subject_internet",
-        "doc": "operacion/110"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.190476,
+          "valor": 0.142857,
           "unidad": null,
-          "gen1": 0.190476
+          "gen1": 0.142857
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.105263,
+          "valor": 0.083333,
           "unidad": null,
-          "gen1": 0.105263
+          "gen1": 0.083333
         },
         {
           "clave": "recall",
           "nombre": "Recall",
-          "valor": 1.0,
+          "valor": 0.5,
           "unidad": null,
-          "gen1": 1.0
+          "gen1": 0.5
         },
         {
           "clave": "episodios_evaluables",
@@ -2208,42 +2208,42 @@
         {
           "clave": "aciertos",
           "nombre": "Alertas que acertaron un episodio",
-          "valor": 2,
+          "valor": 1,
           "unidad": null,
-          "gen1": 2
+          "gen1": 1
         },
         {
           "clave": "perdidos",
           "nombre": "Episodios sin alerta",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 11,
+          "unidad": null,
+          "gen1": 11
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 137,
+          "unidad": null,
+          "gen1": 137
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
           "valor": 0,
           "unidad": null,
           "gen1": 0
         },
         {
-          "clave": "falsas_alarmas_en_positivos",
-          "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 17,
-          "unidad": null,
-          "gen1": 17
-        },
-        {
-          "clave": "falsas_alarmas",
-          "nombre": "Falsas alarmas en clips sin infracción",
-          "valor": 323,
-          "unidad": null,
-          "gen1": 323
-        },
-        {
-          "clave": "re_alertas",
-          "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 8,
-          "unidad": null,
-          "gen1": 8
-        },
-        {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 4.133,
+          "valor": 7.7,
           "unidad": "s",
           "gen1": null
         },
@@ -2262,7 +2262,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:07:22+00:00"
+      "generado": "2026-11-25T19:40:24+00:00"
     },
     {
       "id": "ALR-10",
@@ -2273,7 +2273,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Obra real a 560 px con caja 0,35 (el campeón re-umbralado), escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -2371,7 +2371,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:09:38+00:00"
+      "generado": "2026-11-25T20:07:04+00:00"
     },
     {
       "id": "ALR-13",
@@ -2382,7 +2382,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Sensibilidad de la regla a sus umbrales de EPP: rodaje, escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -2480,7 +2480,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T22:57:07+00:00"
+      "generado": "2026-11-25T20:13:03+00:00"
     },
     {
       "id": "ALR-14",
@@ -2491,7 +2491,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Sensibilidad de la regla a sus umbrales de EPP: obra real, escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -2589,7 +2589,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T23:03:53+00:00"
+      "generado": "2026-11-25T20:18:02+00:00"
     },
     {
       "id": "DEN-02",
@@ -2600,31 +2600,31 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Densidad de evidencia: sujeto, stride 7 (R2)",
+      "confirmado": false,
+      "titulo": "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 7 cuadros (4,29 fps; R2)",
       "informe": [
-        "Tabla 54 (densidad)",
+        "Tabla 54",
         "§17.5.5"
       ],
-      "pregunta": "Con las detecciones de DEN-01, ¿la ganancia por identidad sobrevive a 4,29 fps?",
+      "pregunta": "Con las detecciones de DEN-01 (4,29 fps), ¿cuánto da la lectura por sujeto con BoT-SORT, y cuánto aporta la identidad?",
       "gen1": {
-        "result_id": "r2_gdinotiny560_v2short_subject_s7",
-        "doc": "operacion/96"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.830769,
+          "valor": 0.84375,
           "unidad": null,
-          "gen1": 0.830769
+          "gen1": 0.84375
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.84375,
+          "valor": 0.870968,
           "unidad": null,
-          "gen1": 0.84375
+          "gen1": 0.870968
         },
         {
           "clave": "recall",
@@ -2657,9 +2657,9 @@
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 5,
+          "valor": 4,
           "unidad": null,
-          "gen1": 5
+          "gen1": 4
         },
         {
           "clave": "falsas_alarmas",
@@ -2671,14 +2671,14 @@
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 5,
+          "valor": 3,
           "unidad": null,
-          "gen1": 5
+          "gen1": 3
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 5.132,
+          "valor": 5.177,
           "unidad": "s",
           "gen1": null
         },
@@ -2697,7 +2697,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:11:33+00:00"
+      "generado": "2026-11-25T19:46:10+00:00"
     },
     {
       "id": "DEN-04",
@@ -2708,38 +2708,38 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Densidad de evidencia: sujeto, stride 15 (R4)",
+      "confirmado": false,
+      "titulo": "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 15 cuadros (2,00 fps; R4)",
       "informe": [
-        "Tabla 54 (densidad)",
+        "Tabla 54",
         "§17.5.5"
       ],
-      "pregunta": "Con las detecciones de DEN-03, ¿la ganancia por identidad sobrevive a 2,00 fps?",
+      "pregunta": "Con las detecciones de DEN-03 (2,00 fps), ¿cuánto da la lectura por sujeto con BoT-SORT, y cuánto aporta la identidad?",
       "gen1": {
-        "result_id": "r4_gdinotiny560_v2short_subject_s15",
-        "doc": "operacion/96"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.8125,
+          "valor": 0.819672,
           "unidad": null,
-          "gen1": 0.8125
+          "gen1": 0.819672
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.83871,
+          "valor": 0.892857,
           "unidad": null,
-          "gen1": 0.83871
+          "gen1": 0.892857
         },
         {
           "clave": "recall",
           "nombre": "Recall",
-          "valor": 0.787879,
+          "valor": 0.757576,
           "unidad": null,
-          "gen1": 0.787879
+          "gen1": 0.757576
         },
         {
           "clave": "episodios_evaluables",
@@ -2751,23 +2751,23 @@
         {
           "clave": "aciertos",
           "nombre": "Alertas que acertaron un episodio",
-          "valor": 26,
+          "valor": 25,
           "unidad": null,
-          "gen1": 26
+          "gen1": 25
         },
         {
           "clave": "perdidos",
           "nombre": "Episodios sin alerta",
-          "valor": 7,
+          "valor": 8,
           "unidad": null,
-          "gen1": 7
+          "gen1": 8
         },
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 5,
+          "valor": 3,
           "unidad": null,
-          "gen1": 5
+          "gen1": 3
         },
         {
           "clave": "falsas_alarmas",
@@ -2779,14 +2779,14 @@
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 8,
+          "valor": 6,
           "unidad": null,
-          "gen1": 8
+          "gen1": 6
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 5.031,
+          "valor": 5.059,
           "unidad": "s",
           "gen1": null
         },
@@ -2805,7 +2805,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:13:29+00:00"
+      "generado": "2026-11-25T19:51:56+00:00"
     },
     {
       "id": "DEN-06",
@@ -2816,31 +2816,31 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Densidad de evidencia: sujeto, stride 26 (R6)",
+      "confirmado": false,
+      "titulo": "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 26 cuadros (1,15 fps; R6)",
       "informe": [
-        "Tabla 54 (densidad)",
+        "Tabla 54",
         "§17.5.5"
       ],
-      "pregunta": "Con las detecciones de DEN-05, ¿la ganancia por identidad sobrevive a 1,15 fps?",
+      "pregunta": "Con las detecciones de DEN-05 (1,15 fps), ¿cuánto da la lectura por sujeto con BoT-SORT, y cuánto aporta la identidad?",
       "gen1": {
-        "result_id": "r6_gdinotiny560_v2short_subject_s26",
-        "doc": "operacion/96"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.67742,
+          "valor": 0.7,
           "unidad": null,
-          "gen1": 0.67742
+          "gen1": 0.7
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.724138,
+          "valor": 0.777778,
           "unidad": null,
-          "gen1": 0.724138
+          "gen1": 0.777778
         },
         {
           "clave": "recall",
@@ -2873,9 +2873,9 @@
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 8,
+          "valor": 6,
           "unidad": null,
-          "gen1": 8
+          "gen1": 6
         },
         {
           "clave": "falsas_alarmas",
@@ -2887,14 +2887,14 @@
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 2,
+          "valor": 8,
           "unidad": null,
-          "gen1": 2
+          "gen1": 8
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 5.449,
+          "valor": 5.706,
           "unidad": "s",
           "gen1": null
         },
@@ -2913,7 +2913,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:15:24+00:00"
+      "generado": "2026-11-25T19:57:42+00:00"
     },
     {
       "id": "DEN-07",
@@ -2923,17 +2923,17 @@
       "estado": "completo",
       "corridas_ok": 0,
       "corridas": 0,
-      "veredicto": "equivalente_con_diferencia",
-      "confirmado": true,
-      "titulo": "Ganancia por identidad y costo de la densidad, con remuestreo pareado por clip",
+      "veredicto": "identico",
+      "confirmado": false,
+      "titulo": "Lo que aporta la identidad y lo que cuesta la densidad, con remuestreo pareado por clip",
       "informe": [
         "Tabla 54 (fila «Identidad», F-96.4)",
         "§17.5.5"
       ],
-      "pregunta": "¿La ganancia por identidad (sujeto contra escena a la misma densidad) excluye el cero en cada densidad? ¿Y la pérdida por densidad?\n",
+      "pregunta": "¿La lectura por sujeto supera a la de escena en cada cadencia, y el intervalo excluye el cero? De esa diferencia, ¿cuánto se debe a sostener la falta por persona (identidad) y cuánto a que el asociador no juzga a las personas que el detector ve con poca confianza (juzgabilidad)? ¿Y cuánto cuesta bajar la cadencia?\n",
       "gen1": {
-        "result_id": "(doc 96, revisión adversarial)",
-        "doc": "operacion/96"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
@@ -2946,7 +2946,7 @@
             0.018
           ],
           "excluye_0": false,
-          "gen1": 0.005385
+          "gen1": -0.094311
         },
         {
           "clave": "R3−T1",
@@ -2958,7 +2958,7 @@
             0.0
           ],
           "excluye_0": false,
-          "gen1": -0.050271
+          "gen1": -0.12183
         },
         {
           "clave": "R5−T1",
@@ -2970,106 +2970,238 @@
             -0.049
           ],
           "excluye_0": true,
-          "gen1": -0.142579
+          "gen1": -0.225195
         },
         {
           "clave": "R2−G1",
           "nombre": "ΔF1 R2−G1",
-          "valor": -0.068,
+          "valor": -0.111,
           "unidad": null,
           "ic95": [
-            -0.183,
-            0.046
+            -0.209,
+            -0.031
           ],
-          "excluye_0": false,
-          "gen1": -0.063906
+          "excluye_0": true,
+          "gen1": -0.111474
         },
         {
           "clave": "R4−G1",
           "nombre": "ΔF1 R4−G1",
-          "valor": -0.086,
+          "valor": -0.136,
           "unidad": null,
           "ic95": [
-            -0.2,
-            0.028
+            -0.243,
+            -0.05
           ],
-          "excluye_0": false,
-          "gen1": -0.054577
+          "excluye_0": true,
+          "gen1": -0.135552
         },
         {
           "clave": "R6−G1",
           "nombre": "ΔF1 R6−G1",
-          "valor": -0.221,
+          "valor": -0.255,
           "unidad": null,
           "ic95": [
-            -0.375,
-            -0.072
+            -0.4,
+            -0.13
           ],
           "excluye_0": true,
-          "gen1": -0.187642
-        },
-        {
-          "clave": "R2−T1",
-          "nombre": "ΔF1 R2−T1",
-          "valor": -0.01,
-          "unidad": null,
-          "ic95": [
-            -0.158,
-            0.143
-          ],
-          "excluye_0": false,
-          "gen1": 0.076939
+          "gen1": -0.255224
         },
         {
           "clave": "G1−T1",
           "nombre": "ΔF1 G1−T1",
-          "valor": 0.058,
+          "valor": 0.115,
           "unidad": null,
           "ic95": [
-            -0.045,
-            0.163
+            0.011,
+            0.233
           ],
-          "excluye_0": false,
-          "gen1": 0.140845
+          "excluye_0": true,
+          "gen1": 0.114644
         },
         {
           "clave": "R2−R1",
           "nombre": "ΔF1 R2−R1",
-          "valor": 0.085,
+          "valor": 0.097,
           "unidad": null,
           "ic95": [
-            0.005,
-            0.179
+            0.008,
+            0.201
           ],
           "excluye_0": true,
-          "gen1": 0.071554
+          "gen1": 0.097481
         },
         {
           "clave": "R4−R3",
           "nombre": "ΔF1 R4−R3",
-          "valor": 0.094,
+          "valor": 0.101,
           "unidad": null,
           "ic95": [
-            0.0,
-            0.204
+            -0.024,
+            0.222
           ],
           "excluye_0": false,
-          "gen1": 0.136538
+          "gen1": 0.100922
         },
         {
           "clave": "R6−R5",
           "nombre": "ΔF1 R6−R5",
-          "valor": 0.062,
+          "valor": 0.085,
           "unidad": null,
           "ic95": [
-            0.011,
-            0.134
+            -0.016,
+            0.19
           ],
-          "excluye_0": true,
-          "gen1": 0.095782
+          "excluye_0": false,
+          "gen1": 0.084615
+        },
+        {
+          "clave": "G1−T1p",
+          "nombre": "ΔF1 G1−T1p",
+          "valor": 0.073,
+          "unidad": null,
+          "ic95": [
+            0.0,
+            0.16
+          ],
+          "excluye_0": false,
+          "gen1": 0.072871
+        },
+        {
+          "clave": "R2−R1p",
+          "nombre": "ΔF1 R2−R1p",
+          "valor": 0.044,
+          "unidad": null,
+          "ic95": [
+            0.0,
+            0.104
+          ],
+          "excluye_0": false,
+          "gen1": 0.04375
+        },
+        {
+          "clave": "R4−R3p",
+          "nombre": "ΔF1 R4−R3p",
+          "valor": 0.058,
+          "unidad": null,
+          "ic95": [
+            -0.056,
+            0.165
+          ],
+          "excluye_0": false,
+          "gen1": 0.057767
+        },
+        {
+          "clave": "R6−R5p",
+          "nombre": "ΔF1 R6−R5p",
+          "valor": 0.065,
+          "unidad": null,
+          "ic95": [
+            -0.035,
+            0.174
+          ],
+          "excluye_0": false,
+          "gen1": 0.065079
+        },
+        {
+          "clave": "T1p−T1",
+          "nombre": "ΔF1 T1p−T1",
+          "valor": 0.042,
+          "unidad": null,
+          "ic95": [
+            -0.058,
+            0.149
+          ],
+          "excluye_0": false,
+          "gen1": 0.041773
+        },
+        {
+          "clave": "R1p−R1",
+          "nombre": "ΔF1 R1p−R1",
+          "valor": 0.054,
+          "unidad": null,
+          "ic95": [
+            -0.049,
+            0.165
+          ],
+          "excluye_0": false,
+          "gen1": 0.053731
+        },
+        {
+          "clave": "R3p−R3",
+          "nombre": "ΔF1 R3p−R3",
+          "valor": 0.043,
+          "unidad": null,
+          "ic95": [
+            0.0,
+            0.119
+          ],
+          "excluye_0": false,
+          "gen1": 0.043155
+        },
+        {
+          "clave": "R5p−R5",
+          "nombre": "ΔF1 R5p−R5",
+          "valor": 0.02,
+          "unidad": null,
+          "ic95": [
+            0.0,
+            0.043
+          ],
+          "excluye_0": false,
+          "gen1": 0.019536
+        },
+        {
+          "clave": "G1−G1a",
+          "nombre": "ΔF1 G1−G1a",
+          "valor": 0.057,
+          "unidad": null,
+          "ic95": [
+            0.0,
+            0.128
+          ],
+          "excluye_0": false,
+          "gen1": 0.056673
+        },
+        {
+          "clave": "R2−R2a",
+          "nombre": "ΔF1 R2−R2a",
+          "valor": 0.013,
+          "unidad": null,
+          "ic95": [
+            0.0,
+            0.04
+          ],
+          "excluye_0": false,
+          "gen1": 0.012981
+        },
+        {
+          "clave": "R4−R4a",
+          "nombre": "ΔF1 R4−R4a",
+          "valor": 0.007,
+          "unidad": null,
+          "ic95": [
+            -0.086,
+            0.08
+          ],
+          "excluye_0": false,
+          "gen1": 0.007172
+        },
+        {
+          "clave": "R6−R6a",
+          "nombre": "ΔF1 R6−R6a",
+          "valor": 0.023,
+          "unidad": null,
+          "ic95": [
+            -0.06,
+            0.111
+          ],
+          "excluye_0": false,
+          "gen1": 0.022581
         }
       ],
-      "generado": "2026-10-31T01:15:29+00:00"
+      "generado": "2026-11-25T20:18:28+00:00"
     },
     {
       "id": "ERR-01",
@@ -3080,46 +3212,46 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Anatomía de las falsas alarmas por sujeto en obra real",
+      "confirmado": false,
+      "titulo": "Anatomía de las falsas alarmas por sujeto en obra real, con BoT-SORT y con el asociador anterior",
       "informe": [
         "§17.5.4",
         "§18.3",
         "§17.5.7"
       ],
-      "pregunta": "De las falsas alarmas por sujeto en los 11 clips negativos de obra real, ¿cuántas se deben a cada causa: una persona que no está en la referencia, un atributo no observable, una falta real, el EPP no detectado, el EPP detectado fuera de la región que evalúa la regla, el EPP disputado entre dos personas o detectado de forma intermitente? ¿Cuántas de más agrega la fragmentación de identidad (la misma persona alertada con varios tracks)? ¿Cómo se reparten por tamaño de la persona (en píxeles del cuadro y de la entrada del modelo) y por iluminación?\n",
+      "pregunta": "De las falsas alarmas por sujeto en los 11 clips negativos de obra real, ¿cuántas se deben a cada causa: una persona que no está en la referencia, un atributo no observable, una falta real, el EPP no detectado, el EPP detectado fuera de la región que evalúa la regla, el EPP disputado entre dos personas o detectado de forma intermitente? ¿Cuántas de más agrega la fragmentación de identidad? Y al pasar del asociador anterior a BoT-SORT, ¿qué causas bajan y cuáles no?\n",
       "gen1": {
-        "result_id": "(piloto 137)",
-        "doc": "operacion/137"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "principal.falsas_alarmas",
           "nombre": "Falsas alarmas por sujeto en negativos (principal)",
-          "valor": 323,
+          "valor": 137,
           "unidad": null,
-          "gen1": 323
+          "gen1": 137
         },
         {
           "clave": "principal.F-sin-persona",
           "nombre": "… causa F-sin-persona (principal)",
-          "valor": 84,
+          "valor": 2,
           "unidad": null,
-          "gen1": 84
+          "gen1": 2
         },
         {
           "clave": "principal.F-parcial",
           "nombre": "… causa F-parcial (principal)",
-          "valor": 15,
+          "valor": 1,
           "unidad": null,
-          "gen1": 15
+          "gen1": 1
         },
         {
           "clave": "principal.U",
           "nombre": "… causa U (principal)",
-          "valor": 21,
+          "valor": 6,
           "unidad": null,
-          "gen1": 21
+          "gen1": 6
         },
         {
           "clave": "principal.V",
@@ -3131,40 +3263,110 @@
         {
           "clave": "principal.P-no-detectado",
           "nombre": "… causa P-no-detectado (principal)",
-          "valor": 109,
+          "valor": 49,
           "unidad": null,
-          "gen1": 109
+          "gen1": 49
         },
         {
           "clave": "principal.P-fuera-region",
           "nombre": "… causa P-fuera-region (principal)",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "principal.P-disputado",
+          "nombre": "… causa P-disputado (principal)",
           "valor": 0,
           "unidad": null,
           "gen1": 0
         },
         {
-          "clave": "principal.P-disputado",
-          "nombre": "… causa P-disputado (principal)",
+          "clave": "principal.P-intermitente",
+          "nombre": "… causa P-intermitente (principal)",
+          "valor": 77,
+          "unidad": null,
+          "gen1": 77
+        },
+        {
+          "clave": "principal.alertas_extra_por_fragmentacion",
+          "nombre": "Alertas de más por fragmentación de identidad (principal)",
+          "valor": 38,
+          "unidad": null,
+          "gen1": 38
+        },
+        {
+          "clave": "asociador_anterior.falsas_alarmas",
+          "nombre": "Falsas alarmas por sujeto en negativos (asociador_anterior)",
+          "valor": 323,
+          "unidad": null,
+          "gen1": 323
+        },
+        {
+          "clave": "asociador_anterior.F-sin-persona",
+          "nombre": "… causa F-sin-persona (asociador_anterior)",
+          "valor": 84,
+          "unidad": null,
+          "gen1": 84
+        },
+        {
+          "clave": "asociador_anterior.F-parcial",
+          "nombre": "… causa F-parcial (asociador_anterior)",
+          "valor": 15,
+          "unidad": null,
+          "gen1": 15
+        },
+        {
+          "clave": "asociador_anterior.U",
+          "nombre": "… causa U (asociador_anterior)",
+          "valor": 21,
+          "unidad": null,
+          "gen1": 21
+        },
+        {
+          "clave": "asociador_anterior.V",
+          "nombre": "… causa V (asociador_anterior)",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "asociador_anterior.P-no-detectado",
+          "nombre": "… causa P-no-detectado (asociador_anterior)",
+          "valor": 109,
+          "unidad": null,
+          "gen1": 109
+        },
+        {
+          "clave": "asociador_anterior.P-fuera-region",
+          "nombre": "… causa P-fuera-region (asociador_anterior)",
+          "valor": 0,
+          "unidad": null,
+          "gen1": 0
+        },
+        {
+          "clave": "asociador_anterior.P-disputado",
+          "nombre": "… causa P-disputado (asociador_anterior)",
           "valor": 8,
           "unidad": null,
           "gen1": 8
         },
         {
-          "clave": "principal.P-intermitente",
-          "nombre": "… causa P-intermitente (principal)",
+          "clave": "asociador_anterior.P-intermitente",
+          "nombre": "… causa P-intermitente (asociador_anterior)",
           "valor": 85,
           "unidad": null,
           "gen1": 85
         },
         {
-          "clave": "principal.alertas_extra_por_fragmentacion",
-          "nombre": "Alertas de más por fragmentación de identidad (principal)",
+          "clave": "asociador_anterior.alertas_extra_por_fragmentacion",
+          "nombre": "Alertas de más por fragmentación de identidad (asociador_anterior)",
           "valor": 93,
           "unidad": null,
           "gen1": 93
         }
       ],
-      "generado": "2026-10-31T03:03:33+00:00"
+      "generado": "2026-11-25T20:19:40+00:00"
     },
     {
       "id": "ERR-02",
@@ -3175,7 +3377,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "¿La resolución explica las falsas alarmas? Anatomía a 560 px contra 800 px (caja 0,35)",
       "informe": [
         "§17.5.4",
@@ -3191,145 +3393,145 @@
         {
           "clave": "r560.falsas_alarmas",
           "nombre": "Falsas alarmas por sujeto en negativos (r560)",
-          "valor": 355,
+          "valor": 179,
           "unidad": null,
-          "gen1": null
+          "gen1": 179
         },
         {
           "clave": "r560.F-sin-persona",
           "nombre": "… causa F-sin-persona (r560)",
-          "valor": 63,
+          "valor": 2,
           "unidad": null,
-          "gen1": null
+          "gen1": 2
         },
         {
           "clave": "r560.F-parcial",
           "nombre": "… causa F-parcial (r560)",
-          "valor": 10,
+          "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "r560.U",
           "nombre": "… causa U (r560)",
-          "valor": 18,
+          "valor": 5,
           "unidad": null,
-          "gen1": null
+          "gen1": 5
         },
         {
           "clave": "r560.V",
           "nombre": "… causa V (r560)",
           "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "r560.P-no-detectado",
           "nombre": "… causa P-no-detectado (r560)",
-          "valor": 163,
+          "valor": 78,
           "unidad": null,
-          "gen1": null
+          "gen1": 78
         },
         {
           "clave": "r560.P-fuera-region",
           "nombre": "… causa P-fuera-region (r560)",
           "valor": 0,
           "unidad": null,
-          "gen1": null
+          "gen1": 0
         },
         {
           "clave": "r560.P-disputado",
           "nombre": "… causa P-disputado (r560)",
-          "valor": 6,
+          "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "r560.P-intermitente",
           "nombre": "… causa P-intermitente (r560)",
-          "valor": 94,
+          "valor": 91,
           "unidad": null,
-          "gen1": null
+          "gen1": 91
         },
         {
           "clave": "r560.alertas_extra_por_fragmentacion",
           "nombre": "Alertas de más por fragmentación de identidad (r560)",
-          "valor": 120,
+          "valor": 57,
           "unidad": null,
-          "gen1": null
+          "gen1": 57
         },
         {
           "clave": "r800.falsas_alarmas",
           "nombre": "Falsas alarmas por sujeto en negativos (r800)",
-          "valor": 309,
+          "valor": 180,
           "unidad": null,
-          "gen1": null
+          "gen1": 180
         },
         {
           "clave": "r800.F-sin-persona",
           "nombre": "… causa F-sin-persona (r800)",
-          "valor": 41,
+          "valor": 0,
           "unidad": null,
-          "gen1": null
+          "gen1": 0
         },
         {
           "clave": "r800.F-parcial",
           "nombre": "… causa F-parcial (r800)",
-          "valor": 6,
+          "valor": 2,
           "unidad": null,
-          "gen1": null
+          "gen1": 2
         },
         {
           "clave": "r800.U",
           "nombre": "… causa U (r800)",
-          "valor": 32,
+          "valor": 14,
           "unidad": null,
-          "gen1": null
+          "gen1": 14
         },
         {
           "clave": "r800.V",
           "nombre": "… causa V (r800)",
           "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "r800.P-no-detectado",
           "nombre": "… causa P-no-detectado (r800)",
-          "valor": 147,
+          "valor": 90,
           "unidad": null,
-          "gen1": null
+          "gen1": 90
         },
         {
           "clave": "r800.P-fuera-region",
           "nombre": "… causa P-fuera-region (r800)",
           "valor": 0,
           "unidad": null,
-          "gen1": null
+          "gen1": 0
         },
         {
           "clave": "r800.P-disputado",
           "nombre": "… causa P-disputado (r800)",
-          "valor": 2,
+          "valor": 0,
           "unidad": null,
-          "gen1": null
+          "gen1": 0
         },
         {
           "clave": "r800.P-intermitente",
           "nombre": "… causa P-intermitente (r800)",
-          "valor": 80,
+          "valor": 73,
           "unidad": null,
-          "gen1": null
+          "gen1": 73
         },
         {
           "clave": "r800.alertas_extra_por_fragmentacion",
           "nombre": "Alertas de más por fragmentación de identidad (r800)",
-          "valor": 104,
+          "valor": 56,
           "unidad": null,
-          "gen1": null
+          "gen1": 56
         }
       ],
-      "generado": "2026-10-31T01:17:01+00:00"
+      "generado": "2026-11-25T20:20:49+00:00"
     },
     {
       "id": "GT-02",
@@ -3340,7 +3542,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Sensibilidad de cada conclusión a los bordes de la referencia",
       "informe": [
         "§17.5.7 (limitaciones)"
@@ -3355,7 +3557,7 @@
         {
           "clave": "C1_G1>T1",
           "nombre": "Fracción de referencias simuladas (±0,5 s) en que se sostiene C1_G1>T1",
-          "valor": 0.9174,
+          "valor": 1.0,
           "unidad": null,
           "gen1": null
         },
@@ -3437,7 +3639,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T01:23:59+00:00"
+      "generado": "2026-11-25T20:28:28+00:00"
     },
     {
       "id": "PER-03",
@@ -3514,76 +3716,230 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "identico",
-      "confirmado": true,
-      "titulo": "Fragmentación de identidad del rastreador de la plataforma (47 clips)",
+      "confirmado": false,
+      "titulo": "Fragmentación de identidad del asociador de la plataforma (BoT-SORT) y de sus contrastes (47 clips)",
       "informe": [
         "§17.5.7",
         "§18.6"
       ],
-      "pregunta": "Contra las trayectorias de la referencia (CVAT, con las identidades corregidas por la revisión dirigida), ¿cuántas veces el rastreador de la plataforma cambia la identidad de una misma persona, cuántos tracks distintos le asigna y qué fracción de sus cajas cubre? En el rodaje (34 clips, por escenario, con los cruces de P7) y en obra real (13 clips).\n",
+      "pregunta": "Contra las trayectorias de la referencia (CVAT, con las identidades corregidas por la revisión dirigida), ¿cuántas veces cambia el asociador la identidad de una misma persona, cuántos tracks distintos le asigna, qué fracción de sus cajas cubre y qué parte de las detecciones de persona deja sin identidad? En el rodaje (34 clips) y en obra real (13 clips), para BoT-SORT y para los dos contrastes.\n",
       "gen1": {
-        "result_id": "(piloto 137)",
-        "doc": "operacion/137"
+        "result_id": "(medición de desarrollo del 2026-11-23)",
+        "doc": "operacion/148"
       },
       "resumen": [
         {
           "clave": "rodaje.cobertura",
-          "nombre": "Cobertura (rodaje)",
+          "nombre": "Cobertura (rodaje, botsort)",
+          "valor": 0.9797,
+          "unidad": null,
+          "gen1": 0.9797
+        },
+        {
+          "clave": "rodaje.cambios_de_identidad",
+          "nombre": "Cambios de identidad (rodaje, botsort)",
+          "valor": 7,
+          "unidad": null,
+          "gen1": 7
+        },
+        {
+          "clave": "rodaje.cambios_por_persona_minuto",
+          "nombre": "Cambios por persona minuto (rodaje, botsort)",
+          "valor": 0.3367,
+          "unidad": null,
+          "gen1": 0.3367
+        },
+        {
+          "clave": "rodaje.tracks_por_persona_media",
+          "nombre": "Tracks por persona media (rodaje, botsort)",
+          "valor": 1.1556,
+          "unidad": null,
+          "gen1": 1.1556
+        },
+        {
+          "clave": "rodaje.fraccion_sin_identidad",
+          "nombre": "Fraccion sin identidad (rodaje, botsort)",
+          "valor": 0.0221,
+          "unidad": null,
+          "gen1": 0.0221
+        },
+        {
+          "clave": "obra_real.cobertura",
+          "nombre": "Cobertura (obra_real, botsort)",
+          "valor": 0.6519,
+          "unidad": null,
+          "gen1": 0.6519
+        },
+        {
+          "clave": "obra_real.cambios_de_identidad",
+          "nombre": "Cambios de identidad (obra_real, botsort)",
+          "valor": 162,
+          "unidad": null,
+          "gen1": 162
+        },
+        {
+          "clave": "obra_real.cambios_por_persona_minuto",
+          "nombre": "Cambios por persona minuto (obra_real, botsort)",
+          "valor": 1.7876,
+          "unidad": null,
+          "gen1": 1.7876
+        },
+        {
+          "clave": "obra_real.tracks_por_persona_media",
+          "nombre": "Tracks por persona media (obra_real, botsort)",
+          "valor": 2.0621,
+          "unidad": null,
+          "gen1": 2.0621
+        },
+        {
+          "clave": "obra_real.fraccion_sin_identidad",
+          "nombre": "Fraccion sin identidad (obra_real, botsort)",
+          "valor": 0.4342,
+          "unidad": null,
+          "gen1": 0.4342
+        },
+        {
+          "clave": "asociador_anterior.rodaje.cobertura",
+          "nombre": "Cobertura (rodaje, asociador_anterior)",
           "valor": 0.9873,
           "unidad": null,
           "gen1": 0.9873
         },
         {
-          "clave": "rodaje.cambios_de_identidad",
-          "nombre": "Cambios de identidad (rodaje)",
+          "clave": "asociador_anterior.rodaje.cambios_de_identidad",
+          "nombre": "Cambios de identidad (rodaje, asociador_anterior)",
           "valor": 32,
           "unidad": null,
           "gen1": 32
         },
         {
-          "clave": "rodaje.cambios_por_persona_minuto",
-          "nombre": "Cambios por persona minuto (rodaje)",
+          "clave": "asociador_anterior.rodaje.cambios_por_persona_minuto",
+          "nombre": "Cambios por persona minuto (rodaje, asociador_anterior)",
           "valor": 1.5391,
           "unidad": null,
           "gen1": 1.5391
         },
         {
-          "clave": "rodaje.tracks_por_persona_media",
-          "nombre": "Tracks por persona media (rodaje)",
+          "clave": "asociador_anterior.rodaje.tracks_por_persona_media",
+          "nombre": "Tracks por persona media (rodaje, asociador_anterior)",
           "valor": 1.6739,
           "unidad": null,
           "gen1": 1.6739
         },
         {
-          "clave": "obra_real.cobertura",
-          "nombre": "Cobertura (obra_real)",
+          "clave": "asociador_anterior.rodaje.fraccion_sin_identidad",
+          "nombre": "Fraccion sin identidad (rodaje, asociador_anterior)",
+          "valor": 0.0,
+          "unidad": null,
+          "gen1": 0.0
+        },
+        {
+          "clave": "asociador_anterior.obra_real.cobertura",
+          "nombre": "Cobertura (obra_real, asociador_anterior)",
           "valor": 0.8433,
           "unidad": null,
           "gen1": 0.8433
         },
         {
-          "clave": "obra_real.cambios_de_identidad",
-          "nombre": "Cambios de identidad (obra_real)",
+          "clave": "asociador_anterior.obra_real.cambios_de_identidad",
+          "nombre": "Cambios de identidad (obra_real, asociador_anterior)",
           "valor": 2012,
           "unidad": null,
           "gen1": 2012
         },
         {
-          "clave": "obra_real.cambios_por_persona_minuto",
-          "nombre": "Cambios por persona minuto (obra_real)",
+          "clave": "asociador_anterior.obra_real.cambios_por_persona_minuto",
+          "nombre": "Cambios por persona minuto (obra_real, asociador_anterior)",
           "valor": 22.2021,
           "unidad": null,
           "gen1": 22.2021
         },
         {
-          "clave": "obra_real.tracks_por_persona_media",
-          "nombre": "Tracks por persona media (obra_real)",
+          "clave": "asociador_anterior.obra_real.tracks_por_persona_media",
+          "nombre": "Tracks por persona media (obra_real, asociador_anterior)",
           "valor": 7.3455,
           "unidad": null,
           "gen1": 7.3455
+        },
+        {
+          "clave": "asociador_anterior.obra_real.fraccion_sin_identidad",
+          "nombre": "Fraccion sin identidad (obra_real, asociador_anterior)",
+          "valor": 0.0,
+          "unidad": null,
+          "gen1": 0.0
+        },
+        {
+          "clave": "bytetrack.rodaje.cobertura",
+          "nombre": "Cobertura (rodaje, bytetrack)",
+          "valor": 0.9802,
+          "unidad": null,
+          "gen1": 0.9802
+        },
+        {
+          "clave": "bytetrack.rodaje.cambios_de_identidad",
+          "nombre": "Cambios de identidad (rodaje, bytetrack)",
+          "valor": 9,
+          "unidad": null,
+          "gen1": 9
+        },
+        {
+          "clave": "bytetrack.rodaje.cambios_por_persona_minuto",
+          "nombre": "Cambios por persona minuto (rodaje, bytetrack)",
+          "valor": 0.4329,
+          "unidad": null,
+          "gen1": 0.4329
+        },
+        {
+          "clave": "bytetrack.rodaje.tracks_por_persona_media",
+          "nombre": "Tracks por persona media (rodaje, bytetrack)",
+          "valor": 1.2,
+          "unidad": null,
+          "gen1": 1.2
+        },
+        {
+          "clave": "bytetrack.rodaje.fraccion_sin_identidad",
+          "nombre": "Fraccion sin identidad (rodaje, bytetrack)",
+          "valor": 0.0208,
+          "unidad": null,
+          "gen1": 0.0208
+        },
+        {
+          "clave": "bytetrack.obra_real.cobertura",
+          "nombre": "Cobertura (obra_real, bytetrack)",
+          "valor": 0.7217,
+          "unidad": null,
+          "gen1": 0.7217
+        },
+        {
+          "clave": "bytetrack.obra_real.cambios_de_identidad",
+          "nombre": "Cambios de identidad (obra_real, bytetrack)",
+          "valor": 210,
+          "unidad": null,
+          "gen1": 210
+        },
+        {
+          "clave": "bytetrack.obra_real.cambios_por_persona_minuto",
+          "nombre": "Cambios por persona minuto (obra_real, bytetrack)",
+          "valor": 2.3173,
+          "unidad": null,
+          "gen1": 2.3173
+        },
+        {
+          "clave": "bytetrack.obra_real.tracks_por_persona_media",
+          "nombre": "Tracks por persona media (obra_real, bytetrack)",
+          "valor": 2.205,
+          "unidad": null,
+          "gen1": 2.205
+        },
+        {
+          "clave": "bytetrack.obra_real.fraccion_sin_identidad",
+          "nombre": "Fraccion sin identidad (obra_real, bytetrack)",
+          "valor": 0.3359,
+          "unidad": null,
+          "gen1": 0.3359
         }
       ],
-      "generado": "2026-10-31T01:28:22+00:00"
+      "generado": "2026-11-25T20:30:55+00:00"
     },
     {
       "id": "VIS-01",
@@ -3594,7 +3950,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Cuadros anotados: aciertos y fallos del rodaje y de obra real",
       "informe": [
         "§17.5.4",
@@ -3618,40 +3974,40 @@
         {
           "clave": "rodaje.fallo_falsa_alarma",
           "nombre": "Cuadros: rodaje.fallo falsa alarma",
-          "valor": 12,
+          "valor": 9,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "rodaje.fallo_perdido",
           "nombre": "Cuadros: rodaje.fallo perdido",
-          "valor": 6,
+          "valor": 5,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "internet.exito",
           "nombre": "Cuadros: internet.exito",
-          "valor": 2,
+          "valor": 1,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "internet.fallo_perdido",
           "nombre": "Cuadros: internet.fallo perdido",
-          "valor": 0,
+          "valor": 1,
           "unidad": null,
           "gen1": null
         },
         {
           "clave": "internet.obra_real",
           "nombre": "Cuadros: internet.obra real",
-          "valor": 31,
+          "valor": 20,
           "unidad": null,
           "gen1": null
         }
       ],
-      "generado": "2026-10-31T03:23:00+00:00"
+      "generado": "2026-11-25T20:32:48+00:00"
     },
     {
       "id": "DIST-01",
@@ -3784,6 +4140,51 @@
       "generado": "2026-10-31T01:37:13+00:00"
     },
     {
+      "id": "RT-10",
+      "fase": "F6",
+      "familia": "vivo",
+      "registro": "activa",
+      "estado": "completo",
+      "corridas_ok": 2,
+      "corridas": 2,
+      "veredicto": "identico",
+      "confirmado": false,
+      "titulo": "Lectura por sujeto en vivo: 0 pérdidas y paridad vivo ↔ relectura con BoT-SORT",
+      "informe": [
+        "§17.5.5",
+        "Tabla 54"
+      ],
+      "pregunta": "Una corrida en vivo por el bus, leída por sujeto con BoT-SORT (el control suscripto antes que medios), ¿pierde eventos? Y releída offline sobre las mismas detecciones, ¿produce exactamente los mismos eventos y las mismas alertas, con las mismas identidades?\n",
+      "gen1": {
+        "result_id": "(no corrió)",
+        "doc": "operacion/148"
+      },
+      "resumen": [
+        {
+          "clave": "paridad",
+          "nombre": "Vivo y relectura producen los mismos eventos y alertas",
+          "valor": "sí",
+          "unidad": null,
+          "gen1": "sí"
+        },
+        {
+          "clave": "bus_dropped_events",
+          "nombre": "Eventos perdidos en el bus",
+          "valor": 0,
+          "unidad": null,
+          "gen1": 0
+        },
+        {
+          "clave": "alertas",
+          "nombre": "Alertas de la corrida",
+          "valor": 2,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "generado": "2026-11-25T20:38:28+00:00"
+    },
+    {
       "id": "RT-03",
       "fase": "F7",
       "familia": "vivo",
@@ -3845,7 +4246,7 @@
       "corridas_ok": 23,
       "corridas": 23,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Obra simulada en vivo: el rodaje repetido en la plataforma en contenedores",
       "informe": [
         "Tabla 54",
@@ -3936,7 +4337,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T22:35:25+00:00"
+      "generado": "2026-11-25T20:34:11+00:00"
     },
     {
       "id": "RT-05",
@@ -4028,7 +4429,7 @@
       "corridas_ok": 9,
       "corridas": 9,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Obra simulada en vivo con la cámara IP (RTSP): el subset de comparación del guion",
       "informe": [
         "Tabla 54",
@@ -4183,7 +4584,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T22:35:32+00:00"
+      "generado": "2026-11-25T20:34:39+00:00"
     },
     {
       "id": "RT-07",
@@ -4194,7 +4595,7 @@
       "corridas_ok": 9,
       "corridas": 9,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "Obra simulada en vivo con otro chaleco: amarillo y sin bandas reflectantes",
       "informe": [
         "Tabla 54",
@@ -4285,7 +4686,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T22:35:35+00:00"
+      "generado": "2026-11-25T20:35:09+00:00"
     },
     {
       "id": "RT-08",
@@ -4296,7 +4697,7 @@
       "corridas_ok": 6,
       "corridas": 6,
       "veredicto": "otra_combinacion",
-      "confirmado": true,
+      "confirmado": false,
       "titulo": "El chaleco amarillo sin bandas reflectantes, con la cámara IP (RTSP)",
       "informe": [
         "Tabla 54",
@@ -4450,7 +4851,7 @@
           "gen1": null
         }
       ],
-      "generado": "2026-11-12T22:35:38+00:00"
+      "generado": "2026-11-25T20:35:30+00:00"
     },
     {
       "id": "RT-09",
@@ -4582,6 +4983,458 @@
         }
       ],
       "generado": "2026-11-12T22:35:41+00:00"
+    },
+    {
+      "id": "ALR-15",
+      "fase": "F8",
+      "familia": "clips",
+      "registro": "activa",
+      "estado": "completo",
+      "corridas_ok": 34,
+      "corridas": 34,
+      "veredicto": "otra_combinacion",
+      "confirmado": false,
+      "titulo": "Alerta por episodio con YOLOE-26x (rodaje), escena y sujeto",
+      "informe": [
+        "Tabla 53",
+        "§17.5.1",
+        "§17.5.4"
+      ],
+      "pregunta": "¿Cuántos episodios del rodaje alerta YOLOE-26x, por escena y por sujeto? Es la talla de YOLOE que se midió en imágenes (IMG-03) y en vivo (RT-05), y en el banco de clips solo corrió YOLOE-26s (ALR-11). Mismo banco, misma referencia corregida, mismo prompt set y misma regla que ALR-01, ALR-03 y ALR-11: cambia solo el perfil.\n",
+      "gen1": {
+        "result_id": "(no corrió)",
+        "doc": "operacion/149",
+        "relacion": "otra_combinacion"
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.355556,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.280702,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.484848,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 33,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 16,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 17,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 41,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 6,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 0,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 3.925,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 25.660167,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 0.946249,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "generado": "2026-11-25T21:07:13+00:00"
+    },
+    {
+      "id": "ALR-16",
+      "fase": "F8",
+      "familia": "clips",
+      "registro": "activa",
+      "estado": "completo",
+      "corridas_ok": 13,
+      "corridas": 13,
+      "veredicto": "otra_combinacion",
+      "confirmado": false,
+      "titulo": "Obra real con YOLOE-26x (13 clips de internet), escena y sujeto",
+      "informe": [
+        "§17.5.1",
+        "§17.5.4",
+        "§18.3"
+      ],
+      "pregunta": "¿Cuántas falsas alarmas produce YOLOE-26x sobre los 13 clips de obra real, por escena y por sujeto? Mismo material, mismo prompt set y misma regla que ALR-07/08 (Grounding DINO tiny) y ALR-12 (YOLOE-26s): cambia solo el perfil.\n",
+      "gen1": {
+        "result_id": "(no corrió)",
+        "doc": "operacion/149",
+        "relacion": "otra_combinacion"
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.333333,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.25,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.5,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 2,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 1,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 1,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 3,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 23,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 0,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 4.0,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 16.5,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 1.0,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "generado": "2026-11-25T21:29:38+00:00"
+    },
+    {
+      "id": "ALR-17",
+      "fase": "F8",
+      "familia": "clips",
+      "registro": "activa",
+      "estado": "completo",
+      "corridas_ok": 13,
+      "corridas": 13,
+      "veredicto": "otra_combinacion",
+      "confirmado": false,
+      "titulo": "Obra real con gdino-base-560 (13 clips de internet), escena y sujeto",
+      "informe": [
+        "§17.5.1",
+        "§17.5.4",
+        "§18.3"
+      ],
+      "pregunta": "¿Cuántas falsas alarmas produce Grounding DINO base sobre los 13 clips de obra real, por escena y por sujeto? Base corrió en el rodaje (ALR-03) y en vivo (RT-05), pero no en obra real. Mismo material, mismo prompt set y misma regla que ALR-07/08 (Grounding DINO tiny): cambia solo el perfil.\n",
+      "gen1": {
+        "result_id": "(no corrió)",
+        "doc": "operacion/149",
+        "relacion": "otra_combinacion"
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.333333,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.25,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.5,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 2,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 1,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 1,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 3,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 29,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 0,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 4.0,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 16.5,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 1.0,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "generado": "2026-11-25T22:41:20+00:00"
+    },
+    {
+      "id": "EXT-02",
+      "fase": "F8",
+      "familia": "clase_nueva",
+      "registro": "activa",
+      "estado": "completo",
+      "corridas_ok": 5,
+      "corridas": 5,
+      "veredicto": "otra_combinacion",
+      "confirmado": false,
+      "titulo": "Clase nueva sin entrenar con YOLOE-26x: machinery en obra y máquinas en MOCS",
+      "informe": [
+        "Tabla 51 (extensibilidad)",
+        "§17.5.1",
+        "§18.2"
+      ],
+      "pregunta": "Agregar una clase por configuración, sin entrenar, ¿funciona también en la otra familia? Las mismas clases, el mismo prompt set y las mismas imágenes que EXT-01 (Grounding DINO tiny), con YOLOE-26x: cambia solo el perfil. Un perfil por familia alcanza para responderlo (el driver corre una instancia por prueba).\n",
+      "gen1": {
+        "result_id": "(no corrió)",
+        "doc": "operacion/149",
+        "relacion": "otra_combinacion"
+      },
+      "resumen": [
+        {
+          "clave": "ap50_machinery_obra",
+          "nombre": "AP50 machinery (obra, 147 imgs, clase jamás configurada)",
+          "valor": 0.2406,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_vehicle_obra",
+          "nombre": "AP50 vehicle (obra, con machinery en el caption)",
+          "valor": 0.0909,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_vehicle_sin_machinery",
+          "nombre": "AP50 vehicle (obra, sin machinery en el caption)",
+          "valor": 0.0909,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_person_vs_worker_mocs",
+          "nombre": "AP50 person contra Worker (MOCS valid, 151 imgs)",
+          "valor": 0.7057,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "generado": "2026-11-25T22:42:56+00:00"
+    },
+    {
+      "id": "IMG-05",
+      "fase": "F8",
+      "familia": "imagenes",
+      "registro": "activa",
+      "estado": "completo",
+      "corridas_ok": 4,
+      "corridas": 4,
+      "veredicto": "otra_combinacion",
+      "confirmado": false,
+      "titulo": "Percepción sobre bench_v3: yoloe-26s (contraste)",
+      "informe": [
+        "Tabla 51",
+        "§17.5.1"
+      ],
+      "pregunta": "¿Qué detecta YOLOE-26s sobre bench_v3, por estrato y agregado? Es el perfil que corrió en el banco de clips (ALR-11, ALR-12) y en vivo (RT-05), y en imágenes la campaña solo midió YOLOE-26x (IMG-03). Mismo banco, mismo prompt set y misma evaluación que IMG-01 a IMG-03: cambia solo el perfil.\n",
+      "gen1": {
+        "result_id": "(no corrió en la campaña)",
+        "doc": "operacion/120",
+        "relacion": "otra_combinacion"
+      },
+      "resumen": [
+        {
+          "clave": "map50",
+          "nombre": "mAP50 ponderado (bench_v3, 6.477 imágenes)",
+          "valor": 0.425806,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_person",
+          "nombre": "AP50 person (ponderado por n_gt)",
+          "valor": 0.720695,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_helmet",
+          "nombre": "AP50 helmet (ponderado por n_gt)",
+          "valor": 0.654171,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_vest",
+          "nombre": "AP50 vest (ponderado por n_gt)",
+          "valor": 0.328358,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "ap50_bare_head",
+          "nombre": "AP50 bare_head (ponderado por n_gt)",
+          "valor": 0.0,
+          "unidad": null,
+          "gen1": null
+        },
+        {
+          "clave": "recall_cr01",
+          "nombre": "Recall CR-01 por la vía directa (bare_head)",
+          "valor": 0.000188,
+          "unidad": null,
+          "gen1": null,
+          "n": 5308
+        }
+      ],
+      "generado": "2026-11-25T22:49:43+00:00"
     }
   ]
 }

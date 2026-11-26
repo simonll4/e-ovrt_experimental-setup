@@ -44,8 +44,70 @@
       "CR-01",
       "CR-02"
     ],
-    "track_persons": true
+    "track_persons": true,
+    "tracker": {
+      "type": "botsort"
+    }
   },
-  "variantes": [],
+  "variantes": [
+    {
+      "nombre": "asociador_anterior",
+      "control": {
+        "patrones": "cr01_cr02_v2_subject",
+        "activos": [
+          "CR-01",
+          "CR-02"
+        ],
+        "track_persons": true,
+        "tracker": {
+          "type": "simple_iou"
+        }
+      },
+      "gen1": {
+        "fuente": "esta prueba antes de la enmienda (firmada idéntica); recalculada en docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json",
+        "valores": {
+          "episodes_total": 33,
+          "episodes_censored": 0,
+          "episodes_evaluable": 33,
+          "matched": 26,
+          "missed": 7,
+          "false_positives": 5,
+          "re_alerts": 8,
+          "sub_threshold": 0,
+          "recall_micro": 0.787879,
+          "precision_micro": 0.83871,
+          "f1_micro": 0.8125,
+          "neg_false_positives": 0
+        }
+      }
+    },
+    {
+      "nombre": "escena_persona_070",
+      "control": {
+        "patrones": "cr01_cr02_v2_sens_persona070",
+        "activos": [
+          "CR-01",
+          "CR-02"
+        ]
+      },
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (DEN-04, escena_persona_070)",
+        "valores": {
+          "episodes_total": 33,
+          "episodes_censored": 0,
+          "episodes_evaluable": 33,
+          "matched": 24,
+          "missed": 9,
+          "false_positives": 6,
+          "re_alerts": 3,
+          "sub_threshold": 0,
+          "recall_micro": 0.727273,
+          "precision_micro": 0.8,
+          "f1_micro": 0.761905,
+          "neg_false_positives": 0
+        }
+      }
+    }
+  ],
   "stride": 1
 }

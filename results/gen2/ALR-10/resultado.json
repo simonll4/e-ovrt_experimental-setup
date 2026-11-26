@@ -6,7 +6,7 @@
     "§17.5.4",
     "§18.3"
   ],
-  "generado": "2026-10-31T01:09:38+00:00",
+  "generado": "2026-11-25T20:07:04+00:00",
   "familia": "clips",
   "corridas": {
     "total": 13,
@@ -115,12 +115,7 @@
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "otra_combinacion",
-      "motivo": "Combinacion nueva (560 px re-umbralado a 0,35). La prediccion del pre-registro (menos falsas alarmas) se cumple por escena (25 contra 26) y FALLA por sujeto (355 contra 323): ver ERR-02",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-10-31T03:24:30+00:00"
-    },
+    "confirmado": null,
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 137 §3.3). No re-infiere: filtra las detecciones de ALR-07 a puntaje > 0,35 (`clips.reumbralar`). Es exacto para GDINO porque el adaptador aplica el umbral en el post-proceso de transformers ANTES del NMS por clase, y una caja de puntaje menor nunca suprime a una mayor. Salvedad declarada: el puntaje se guarda con 4 decimales; las cajas con puntaje exactamente 0,3500 quedan afuera y se cuentan en el summary de cada clip.\n",
@@ -133,84 +128,84 @@
         "episodes_total": 2,
         "episodes_censored": 0,
         "episodes_evaluable": 2,
-        "matched": 2,
-        "missed": 0,
-        "false_positives": 12,
-        "re_alerts": 9,
+        "matched": 1,
+        "missed": 1,
+        "false_positives": 10,
+        "re_alerts": 0,
         "sub_threshold": 0,
-        "recall_micro": 1.0,
-        "precision_micro": 0.142857,
-        "f1_micro": 0.25,
-        "neg_false_positives": 355
+        "recall_micro": 0.5,
+        "precision_micro": 0.090909,
+        "f1_micro": 0.153846,
+        "neg_false_positives": 179
       },
       "resumen": [
         {
           "clave": "f1",
           "nombre": "F1 por episodio (micro)",
-          "valor": 0.25,
+          "valor": 0.153846,
           "unidad": null,
-          "gen1": null
+          "gen1": 0.153846
         },
         {
           "clave": "precision",
           "nombre": "Precisión",
-          "valor": 0.142857,
+          "valor": 0.090909,
           "unidad": null,
-          "gen1": null
+          "gen1": 0.090909
         },
         {
           "clave": "recall",
           "nombre": "Recall",
-          "valor": 1.0,
+          "valor": 0.5,
           "unidad": null,
-          "gen1": null
+          "gen1": 0.5
         },
         {
           "clave": "episodios_evaluables",
           "nombre": "Episodios evaluables",
           "valor": 2,
           "unidad": null,
-          "gen1": null
+          "gen1": 2
         },
         {
           "clave": "aciertos",
           "nombre": "Alertas que acertaron un episodio",
-          "valor": 2,
+          "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "perdidos",
           "nombre": "Episodios sin alerta",
-          "valor": 0,
+          "valor": 1,
           "unidad": null,
-          "gen1": null
+          "gen1": 1
         },
         {
           "clave": "falsas_alarmas_en_positivos",
           "nombre": "Falsas alarmas en clips con episodios",
-          "valor": 12,
+          "valor": 10,
           "unidad": null,
-          "gen1": null
+          "gen1": 10
         },
         {
           "clave": "falsas_alarmas",
           "nombre": "Falsas alarmas en clips sin infracción",
-          "valor": 355,
+          "valor": 179,
           "unidad": null,
-          "gen1": null
+          "gen1": 179
         },
         {
           "clave": "re_alertas",
           "nombre": "Re-alertas (no son falsas alarmas)",
-          "valor": 9,
+          "valor": 0,
           "unidad": null,
-          "gen1": null
+          "gen1": 0
         },
         {
           "clave": "t_alert_s",
           "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-          "valor": 4.067,
+          "valor": 7.7,
           "unidad": "s",
           "gen1": null
         },
@@ -229,7 +224,23 @@
           "gen1": null
         }
       ],
-      "gen1": null
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-10, sujeto)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 10,
+          "re_alerts": 0,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.090909,
+          "f1_micro": 0.153846,
+          "neg_false_positives": 179
+        }
+      }
     }
   }
 }

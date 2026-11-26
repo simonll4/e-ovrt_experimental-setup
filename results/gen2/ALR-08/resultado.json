@@ -1,12 +1,12 @@
 {
   "schema": "resultado.gen2.v1",
   "id": "ALR-08",
-  "titulo": "Obra real (estrato B), granularidad por sujeto (I2)",
+  "titulo": "Obra real por sujeto: los 13 clips con el asociador de la plataforma (BoT-SORT) y sus contrastes",
   "informe": [
-    "Tabla 53",
-    "§17.5.4"
+    "§17.5.4",
+    "§18.3"
   ],
-  "generado": "2026-10-31T01:07:22+00:00",
+  "generado": "2026-11-25T19:40:24+00:00",
   "familia": "clips",
   "corridas": {
     "total": 13,
@@ -18,37 +18,37 @@
     "episodes_total": 2,
     "episodes_censored": 0,
     "episodes_evaluable": 2,
-    "matched": 2,
-    "missed": 0,
-    "false_positives": 17,
-    "re_alerts": 8,
+    "matched": 1,
+    "missed": 1,
+    "false_positives": 11,
+    "re_alerts": 0,
     "sub_threshold": 0,
-    "recall_micro": 1.0,
-    "precision_micro": 0.105263,
-    "f1_micro": 0.190476,
-    "neg_false_positives": 323
+    "recall_micro": 0.5,
+    "precision_micro": 0.083333,
+    "f1_micro": 0.142857,
+    "neg_false_positives": 137
   },
   "resumen": [
     {
       "clave": "f1",
       "nombre": "F1 por episodio (micro)",
-      "valor": 0.190476,
+      "valor": 0.142857,
       "unidad": null,
-      "gen1": 0.190476
+      "gen1": 0.142857
     },
     {
       "clave": "precision",
       "nombre": "Precisión",
-      "valor": 0.105263,
+      "valor": 0.083333,
       "unidad": null,
-      "gen1": 0.105263
+      "gen1": 0.083333
     },
     {
       "clave": "recall",
       "nombre": "Recall",
-      "valor": 1.0,
+      "valor": 0.5,
       "unidad": null,
-      "gen1": 1.0
+      "gen1": 0.5
     },
     {
       "clave": "episodios_evaluables",
@@ -60,42 +60,42 @@
     {
       "clave": "aciertos",
       "nombre": "Alertas que acertaron un episodio",
-      "valor": 2,
+      "valor": 1,
       "unidad": null,
-      "gen1": 2
+      "gen1": 1
     },
     {
       "clave": "perdidos",
       "nombre": "Episodios sin alerta",
+      "valor": 1,
+      "unidad": null,
+      "gen1": 1
+    },
+    {
+      "clave": "falsas_alarmas_en_positivos",
+      "nombre": "Falsas alarmas en clips con episodios",
+      "valor": 11,
+      "unidad": null,
+      "gen1": 11
+    },
+    {
+      "clave": "falsas_alarmas",
+      "nombre": "Falsas alarmas en clips sin infracción",
+      "valor": 137,
+      "unidad": null,
+      "gen1": 137
+    },
+    {
+      "clave": "re_alertas",
+      "nombre": "Re-alertas (no son falsas alarmas)",
       "valor": 0,
       "unidad": null,
       "gen1": 0
     },
     {
-      "clave": "falsas_alarmas_en_positivos",
-      "nombre": "Falsas alarmas en clips con episodios",
-      "valor": 17,
-      "unidad": null,
-      "gen1": 17
-    },
-    {
-      "clave": "falsas_alarmas",
-      "nombre": "Falsas alarmas en clips sin infracción",
-      "valor": 323,
-      "unidad": null,
-      "gen1": 323
-    },
-    {
-      "clave": "re_alertas",
-      "nombre": "Re-alertas (no son falsas alarmas)",
-      "valor": 8,
-      "unidad": null,
-      "gen1": 8
-    },
-    {
       "clave": "t_alert_s",
       "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
-      "valor": 4.133,
+      "valor": 7.7,
       "unidad": "s",
       "gen1": null
     },
@@ -115,27 +115,370 @@
     }
   ],
   "veredicto": {
-    "confirmado": {
-      "valor": "identico",
-      "motivo": "Coincide con la referencia del pre-registro valor por valor (revisado el 2026-10-31 sobre el zip de results/gen2; doc 134 13.12)",
-      "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-10-31T03:24:01+00:00"
-    },
-    "referencia": "docs/operacion/datos/134-piloto-gt02-sensibilidad-bordes/gt02_todas_gt_corregido.json (I2)",
+    "confirmado": null,
+    "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-08, principal): esta misma lectura en la PC de desarrollo, con el replay del plano de control sobre las detecciones de ALR-07 de la Victus. No es evidencia: es lo que la Victus tiene que reproducir.\n",
     "propuesto": "identico",
     "motivo": "los 12 campos coinciden con la generación 1",
     "diferencias": {}
   },
-  "por_clip_vs_gen1_publicada": {
-    "campos": [
-      "matched_alerts_count",
-      "missed_alerts_count",
-      "unexpected_alerts_count",
-      "re_alerts_count",
-      "avg_latency_ms_from_episode_start"
-    ],
-    "iguales": 13,
-    "distintos": [],
-    "distintos_sin_gt_corregido": []
+  "por_clip_vs_gen1_publicada": null,
+  "variantes": {
+    "asociador_anterior": {
+      "metricas": {
+        "episodes_total": 2,
+        "episodes_censored": 0,
+        "episodes_evaluable": 2,
+        "matched": 2,
+        "missed": 0,
+        "false_positives": 17,
+        "re_alerts": 8,
+        "sub_threshold": 0,
+        "recall_micro": 1.0,
+        "precision_micro": 0.105263,
+        "f1_micro": 0.190476,
+        "neg_false_positives": 323
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.190476,
+          "unidad": null,
+          "gen1": 0.190476
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.105263,
+          "unidad": null,
+          "gen1": 0.105263
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 1.0,
+          "unidad": null,
+          "gen1": 1.0
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 2,
+          "unidad": null,
+          "gen1": 2
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 2,
+          "unidad": null,
+          "gen1": 2
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 0,
+          "unidad": null,
+          "gen1": 0
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 17,
+          "unidad": null,
+          "gen1": 17
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 323,
+          "unidad": null,
+          "gen1": 323
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 8,
+          "unidad": null,
+          "gen1": 8
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 4.133,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 16.5,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 0.959496,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "gen1": {
+        "fuente": "esta prueba antes de la enmienda (firmada idéntica el 2026-10-31); recalculada en docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 2,
+          "missed": 0,
+          "false_positives": 17,
+          "re_alerts": 8,
+          "sub_threshold": 0,
+          "recall_micro": 1.0,
+          "precision_micro": 0.105263,
+          "f1_micro": 0.190476,
+          "neg_false_positives": 323
+        }
+      }
+    },
+    "bytetrack": {
+      "metricas": {
+        "episodes_total": 2,
+        "episodes_censored": 0,
+        "episodes_evaluable": 2,
+        "matched": 1,
+        "missed": 1,
+        "false_positives": 10,
+        "re_alerts": 1,
+        "sub_threshold": 0,
+        "recall_micro": 0.5,
+        "precision_micro": 0.090909,
+        "f1_micro": 0.153846,
+        "neg_false_positives": 176
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.153846,
+          "unidad": null,
+          "gen1": 0.153846
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.090909,
+          "unidad": null,
+          "gen1": 0.090909
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.5,
+          "unidad": null,
+          "gen1": 0.5
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 2,
+          "unidad": null,
+          "gen1": 2
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 10,
+          "unidad": null,
+          "gen1": 10
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 176,
+          "unidad": null,
+          "gen1": 176
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 4.833,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 16.5,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 0.959496,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-08, bytetrack)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 10,
+          "re_alerts": 1,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.090909,
+          "f1_micro": 0.153846,
+          "neg_false_positives": 176
+        }
+      }
+    },
+    "asociador_anterior_persona_070": {
+      "metricas": {
+        "episodes_total": 2,
+        "episodes_censored": 0,
+        "episodes_evaluable": 2,
+        "matched": 1,
+        "missed": 1,
+        "false_positives": 6,
+        "re_alerts": 1,
+        "sub_threshold": 0,
+        "recall_micro": 0.5,
+        "precision_micro": 0.142857,
+        "f1_micro": 0.222222,
+        "neg_false_positives": 74
+      },
+      "resumen": [
+        {
+          "clave": "f1",
+          "nombre": "F1 por episodio (micro)",
+          "valor": 0.222222,
+          "unidad": null,
+          "gen1": 0.222222
+        },
+        {
+          "clave": "precision",
+          "nombre": "Precisión",
+          "valor": 0.142857,
+          "unidad": null,
+          "gen1": 0.142857
+        },
+        {
+          "clave": "recall",
+          "nombre": "Recall",
+          "valor": 0.5,
+          "unidad": null,
+          "gen1": 0.5
+        },
+        {
+          "clave": "episodios_evaluables",
+          "nombre": "Episodios evaluables",
+          "valor": 2,
+          "unidad": null,
+          "gen1": 2
+        },
+        {
+          "clave": "aciertos",
+          "nombre": "Alertas que acertaron un episodio",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "perdidos",
+          "nombre": "Episodios sin alerta",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "falsas_alarmas_en_positivos",
+          "nombre": "Falsas alarmas en clips con episodios",
+          "valor": 6,
+          "unidad": null,
+          "gen1": 6
+        },
+        {
+          "clave": "falsas_alarmas",
+          "nombre": "Falsas alarmas en clips sin infracción",
+          "valor": 74,
+          "unidad": null,
+          "gen1": 74
+        },
+        {
+          "clave": "re_alertas",
+          "nombre": "Re-alertas (no son falsas alarmas)",
+          "valor": 1,
+          "unidad": null,
+          "gen1": 1
+        },
+        {
+          "clave": "t_alert_s",
+          "nombre": "Tiempo hasta la alerta desde el inicio del episodio",
+          "valor": 6.033,
+          "unidad": "s",
+          "gen1": null
+        },
+        {
+          "clave": "ttfd_ms",
+          "nombre": "Tiempo hasta la primera detección",
+          "valor": 1899.835,
+          "unidad": "ms",
+          "gen1": null
+        },
+        {
+          "clave": "sdr",
+          "nombre": "Proporción de detección sostenida (SDR)",
+          "valor": 0.467484,
+          "unidad": null,
+          "gen1": null
+        }
+      ],
+      "gen1": {
+        "fuente": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-08, asociador_anterior_persona_070)",
+        "valores": {
+          "episodes_total": 2,
+          "episodes_censored": 0,
+          "episodes_evaluable": 2,
+          "matched": 1,
+          "missed": 1,
+          "false_positives": 6,
+          "re_alerts": 1,
+          "sub_threshold": 0,
+          "recall_micro": 0.5,
+          "precision_micro": 0.142857,
+          "f1_micro": 0.222222,
+          "neg_false_positives": 74
+        }
+      }
+    }
   }
 }
