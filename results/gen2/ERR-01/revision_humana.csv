@@ -1,0 +1,21 @@
+n,imagen,condicion,es_persona,epp_visible,nota,propuesta_ia_es_persona,propuesta_ia_epp_visible,razon_ia,revisado_por_persona
+1,revision_ciega/001.png,CR-02,si,no_se_puede,esta oculta detras de un semaforo,si,no_se_puede,"Persona agachada detrás de un semáforo que le tapa el torso; solo se ven el casco, un brazo y las piernas.",si
+2,revision_ciega/002.png,CR-01,si,no_se_puede,,si,no_se_puede,Persona muy chica y borrosa en una abertura de la fachada; no se distingue si la forma clara sobre la cabeza es un casco.,si
+3,revision_ciega/003.png,CR-02,si,si,,si,si,Chaleco naranja con bandas claras visible sobre el torso de una persona que camina.,si
+4,revision_ciega/004.png,CR-02,si,si,,si,si,Chaleco naranja con bandas visible sobre el torso de una persona cortada por el borde izquierdo del cuadro.,si
+5,revision_ciega/005.png,CR-02,no,,,no,,La caja enmarca una figura humana que aparece sobre el vidrio de un panel y parece el reflejo del trabajador que está al lado.,si
+6,revision_ciega/006.png,CR-01,si,no_se_puede,,si,no_se_puede,Solo entra una franja del cuerpo en el borde derecho del cuadro y la cabeza queda fuera de la imagen.,si
+7,revision_ciega/007.png,CR-01,si,si,,si,si,"Se ve una forma blanca de casco sobre la cabeza del operador sentado, parcialmente tapada por el arco de la máquina.",si
+8,revision_ciega/008.png,CR-02,si,si,,si,si,Chaleco naranja con bandas visible sobre el torso de la persona de atrás; la caja también toma parte de otra persona que está delante.,si
+9,revision_ciega/009.png,CR-02,si,no_se_puede,,si,no_se_puede,Persona sentada sobre una viga con los brazos levantados; la viga y una pieza metálica tapan gran parte del torso y solo se distinguen mangas verdes fluorescentes.,si
+10,revision_ciega/010.png,CR-02,si,si,,si,si,En la franja de cuerpo visible en el borde derecho del cuadro se ve una prenda naranja con banda clara sobre el torso.,si
+11,revision_ciega/011.png,CR-02,si,no,,si,no,"Persona inclinada sobre una viga: se ve la espalda con una prenda oscura y algo de verde fluorescente debajo, sin un chaleco a la vista.",si
+12,revision_ciega/012.png,CR-02,si,si,,si,si,"De espaldas, se ve una prenda naranja de alta visibilidad con bandas reflectantes sobre el torso del operador sentado.",si
+13,revision_ciega/013.png,CR-02,si,si,,si,si,"Una prenda amarillo verdosa de alta visibilidad cubre todo el torso; tiene mangas, es más una campera que un chaleco.",si
+14,revision_ciega/014.png,CR-01,si,si,,si,si,Casco blanco visible sobre la cabeza de una persona de pie que señala con el brazo.,si
+15,revision_ciega/015.png,CR-02,si,si,,si,si,Chaleco naranja con bandas claras visible sobre el torso de una persona inclinada detrás de un equipo.,si
+16,revision_ciega/016.png,CR-02,si,si,,si,si,"Escena nocturna y oscura: se distinguen dos bandas claras verticales sobre el torso, como las de un chaleco reflectante.",si
+17,revision_ciega/017.png,CR-02,si,si,,si,si,"Una prenda naranja de alta visibilidad con bandas reflectantes cubre el torso; tiene mangas, es más una campera que un chaleco.",si
+18,revision_ciega/018.png,CR-02,si,si,,si,si,"Chaleco naranja visible sobre el torso de la persona de adelante, de noche y entre humo; la caja también toma a otra persona detrás.",si
+19,revision_ciega/019.png,CR-02,si,si,,si,si,Chaleco naranja con bandas claras visible sobre el torso de una persona que camina con una herramienta.,si
+20,revision_ciega/020.png,CR-01,si,no_se_puede,,si,no_se_puede,Persona detrás de un semáforo que le tapa la cabeza; a un costado asoma un fragmento amarillo que podría ser un casco.,si
