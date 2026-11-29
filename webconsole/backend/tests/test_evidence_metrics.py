@@ -7,18 +7,22 @@ import pytest
 from eovrt_webconsole.evidence_metrics import campo_de, leer_metricas
 
 REPO = Path(__file__).resolve().parents[3]
-CAMPANAS = sorted(p.parent for p in (REPO / 'results').glob('*/*/metrics.json'))
+# Una carpeta `<ID>.descartada-…` es la copia de un resultado que se reemplazó (`correr --forzar`): no es una campaña.
+CAMPANAS = sorted(p.parent for p in (REPO / 'results').glob('*/*/metrics.json') if '.descartada-' not in p.parent.name)
 
 
-def test_hay_37_campanas_con_artefacto():
+def test_hay_40_campanas_con_artefacto():
     """Si aparece una campaña nueva, este test lo dice antes que la pantalla.
 
     ✎ 2026-11-12: decía 17 y ya había 33 versionadas (estaba en rojo en `main`); las 33 despachan a un
     adaptador (`test_toda_campana_despacha_a_un_adaptador`), así que la pantalla las muestra.
     ✎ 2026-11-13: 37. Las cuatro nuevas son ALR-11…ALR-14 de `results/gen2/`, corridas el 2026-11-12; también
     despachan a un adaptador.
+    ✎ 2026-11-29: 40. Las tres nuevas son ALR-15, ALR-16 y ALR-17 (fase F8, corridas el 2026-11-25). La enmienda del
+    asociador dejó además cinco carpetas `<ID>.descartada-…` con su `metrics.json`: son resultados reemplazados y
+    no se cuentan.
     """
-    assert len(CAMPANAS) == 37
+    assert len(CAMPANAS) == 40
 
 
 @pytest.mark.parametrize('directorio', CAMPANAS, ids=lambda p: p.name)

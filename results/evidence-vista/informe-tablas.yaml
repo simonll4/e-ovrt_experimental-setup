@@ -13,6 +13,7 @@ tablas:
     - gdino-tiny-560
     - gdino-base-560
     - yoloe-26x
+    - yoloe-26s
     - tiny a 800 px con caja 0,35
   Tabla 52:
     - Imágenes, CR-01
@@ -25,12 +26,15 @@ tablas:
   Tabla 53:
     - Núcleo E-IND, escena
     - Contraste base-560
+    - "Contraste base-560, sujeto"
     - E-DIR de extremo a extremo
     - E-HYB por disyunción
     - Núcleo E-IND, sujeto
     - Vocabulario nativo bare_head
     - YOLOE-26s, escena
     - YOLOE-26s, sujeto
+    - YOLOE-26x, escena
+    - YOLOE-26x, sujeto
     - "Patrones con umbrales de EPP más exigentes: combinada, escena"
     - "Patrones con umbrales de EPP más exigentes: combinada, sujeto"
     - "Patrones con umbrales de EPP más exigentes: solo casco, escena"
@@ -46,6 +50,7 @@ tablas:
     - "Densidad: uno de cada 15 cuadros, aproximadamente 2,00 fps"
     - "Densidad: uno de cada 26 cuadros, aproximadamente 1,15 fps"
     - "Identidad: cuatro densidades"
+    - "Identidad sola, sin la juzgabilidad: cuatro densidades"
     - "Integridad: relectura frente a transmisión"
     - "Latencia: sobrecarga con detector simulado"
     - "Latencia: detector open-vocabulary en vivo"

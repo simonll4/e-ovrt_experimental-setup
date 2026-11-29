@@ -89,27 +89,35 @@ preguntas:
           - nombre: Del bus de alertas a la confirmación del canal
             prueba: DIST-01
             celdas: [{etiqueta: p95, clave: p95_ms, decimales: 1}]
+          # RT-10 (enmienda del asociador, doc 134 §13.24): la misma comprobación que RT-02, con la lectura
+          # por sujeto. Es lo que permite leer por sujeto las tomas en vivo ya grabadas.
+          - nombre: Relectura frente a transmisión, siguiendo a cada persona
+            prueba: RT-10
+            celdas:
+              - - {etiqueta: eventos perdidos, clave: bus_dropped_events, decimales: 0}
+                - {etiqueta: misma salida, clave: paridad, formato: verificado}
       # La matriz de perfiles por escenario (docs: operacion/149). No marca un ganador: cada escenario
-      # ordena una cosa distinta. Una celda con raya es una prueba de la enmienda del 2026-11-24 que todavía
-      # no corrió (IMG-05, ALR-15, ALR-16, ALR-17) o la lectura por sujeto de ALR-03, que llega con la
-      # enmienda del asociador; se completa al firmarlas. Las cifras por sujeto son las del asociador de
-      # la plataforma una vez corrida esa enmienda.
+      # ordena una cosa distinta. Completa desde el 2026-11-29, con las pruebas de la fase F8 firmadas
+      # (IMG-05, ALR-15, ALR-16, ALR-17). Las cifras por sujeto son las del asociador de la plataforma
+      # (BoT-SORT, doc 134 §13.24).
       - titulo: Los perfiles, escenario por escenario
         informe: "§17.5.1"
         columnas: [gdino-tiny-560, gdino-base-560, yoloe-26s, yoloe-26x]
         filas:
           - nombre: "Imágenes: mAP50"
-            celdas: [{prueba: IMG-01, clave: map50, decimales: 3}, {prueba: IMG-02, clave: map50, decimales: 3}, null, {prueba: IMG-03, clave: map50, decimales: 3}]
+            celdas: [{prueba: IMG-01, clave: map50, decimales: 3}, {prueba: IMG-02, clave: map50, decimales: 3}, {prueba: IMG-05, clave: map50, decimales: 3}, {prueba: IMG-03, clave: map50, decimales: 3}]
           - nombre: "Imágenes: AP50 de chaleco"
-            celdas: [{prueba: IMG-01, clave: ap50_vest, decimales: 3}, {prueba: IMG-02, clave: ap50_vest, decimales: 3}, null, {prueba: IMG-03, clave: ap50_vest, decimales: 3}]
+            celdas: [{prueba: IMG-01, clave: ap50_vest, decimales: 3}, {prueba: IMG-02, clave: ap50_vest, decimales: 3}, {prueba: IMG-05, clave: ap50_vest, decimales: 3}, {prueba: IMG-03, clave: ap50_vest, decimales: 3}]
           - nombre: "Imágenes: AP50 de cabeza descubierta"
-            celdas: [{prueba: IMG-01, clave: ap50_bare_head, decimales: 3}, {prueba: IMG-02, clave: ap50_bare_head, decimales: 3}, null, {prueba: IMG-03, clave: ap50_bare_head, decimales: 3}]
+            celdas: [{prueba: IMG-01, clave: ap50_bare_head, decimales: 3}, {prueba: IMG-02, clave: ap50_bare_head, decimales: 3}, {prueba: IMG-05, clave: ap50_bare_head, decimales: 3}, {prueba: IMG-03, clave: ap50_bare_head, decimales: 3}]
+          - nombre: "Imágenes: AP50 de una clase nueva sin entrenar (maquinaria)"
+            celdas: [{prueba: EXT-01, clave: ap50_machinery_obra, decimales: 3}, null, null, {prueba: EXT-02, clave: ap50_machinery_obra, decimales: 3}]
           - nombre: "Rodaje guionado: F1 por episodio, escena"
-            celdas: [{prueba: ALR-01, clave: f1, decimales: 3}, {prueba: ALR-03, clave: f1, decimales: 3}, {prueba: ALR-11, clave: f1, decimales: 3}, null]
+            celdas: [{prueba: ALR-01, clave: f1, decimales: 3}, {prueba: ALR-03, clave: f1, decimales: 3}, {prueba: ALR-11, clave: f1, decimales: 3}, {prueba: ALR-15, clave: f1, decimales: 3}]
           - nombre: "Rodaje guionado: F1 por episodio, sujeto"
-            celdas: [{prueba: ALR-02, clave: f1, decimales: 3}, null, {prueba: ALR-11, variante: sujeto, clave: f1, decimales: 3}, null]
+            celdas: [{prueba: ALR-02, clave: f1, decimales: 3}, {prueba: ALR-03, variante: sujeto, clave: f1, decimales: 3}, {prueba: ALR-11, variante: sujeto, clave: f1, decimales: 3}, {prueba: ALR-15, variante: sujeto, clave: f1, decimales: 3}]
           - nombre: "Obra real: falsas alarmas por sujeto en los clips sin infracción"
-            celdas: [{prueba: ALR-08, clave: falsas_alarmas, decimales: 0}, null, {prueba: ALR-12, variante: sujeto, clave: falsas_alarmas, decimales: 0}, null]
+            celdas: [{prueba: ALR-08, clave: falsas_alarmas, decimales: 0}, {prueba: ALR-17, variante: sujeto, clave: falsas_alarmas, decimales: 0}, {prueba: ALR-12, variante: sujeto, clave: falsas_alarmas, decimales: 0}, {prueba: ALR-16, variante: sujeto, clave: falsas_alarmas, decimales: 0}]
           - nombre: "En vivo, OAK-D a 5 fps: tomas con la alerta confirmada"
             celdas: [[{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-gdino-tiny-560 @ 960x540@5.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-gdino-base-560 @ 960x540@5.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-yoloe-26s @ 960x540@5.tomas", decimales: 0}], [{etiqueta: CR-01, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.cr01_confirmo", decimales: 0}, {etiqueta: CR-02, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.cr02_confirmo", decimales: 0}, {etiqueta: de, prueba: RT-05, clave: "celdas.mp-yoloe-26x @ 960x540@5.tomas", decimales: 0}]]
           - nombre: "En vivo, OAK-D a 15 fps: tomas con la alerta confirmada"
@@ -122,8 +130,10 @@ preguntas:
           La misma plataforma con cuatro perfiles: cambia solo el catálogo del modelo. Ningún perfil gana en
           todos los escenarios. Cada escenario ordena una cosa distinta: las imágenes, la percepción por clase;
           el rodaje, las alertas por episodio; obra real, las falsas alarmas; en vivo, la cadencia y la
-          latencia (el acierto en vivo son pocas tomas, de cerca y con una persona). Una raya es una medición
-          pendiente.
+          latencia (el acierto en vivo son pocas tomas, de cerca y con una persona). Siguiendo a cada persona,
+          la plataforma no juzga a quien el detector ve con poca confianza; cuántas quedan sin juzgar se midió
+          solo con el perfil operativo, así que las falsas alarmas por sujeto de los otros perfiles no se
+          comparan sin ese dato. Una raya es una combinación que no se midió.
     limites:
       - Es un prototipo experimental; no se demostró una solución general de seguridad en obra.
       - Los percentiles de cada tramo pertenecen a relojes distintos y no se suman en una latencia de extremo a extremo.
@@ -148,6 +158,7 @@ preguntas:
           - {nombre: gdino-tiny-560, prueba: IMG-01, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
           - {nombre: gdino-base-560, prueba: IMG-02, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
           - {nombre: yoloe-26x, prueba: IMG-03, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
+          - {nombre: yoloe-26s, prueba: IMG-05, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
           - {nombre: "tiny a 800 px con caja 0,35", prueba: IMG-04, celdas: [{clave: map50, decimales: 3}, {clave: recall_cr01, decimales: 3}]}
       - titulo: Por clase, con Grounding DINO tiny
         informe: "§17.5.2"
@@ -219,17 +230,20 @@ preguntas:
           La ventaja del contraste en cabeza descubierta se midió en SHEL5K, la fuente que aporta
           casi todas las cajas de esa clase. En obra curada las dos combinaciones detectan casi lo
           mismo.
+      # EXT-02 (fase F8): las mismas clases, las mismas frases y las mismas imágenes con la otra familia.
       - titulo: Una clase nueva sin entrenar
         informe: "§17.5.2"
-        columnas: [AP50]
+        columnas: ["AP50 con gdino-tiny-560", "AP50 con yoloe-26x"]
         filas:
-          - {nombre: Maquinaria en obra, prueba: EXT-01, celdas: [{clave: ap50_machinery_obra, decimales: 3}]}
-          - {nombre: "Vehículo, con maquinaria entre las clases pedidas", prueba: EXT-01, celdas: [{clave: ap50_vehicle_obra, decimales: 3}]}
-          - {nombre: "Vehículo, sin maquinaria entre las clases pedidas", prueba: EXT-01, celdas: [{clave: ap50_vehicle_sin_machinery, decimales: 3}]}
+          - {nombre: Maquinaria en obra, celdas: [{prueba: EXT-01, clave: ap50_machinery_obra, decimales: 3}, {prueba: EXT-02, clave: ap50_machinery_obra, decimales: 3}]}
+          - {nombre: "Vehículo, con maquinaria entre las clases pedidas", celdas: [{prueba: EXT-01, clave: ap50_vehicle_obra, decimales: 3}, {prueba: EXT-02, clave: ap50_vehicle_obra, decimales: 3}]}
+          - {nombre: "Vehículo, sin maquinaria entre las clases pedidas", celdas: [{prueba: EXT-01, clave: ap50_vehicle_sin_machinery, decimales: 3}, {prueba: EXT-02, clave: ap50_vehicle_sin_machinery, decimales: 3}]}
         nota: >-
-          El ajuste fino se probó como camino aparte y no se adoptó: ningún tramo entrenado cumplió a
-          la vez la ganancia y la retención exigidas. Sus cifras están en el informe, en la tabla del
-          ajuste fino.
+          La clase nueva sale sin entrenar en las dos familias. Con Grounding DINO, vehículo deja de
+          detectarse cuando maquinaria está entre las clases pedidas; con YOLOE da lo mismo con y sin
+          ella, y en los dos casos casi no se detecta. El ajuste fino se probó como camino aparte y no se
+          adoptó: ningún tramo entrenado cumplió a la vez la ganancia y la retención exigidas. Sus cifras
+          están en el informe, en la tabla del ajuste fino.
     limites:
       - El perfil se eligió para estas combinaciones y estos materiales; no es una clasificación general de las familias de modelos.
       - Una clase nueva se agrega sin entrenar, pero no sin validar; la cabeza descubierta es la clase más floja del perfil.
@@ -293,12 +307,15 @@ preguntas:
         filas:
           - {nombre: "Núcleo E-IND, escena", prueba: ALR-01, celdas: &alerta [{clave: recall, decimales: 3}, {clave: precision, decimales: 3}, {clave: f1, decimales: 3}, {clave: t_alert_s, decimales: 2}, {clave: sdr, decimales: 3}, {clave: falsas_alarmas, decimales: 0}]}
           - {nombre: Contraste base-560, prueba: ALR-03, celdas: *alerta}
+          - {nombre: "Contraste base-560, sujeto", prueba: ALR-03, variante: sujeto, celdas: *alerta}
           - {nombre: E-DIR de extremo a extremo, prueba: ALR-04, celdas: *alerta}
           - {nombre: E-HYB por disyunción, prueba: ALR-05, celdas: *alerta}
           - {nombre: "Núcleo E-IND, sujeto", prueba: ALR-02, celdas: *alerta}
           - {nombre: Vocabulario nativo bare_head, prueba: ALR-06, celdas: *alerta}
           - {nombre: "YOLOE-26s, escena", prueba: ALR-11, celdas: *alerta}
           - {nombre: "YOLOE-26s, sujeto", prueba: ALR-11, variante: sujeto, celdas: *alerta}
+          - {nombre: "YOLOE-26x, escena", prueba: ALR-15, celdas: *alerta}
+          - {nombre: "YOLOE-26x, sujeto", prueba: ALR-15, variante: sujeto, celdas: *alerta}
           - {nombre: "Patrones con umbrales de EPP más exigentes: combinada, escena", prueba: ALR-13, celdas: *alerta}
           - {nombre: "Patrones con umbrales de EPP más exigentes: combinada, sujeto", prueba: ALR-13, variante: combinada_sujeto, celdas: *alerta}
           - {nombre: "Patrones con umbrales de EPP más exigentes: solo casco, escena", prueba: ALR-13, variante: casco, celdas: *alerta}
@@ -307,9 +324,47 @@ preguntas:
           - {nombre: "Patrones con umbrales de EPP más exigentes: solo chaleco, sujeto", prueba: ALR-13, variante: chaleco_sujeto, celdas: *alerta}
         nota: >-
           El F1 no cuenta las falsas alarmas de los clips negativos (sin infracción): van en la última columna. El
-          tiempo hasta la alerta incluye la espera a propósito de la regla.
+          tiempo hasta la alerta incluye la espera a propósito de la regla. Las lecturas por sujeto usan el
+          asociador de la plataforma.
+      # El asociador de la lectura por sujeto (ADR-021; docs: operacion/148). Las mismas detecciones del
+      # perfil operativo, leídas con cada asociador. La última fila separa la juzgabilidad de la asociación:
+      # el asociador de la primera versión con una regla que tampoco juzga a la persona vista con menos de
+      # 0,70 de confianza, el umbral con que BoT-SORT abre una identidad.
+      - titulo: El asociador de la lectura por sujeto
+        informe: "§17.5.4"
+        columnas: ["Rodaje guionado: F1", "Obra real: falsas alarmas en los clips negativos", "Obra real: identidades por persona", "Obra real: detecciones de persona sin identidad"]
+        filas:
+          - nombre: "BoT-SORT, el de la plataforma"
+            celdas:
+              - {prueba: ALR-02, clave: f1, decimales: 3}
+              - {prueba: ALR-08, clave: falsas_alarmas, decimales: 0}
+              - {prueba: SEG-01, clave: obra_real.tracks_por_persona_media, decimales: 2}
+              - {prueba: SEG-01, clave: obra_real.fraccion_sin_identidad, formato: porcentaje, decimales: 0}
+          - nombre: ByteTrack
+            celdas:
+              - {prueba: ALR-02, variante: bytetrack, clave: f1, decimales: 3}
+              - {prueba: ALR-08, variante: bytetrack, clave: falsas_alarmas, decimales: 0}
+              - {prueba: SEG-01, clave: bytetrack.obra_real.tracks_por_persona_media, decimales: 2}
+              - {prueba: SEG-01, clave: bytetrack.obra_real.fraccion_sin_identidad, formato: porcentaje, decimales: 0}
+          - nombre: Asociador de la primera versión
+            celdas:
+              - {prueba: ALR-02, variante: asociador_anterior, clave: f1, decimales: 3}
+              - {prueba: ALR-08, variante: asociador_anterior, clave: falsas_alarmas, decimales: 0}
+              - {prueba: SEG-01, clave: asociador_anterior.obra_real.tracks_por_persona_media, decimales: 2}
+              - {prueba: SEG-01, clave: asociador_anterior.obra_real.fraccion_sin_identidad, formato: porcentaje, decimales: 0}
+          - nombre: "Asociador de la primera versión, sin juzgar a la persona vista con menos de 0,70 de confianza"
+            celdas:
+              - {prueba: ALR-02, variante: asociador_anterior_persona_070, clave: f1, decimales: 3}
+              - {prueba: ALR-08, variante: asociador_anterior_persona_070, clave: falsas_alarmas, decimales: 0}
+              - null
+              - null
+        nota: >-
+          Las mismas detecciones, leídas con cada asociador. BoT-SORT no le da una identidad a una persona
+          hasta que el detector la ve con confianza alta, y a quien no tiene identidad no se lo juzga. La última
+          fila aplica esa misma exigencia con el asociador de la primera versión: la mejora viene de ahí, no de
+          asociar mejor. En obra real ese criterio deja sin juzgar a buena parte de las personas.
     limites:
-      - Seguir a cada persona sigue sumando, pero en el rodaje guionado el intervalo de esa ganancia incluye el cero; no es un efecto robusto.
+      - Seguir a cada persona supera a mirar la escena en todas las densidades, pero el intervalo de esa ganancia no excluye el cero en todas; viene sobre todo de no juzgar a quien el detector ve con poca confianza, y la identidad sola no se distingue de cero.
       - Cada clip de la referencia temporal lo anotó una sola persona, sin doble anotación.
       - El rodaje guionado es una obra simulada; en obra real el resultado cambia.
 
@@ -372,6 +427,22 @@ preguntas:
                     - {prueba: DEN-07, clave: R2−R1.excluye_0}
                     - {prueba: DEN-07, clave: R4−R3.excluye_0}
                     - {prueba: DEN-07, clave: R6−R5.excluye_0}
+          # La misma diferencia contra una lectura por escena que tampoco juzga a la persona vista con poca
+          # confianza: lo que aporta la identidad sola, sin la juzgabilidad (docs: operacion/148 §4).
+          - nombre: "Identidad sola, sin la juzgabilidad: cuatro densidades"
+            prueba: DEN-07
+            celdas:
+              - - {etiqueta: todos los cuadros, clave: G1−T1p, decimales: 3, formato: signo}
+                - {etiqueta: uno de cada 7, clave: R2−R1p, decimales: 3, formato: signo}
+                - {etiqueta: uno de cada 15, clave: R4−R3p, decimales: 3, formato: signo}
+                - {etiqueta: uno de cada 26, clave: R6−R5p, decimales: 3, formato: signo}
+                - etiqueta: el intervalo excluye el cero en
+                  calculo: contar
+                  de:
+                    - {prueba: DEN-07, clave: G1−T1p.excluye_0}
+                    - {prueba: DEN-07, clave: R2−R1p.excluye_0}
+                    - {prueba: DEN-07, clave: R4−R3p.excluye_0}
+                    - {prueba: DEN-07, clave: R6−R5p.excluye_0}
           - nombre: "Integridad: relectura frente a transmisión"
             prueba: RT-02
             celdas:
@@ -519,11 +590,14 @@ preguntas:
     titular: "{sujeto} falsas alarmas por sujeto, y por qué"
     respuesta: >-
       El resultado del rodaje no se generaliza: en los clips negativos de obra real (sin infracción) hubo
-      {escena} falsas alarmas por escena y {sujeto} siguiendo a cada persona; las de por sujeto vienen
-      sobre todo de EPP que el detector no ve ({no_detectado}) o ve de a ratos ({intermitente}).
+      {escena} falsas alarmas por escena y {sujeto} siguiendo a cada persona, sin juzgar al {sin_identidad}
+      de las detecciones de persona, que quedan sin identidad porque el detector las ve con poca
+      confianza. Las de por sujeto vienen sobre todo de EPP que el detector ve de a ratos ({intermitente})
+      o no ve ({no_detectado}).
     cifras:
       escena: {prueba: ALR-07, clave: falsas_alarmas, decimales: 0}
       sujeto: {prueba: ALR-08, clave: falsas_alarmas, decimales: 0}
+      sin_identidad: {prueba: SEG-01, clave: obra_real.fraccion_sin_identidad, formato: porcentaje, decimales: 0}
       no_detectado: {prueba: ERR-01, clave: principal.P-no-detectado, decimales: 0}
       intermitente: {prueba: ERR-01, clave: principal.P-intermitente, decimales: 0}
     tablas:
@@ -536,16 +610,21 @@ preguntas:
             celdas: [{prueba: ALR-07, clave: falsas_alarmas, decimales: 0}, {prueba: ALR-08, clave: falsas_alarmas, decimales: 0}]
           - {nombre: "gdino-tiny a 800 px, caja 0,35", prueba: ALR-09, celdas: [{clave: falsas_alarmas, decimales: 0}, {variante: sujeto, clave: falsas_alarmas, decimales: 0}]}
           - {nombre: "gdino-tiny a 560 px, caja 0,35", prueba: ALR-10, celdas: [{clave: falsas_alarmas, decimales: 0}, {variante: sujeto, clave: falsas_alarmas, decimales: 0}]}
+          - {nombre: gdino-base-560, prueba: ALR-17, celdas: [{clave: falsas_alarmas, decimales: 0}, {variante: sujeto, clave: falsas_alarmas, decimales: 0}]}
           - {nombre: YOLOE-26s, prueba: ALR-12, celdas: [{clave: falsas_alarmas, decimales: 0}, {variante: sujeto, clave: falsas_alarmas, decimales: 0}]}
+          - {nombre: YOLOE-26x, prueba: ALR-16, celdas: [{clave: falsas_alarmas, decimales: 0}, {variante: sujeto, clave: falsas_alarmas, decimales: 0}]}
           - {nombre: "Patrones con umbrales de EPP más exigentes, combinada", prueba: ALR-14, celdas: [{clave: falsas_alarmas, decimales: 0}, {variante: combinada_sujeto, clave: falsas_alarmas, decimales: 0}]}
           - {nombre: "Patrones con umbrales de EPP más exigentes, solo casco", prueba: ALR-14, celdas: [{variante: casco, clave: falsas_alarmas, decimales: 0}, {variante: casco_sujeto, clave: falsas_alarmas, decimales: 0}]}
           - {nombre: "Patrones con umbrales de EPP más exigentes, solo chaleco", prueba: ALR-14, celdas: [{variante: chaleco, clave: falsas_alarmas, decimales: 0}, {variante: chaleco_sujeto, clave: falsas_alarmas, decimales: 0}]}
+        nota: >-
+          Por sujeto, cada cifra depende también de a cuántas personas juzga la plataforma: no juzga a quien
+          el detector ve con poca confianza. Esa parte se midió solo con el perfil operativo.
       - titulo: Por qué, causa por causa
         informe: "§17.5.4"
         columnas: [Falsas alarmas por sujeto]
         filas:
-          - {nombre: EPP no detectado, prueba: ERR-01, ver: causa=P-no-detectado, celdas: [{clave: principal.P-no-detectado, decimales: 0}]}
           - {nombre: EPP visto de a ratos, prueba: ERR-01, ver: causa=P-intermitente, celdas: [{clave: principal.P-intermitente, decimales: 0}]}
+          - {nombre: EPP no detectado, prueba: ERR-01, ver: causa=P-no-detectado, celdas: [{clave: principal.P-no-detectado, decimales: 0}]}
           - {nombre: Sin persona en la referencia, prueba: ERR-01, ver: causa=F-sin-persona, celdas: [{clave: principal.F-sin-persona, decimales: 0}]}
           - {nombre: Atributo que no se puede ver, prueba: ERR-01, ver: causa=U, celdas: [{clave: principal.U, decimales: 0}]}
           - {nombre: Persona parcial, prueba: ERR-01, ver: causa=F-parcial, celdas: [{clave: principal.F-parcial, decimales: 0}]}
@@ -557,14 +636,17 @@ preguntas:
           Las de más por fragmentación de identidad ya están contadas en las causas: no se suman.
       - titulo: La identidad de una misma persona
         informe: "§18.3"
-        columnas: [Identidades por persona, Cambios por persona y minuto]
+        columnas: [Identidades por persona, Cambios por persona y minuto, Detecciones de persona sin identidad]
         filas:
-          - {nombre: Rodaje, prueba: SEG-01, celdas: [{clave: rodaje.tracks_por_persona_media, decimales: 2}, {clave: rodaje.cambios_por_persona_minuto, decimales: 2}]}
-          - {nombre: Obra real, prueba: SEG-01, celdas: [{clave: obra_real.tracks_por_persona_media, decimales: 2}, {clave: obra_real.cambios_por_persona_minuto, decimales: 2}]}
+          - {nombre: Rodaje, prueba: SEG-01, celdas: [{clave: rodaje.tracks_por_persona_media, decimales: 2}, {clave: rodaje.cambios_por_persona_minuto, decimales: 2}, {clave: rodaje.fraccion_sin_identidad, formato: porcentaje, decimales: 0}]}
+          - {nombre: Obra real, prueba: SEG-01, celdas: [{clave: obra_real.tracks_por_persona_media, decimales: 2}, {clave: obra_real.cambios_por_persona_minuto, decimales: 2}, {clave: obra_real.fraccion_sin_identidad, formato: porcentaje, decimales: 0}]}
+        nota: >-
+          Con el asociador de la plataforma y el perfil operativo. Una persona sin identidad no se juzga
+          por sujeto. El contraste entre asociadores está en «¿Qué agrega la plataforma sobre la detección?».
     limites:
-      - Por escena la cifra está en su piso, porque todos los clips negativos (sin infracción) disparan las dos condiciones; la que ordena las combinaciones es la de por sujeto.
-      - Quedan tan pocos episodios evaluables en obra real que el F1 no ordena las combinaciones.
-      - La tasa de falsas alarmas por hora no sostiene una cota operativa.
+      - Por escena la cifra está en su piso, porque casi todos los clips negativos (sin infracción) disparan las dos condiciones con cualquier perfil; no ordena las combinaciones.
+      - La cifra por sujeto baja en parte porque la plataforma no juzga a quien el detector ve con poca confianza; cuántas personas quedan sin juzgar se midió solo con el perfil operativo.
+      - Quedan tan pocos episodios evaluables en obra real que el F1 no ordena las combinaciones, y la tasa de falsas alarmas por hora no sostiene una cota operativa.
 
   # ---------------------------------------------------------------------------------------------
   - id: confianza

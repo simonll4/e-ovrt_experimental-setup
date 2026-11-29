@@ -104,11 +104,15 @@ figuras:
     seccion: "§18.3"
     prueba: VIS-01
     pie: >-
-      Una falsa alarma por sujeto en un clip de obra real sin infracción, con la caja que la disparó. Cuadro de
-      un video de internet; su fuente está en el Anexo F del informe.
+      Una falsa alarma por sujeto en un clip de obra real sin infracción: la persona de la caja roja lleva
+      chaleco, y el detector lo ve de a ratos. A las personas sin identidad no se las juzga. Cuadro de un video
+      de internet; su fuente está en el Anexo F del informe.
     privada: true
     solo_informe: true
-    fuente: {archivo: defensa/figuras/VIS-01/completas/obra_real_026_v06_c01_1280.png, recorte_arriba: 44}
+    # Con la enmienda del asociador (doc 134 §13.24) VIS-01 se rehízo y la muestra de ERR-01 es otra. Criterio:
+    # la primera alerta de la muestra con la causa más frecuente (EPP visto de a ratos) en el clip con más
+    # falsas alarmas (v06_c01). Es la n.º 3 de la muestra, como el cuadro anterior: misma causa, mismo clip.
+    fuente: {archivo: defensa/figuras/VIS-01/completas/obra_real_024_v06_c01_7875.png, recorte_arriba: 44}
 
   - id: falsas-alarmas-por-causa
     numero: 7
@@ -125,8 +129,8 @@ figuras:
       grafico: barras
       unidad: falsas alarmas
       datos:
-        - {etiqueta: EPP no detectado, prueba: ERR-01, clave: principal.P-no-detectado}
         - {etiqueta: EPP visto de a ratos, prueba: ERR-01, clave: principal.P-intermitente}
+        - {etiqueta: EPP no detectado, prueba: ERR-01, clave: principal.P-no-detectado}
         - {etiqueta: Sin persona en la referencia, prueba: ERR-01, clave: principal.F-sin-persona}
         - {etiqueta: Atributo que no se puede ver, prueba: ERR-01, clave: principal.U}
         - {etiqueta: Persona parcial, prueba: ERR-01, clave: principal.F-parcial}

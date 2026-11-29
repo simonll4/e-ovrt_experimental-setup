@@ -21,7 +21,7 @@ pruebas:
     que_midio: "Cuántos episodios del rodaje alerta el sistema con las mismas detecciones, pero siguiendo a cada persona en lugar de mirar la escena."
   ALR-03:
     pregunta: que-agrega
-    que_midio: "Si el contraste base-560, más fuerte en cabeza descubierta y chaleco, alerta mejor que el perfil operativo con las mismas reglas."
+    que_midio: "Si el contraste base-560 alerta mejor que el perfil operativo con las mismas reglas, mirando la escena y siguiendo a cada persona."
   ALR-04:
     pregunta: que-agrega
     que_midio: "Qué logra de extremo a extremo describir la infracción entera en el texto, en lugar de deducirla por ausencia del EPP."
@@ -84,7 +84,7 @@ pruebas:
     que_midio: "Si seguir a cada persona sigue sumando cuando el sistema procesa uno de cada veintiséis cuadros."
   DEN-07:
     pregunta: en-vivo
-    que_midio: "Si la ganancia por seguir a cada persona (por sujeto contra por escena, a la misma densidad) y la pérdida por densidad excluyen el cero, con remuestreo pareado por clip."
+    que_midio: "Si la ganancia por seguir a cada persona (por sujeto contra por escena, a la misma densidad) y la pérdida por densidad excluyen el cero, con remuestreo pareado por clip; y cuánto de esa ganancia es de la identidad y cuánto de no juzgar a quien el detector ve con poca confianza."
     cifras:
       "R1−T1": "ΔF1 por escena: uno de cada 7 cuadros menos todos los cuadros"
       "R3−T1": "ΔF1 por escena: uno de cada 15 cuadros menos todos los cuadros"
@@ -92,17 +92,31 @@ pruebas:
       "R2−G1": "ΔF1 por sujeto: uno de cada 7 cuadros menos todos los cuadros"
       "R4−G1": "ΔF1 por sujeto: uno de cada 15 cuadros menos todos los cuadros"
       "R6−G1": "ΔF1 por sujeto: uno de cada 26 cuadros menos todos los cuadros"
-      "R2−T1": "ΔF1: uno de cada 7 cuadros por sujeto menos todos los cuadros por escena"
       "G1−T1": "Ganancia por seguir a cada persona, con todos los cuadros"
       "R2−R1": "Ganancia por seguir a cada persona, uno de cada 7 cuadros"
       "R4−R3": "Ganancia por seguir a cada persona, uno de cada 15 cuadros"
       "R6−R5": "Ganancia por seguir a cada persona, uno de cada 26 cuadros"
+      # Enmienda del asociador (doc 134 §13.24): la ganancia separada en sus dos partes, y el asociador de la
+      # plataforma contra el de la primera versión. «Sin juzgar a quien se ve con poca confianza» es la regla
+      # que no juzga a una persona vista con menos de 0,70, el umbral con que BoT-SORT abre una identidad.
+      "G1−T1p": "Identidad sola: por sujeto menos por escena sin juzgar a quien se ve con poca confianza, con todos los cuadros"
+      "R2−R1p": "Identidad sola: por sujeto menos por escena sin juzgar a quien se ve con poca confianza, uno de cada 7 cuadros"
+      "R4−R3p": "Identidad sola: por sujeto menos por escena sin juzgar a quien se ve con poca confianza, uno de cada 15 cuadros"
+      "R6−R5p": "Identidad sola: por sujeto menos por escena sin juzgar a quien se ve con poca confianza, uno de cada 26 cuadros"
+      "T1p−T1": "Juzgabilidad sola: por escena sin juzgar a quien se ve con poca confianza menos por escena, con todos los cuadros"
+      "R1p−R1": "Juzgabilidad sola: por escena sin juzgar a quien se ve con poca confianza menos por escena, uno de cada 7 cuadros"
+      "R3p−R3": "Juzgabilidad sola: por escena sin juzgar a quien se ve con poca confianza menos por escena, uno de cada 15 cuadros"
+      "R5p−R5": "Juzgabilidad sola: por escena sin juzgar a quien se ve con poca confianza menos por escena, uno de cada 26 cuadros"
+      "G1−G1a": "El asociador de la plataforma menos el de la primera versión, con todos los cuadros"
+      "R2−R2a": "El asociador de la plataforma menos el de la primera versión, uno de cada 7 cuadros"
+      "R4−R4a": "El asociador de la plataforma menos el de la primera versión, uno de cada 15 cuadros"
+      "R6−R6a": "El asociador de la plataforma menos el de la primera versión, uno de cada 26 cuadros"
   DIST-01:
     pregunta: que-se-construyo
     que_midio: "Cuánto tarda la distribución desde la alerta hasta la confirmación del broker MQTT, en las alertas de las pruebas de alerta y de densidad del perfil operativo."
   ERR-01:
     pregunta: obra-real
-    que_midio: "Por qué se equivoca el sistema en obra real: cada falsa alarma por sujeto, asignada a una causa."
+    que_midio: "Por qué se equivoca el sistema en obra real: cada falsa alarma por sujeto, asignada a una causa, con el asociador de la plataforma y con el de la primera versión."
     cifras:
       "principal.falsas_alarmas": "Falsas alarmas por sujeto en los clips negativos (sin infracción)"
       "principal.P-no-detectado": "Por EPP no detectado"
@@ -114,6 +128,16 @@ pruebas:
       "principal.P-fuera-region": "Por EPP fuera de la región de evaluación"
       "principal.V": "Por una falta real, breve o fuera de episodio"
       "principal.alertas_extra_por_fragmentacion": "De ellas, alertas de más por fragmentación de identidad"
+      "asociador_anterior.falsas_alarmas": "Falsas alarmas por sujeto en los clips negativos (sin infracción), con el asociador de la primera versión"
+      "asociador_anterior.P-no-detectado": "Por EPP no detectado, con el asociador de la primera versión"
+      "asociador_anterior.P-intermitente": "Por EPP visto de a ratos, con el asociador de la primera versión"
+      "asociador_anterior.F-sin-persona": "Sin persona en la referencia, con el asociador de la primera versión"
+      "asociador_anterior.U": "Por un atributo que no se puede ver, con el asociador de la primera versión"
+      "asociador_anterior.F-parcial": "Por una persona parcial, con el asociador de la primera versión"
+      "asociador_anterior.P-disputado": "Por EPP disputado entre personas, con el asociador de la primera versión"
+      "asociador_anterior.P-fuera-region": "Por EPP fuera de la región de evaluación, con el asociador de la primera versión"
+      "asociador_anterior.V": "Por una falta real, breve o fuera de episodio, con el asociador de la primera versión"
+      "asociador_anterior.alertas_extra_por_fragmentacion": "De ellas, alertas de más por fragmentación de identidad, con el asociador de la primera versión"
   ERR-02:
     pregunta: obra-real
     que_midio: "Si subir la resolución de entrada, con el mismo umbral de caja, cambia las causas de las falsas alarmas en obra real."
@@ -149,7 +173,11 @@ pruebas:
   EXT-02:
     pregunta: que-detecta
     que_midio: "Si agregar una clase sin entrenar funciona también en la otra familia: las mismas clases nuevas que EXT-01, con YOLOE-26x."
-    # Los nombres de sus cifras se agregan al firmarla: el test exige que existan en su resultado.
+    cifras:
+      "ap50_machinery_obra": "AP50 de maquinaria en obra, una clase nueva sin entrenar"
+      "ap50_vehicle_obra": "AP50 de vehículo, con maquinaria entre las clases pedidas"
+      "ap50_vehicle_sin_machinery": "AP50 de vehículo, sin maquinaria entre las clases pedidas"
+      "ap50_person_vs_worker_mocs": "AP50 de persona contra los trabajadores anotados de MOCS"
   GT-01:
     pregunta: confianza
     que_midio: "Si las marcas que anotó el operador al recortar cada toma, antes de la anotación, coinciden con el inicio de los episodios de la referencia."
@@ -212,7 +240,13 @@ pruebas:
   IMG-05:
     pregunta: que-detecta
     que_midio: "Qué detecta YOLOE-26s sobre el banco de imágenes, por clase y por fuente: el perfil que corrió en los clips y en vivo."
-    # Los nombres de sus cifras se agregan al firmarla: el test exige que existan en su resultado.
+    cifras:
+      "map50": "mAP50 sobre el banco de imágenes"
+      "ap50_person": "AP50 de persona"
+      "ap50_helmet": "AP50 de casco"
+      "ap50_vest": "AP50 de chaleco"
+      "ap50_bare_head": "AP50 de cabeza descubierta"
+      "recall_cr01": "Recall de CR-01 por evidencia directa"
   INT-01:
     pregunta: confianza
     que_midio: "Si las imágenes del banco y sus estratos son los mismos con que se midió en la etapa de desarrollo."
@@ -346,16 +380,38 @@ pruebas:
     que_midio: "Si una corrida en vivo leída por sujeto pierde eventos en el bus y si, releída, produce exactamente las mismas alertas con las mismas identidades."
   SEG-01:
     pregunta: obra-real
-    que_midio: "Cuántas veces el seguidor le cambia la identidad a una misma persona, en el rodaje y en obra real."
+    que_midio: "Cuántas veces el seguidor le cambia la identidad a una misma persona y a cuántas deja sin identidad, en el rodaje y en obra real, con el asociador de la plataforma y con dos de contraste."
     cifras:
       "rodaje.cobertura": "Cobertura (rodaje)"
       "rodaje.cambios_de_identidad": "Cambios de identidad (rodaje)"
       "rodaje.cambios_por_persona_minuto": "Cambios por persona y minuto (rodaje)"
       "rodaje.tracks_por_persona_media": "Identidades por persona (rodaje)"
+      "rodaje.fraccion_sin_identidad": "Detecciones de persona sin identidad (rodaje)"
       "obra_real.cobertura": "Cobertura (obra real)"
       "obra_real.cambios_de_identidad": "Cambios de identidad (obra real)"
       "obra_real.cambios_por_persona_minuto": "Cambios por persona y minuto (obra real)"
       "obra_real.tracks_por_persona_media": "Identidades por persona (obra real)"
+      "obra_real.fraccion_sin_identidad": "Detecciones de persona sin identidad (obra real)"
+      "asociador_anterior.rodaje.cobertura": "Cobertura (rodaje, asociador de la primera versión)"
+      "asociador_anterior.rodaje.cambios_de_identidad": "Cambios de identidad (rodaje, asociador de la primera versión)"
+      "asociador_anterior.rodaje.cambios_por_persona_minuto": "Cambios por persona y minuto (rodaje, asociador de la primera versión)"
+      "asociador_anterior.rodaje.tracks_por_persona_media": "Identidades por persona (rodaje, asociador de la primera versión)"
+      "asociador_anterior.rodaje.fraccion_sin_identidad": "Detecciones de persona sin identidad (rodaje, asociador de la primera versión)"
+      "asociador_anterior.obra_real.cobertura": "Cobertura (obra real, asociador de la primera versión)"
+      "asociador_anterior.obra_real.cambios_de_identidad": "Cambios de identidad (obra real, asociador de la primera versión)"
+      "asociador_anterior.obra_real.cambios_por_persona_minuto": "Cambios por persona y minuto (obra real, asociador de la primera versión)"
+      "asociador_anterior.obra_real.tracks_por_persona_media": "Identidades por persona (obra real, asociador de la primera versión)"
+      "asociador_anterior.obra_real.fraccion_sin_identidad": "Detecciones de persona sin identidad (obra real, asociador de la primera versión)"
+      "bytetrack.rodaje.cobertura": "Cobertura (rodaje, ByteTrack)"
+      "bytetrack.rodaje.cambios_de_identidad": "Cambios de identidad (rodaje, ByteTrack)"
+      "bytetrack.rodaje.cambios_por_persona_minuto": "Cambios por persona y minuto (rodaje, ByteTrack)"
+      "bytetrack.rodaje.tracks_por_persona_media": "Identidades por persona (rodaje, ByteTrack)"
+      "bytetrack.rodaje.fraccion_sin_identidad": "Detecciones de persona sin identidad (rodaje, ByteTrack)"
+      "bytetrack.obra_real.cobertura": "Cobertura (obra real, ByteTrack)"
+      "bytetrack.obra_real.cambios_de_identidad": "Cambios de identidad (obra real, ByteTrack)"
+      "bytetrack.obra_real.cambios_por_persona_minuto": "Cambios por persona y minuto (obra real, ByteTrack)"
+      "bytetrack.obra_real.tracks_por_persona_media": "Identidades por persona (obra real, ByteTrack)"
+      "bytetrack.obra_real.fraccion_sin_identidad": "Detecciones de persona sin identidad (obra real, ByteTrack)"
   VIS-01:
     pregunta: obra-real
     que_midio: "Cómo se ven sobre el cuadro un acierto y un fallo del sistema, con sus cajas, la región de evaluación y la referencia."

@@ -320,10 +320,13 @@ vocabulario:
         termino: track_id
         mono: true
         definicion: >
-          Identidad de una persona a lo largo del tiempo. Se produce con un
-          seguidor por solapamiento de cajas y es lo que habilita la
-          granularidad por sujeto. No hay métricas de seguimiento: quedaron
-          fuera de alcance declaradas.
+          Identidad de una persona a lo largo del tiempo. La produce el
+          asociador de la plataforma, BoT-SORT, sin re-identificación ni
+          compensación de cámara: predice el movimiento de cada persona y la
+          empareja por solapamiento de cajas. No le da una identidad a quien el
+          detector ve con poca confianza, y a esa persona no se la juzga por
+          sujeto. Es lo que habilita la granularidad por sujeto. No se midió
+          con métricas de seguimiento: quedaron fuera de alcance declaradas.
       - id: result_id
         termino: result_id
         mono: true
@@ -563,9 +566,10 @@ vocabulario:
         nivel: B
         result_ids: [clip_bench/i2_gdinotiny560_v2short_subject_internet]
         definicion: >
-          Obra real no guionada, por sujeto. El par de I1. Acá el seguidor
-          fragmenta identidades en multitud, y eso explica su precision. En la
-          campaña final, ALR-08.
+          Obra real no guionada, por sujeto. El par de I1. Acá el seguidor de
+          la primera versión fragmenta identidades en multitud, y eso explica
+          su precision. En la campaña final, ALR-08, con el asociador de la
+          plataforma.
       - id: NA1
         termino: NA1
         nivel: A

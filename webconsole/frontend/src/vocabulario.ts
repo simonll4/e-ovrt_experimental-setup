@@ -126,7 +126,14 @@ export function nombreDeModo(modo: { id: string; nombre: string }): string {
 const LECTURA: Record<string, string> = { sujeto: 'por sujeto', casco: 'solo casco', chaleco: 'solo chaleco', combinada: 'combinada' }
 /** Lecturas que no se arman por partes: el nombre entero dicho en llano (ALR-06 relee las mismas detecciones
  *  con las reglas de ausencia del EPP). */
-const LECTURA_ENTERA: Record<string, string> = { eind_mismo_caption: 'estrategia indirecta, mismas detecciones' }
+const LECTURA_ENTERA: Record<string, string> = {
+  eind_mismo_caption: 'estrategia indirecta, mismas detecciones',
+  // Enmienda del asociador (ADR-021): las mismas detecciones leídas con otro asociador o con otra exigencia.
+  asociador_anterior: 'asociador de la primera versión',
+  bytetrack: 'ByteTrack',
+  asociador_anterior_persona_070: 'asociador de la primera versión, sin juzgar a la persona vista con menos de 0,70 de confianza',
+  escena_persona_070: 'por escena, sin juzgar a la persona vista con menos de 0,70 de confianza',
+}
 export const nombreLectura = (nombre: string): string =>
   LECTURA_ENTERA[nombre] ?? nombre.split('_').map((t) => LECTURA[t] ?? t).join(', ')
 
