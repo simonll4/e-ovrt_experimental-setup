@@ -116,7 +116,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva: YOLOE-26s sobre los 34 clips del rodaje. Por escena no cambia: F1 0,374, 17 de 33 episodios, 41 falsas alarmas en clips con episodios y 7 en los clips sin infraccion. Por sujeto, releida con BoT-SORT: F1 0,495, 23 de 33, con 37 y 8; con el asociador anterior daba 0,525, 26 de 33, con 40 y 8 (queda en enmiendas/). Con este perfil BoT-SORT no mejora la lectura por sujeto: acierta 3 episodios menos. Los otros perfiles, por sujeto con BoT-SORT: Grounding DINO tiny 0,955 (ALR-02), base 0,882 (ALR-03) y YOLOE-26x 0,421 (ALR-15). El pronostico (por debajo de tiny) se cumple en las dos lecturas.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:42+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 145 §5, A4): YOLOE nunca corrió sobre el banco de clips. Se compara con ALR-01 (el campeón: F1 0,841 por escena) y ALR-03 (GDINO base: 0,676), y por sujeto con ALR-02 (0,899).\n",

@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva: YOLOE-26s sobre los 13 clips de obra real. Por escena no cambia: 23 falsas alarmas en los 11 clips sin infraccion (Grounding DINO tiny, ALR-07: 26), sobre un piso de 22. Por sujeto, releida con BoT-SORT: 223 (CR-01 117, CR-02 106) y 2 de 2 episodios; con el asociador anterior daba 375 (queda en enmiendas/). Grounding DINO tiny con BoT-SORT (ALR-08): 137 (CR-01 40, CR-02 97). El pronostico (mas falsas alarmas que tiny) se cumple por sujeto y FALLA por escena, donde la cifra no ordena. Lo que sube frente a tiny es CR-01 (117 contra 40); CR-02 queda cerca (106 contra 97), y el pronostico daba como causa el chaleco. Cuantas personas quedan sin juzgar con BoT-SORT se midio solo con tiny (SEG-01).",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:43+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 145 §5, A4): YOLOE nunca corrió sobre obra real. Se compara con ALR-07/ALR-08 (el campeón) y con ALR-09/ALR-10 (resolución y umbral de caja).\n",

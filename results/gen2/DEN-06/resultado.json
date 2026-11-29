@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "identico",
+      "motivo": "Coincide campo por campo con la medicion de desarrollo (referencias.json del doc 148), en la lectura principal y en las dos variantes; verificado el 2026-11-29 sobre ff00012. A 1,15 fps, por sujeto con BoT-SORT: F1 0,700, 21 de 33 episodios y 6 falsas alarmas. Asociador anterior: 0,677, 21 de 33 y 8, lo que esta prueba dio antes de la enmienda. Por escena sin juzgar a la persona vista con menos de 0,70 de confianza: 0,635, 20 de 33 y 10. Por escena (DEN-05): 0,615. Las diferencias y sus intervalos estan en DEN-07.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:39+00:00"
+    },
     "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (DEN-06, principal): esta misma lectura en la PC de desarrollo, sobre las detecciones de DEN-05 de la Victus. No es evidencia: es lo que la Victus tiene que reproducir.\n",
     "propuesto": "identico",
     "motivo": "los 12 campos coinciden con la generación 1",

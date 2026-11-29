@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "identico",
+      "motivo": "Coincide campo por campo con la medicion de desarrollo (referencias.json del doc 148), en la lectura principal y en las tres variantes; verificado el 2026-11-29 sobre ff00012. Por sujeto con BoT-SORT: 137 falsas alarmas en los 11 clips sin infraccion (CR-01 40, CR-02 97) y 1 de 2 episodios: se pierde el de v04_c01. Asociador anterior: 323 y 2 de 2, lo que esta prueba dio antes de la enmienda (queda en ALR-08.descartada-2026-11-25T193442+0000). ByteTrack: 176. Asociador anterior sin juzgar a la persona vista con menos de 0,70 de confianza: 74. La baja va con su costo: BoT-SORT deja sin identidad, y por lo tanto sin juzgar, al 43 % de las detecciones de persona de obra real (SEG-01). Las causas de las 137 estan en ERR-01.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:38+00:00"
+    },
     "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-08, principal): esta misma lectura en la PC de desarrollo, con el replay del plano de control sobre las detecciones de ALR-07 de la Victus. No es evidencia: es lo que la Victus tiene que reproducir.\n",
     "propuesto": "identico",
     "motivo": "los 12 campos coinciden con la generación 1",

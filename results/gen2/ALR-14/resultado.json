@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Analisis de sensibilidad: relee las detecciones de ALR-07 con las mismas variantes. Por escena no cambia: 23, 23 y 26 falsas alarmas en los 11 clips sin infraccion contra 26, sobre un piso de 22. Por sujeto, releidas con BoT-SORT: combinada 241, solo casco 203 y solo chaleco 175 (regla oficial, ALR-08: 137), iguales a la medicion de desarrollo; con el asociador anterior daban 509, 465 y 367 contra 323. El pronostico (mas falsas alarmas, sobre todo por la parte del casco) se cumple: la parte del casco lleva CR-01 de 40 a 106 y la del chaleco lleva CR-02 de 97 a 135. Ninguna parte deja de subir las falsas alarmas por sujeto, y en el rodaje (ALR-13) las tres empeoran: no queda una mejora para proponer.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:43+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Análisis de sensibilidad nuevo (doc 145 §5, A5). No re-infiere: relee las detecciones de ALR-07 con otras reglas (receta `reuso`, como ALR-08). Se compara con ALR-07 y ALR-08, que usan la regla oficial.\n",

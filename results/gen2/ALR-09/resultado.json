@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva (Grounding DINO tiny a 800 px, caja 0,35) sobre los 13 clips de obra real. Por escena no cambia: 27 falsas alarmas en los 11 clips sin infraccion. Por sujeto, releida con BoT-SORT: 180 (CR-01 49, CR-02 131) y 1 de 2 episodios, igual a la medicion de desarrollo; con el asociador anterior daba 309 y 2 de 2 (queda en enmiendas/). Se lee contra ALR-10 (560 px con la misma caja: 179) en ERR-02. Como en ALR-08, BoT-SORT no juzga a la persona que el detector ve con menos de 0,7 de confianza.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:42+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 137 §3.3): la generación 1 no corrió tiny a 800 px sobre obra real. Se compara contra ALR-10, no contra la generación 1. La comparación de resolución del informe (tiny 800 a 0,35 contra tiny-560 a 0,30, doc 130 R-04) estaba confundida con el umbral; acá los dos brazos tienen caja 0,35.\n",

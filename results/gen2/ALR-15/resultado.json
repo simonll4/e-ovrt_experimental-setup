@@ -116,7 +116,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva para la matriz de perfiles: YOLOE-26x sobre los 34 clips del rodaje. Por escena F1 0,356: 16 de 33 episodios, 41 falsas alarmas en clips con episodios y 6 en los clips sin infraccion. Por sujeto con BoT-SORT F1 0,421: 20 de 33, con 42 y 7. Los otros perfiles, por escena y por sujeto: Grounding DINO tiny 0,841 y 0,955; base 0,676 y 0,882; YOLOE-26s 0,374 y 0,495. El pronostico se cumple: queda por debajo de tiny, y en CR-02 no mejora a YOLOE-26s (por escena acierta entre 0 y 2 de 7 episodios, con 29 falsas alarmas en clips con episodios; YOLOE-26s, entre 3 y 5, con 26). En CR-01 acierta entre 14 y 16 de 26, con 12 falsas alarmas (YOLOE-26s: entre 12 y 14, con 15; tiny: 22, con 4): algo mejor que YOLOE-26s y lejos de tiny. Los aciertos por condicion van como cota porque dos clips mezclan las dos condiciones.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:45+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con ALR-01 (Grounding DINO tiny, 0,841 por escena), ALR-03 (Grounding DINO base, 0,676) y ALR-11 (YOLOE-26s, 0,374), y por sujeto con ALR-02 y la variante sujeto de ALR-11, todas leídas con BoT-SORT.\n",

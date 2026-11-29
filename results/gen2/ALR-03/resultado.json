@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "El driver propone a_revisar por la lectura por escena, que no cambio: F1 0,676 (24 de 33 episodios, 14 falsas alarmas) contra 0,714 de la generacion 1. Es la misma cifra y el mismo motivo firmados el 2026-10-30: base-560 carga su cabeza de cajas entrenada desde ese dia (doc 134 13.10 y 13.11) y la generacion 1 corria sin ella. El pre-registro lo esperaba, pero le falta la clave gen1.relacion y no se toca porque ya corrio. La enmienda suma la lectura por sujeto con BoT-SORT: F1 0,882, 30 de 33 y 5 falsas alarmas, igual a la medicion de desarrollo (referencias.json del doc 148). Grounding DINO tiny, por sujeto (ALR-02): 0,955.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:41+00:00"
+    },
     "referencia": "docs/operacion/datos/134-piloto-gt02-sensibilidad-bordes/gt02_todas_gt_corregido.json (T2)",
     "propuesto": "a_revisar",
     "motivo": "difiere de la generación 1 y el pre-registro no declara una causa: lo revisa una persona",

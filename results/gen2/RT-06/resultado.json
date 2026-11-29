@@ -354,6 +354,11 @@
     "motivo": "En julio la cámara IP solo GRABÓ: 9 tomas (P1-a, P1-b, P1-c ×2, P2-a, P4-a, P5-a, P7-b, P9-a) a 15 fps y con bitrate bajo (caveat del doc 71). No corrió en vivo por la plataforma, así que no hay una cifra de julio con la que comparar 1:1. Acá corre en vivo, en la plataforma en contenedores, en otra máquina y con los dos streams de la cámara (el secundario, 768×432 a 10 fps, y el principal, 1920×1080 a 15).\n",
     "referencia": "operacion/71",
     "diferencias": {},
-    "confirmado": null
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Las 8 tomas validas con la camara IP (stream secundario 6, principal 2), releidas por sujeto con BoT-SORT. Por sujeto dan lo mismo que con el asociador anterior y que por escena: 5 de 6 y 2 de 2 como el guion. Lo demas no cambia y vale el motivo firmado el 2026-11-12: en julio la camara IP solo grabo y ahora corrio en vivo por la plataforma; la toma que no siguio el guion es E5 (P5, dos personas muy juntas, secundario), con 2 alertas antes de la accion; una toma descartada por causa fisica.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:44+00:00"
+    }
   }
 }

@@ -63,7 +63,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Figuras nuevas, rehechas con las alertas por sujeto de BoT-SORT: no hay cifra anterior con la que comparar. Rodaje: 7 de acierto, 9 de falsa alarma y 5 de episodio perdido. Obra real: 1 de acierto, 1 de episodio perdido y los 20 cuadros de la muestra de ERR-01 para la revision ciega. Los cuadros quedan fuera de git (defensa/figuras/VIS-01); en git va solo el indice.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:41+00:00"
+    },
     "propuesto": "otra_combinacion",
     "referencia": null,
     "motivo": "figuras nuevas de la generación 2: no hay cifra de la generación 1 que comparar",

@@ -254,7 +254,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "identico",
+      "motivo": "Coincide con la medicion de desarrollo (referencias.json del doc 148) en los 30 campos: 3 asociadores, 2 bancos y 5 medidas; verificado el 2026-11-29 sobre ff00012. Obra real: BoT-SORT asigna 2,06 identidades por persona anotada y deja sin identidad al 43,4 % de las detecciones de persona (cobertura 0,652); el asociador anterior, 7,35 y 0,0 % (0,843); ByteTrack deja sin identidad al 33,6 % (0,722). Rodaje: 1,16 y 2,2 % con BoT-SORT; 1,67 y 0,0 % con el anterior. Cambios de identidad en obra real: 162 con BoT-SORT contra 2.012 con el anterior. No es MOTA, IDF1 ni HOTA: se mide solo sobre las personas anotadas.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:40+00:00"
+    },
     "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (seg): este mismo código (`tools/evidencia/familias/errores.py`) en la PC de desarrollo, sobre las detecciones de ALR-01 y ALR-07 de la Victus. Las cifras de `asociador_anterior.` son las que esta prueba tenía firmadas antes de la enmienda.\n",
     "propuesto": "identico",
     "motivo": "los 30 campos coinciden con la generación 1",

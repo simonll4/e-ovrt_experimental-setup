@@ -1,6 +1,6 @@
 {
   "schema": "indice.gen2.v1",
-  "generado": "2026-11-25T22:49:44+00:00",
+  "generado": "2026-11-29T21:19:01+00:00",
   "pruebas": [
     {
       "id": "GT-01",
@@ -414,8 +414,8 @@
       "estado": "completo",
       "corridas_ok": 34,
       "corridas": 34,
-      "veredicto": "a_revisar",
-      "confirmado": false,
+      "veredicto": "otra_combinacion",
+      "confirmado": true,
       "titulo": "Alerta por episodio, escena, gdino-base-560 (T2)",
       "informe": [
         "Tabla 53",
@@ -847,7 +847,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra real a 800 px: gdino-tiny con caja 0,35, escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -956,7 +956,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Alerta por episodio con YOLOE-26s (rodaje), escena y sujeto",
       "informe": [
         "Tabla 53",
@@ -1066,7 +1066,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra real con YOLOE-26s (13 clips de internet), escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -1949,7 +1949,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Alerta por episodio, por sujeto: el rodaje con el asociador de la plataforma (BoT-SORT) y sus contrastes",
       "informe": [
         "Tabla 53",
@@ -2165,7 +2165,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra real por sujeto: los 13 clips con el asociador de la plataforma (BoT-SORT) y sus contrastes",
       "informe": [
         "§17.5.4",
@@ -2273,7 +2273,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra real a 560 px con caja 0,35 (el campeón re-umbralado), escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -2382,7 +2382,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Sensibilidad de la regla a sus umbrales de EPP: rodaje, escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -2491,7 +2491,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Sensibilidad de la regla a sus umbrales de EPP: obra real, escena y sujeto",
       "informe": [
         "§17.5.4",
@@ -2600,7 +2600,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 7 cuadros (4,29 fps; R2)",
       "informe": [
         "Tabla 54",
@@ -2708,7 +2708,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 15 cuadros (2,00 fps; R4)",
       "informe": [
         "Tabla 54",
@@ -2816,7 +2816,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Densidad de evidencia: por sujeto con BoT-SORT, 1 de cada 26 cuadros (1,15 fps; R6)",
       "informe": [
         "Tabla 54",
@@ -2924,7 +2924,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Lo que aporta la identidad y lo que cuesta la densidad, con remuestreo pareado por clip",
       "informe": [
         "Tabla 54 (fila «Identidad», F-96.4)",
@@ -3377,7 +3377,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "¿La resolución explica las falsas alarmas? Anatomía a 560 px contra 800 px (caja 0,35)",
       "informe": [
         "§17.5.4",
@@ -3542,7 +3542,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Sensibilidad de cada conclusión a los bordes de la referencia",
       "informe": [
         "§17.5.7 (limitaciones)"
@@ -3716,7 +3716,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Fragmentación de identidad del asociador de la plataforma (BoT-SORT) y de sus contrastes (47 clips)",
       "informe": [
         "§17.5.7",
@@ -3950,7 +3950,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Cuadros anotados: aciertos y fallos del rodaje y de obra real",
       "informe": [
         "§17.5.4",
@@ -4148,7 +4148,7 @@
       "corridas_ok": 2,
       "corridas": 2,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Lectura por sujeto en vivo: 0 pérdidas y paridad vivo ↔ relectura con BoT-SORT",
       "informe": [
         "§17.5.5",
@@ -4246,7 +4246,7 @@
       "corridas_ok": 23,
       "corridas": 23,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra simulada en vivo: el rodaje repetido en la plataforma en contenedores",
       "informe": [
         "Tabla 54",
@@ -4429,7 +4429,7 @@
       "corridas_ok": 9,
       "corridas": 9,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra simulada en vivo con la cámara IP (RTSP): el subset de comparación del guion",
       "informe": [
         "Tabla 54",
@@ -4595,7 +4595,7 @@
       "corridas_ok": 9,
       "corridas": 9,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra simulada en vivo con otro chaleco: amarillo y sin bandas reflectantes",
       "informe": [
         "Tabla 54",
@@ -4697,7 +4697,7 @@
       "corridas_ok": 6,
       "corridas": 6,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "El chaleco amarillo sin bandas reflectantes, con la cámara IP (RTSP)",
       "informe": [
         "Tabla 54",
@@ -4993,7 +4993,7 @@
       "corridas_ok": 34,
       "corridas": 34,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Alerta por episodio con YOLOE-26x (rodaje), escena y sujeto",
       "informe": [
         "Tabla 53",
@@ -5103,7 +5103,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra real con YOLOE-26x (13 clips de internet), escena y sujeto",
       "informe": [
         "§17.5.1",
@@ -5213,7 +5213,7 @@
       "corridas_ok": 13,
       "corridas": 13,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Obra real con gdino-base-560 (13 clips de internet), escena y sujeto",
       "informe": [
         "§17.5.1",
@@ -5323,7 +5323,7 @@
       "corridas_ok": 5,
       "corridas": 5,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Clase nueva sin entrenar con YOLOE-26x: machinery en obra y máquinas en MOCS",
       "informe": [
         "Tabla 51 (extensibilidad)",
@@ -5377,7 +5377,7 @@
       "corridas_ok": 4,
       "corridas": 4,
       "veredicto": "otra_combinacion",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Percepción sobre bench_v3: yoloe-26s (contraste)",
       "informe": [
         "Tabla 51",

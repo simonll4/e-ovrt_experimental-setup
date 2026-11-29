@@ -40,7 +40,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "identico",
+      "motivo": "Cumple el criterio pre-registrado: paridad si y 0 eventos perdidos en el bus. El clip a_p7_c03 (dos personas que se cruzan), corrido en vivo por el bus y leido por sujeto con BoT-SORT, y su relectura sobre las mismas detecciones dan los mismos 159 eventos de patron y las mismas 2 alertas, sobre 2 sujetos. Son las cifras del ensayo de desarrollo (159 y 2). Releer por sujeto una toma en vivo vale como haberla leido por sujeto en vivo: es la base de las relecturas de RT-04, RT-06, RT-07 y RT-08. No mide la latencia de la lectura por sujeto.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:45+00:00"
+    },
     "referencia": "El criterio es el de RT-02 (doc 37: eventos y alertas idénticos salvo los identificadores de corrida, y 0 pérdidas). El asociador es determinista y procesa en orden de llegada, así que la paridad tiene que darse.\n",
     "propuesto": "identico",
     "motivo": "los 2 campos coinciden con la generación 1",

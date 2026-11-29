@@ -30,9 +30,10 @@ también se regeneran. Las pruebas en vivo (`RT-03…RT-09`) corrieron en dos jo
 Tres quedaron parciales, firmadas con el motivo de lo que falta (`RT-03`, `RT-05` y `RT-09`; ver
 `veredicto.confirmado.faltante` en su `resultado.json`).
 
-El catálogo tiene 55. Hasta el 2026-11-13 eran 49, y las 49 tienen carpeta acá con su veredicto confirmado. Faltan correr
-`RT-10` (enmienda del asociador, 2026-11-23) y las cinco de la fase `F8` (`IMG-05`, `ALR-15…ALR-17` y `EXT-02`, la matriz de
-perfiles por escenario, 2026-11-24). `ALR-11…ALR-14` se pre-registraron el
+El catálogo tiene 55, y las 55 tienen carpeta acá. El 2026-11-25 corrieron `RT-10` y las cinco de la fase `F8`
+(`IMG-05`, `ALR-15…ALR-17` y `EXT-02`, la matriz de perfiles por escenario), y se releyeron por sujeto 22 pruebas con el
+asociador de la plataforma, BoT-SORT (enmienda del 2026-11-23). Esas 28 se firmaron el 2026-11-29, menos `ERR-01`, que
+espera su revisión a ciegas: 54 de 55 con veredicto confirmado. `ALR-11…ALR-14` se pre-registraron el
 2026-11-12, después de las jornadas (YOLOE-26s en los bancos de clips y la sensibilidad de la regla a sus umbrales),
 corrieron ese mismo día y se firmaron el 2026-11-13. El 2026-11-12 también se corrigió la cifra de cuadros por segundo
 de las pruebas en vivo: ahora se mide entre el primer y el último cuadro, y la anterior (sobre la duración entera de la
@@ -42,8 +43,9 @@ corrida, que incluye abrir y cerrar la cámara) queda al lado como `fps_sobre_du
 
 | Carpeta | Qué es |
 |---|---|
-| `PLAT-01.hasta-F6`, `PLAT-01.cierre-F6`, `PLAT-01.F7-jornada-1`, `PLAT-01.hasta-etapa-5`, `PLAT-01.etapa-6`, `PLAT-01.cierre-11-18` | versiones anteriores de `PLAT-01`, guardadas antes de volver a correrla: la consola se reconstruyó entre fases y, después de la campaña, con cada etapa de la consola de evidencia y con la revisión del 2026-11-19. La vigente es `PLAT-01/` |
-| `INT-03.descartada-<fecha>` | la carpeta que el driver archiva cuando una prueba se vuelve a correr con `--forzar` porque su pre-registro cambió (acá, la huella de GDINO base pasó a la de la fuente). Queda como constancia y no cuenta en el índice |
+| `PLAT-01.hasta-F6`, `PLAT-01.cierre-F6`, `PLAT-01.F7-jornada-1`, `PLAT-01.hasta-etapa-5`, `PLAT-01.etapa-6`, `PLAT-01.cierre-11-18` | versiones anteriores de `PLAT-01`, guardadas antes de volver a correrla: la consola se reconstruyó entre fases y, después de la campaña, con cada etapa de la consola de evidencia y con la revisión del 2026-11-19. `PLAT-01.cierre-11-18` se restauró de git (`818ec99`) el 2026-11-29: el 2026-11-25 se volvió a registrar la plataforma sin copiarla antes. La vigente es `PLAT-01/`, el registro del 2026-11-25, hecho antes de correr la enmienda del asociador |
+| `<ID>.descartada-<fecha>` | la carpeta que el driver archiva cuando una prueba se vuelve a correr con `--forzar` porque su pre-registro cambió. Queda como constancia y no cuenta en el índice. Hay doce: `INT-03` (la huella de GDINO base pasó a la de la fuente) y las once de la enmienda del asociador, del 2026-11-25 (`ALR-02`, `ALR-08`, `DEN-02`, `DEN-04`, `DEN-06`, `DEN-07`, `SEG-01`, `ERR-01`, `ERR-02`, `GT-02` y `VIS-01`), con el resultado firmado antes, leído con el asociador de la primera versión |
+| `<ID>/enmiendas/<fecha>/` | lo mismo para una prueba releída con `--enmienda`: el resultado firmado antes y las relecturas por sujeto que se reemplazaron. La lectura por escena de esa prueba no cambia. Son once: `ALR-03`, `ALR-09…ALR-14`, `RT-04`, `RT-06`, `RT-07` y `RT-08` |
 | `_calibraciones/` | las calibraciones de encuadre de las pruebas en vivo, una por sesión de calibración |
 | `_registro/` | los logs de las campañas y la constancia de `limpiar-rutas` |
 

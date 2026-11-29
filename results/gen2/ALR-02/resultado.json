@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "identico",
+      "motivo": "Coincide campo por campo con la medicion de desarrollo (docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json), en la lectura principal y en las cuatro variantes; verificado el 2026-11-29 sobre el commit ff00012. Por sujeto con BoT-SORT: F1 0,955, 32 de 33 episodios y 2 falsas alarmas. Asociador anterior: 0,899, 31 de 33 y 5, lo que esta prueba dio antes de la enmienda (queda en ALR-02.descartada-2026-11-25T192448+0000). ByteTrack: 0,955. Asociador anterior sin juzgar a la persona vista con menos de 0,70 de confianza: 0,955, igual que BoT-SORT, asi que la mejora en el rodaje es de juzgabilidad y no de asociacion. Por escena con esa misma exigencia: 0,882, 30 de 33 y 5.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:38+00:00"
+    },
     "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (ALR-02, principal): esta misma lectura en la PC de desarrollo, con el replay del plano de control sobre las detecciones de ALR-01 de la Victus. No es evidencia: es lo que la Victus tiene que reproducir.\n",
     "propuesto": "identico",
     "motivo": "los 12 campos coinciden con la generación 1",

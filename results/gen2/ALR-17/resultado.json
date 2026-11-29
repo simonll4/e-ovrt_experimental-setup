@@ -116,7 +116,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva para la matriz de perfiles: Grounding DINO base sobre los 13 clips de obra real. Por sujeto con BoT-SORT: 108 falsas alarmas en los 11 clips sin infraccion (CR-01 23, CR-02 85) y 1 de 2 episodios. Grounding DINO tiny (ALR-08): 137 (CR-01 40, CR-02 97). El pronostico (mas falsas alarmas de CR-01 que tiny) FALLA por sujeto: 23 contra 40. Por escena da 29 (CR-01 18, CR-02 11) contra 26 de tiny (15 y 11): ahi CR-01 si sube, y los 11 clips disparan las dos condiciones. La cifra por sujeto no dice que base alerte mejor: BoT-SORT no juzga a la persona vista con menos de 0,7 de confianza, y cuantas quedan sin juzgar con base no se midio (SEG-01 lo mide solo con tiny).",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:46+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con ALR-07/ALR-08 (Grounding DINO tiny), ALR-12 (YOLOE-26s) y ALR-16 (YOLOE-26x), por sujeto con BoT-SORT.\n",

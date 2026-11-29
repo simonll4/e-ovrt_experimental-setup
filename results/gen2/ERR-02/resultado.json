@@ -477,7 +477,12 @@
     }
   },
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva, releida con BoT-SORT: 179 falsas alarmas por sujeto a 560 px (ALR-10) y 180 a 800 px (ALR-09), con caja 0,35; igual a la medicion de desarrollo en los 23 campos. La lectura fijada de antemano (la resolucion pesa si a 800 px bajan las de EPP no detectado en personas de menos de 120 px de alto, sin que suban las de sin persona) NO se cumple: en esas bandas suben de 7 a 12, y las de sin persona pasan de 3 a 2. En total, EPP no detectado sube de 78 a 90 e intermitente baja de 91 a 73. Con el asociador anterior daba 355 y 309 y la lectura se cumplia con efecto chico (48 a 42); queda en ERR-02.descartada-2026-11-25T201941+0000. A igual caja, la resolucion no cambia el total por sujeto.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:41+00:00"
+    },
     "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (err, ERR-02), medición de desarrollo del 2026-11-23 con BoT-SORT",
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 137 §3.3): depende de ALR-09 y ALR-10, que tampoco corrieron en la generación 1.",

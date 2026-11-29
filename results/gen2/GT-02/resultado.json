@@ -147,7 +147,12 @@
     "C8_I1_FPneg<I2_FPneg": true
   },
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Corre sobre las alertas de la generacion 2, con las lecturas por sujeto ya con BoT-SORT. El arnes reproduce sin perturbar las 14 series (V1 ok en las 14) y las 12 conclusiones se sostienen. Con los bordes movidos hasta 0,5 s, 10 de las 12 se sostienen en el 100 % de las referencias simuladas; C7 T1 mayor o igual que R1, en el 98,2 %, y C7 R1 mayor que R3, en el 73,1 %. Frente al resultado firmado el 2026-10-31 cambian solo las que usan una lectura por sujeto. C1 (por sujeto mayor que por escena) pasa de 91,7 % a 100,0 % con 0,5 s, de 76,7 % a 99,3 % con 1 s y de 65,0 % a 94,9 % con 2 s. C6 sube o queda igual, salvo R6 mayor que R5 con 2 s, que pasa de 100,0 % a 99,5 %.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:40+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "El piloto 134 corrió sobre las alertas de la generación 1; acá corre sobre las de la generación 2. Mismo arnés, misma semilla y mismo número de réplicas.\n",

@@ -1,2 +1,3 @@
 [2026-11-25T20:31:12+00:00] --forzar: la carpeta anterior se archivó en VIS-01.descartada-2026-11-25T203112+0000
 [2026-11-25T20:31:13+00:00] python -m tools.evidencia correr VIS-01 --forzar
+[2026-11-29T21:00:41+00:00] veredicto confirmado: otra_combinacion (equipo E-OVRT-VDP): Figuras nuevas, rehechas con las alertas por sujeto de BoT-SORT: no hay cifra anterior con la que comparar. Rodaje: 7 de acierto, 9 de falsa alarma y 5 de episodio perdido. Obra real: 1 de acierto, 1 de episodio perdido y los 20 cuadros de la muestra de ERR-01 para la revision ciega. Los cuadros quedan fuera de git (defensa/figuras/VIS-01); en git va solo el indice.

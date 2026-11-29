@@ -345,6 +345,11 @@
     "motivo": "En julio la cámara IP solo grabó (9 tomas a 15 fps, bitrate bajo) y nunca corrió en vivo por la plataforma; además, los chalecos eran reflectantes. No hay una cifra de julio con la que comparar 1:1.\n",
     "referencia": "operacion/71",
     "diferencias": {},
-    "confirmado": null
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Las 6 tomas con el chaleco amarillo sin bandas y la camara IP, releidas por sujeto con BoT-SORT. Por sujeto dan lo mismo que con el asociador anterior y que por escena: 2 de 4 en el stream secundario y 1 de 2 en el principal como el guion. Lo demas no cambia y vale el motivo firmado el 2026-11-07: P1 3 de 3 como el guion y P2 0 de 3 por el chaleco falso; CR-01 como el guion en 6 de 6. Sin par en julio (doc 140).",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:44+00:00"
+    }
   }
 }

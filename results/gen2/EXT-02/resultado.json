@@ -110,7 +110,12 @@
     }
   },
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva para la matriz de perfiles: las clases, el prompt set y las imagenes de EXT-01, con YOLOE-26x. La clase nueva sale sin entrenar: machinery AP50 0,241 en obra (99 anotadas, 34 detecciones, 28 correctas; Grounding DINO tiny, EXT-01: 0,662). vehicle da 0,091 con machinery en el texto y 0,091 sin el: no se repite la interferencia de EXT-01 (0,000 con y 0,026 sin), pero la clase casi no se detecta (6 correctas de 76 anotadas). person contra Worker de MOCS: 0,706 (tiny: 0,610). No habia pronostico de valor.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:46+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con EXT-01 (Grounding DINO tiny: machinery AP50 0,662; vehicle 0,000 con machinery en el caption y 0,026 sin él; person contra Worker de MOCS 0,610).\n",

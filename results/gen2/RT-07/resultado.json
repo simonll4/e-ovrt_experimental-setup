@@ -290,6 +290,11 @@
     "motivo": "En julio las tomas en vivo y las grabadas usaron chalecos reflectantes. Con este chaleco no hay ninguna medición previa: no hay una cifra de julio con la que comparar 1:1. Antecedente: con ropa clara, estampada o con franjas, Grounding DINO marca un `vest` falso que apaga CR-02 (F-RT1; doc 133 §5.7), así que el aspecto de la prenda pesa en lo que el modelo llama chaleco.\n",
     "referencia": "operacion/71",
     "diferencias": {},
-    "confirmado": null
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Las 9 tomas con el chaleco amarillo sin bandas (OAK-D), releidas por sujeto con BoT-SORT. Por sujeto dan lo mismo que con el asociador anterior y que por escena: 2 de 9 como el guion. Lo demas no cambia y vale el motivo firmado el 2026-11-07: puesto, el chaleco se reconoce (P1 2 de 2); al sacarlo, CR-02 alerto en 0 de 7 por el chaleco falso sobre la remera negra; CR-01 como el guion en 9 de 9. Sin par en julio (doc 140).",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:44+00:00"
+    }
   }
 }

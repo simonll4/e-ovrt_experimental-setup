@@ -116,7 +116,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva para la matriz de perfiles: YOLOE-26x sobre los 13 clips de obra real. Por sujeto con BoT-SORT: 253 falsas alarmas en los 11 clips sin infraccion (CR-01 103, CR-02 150) y 1 de 2 episodios. Grounding DINO tiny (ALR-08): 137; YOLOE-26s (ALR-12): 223. El pronostico (mas que tiny, como YOLOE-26s) se cumple. Por escena: 23, cerca del piso; el pronostico decia que los 11 clips disparan las dos condiciones y lo hacen 10: v04_c02 no dispara CR-01. Cuantas personas quedan sin juzgar con BoT-SORT se midio solo con tiny (SEG-01).",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:45+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva para la matriz de perfiles (doc 149 §4.4). Se compara con ALR-07/ALR-08 (Grounding DINO tiny) y ALR-12 (YOLOE-26s), por sujeto con BoT-SORT.\n",

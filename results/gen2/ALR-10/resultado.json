@@ -115,7 +115,12 @@
     }
   ],
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "otra_combinacion",
+      "motivo": "Combinacion nueva (las detecciones de ALR-07 filtradas a caja 0,35, 560 px). Por escena no cambia: 25 falsas alarmas en los 11 clips sin infraccion, contra 26 de ALR-07. Por sujeto, releida con BoT-SORT: 179 (CR-01 54, CR-02 125) y 1 de 2 episodios, igual a la medicion de desarrollo; con el asociador anterior daba 355 y 2 de 2 (queda en enmiendas/). La prediccion del pre-registro (menos falsas alarmas que ALR-07 y ALR-08) se cumple por escena y FALLA por sujeto, tambien con BoT-SORT: 179 contra 137 de ALR-08. Subir el umbral de caja no baja las falsas alarmas por sujeto. Se lee contra ALR-09 en ERR-02.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T21:00:42+00:00"
+    },
     "referencia": null,
     "propuesto": "otra_combinacion",
     "motivo": "Combinación nueva (doc 137 §3.3). No re-infiere: filtra las detecciones de ALR-07 a puntaje > 0,35 (`clips.reumbralar`). Es exacto para GDINO porque el adaptador aplica el umbral en el post-proceso de transformers ANTES del NMS por clase, y una caja de puntaje menor nunca suprime a una mayor. Salvedad declarada: el puntaje se guarda con 4 decimales; las cajas con puntaje exactamente 0,3500 quedan afuera y se cuentan en el summary de cada clip.\n",
