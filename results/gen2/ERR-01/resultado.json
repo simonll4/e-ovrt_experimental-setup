@@ -512,7 +512,12 @@
     }
   },
   "veredicto": {
-    "confirmado": null,
+    "confirmado": {
+      "valor": "identico",
+      "motivo": "Coincide con la medicion de desarrollo (referencias.json del doc 148) en los 23 campos; verificado el 2026-11-29. Con BoT-SORT, 137 falsas alarmas por sujeto en los 11 clips sin infraccion: EPP visto de a ratos 77, EPP no detectado 49, atributo no observable 6, sin persona en la referencia 2, persona parcial 1, EPP fuera de la region 1, falta real breve o fuera de episodio 1 y disputado 0; 38 de ellas sobran por fragmentacion de identidad. Con el asociador anterior, 323: 85, 109, 21, 84, 15, 0, 1 y 8; 93 por fragmentacion (lo que esta prueba dio antes de la enmienda, en ERR-01.descartada-2026-11-25T201829+0000). La identidad de la plataforma coincide con la reconstruida en todas las alertas. Revision ciega de 20 cuadros, asistida por IA y validada por una persona, hecha en la PC de desarrollo (doc 134 13.26): acuerdo 0,750, kappa 0,561, 0 cambios de la persona. Las 11 alertas de la muestra con causa de EPP presente coinciden; de las 3 sin persona en la referencia, la persona vio una persona en 2.",
+      "quien": "equipo E-OVRT-VDP",
+      "fecha": "2026-11-29T23:05:28+00:00"
+    },
     "referencia": "docs/operacion/datos/148-tracker-propio-vs-bytetrack/referencias.json (err, ERR-01): este mismo código (`tools/evidencia/familias/errores.py`) en la PC de desarrollo, sobre las alertas y la traza de la medición de desarrollo. Las cifras de `asociador_anterior.` son las que esta prueba tenía firmadas antes de la enmienda.\n",
     "propuesto": "identico",
     "motivo": "los 23 campos coinciden con la generación 1",

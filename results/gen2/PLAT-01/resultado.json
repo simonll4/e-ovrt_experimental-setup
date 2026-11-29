@@ -105,9 +105,9 @@
     "motivo": "todas las huellas coinciden",
     "confirmado": {
       "valor": "identico",
-      "motivo": "Registro del 2026-11-25, hecho antes de correr la enmienda del asociador y la fase F8 (doc 134 13.24 y 13.25): es la plataforma con que corrieron esas 28 pruebas. Las imagenes del plano de control y de la consola se reconstruyeron ese dia, desde 59e363f (BoT-SORT, ADR-021) y 818ec99; las de deteccion y de distribucion no cambiaron. El cliente de Docker paso de 29.9.3 a 29.10.1; el servidor sigue en 29.8.0. Infraestructura declarada sin cambios: todas las huellas coinciden. El registro anterior (2026-11-18) no se copio antes de volver a correr y se restauro de git (818ec99) en PLAT-01.cierre-11-18.",
+      "motivo": "Registro del 2026-11-29, con la consola reconstruida desde 365612c: la matriz de perfiles completa, la lectura por sujeto con BoT-SORT y el modelo de cada prueba tomado de sus corridas. Solo cambia la imagen de la consola; las del plano de control, de deteccion y de distribucion son las del registro anterior. Infraestructura declarada sin cambios: todas las huellas coinciden. El registro anterior (2026-11-25), el de la plataforma con que corrieron la enmienda del asociador y la fase F8, queda en PLAT-01.enmienda-11-25 con su firma.",
       "quien": "equipo E-OVRT-VDP",
-      "fecha": "2026-11-29T21:19:01+00:00"
+      "fecha": "2026-11-29T23:05:28+00:00"
     },
     "diferencias": {}
   }

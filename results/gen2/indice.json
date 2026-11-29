@@ -1,6 +1,6 @@
 {
   "schema": "indice.gen2.v1",
-  "generado": "2026-11-29T22:43:20+00:00",
+  "generado": "2026-11-29T23:05:29+00:00",
   "pruebas": [
     {
       "id": "GT-01",
@@ -3212,7 +3212,7 @@
       "corridas_ok": 0,
       "corridas": 0,
       "veredicto": "identico",
-      "confirmado": false,
+      "confirmado": true,
       "titulo": "Anatomía de las falsas alarmas por sujeto en obra real, con BoT-SORT y con el asociador anterior",
       "informe": [
         "§17.5.4",
