@@ -257,6 +257,34 @@ describe('Detalle de una prueba (/resultados/:id)', () => {
     expect(screen.getByRole('link', { name: 'PLAT-01' }).getAttribute('href')).toBe('/resultados/PLAT-01')
   })
 
+  it('el modelo que muestra una prueba es el de sus corridas, no el de la foto del entorno', async () => {
+    // `entorno.json` se graba antes de activar el modelo de la prueba: en ALR-17 trae el de la prueba anterior.
+    const detalle = completa({
+      id: 'ALR-17',
+      entorno: { modo: 'docker', gpu: 'RTX 4060', host: { nombre: 'x' }, modelo_cargado: { model: { ref: 'yoloe/yoloe-26x' } } },
+      modelo_de_la_prueba: { ref: 'grounding-dino/gdino-base-560', origen: 'corridas' },
+    })
+    http((u) => (u.pathname === '/api/gen2/pruebas/ALR-17' ? json(detalle) : undefined))
+    montarPrueba('ALR-17')
+    expect(await screen.findByText('grounding-dino/gdino-base-560')).toBeTruthy()
+    expect(screen.getByText('Modelo de la prueba')).toBeTruthy()
+    expect(screen.queryByText('yoloe/yoloe-26x')).toBeNull()
+    expect(screen.queryByText('Modelo cargado')).toBeNull()
+  })
+
+  it('una prueba sin modelo propio no muestra el de la foto del entorno', async () => {
+    const detalle = completa({
+      id: 'GT-01',
+      entorno: { modo: 'docker', gpu: 'RTX 4060', host: { nombre: 'x' }, modelo_cargado: { model: { ref: 'grounding-dino/gdino-tiny-560' } } },
+      modelo_de_la_prueba: null,
+    })
+    http((u) => (u.pathname === '/api/gen2/pruebas/GT-01' ? json(detalle) : undefined))
+    montarPrueba('GT-01')
+    expect(await screen.findByText('Contenedores (Docker)')).toBeTruthy()
+    expect(screen.queryByText('grounding-dino/gdino-tiny-560')).toBeNull()
+    expect(screen.queryByText(/Modelo/)).toBeNull()
+  })
+
   it('un contraste muestra por qué no se regenera y su cifra de la etapa de desarrollo, sin veredicto', async () => {
     const detalle: Gen2Detalle = {
       ...CONTRASTE,

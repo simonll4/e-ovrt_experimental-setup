@@ -264,6 +264,26 @@ class Gen2:
         gpu = plataforma.get("gpu") if isinstance(plataforma, dict) else None
         return gpu if isinstance(gpu, str) and gpu else None
 
+    @staticmethod
+    def _modelo_de_la_prueba(base: Path, datos: dict) -> dict | None:
+        """El modelo con que corrió la prueba, y de dónde sale el dato.
+
+        `entorno.json` trae el modelo que estaba cargado cuando se tomó la foto del entorno, ANTES de que
+        el programa de la campaña activara el de la prueba: en una prueba que cambia de modelo es el de
+        la prueba anterior, y mostrarlo como «el modelo» engaña. El que usaron las corridas queda en
+        `configuracion.json` (`modelo_cargado`, registrado con la instancia de la prueba ya activa). Una
+        prueba que no infiere (relee detecciones, o son tomas en vivo) no lo tiene: se muestra lo que
+        declara su pre-registro."""
+        configuracion = _leer_json(base / "configuracion.json")
+        cargado = configuracion.get("modelo_cargado") if isinstance(configuracion, dict) else None
+        ref = ((cargado or {}).get("model") or {}).get("ref") if isinstance(cargado, dict) else None
+        if isinstance(ref, str) and ref:
+            return {"ref": ref, "origen": "corridas"}
+        declarado = (datos.get("config") or {}).get("modelo") if isinstance(datos.get("config"), dict) else None
+        if isinstance(declarado, str) and declarado.strip():
+            return {"ref": declarado.strip(), "origen": "pre_registro"}
+        return None
+
     def prueba(self, pid: str) -> dict:
         if not ID_PRUEBA.match(pid):
             raise PruebaInexistente(pid)
@@ -299,6 +319,7 @@ class Gen2:
             "tomas": self._tomas(base),
             "corridas": (corridas or {}).get("corridas") if isinstance(corridas, dict) else None,
             "entorno": entorno,
+            "modelo_de_la_prueba": self._modelo_de_la_prueba(base, datos),
             "gpu_de_la_plataforma": self._gpu_de_la_plataforma(entorno),
             "plataforma": _leer_json(base / "plataforma.json"),
             "comandos": texto_comandos,

@@ -166,6 +166,47 @@ def test_la_gpu_que_falta_en_una_prueba_sale_de_la_prueba_de_plataforma(client, 
     assert client.get("/api/gen2/pruebas/ALR-01").json()["gpu_de_la_plataforma"] is None
 
 
+def test_el_modelo_de_la_prueba_es_el_de_sus_corridas_no_el_de_la_foto_del_entorno(client, repo):
+    """`entorno.json` se graba antes de activar el modelo de la prueba: en una prueba que cambia de modelo
+    trae el de la prueba anterior. El detalle ofrece el que registraron las corridas (`configuracion.json`)
+    y, si la prueba no infiere, el que declara su pre-registro."""
+    _prueba(repo, "ALR-17", config={"modelo": "grounding-dino/gdino-base-560 (560 px, caja 0,30)"})
+    carpeta = _resultado(repo, "ALR-17")
+    (carpeta / "entorno.json").write_text(json.dumps({"modelo_cargado": {"model": {"ref": "yoloe/yoloe-26x"}}}))
+    (carpeta / "configuracion.json").write_text(
+        json.dumps({"modelo_cargado": {"model": {"ref": "grounding-dino/gdino-base-560"}}}))
+    d = client.get("/api/gen2/pruebas/ALR-17").json()
+    assert d["entorno"]["modelo_cargado"]["model"]["ref"] == "yoloe/yoloe-26x"  # el archivo no se toca
+    assert d["modelo_de_la_prueba"] == {"ref": "grounding-dino/gdino-base-560", "origen": "corridas"}
+    # Una relectura no carga un modelo: vale lo que declara el pre-registro.
+    _prueba(repo, "ALR-02", config={"modelo": "grounding-dino/gdino-tiny-560 (detecciones de ALR-01)"})
+    (_resultado(repo, "ALR-02") / "configuracion.json").write_text(json.dumps({"modelo_cargado": None}))
+    assert client.get("/api/gen2/pruebas/ALR-02").json()["modelo_de_la_prueba"] == {
+        "ref": "grounding-dino/gdino-tiny-560 (detecciones de ALR-01)", "origen": "pre_registro"}
+    # Sin corridas con modelo y sin modelo declarado, no se inventa nada.
+    _prueba(repo, "GT-01")
+    _resultado(repo, "GT-01")
+    assert client.get("/api/gen2/pruebas/GT-01").json()["modelo_de_la_prueba"] is None
+
+
+def test_en_la_campania_real_el_modelo_de_cada_prueba_es_el_de_su_pre_registro():
+    """Lo que encontró la revisión del 2026-11-29: en 18 pruebas de la campaña la foto del entorno trae el
+    modelo de la prueba anterior. El de las corridas tiene que ser, en todas, el que declara el pre-registro
+    (el nombre entero: `gdino-tiny` no es `gdino-tiny-560`)."""
+    import re
+
+    g = Gen2(REPO)
+    comprobadas = 0
+    for fila in g.pruebas():
+        modelo = g.prueba(fila["id"])["modelo_de_la_prueba"]
+        declarado = (g._catalogo()[fila["id"]].get("config") or {}).get("modelo")
+        if not modelo or modelo["origen"] != "corridas" or not isinstance(declarado, str):
+            continue
+        assert re.match(re.escape(modelo["ref"]) + r"(\s|\(|$)", declarado), (fila["id"], declarado, modelo["ref"])
+        comprobadas += 1
+    assert comprobadas >= 20
+
+
 def test_detalle_de_una_prueba_sin_correr_muestra_el_catalogo(client, repo):
     _prueba(repo, "RT-03", familia="vivo")
     d = client.get("/api/gen2/pruebas/RT-03").json()

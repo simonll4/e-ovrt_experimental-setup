@@ -5,7 +5,7 @@ import { Banner, Card, Disclosure, MonoCell, PageHeader, Table, TableScroll, Tag
 import NombreCodigo, { ConCodigos } from '../components/ui/NombreCodigo'
 import { GEN1 } from '../nav'
 import { NOMBRE_DE_PRUEBA, nombreConCodigo, nombreLectura } from '../vocabulario'
-import type { Gen2Cifra, Gen2Corrida, Gen2Desglose, Gen2Detalle, Gen2Entorno } from '../types'
+import type { Gen2Cifra, Gen2Corrida, Gen2Desglose, Gen2Detalle, Gen2Entorno, Gen2ModeloDeLaPrueba } from '../types'
 import { EstadoDeLectura } from './evidencia/comun'
 import FalsasAlarmasUnaPorUna from './gen2/FalsasAlarmasUnaPorUna'
 import { CifraFila, EstadoPrueba, VEREDICTO_LABEL, Veredicto, noSeRegenera, valorTexto } from './gen2/comun'
@@ -236,11 +236,16 @@ function Tomas({ d }: { d: Gen2Detalle }) {
 
 /** Cómo corrió: el equipo, las imágenes y los commits, tal como los registró la
  *  prueba (`entorno.json`). Si la prueba no registró la GPU, se muestra la de la
- *  prueba de plataforma y se dice de dónde sale. */
-export function ComoCorrio({ entorno, titulo = 'Cómo corrió', gpuDeLaPlataforma }: {
+ *  prueba de plataforma y se dice de dónde sale.
+ *
+ *  El modelo: en una prueba se pasa `modelo` (el que usaron sus corridas, o el que declara su
+ *  pre-registro). El de `entorno.json` es el que estaba cargado cuando se tomó la foto del entorno,
+ *  antes de activar el de la prueba, y solo vale para la foto en vivo de «Plataforma». */
+export function ComoCorrio({ entorno, titulo = 'Cómo corrió', gpuDeLaPlataforma, modelo }: {
   entorno: Gen2Entorno
   titulo?: string
   gpuDeLaPlataforma?: string | null
+  modelo?: Gen2ModeloDeLaPrueba | null
 }) {
   const imagenes = Object.entries(entorno.docker?.imagenes ?? {})
   const repos = Object.entries(entorno.repos ?? {})
@@ -260,7 +265,19 @@ export function ComoCorrio({ entorno, titulo = 'Cómo corrió', gpuDeLaPlataform
           </dd>
         </div>
         <div><dt>Despliegue</dt><dd>{entorno.modo === 'docker' ? 'Contenedores (Docker)' : entorno.modo === 'nativo' ? 'Servicios nativos' : '—'}</dd></div>
-        <div><dt>Modelo cargado</dt><dd className="eo-mono">{entorno.modelo_cargado?.model?.ref ?? '—'}</dd></div>
+        {modelo === undefined ? (
+          <div><dt>Modelo cargado</dt><dd className="eo-mono">{entorno.modelo_cargado?.model?.ref ?? '—'}</dd></div>
+        ) : modelo && (
+          <div>
+            <dt>Modelo de la prueba</dt>
+            <dd>
+              <span className="eo-mono">{modelo.ref}</span>
+              <span className="eo-note--meta">
+                {modelo.origen === 'corridas' ? ' · el que tenía cargado el plano de medios al correr' : ' · según el registro previo'}
+              </span>
+            </dd>
+          </div>
+        )}
         <div><dt>Sistema</dt><dd>{entorno.host?.plataforma ?? '—'}</dd></div>
         <div><dt>Registrado</dt><dd>{entorno.fecha_utc ?? '—'}</dd></div>
       </dl>
@@ -521,7 +538,7 @@ export default function PruebaPage() {
       )}
       {d.id === 'ERR-01' && <FalsasAlarmasUnaPorUna />}
       <Tomas d={d} />
-      {d.entorno && <ComoCorrio entorno={d.entorno} gpuDeLaPlataforma={d.gpu_de_la_plataforma} />}
+      {d.entorno && <ComoCorrio entorno={d.entorno} gpuDeLaPlataforma={d.gpu_de_la_plataforma} modelo={d.modelo_de_la_prueba ?? null} />}
       <ComoSeValido d={d} />
       <ArchivosYComandos d={d} />
     </div>

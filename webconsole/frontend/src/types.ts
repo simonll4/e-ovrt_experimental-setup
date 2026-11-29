@@ -1112,6 +1112,8 @@ export interface Gen2Detalle extends Gen2Prueba {
   entorno: Gen2Entorno | null
   /** La GPU que registró la prueba de plataforma, cuando esta prueba no la registró. */
   gpu_de_la_plataforma?: string | null
+  /** El modelo con que corrió la prueba (`configuracion.json`), o el que declara su pre-registro si no infiere. */
+  modelo_de_la_prueba?: Gen2ModeloDeLaPrueba | null
   plataforma: (Gen2Entorno & { instancias?: Array<Record<string, unknown>> | null }) | null
   comandos: string | null
   archivos: { logs: string[]; evals: string[]; capturas: string[] }
@@ -1195,6 +1197,11 @@ export interface Gen2Toma {
     accion_a_confirmacion_ms?: number | null
     confirmacion_a_broker_ms?: number | null
   }>
+}
+export interface Gen2ModeloDeLaPrueba {
+  ref: string
+  /** `corridas`: lo registró la prueba con su instancia ya activa; `pre_registro`: lo declara su pre-registro. */
+  origen: 'corridas' | 'pre_registro'
 }
 export interface Gen2Entorno {
   fecha_utc?: string
