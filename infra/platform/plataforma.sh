@@ -222,11 +222,15 @@ reiniciar_motor() {
 
 asegurar_motor_fresco() {
   paso "Motor fresco (lo pide la demo: una corrida con la OAK-D por vida del proceso, F-101.5)"
-  local estado fase sesion
-  estado="$(api GET /api/demo/state 10 2>/dev/null | campo 'd["motor"]["estado"]')"
-  [ "$estado" = fresco ] && { ok "el motor ya esta fresco"; return 0; }
+  local pf motor fase sesion
+  # El motor se lee del chequeo de la demo, que lo recalcula contra las corridas del plano de medios. `/api/demo/state`
+  # devuelve el ultimo estado que guardo la consola: despues de una campana de evidencia sigue diciendo "fresco" aunque
+  # el motor haya corrido, y este paso lo salteaba mientras el chequeo de abajo fallaba (doc 134 13.26).
+  pf="$(api GET /api/demo/preflight 20 2>/dev/null)"
+  motor="$(printf '%s' "$pf" | campo "[i['estado'] for i in d['items'] if i['id']=='motor'][0]")"
+  [ "$motor" = ok ] && { ok "el motor ya esta fresco"; return 0; }
   fase="$(api GET /api/demo/state 10 2>/dev/null | campo 'd["fase"]')"
-  sesion="$(api GET /api/demo/preflight 20 2>/dev/null | campo "[i['estado'] for i in d['items'] if i['id']=='sesion'][0]")"
+  sesion="$(printf '%s' "$pf" | campo "[i['estado'] for i in d['items'] if i['id']=='sesion'][0]")"
   if [ "$FORZAR" != 1 ] && { [ "$sesion" != ok ] || [[ "$fase" =~ ^(preparing|live|finishing|rendering)$ ]]; }; then
     av "hay una sesion o un experimento en curso (fase=$fase): no reinicio el motor (--forzar para hacerlo igual)"
     return 0

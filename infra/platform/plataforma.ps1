@@ -168,9 +168,13 @@ function ReiniciarMotor {
 
 function AsegurarMotorFresco {
     Paso 'Motor fresco (lo pide la demo: una corrida con la OAK-D por vida del proceso, F-101.5)'
+    # El motor se lee del chequeo de la demo, que lo recalcula contra las corridas del plano de medios. /api/demo/state
+    # devuelve el ultimo estado que guardo la consola: despues de una campana de evidencia sigue diciendo "fresco"
+    # aunque el motor haya corrido, y este paso lo salteaba mientras el chequeo de abajo fallaba (doc 134 13.26).
+    $pf = Api 'GET' '/api/demo/preflight' 20
+    if (($pf.items | Where-Object { $_.id -eq 'motor' }).estado -eq 'ok') { Ok 'el motor ya esta fresco'; return }
     $estado = Api 'GET' '/api/demo/state' 10
-    if ($estado.motor.estado -eq 'fresco') { Ok 'el motor ya esta fresco'; return }
-    $sesion = ((Api 'GET' '/api/demo/preflight' 20).items | Where-Object { $_.id -eq 'sesion' }).estado
+    $sesion = ($pf.items | Where-Object { $_.id -eq 'sesion' }).estado
     if (-not $Forzar -and ($sesion -ne 'ok' -or $estado.fase -in @('preparing', 'live', 'finishing', 'rendering'))) {
         Av "hay una sesion o un experimento en curso (fase=$($estado.fase)): no reinicio el motor (-Forzar para hacerlo igual)"
         return
