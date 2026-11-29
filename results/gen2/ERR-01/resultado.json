@@ -7,7 +7,7 @@
     "§18.3",
     "§17.5.7"
   ],
-  "generado": "2026-11-25T20:19:40+00:00",
+  "generado": "2026-11-29T22:43:19+00:00",
   "familia": "analisis",
   "estado": "completo",
   "metricas": {
@@ -305,9 +305,25 @@
       "discrepancias_reconstruccion": 0
     },
     "revision_humana": {
-      "estado": "pendiente",
-      "revisadas": 0,
-      "de": 20
+      "estado": "completa",
+      "revisadas": 20,
+      "de": 20,
+      "acuerdo": 0.75,
+      "kappa": 0.5614,
+      "matriz": {
+        "falta_real|tiene_epp": 1,
+        "no_juzgable|falta_real": 1,
+        "no_juzgable|no_juzgable": 3,
+        "no_juzgable|tiene_epp": 1,
+        "sin_persona|no_juzgable": 2,
+        "sin_persona|sin_persona": 1,
+        "tiene_epp|tiene_epp": 11
+      },
+      "f_que_son_persona": 2,
+      "f_revisadas": 3,
+      "asistida_por_ia": true,
+      "con_propuesta_ia": 20,
+      "cambios_de_la_persona": 0
     },
     "asociador_anterior": {
       "falsas_alarmas": 323,

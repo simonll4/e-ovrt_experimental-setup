@@ -14,3 +14,4 @@
 [2026-11-25T19:24:21+00:00] python -m tools.evidencia correr PLAT-01
 [2026-11-29T21:19:01+00:00] veredicto confirmado: identico (equipo E-OVRT-VDP): Registro del 2026-11-25, hecho antes de correr la enmienda del asociador y la fase F8 (doc 134 13.24 y 13.25): es la plataforma con que corrieron esas 28 pruebas. Las imagenes del plano de control y de la consola se reconstruyeron ese dia, desde 59e363f (BoT-SORT, ADR-021) y 818ec99; las de deteccion y de distribucion no cambiaron. El cliente de Docker paso de 29.9.3 a 29.10.1; el servidor sigue en 29.8.0. Infraestructura declarada sin cambios: todas las huellas coinciden. El registro anterior (2026-11-18) no se copio antes de volver a correr y se restauro de git (818ec99) en PLAT-01.cierre-11-18.
 [2026-11-29T22:01:14+00:00] python -m tools.evidencia correr PLAT-01
+[2026-11-29T22:41:54+00:00] python -m tools.evidencia correr PLAT-01

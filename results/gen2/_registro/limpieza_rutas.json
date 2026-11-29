@@ -12838,5 +12838,37 @@
         "sha256_despues": "7cd0cc53f5909dff6ced717306b643d3254cabbe1f545a15dcc3be850213eaf8"
       }
     ]
+  },
+  {
+    "fecha": "2026-11-29T22:44:55+00:00",
+    "marca": "$EOVRT_WORKSPACE",
+    "de": "el workspace de la máquina que corrió las pruebas (ruta con el usuario de Windows; no se publica)",
+    "nota": "Las huellas sha256.*_config de corridas.json son de la configuración tal como se envió, con la ruta original; la de cada copia de logs/ejemplo/ antes de limpiar es sha256_antes.",
+    "archivos": [
+      {
+        "ruta": "ERR-01/entorno.json",
+        "reemplazos": 73,
+        "sha256_antes": "6c10522ed00023dc4d8d76a5e3f164327477ff9df979c39a84be6db5858b4654",
+        "sha256_despues": "c76d61e077bb668ed18dfc95a9f3131de07d9fd5f2f745b0b005bcd3c6208aff"
+      },
+      {
+        "ruta": "PLAT-01/entorno.json",
+        "reemplazos": 73,
+        "sha256_antes": "47f095d4b645d5bc5055a310045ec06df868cd143f2cd832aae9a30e0d84d693",
+        "sha256_despues": "7441cbee9ea05eddefb8a7db464b894daa656f055c9ce435548caec0ca2ca76b"
+      },
+      {
+        "ruta": "PLAT-01/plataforma.json",
+        "reemplazos": 73,
+        "sha256_antes": "c15004c027ccf256d0011a3500a03405cc89b431e63d3f8d294fda4a88f1c638",
+        "sha256_despues": "6a61571ae3169cb552262affc4cd0bcd48e0df4cfc7f0e5ce7af9e697ee59d36"
+      },
+      {
+        "ruta": "PLAT-01/resultado.json",
+        "reemplazos": 72,
+        "sha256_antes": "575a598022576cc3e8903fb24c706e00d4e3c339ad384506a210e2b880728f1b",
+        "sha256_despues": "098ac2e5825add33035c578a335eed2b48432175be54c0dad4fdbde2d14f40d6"
+      }
+    ]
   }
 ]
