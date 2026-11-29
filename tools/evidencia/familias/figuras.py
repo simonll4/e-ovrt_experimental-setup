@@ -23,6 +23,7 @@ Antes de pasar uno al informe se recorta y se difuminan las caras a mano (doc 13
 """
 from __future__ import annotations
 
+from datetime import UTC, datetime
 import csv
 import json
 import os
@@ -286,6 +287,10 @@ def correr(ctx: Contexto, prueba: Prueba, carpeta: Carpeta) -> dict:
     ent = ctx.ent
     extraer: Callable[[Path, int, float, Path], Path] = ctx.opciones.get("extraer_cuadro", extraer_cuadro)
     salida = carpeta_cuadros(ctx, prueba.id)
+    if ctx.forzar and salida.is_dir() and any(salida.iterdir()):
+        # `--forzar` archiva el resultado; los cuadros de esa corrida van aparte, para que no se mezclen con los
+        # nuevos (los nombres llevan el orden de la muestra, que cambia). No se borran.
+        salida.rename(salida.with_name(f"{prueba.id}.descartada-{datetime.now(UTC).strftime('%Y-%m-%dT%H%M%S+0000')}"))
     patrones = patrones_por_condicion(ent.patrones / f"{r['patrones']}.yaml")
     detecciones = {**ctx.corridas_completas(r["detecciones"]["rodaje"]),
                    **ctx.corridas_completas(r["detecciones"]["obra_real"])}

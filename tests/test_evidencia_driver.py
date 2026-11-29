@@ -274,6 +274,8 @@ def test_veredicto_confirmado_no_se_pisa_al_reagregar(tmp_path, monkeypatch):
     carpeta.escribir("resultado.json", datos)
     carpeta.resultado({"estado": "completo", "veredicto": {"propuesto": "identico", "confirmado": None}})
     assert carpeta.leer("resultado.json")["veredicto"]["confirmado"]["quien"] == "x"
+    # La firma conservada dice sobre qué resultado se dio: la prueba se volvió a correr después de firmada.
+    assert carpeta.leer("resultado.json")["veredicto"]["confirmado"]["resultado_firmado"] == datos["generado"]
 
 
 def test_ruta_medios_traduce_al_montaje_del_media_plane(tmp_path):

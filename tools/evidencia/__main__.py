@@ -97,6 +97,8 @@ def _estado_prueba(ent, prueba) -> dict:
         "corridas": len(corridas),
         "veredicto": (veredicto.get("confirmado") or {}).get("valor") or veredicto.get("propuesto"),
         "confirmado": bool(veredicto.get("confirmado")),
+        # solo si pasa: la prueba se volvió a correr después de firmada y la firma es del resultado anterior
+        **({"firma_anterior_a_la_corrida": True} if (veredicto.get("confirmado") or {}).get("resultado_firmado") else {}),
     }
 
 
@@ -203,7 +205,22 @@ def _correr_una(ctx: Contexto, prueba) -> dict:
         pass
     carpeta.escribir("entorno.json", foto(ctx.ent, objetivo=objetivo, servicio_gpu=prueba.receta.get("instancia")))
     carpeta.comando(f"python -m tools.evidencia {' '.join(sys.argv[1:])}")
-    return FAMILIAS[prueba.familia](ctx, prueba, carpeta)
+    salida = FAMILIAS[prueba.familia](ctx, prueba, carpeta)
+    _anotar_modelo_de_la_prueba(carpeta)
+    return salida
+
+
+def _anotar_modelo_de_la_prueba(carpeta: Carpeta) -> None:
+    """La foto del entorno se toma antes de que la prueba active su modelo: su `modelo_cargado` es el que
+    había al empezar (en una prueba que cambia de modelo, el de la anterior). Al terminar se deja dicho, y
+    se suma el que usaron las corridas (`configuracion.json`), para que nadie lea uno por el otro."""
+    entorno = carpeta.leer("entorno.json")
+    if not isinstance(entorno, dict):
+        return
+    cargado = (carpeta.leer("configuracion.json") or {}).get("modelo_cargado")
+    entorno["modelo_cargado_es"] = "el que estaba cargado al empezar, antes de activar el de la prueba"
+    entorno["modelo_de_la_prueba"] = ((cargado or {}).get("model") or {}).get("ref") if isinstance(cargado, dict) else None
+    carpeta.escribir("entorno.json", entorno)
 
 
 def _correr(args, opciones: dict | None = None) -> int:
@@ -258,6 +275,8 @@ def cmd_estado(args) -> int:
     for p in seleccionar(catalogo, args.objetivos or ["todas"]):
         e = _estado_prueba(ent, p)
         conf = " (confirmado)" if e["confirmado"] else ""
+        if e.get("firma_anterior_a_la_corrida"):
+            conf = " (confirmado sobre el resultado anterior: volver a firmar)"
         print(f"{p.fase}  {p.id:8} {e['estado']:11} corridas {e['corridas_ok']}/{e['corridas']:<4} "
               f"veredicto: {e['veredicto'] or '—'}{conf}")
     return 0

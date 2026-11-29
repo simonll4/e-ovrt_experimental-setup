@@ -206,7 +206,11 @@ class Carpeta:
         confirmado = (previo.get("veredicto") or {}).get("confirmado")
         cuerpo = {"schema": "resultado.gen2.v1", "id": self.prueba.id, "titulo": self.prueba.titulo,
                   "informe": self.prueba.datos.get("informe") or [], "generado": ahora(), **datos}
-        # Un veredicto confirmado por una persona no lo pisa una re-agregación.
+        # Un veredicto confirmado por una persona no lo pisa una re-agregación. Pero la firma se dio sobre el
+        # resultado anterior: queda dicho cuál (`resultado_firmado`), y `estado` avisa que hay que volver a
+        # firmar. `veredicto` escribe una firma nueva, sin esa marca.
         if confirmado and isinstance(cuerpo.get("veredicto"), dict):
+            confirmado = dict(confirmado)
+            confirmado.setdefault("resultado_firmado", previo.get("generado"))
             cuerpo["veredicto"]["confirmado"] = confirmado
         return self.escribir("resultado.json", cuerpo)
