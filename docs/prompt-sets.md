@@ -17,6 +17,10 @@ fraseos distintos:
 Por eso una clase declara `phrasings` por backend: el mismo experimento sirve óptimamente a ambas
 arquitecturas sin duplicar archivos.
 
+> ✎ 2026-12-07 — los fraseos de los ejemplos de este documento ilustran el formato; no son los que mejor
+> midieron. Con Grounding DINO, en imágenes, `helmet` rindió más que `hard hat` y que `safety helmet` (control de
+> desarrollo, una frase por vez). Qué frase conviene se mide; no se deduce de la arquitectura.
+
 ## 2. Formato
 
 ```yaml
@@ -108,7 +112,7 @@ referenciar por `ref`:
 
 | Set | Estado | Clases | Notas |
 |---|---|---|---|
-| `cr01_cr02_v2_short` | **`frozen`** | person, helmet, vest | Etiquetas cortas v2 (mejor activación de YOLOE/CLIP que las frases compuestas de v1). Solo `phrasings.default`. `frozen_sha256: df81fd48…`. Set del rodaje y del bench. |
+| `cr01_cr02_v2_short` | **`frozen`** | person, helmet, vest | Etiquetas cortas v2 (mejor activación de YOLOE/CLIP que las frases compuestas de v1; precisión del 2026-12-07: fijadas el 2026-06-10 con un sondeo de YOLOE-26s sin GT, 37 imágenes de obra, contando detecciones — `helmet` 75 contra `safety helmet` 0; para el chaleco ninguna frase pasó 0,25. Con Grounding DINO no se compararon formulaciones antes de congelar). Solo `phrasings.default`. `frozen_sha256: df81fd48…`. Set del rodaje y del bench. El banco de imágenes de la campaña final se consulta con `cr01_cr02_bench_v2`, que le suma `bare_head`. |
 | `cr01_cr02_bench_v2` | `exploratory` | person, helmet, vest, **bare_head** | Set de evaluación BENCH v2. `bare_head` (`role: visual_risk_indicator`) para cabeza sin casco. Recreado 2026-07-18 con `strategy` por clase; pendiente de pedir congelamiento. |
 | `eind_v1` | **`frozen`** | person, helmet, vest | Carril 1 (núcleo E-IND): vocabulario positivo canónico, `canonical_positive`, phrasings idénticos ambos backends. Deriva de `cr01_cr02_v2_short`. Congelado 2026-07-29 por acta (`docs/operacion/76` del repo docs); `frozen_sha256: 7a0126f4…`. |
 | `edir_v1` | **`frozen`** | 8 formulaciones (4 por condición) | Carril E-DIR (`track: comparative`): un prompt por eje pre-registrado (negación sintáctica, especificidad, estado observable, template diagnóstico `enabled_by_default: false`) para CR-01 y CR-02, literal de doc 12 §2.2. Congelado 2026-07-29 por la misma acta (doc 76); `frozen_sha256: a1278d0c…`. Nada se reformula post-freeze. |

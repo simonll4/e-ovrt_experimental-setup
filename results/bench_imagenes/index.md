@@ -156,7 +156,19 @@ se re-midieron sobre `bench_v3`.
 el núcleo curado (147) como en el bench completo (6.477): **es robusto a la fuente**,
 no un artefacto del denominador chico.
 
+> ✎ **2026-12-07 — precisión de muestra.** Las 147 imágenes del núcleo curado salen del banco anterior de 196 con
+> que se seleccionó este perfil (Fase S): en ese estrato su cifra no es independiente de la selección. En `chv` y
+> `shel5k`, que se sumaron después, sí lo es.
+
 ### Por clase y por estrato (la asimetría es estructural)
+
+> ✎ **2026-12-07 — «estructural» se precisa** (control de desarrollo, posterior a la campaña; no es evidencia de
+> ella). Las cifras de `vest` son con esa frase. El control comparó otras
+> formulaciones, una por vez, eligiendo en una mitad de CHV y confirmando en la otra: con `reflective vest` (tiny) o
+> `safety vest` (base) el AP@0,5 de `vest` sube entre 0,07 y 0,13 fuera de la selección. Se midió con la consulta
+> de tres frases del núcleo (`person. helmet. vest.`), no con la de cuatro de esta tabla. Una parte de la debilidad
+> de `vest` es de la frase. Las de `person` y `helmet` fueron las mejores de las probadas. Ninguna cifra de esta
+> tabla cambia, y el sistema conserva la frase congelada (las alertas no se midieron con las otras).
 
 | Modelo | Estrato | person | helmet | vest | bare_head | recall CR-01 |
 |---|---|---|---|---|---|---|
