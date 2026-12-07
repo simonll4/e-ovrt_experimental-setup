@@ -95,10 +95,37 @@ Fuente: doc 64 (BENCH v2, 196 imgs — sin `metrics.json` mecánico; verificado 
 > checkpoint publicado**, no de un adaptador propio. Redacción segura para el informe:
 > `operacion/131` §5.
 
+> ⚠ ✎ **2026-12-06 (`docs/operacion/131` §7): la causa de la nota anterior estaba mal, y
+> los descartes de MM-GDINO NO valen como juicio sobre el modelo.** Las cajas degeneradas
+> de la tiny y la mala localización de la large **no eran del checkpoint: eran de la
+> versión de `transformers`** con que se midió (5.12.1; probado también con la 5.20.2, y corregido
+> en la 5.21.0). Esa versión carga las capas 1 a 5 de la cabeza de cajas del decoder de
+> los tres checkpoints MM-GDINO con la de la capa 0, sin aviso; la biblioteca lo corrigió
+> en la 5.21.0 (huggingface/transformers#49827). Las corridas de esta tabla se reproducen
+> imagen por imagen con la 5.12.1. Con la 5.21.0, las mismas imágenes y el mismo
+> evaluador: `mm-gdino-base` 0,498 / 0,528 (test / valid), `mm-gdino-large` 0,495 / 0,477,
+> `mm-gdino-tiny` 0,442 / 0,459, contra 0,447 / 0,468 de `gdino-tiny-560`. Es BENCH v2
+> (196 imgs), no `bench_v3`, donde la familia no se volvió a medir (✎ 2026-12-07: después
+> se midió, nota siguiente). Lo que sigue en pie: no era código del proyecto.
+
+> ✎ **2026-12-07 (`docs/operacion/131` §7.5): medida en `bench_v3` con la carga corregida,
+> ninguna variante de MM-GDINO supera a `gdino-tiny-560`.** Las 6.526 imágenes procesadas del banco (6.477 con referencia),
+> `transformers` 5.21.0 (solo cambia la carga), con una regla fijada antes de medir: supera
+> si gana por 0,03 de mAP50 con los dos evaluadores. mAP50 (evaluador propio /
+> `pycocotools`): `mm-gdino-base` 0,580 / 0,575, `mm-gdino-large` 0,583 / 0,574,
+> `mm-gdino-tiny` 0,529 / 0,545, contra 0,551 / 0,547; `large` pasa el umbral con un solo
+> evaluador y `base` queda debajo con los dos. Ganan en `vest` y `person`, y las tres casi no
+> detectan `bare_head`: recall CR-01 0,014, 0,008 y 0,024, contra 0,309. Es un control de
+> desarrollo, con el texto como lo procesa la versión fijada, sin clips ni vivo; no cambia
+> ninguna cifra de este índice.
+
 **Lectura de esta tabla, en una línea:** de los 6 descartes, **3 son por dominancia
 medida** dentro de su propia familia (las dos variantes 800 y las tallas menores de YOLOE),
 **2 por defecto técnico verificado** (MM-GDINO large y tiny, bboxes degeneradas) y **1 por
-mediocridad sin eje propio** (`mm-gdino-base`). Ninguno quedó afuera por no haberse
+mediocridad sin eje propio** (`mm-gdino-base`). ✎ 2026-12-06: los tres de MM-GDINO se
+midieron con el defecto de la biblioteca de la nota anterior; con la carga corregida no
+se sostienen. ✎ 2026-12-07: medidos después en `bench_v3` con la carga corregida, ninguno
+supera al perfil operativo (nota del 2026-12-07). Ninguno quedó afuera por no haberse
 probado.
 
 ### Confirmación B5 sobre `bench_v3` completo (6.477 imgs)
@@ -176,7 +203,11 @@ no un artefacto del denominador chico.
    `large` **roto** (mAP 0,017 en S1, con el sanity-check de bboxes que estaba
    pre-planificado "por si la familia reincide"); **`base` medido y mediocre** (mAP 0,360,
    recall CR-01 0,029, `bare_head` 0,00 — "sin ventaja en nada", hallazgo 5 del doc 64).
-   Números en la tabla de descartes de §2.
+   Números en la tabla de descartes de §2. ✎ 2026-12-06: las tres cifras salieron de una
+   versión de `transformers` que no cargaba la cabeza de cajas de MM-GDINO; ver la nota del
+   2026-12-06 bajo esa tabla. ✎ 2026-12-07: con la carga corregida, en `bench_v3` ninguna
+   variante supera a `gdino-tiny-560` y las tres casi no detectan `bare_head` (nota del
+   2026-12-07).
 
 > **Salvedad de lectura.** `vest` no tiene AP en `shel5k` y `bare_head` no lo tiene en
 > `chv`: ninguna de las dos fuentes anota esa clase. Las celdas `—` son ausencia de
