@@ -79,13 +79,18 @@ resultados:
     # la fusión E-HYB-or, y su resultado es el OPUESTO del que se le atribuía:
     # predicción pre-registrada REFUTADA, el recall se derrumba. Lo que H1 sí
     # midió es F-87.2 (clip_bench/index.md:29 y :166).
+    # ✎ 2026-12-09: «sumar evidencia más temprana» sonaba a aviso anticipado.
+    # Es evidencia falsa: la vía directa marca «sin casco» a la persona antes
+    # de la infracción, con el casco puesto según la referencia (verificado en
+    # la campaña final, ALR-05; nota de precisión en clip_bench/index.md).
     titulo: La unión de evidencia (E-HYB-or)
     reclamo: >-
       Predicción pre-registrada refutada: el recall se derrumba de 0,824 a
       0,353. En una clasificación por frame un OR sólo puede agregar positivos;
-      en un motor temporal no, porque se confirman episodios con ventana —
-      sumar evidencia más temprana corre la alerta que ya había fuera de la
-      suya.
+      en un motor temporal no, porque se confirman episodios con ventana. La
+      vía directa marca «sin casco» a la persona antes de la infracción, con
+      el casco puesto: esa evidencia falsa adelanta la alerta fuera de la
+      ventana, y el episodio queda sin alerta válida.
   - result_id: clip_bench/d1_gdinotiny560_edirpair_scene
     etiqueta: "d1 gdinotiny560 edirpair scene"
     titulo: Los prompts directos de ausencia (E-DIR)

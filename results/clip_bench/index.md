@@ -175,6 +175,15 @@ minutos antes del episodio*, la firma de la evidencia fabricada del doc 103.
   168→113 ms). Es el tercer filo de F-85.3: la evidencia equivocada *temprana* no solo
   agrega falsas alarmas, **canibaliza las alertas correctas**.
 
+  > ✎ **2026-12-09 — precisión.** «Temprana» no quiere decir anticipada: es evidencia
+  > **falsa**. En los segundos previos a la infracción, la vía directa marca «sin casco» a la
+  > persona, que según la referencia todavía lleva el casco puesto. Verificado alerta por
+  > alerta en la campaña final (ALR-05, recall 0,879 → 0,394), sin inferencia nueva: la
+  > híbrida pierde 16 episodios que la indirecta acertaba, todos de CR-01. En los 16 alerta
+  > antes de que abra la ventana y no vuelve a alertar dentro, porque la evidencia no se
+  > corta. En CR-02 la fusión no se puso a prueba: la frase directa de «sin chaleco» no
+  > recibió cajas. Ninguna cifra de este índice cambia.
+
 - **F-88.1 — el caption tiene un costo medido, y responde una pregunta abierta del
   pre-registro.** T2 y el control interno de B1 comparten modelo, evaluador, pattern
   set, GT y timings; **difieren en una palabra del caption** (`bare head`) y eso cuesta
@@ -182,6 +191,17 @@ minutos antes del episodio*, la firma de la evidencia fabricada del doc 103.
   unión como "variante operativa condicionada si la interacción es despreciable":
   **no lo es**. La regla dual-run queda validada empíricamente y el atajo de un solo
   pase no es gratis.
+
+  > ✎ **2026-12-09 — precisión.** Este contraste es de la etapa de desarrollo:
+  > `gdino-base-560` corría sin su cabeza de cajas entrenada (la versión fijada de
+  > `transformers` no la cargaba; corregido el 2026-10-30) y con la referencia temporal
+  > anterior. En la campaña final, con el modelo bien cargado y la referencia corregida, el
+  > mismo contraste da 0,676 con tres clases (ALR-03) y 0,722 con cuatro (ALR-06, lectura
+  > E-IND): la palabra de más no bajó el F1 (dos episodios de 33, no una mejora). Las dos
+  > etapas no se comparan entre sí, porque no se puede separar cuánto pesa cada cambio. Se
+  > sostiene que el vocabulario es una variable y que una configuración se cita con su
+  > vocabulario completo; «la palabra de más cuesta 0,082 de F1» vale solo para el sistema
+  > de esta tabla. Ninguna cifra de este índice cambia.
 - **F-88.3 — la etiqueta corta gana a la frase negada, y eso ordena el eje.** Sobre los
   23 clips de CR-01 puro: ausencia espacial con `helmet` **0,582–0,731**, `bare head`
   (evidencia directa pero **etiqueta corta**) **0,480**, frases negadas de E-DIR
