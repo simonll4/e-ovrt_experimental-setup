@@ -1,5 +1,7 @@
 # Tramo 1 — Backend y herramientas
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Leé antes `01-reglas-codex.md`. Este tramo **no toca el frontend**.
 
 Es enteramente aditivo: cuatro rutas nuevas, campos nuevos en respuestas

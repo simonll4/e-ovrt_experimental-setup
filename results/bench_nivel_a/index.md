@@ -1,5 +1,10 @@
 # Campañas de Nivel A (estado por persona) — sobre imágenes **y sobre video**
 
+> **Etapa de desarrollo.** Los resultados finales están en [`results/README.md`](../README.md); los de esta página, en
+> [¿cómo conviene expresar la infracción?](../preguntas/como-expresar.md).
+>
+> Las menciones a «docs/», «doc N», «nucleo/N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Nivel A = **percepción**: se puntúa el estado "sin EPP" de cada persona contra
 `has_helmet` / `has_vest`, sin motor de patrones ni tiempo. Es el nivel donde se
 decide entre estrategias de prompts (`nucleo/04` §8); el Nivel B (alertas sobre
@@ -83,7 +88,7 @@ la dirección es la correcta, 50% TP vs 36% FP) — **CR-02 no tiene evidencia
 concluyente en ninguna dirección**; la derivación correcta no es "factor por
 condición" sino **medir la corroboración por condición antes de fijar el factor**.
 
-## Hallazgos vigentes
+## Hallazgos de la etapa de desarrollo
 
 - **F-83.4 — la formulación mueve el rendimiento, y cuánto depende de la condición.**
   E-DIR queda en 0,34–0,46 del F1 de E-IND en casco (dos estratos independientes, IC
@@ -114,7 +119,7 @@ empatan en chaleco. Haría falta otra fuente con negativos de chaleco explícito
 
 | Combinación | Resolución |
 |---|---|
-| ~~Fase 2 (Nivel B): E-DIR sobre el clip bench~~ | **HECHA (D1, doc 85)**: precision 0,146 < 0,5 ⇒ **veto del §8, E-DIR descartada como núcleo**; el ratio F1 cae de 0,34–0,46 (Nivel A) a 0,20 — la brecha se agranda con la plataforma (F-85.4: el ranking de Nivel A no transfiere) |
+| ~~Fase 2 (Nivel B): E-DIR sobre el clip bench~~ | **HECHA (D1, doc 85)**: precision 0,146 < 0,5 ⇒ **veto del §8, E-DIR descartada como núcleo**; el ratio F1 cae de 0,34–0,46 (Nivel A) a 0,20 — la brecha se agranda con la plataforma (F-85.4: el ranking de Nivel A no transfiere). ✎ 2026-12-25: en CR-02 la frase directa no recibió cajas en video; ver la nota de F-85.4 en [clip_bench](../clip_bench/index.md) |
 | ~~Fase 2: fusión `hyb_or`~~ | **HECHA (H1, doc 87)**: predicción refutada — recall 0,824→0,353; F-87.2: la unión de evidencia NO es monótona en un motor temporal |
 | ~~Fase 2: fusión `hyb_and`~~ | **No ejecutada CON CAUSA (D-90.4)**: no es medible contra este banco sin romper la comparabilidad de las 6 campañas (el evaluador deriva la ventana de la persistencia nominal del GT); predicción y condición de medición escritas (doc 87 §5) |
 | ~~`gdino-base-560` réplica Nivel A + T2 clips~~ | **HECHA (doc 84)**: F-84.1 estructural, F-84.5/F-84.6 en clips |

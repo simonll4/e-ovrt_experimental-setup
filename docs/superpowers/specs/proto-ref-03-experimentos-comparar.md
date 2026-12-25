@@ -1,5 +1,8 @@
 # proto-ref-03 — Nueva corrida, Experimentos, Detalle de experimento, Comparar
 
+> **Es archivo: un análisis del prototipo de la consola, de julio de 2026.** No describe la consola de hoy; eso está en [su README](../../../webconsole/README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Análisis de referencia del prototipo del diseñador (`/home/simonll4/projects/rediseno-consola-eovrt/prototipo.html`)
 cruzado contra la API real del BFF (`http://localhost:8090`, verificada el 2026-07-26 con datos reales:
 95 corridas, 28 evaluadas, 10 manifiestos paraguas, 87 experimentos consolidados en disco).
@@ -100,7 +103,7 @@ El paso 1 enciende con `ps[1].ok`; el 2 con `ps[2].ok && ps[3].ok` (conjunto **y
 |---|---|---|
 | `C.rtsp` dirección | **HAY** | `GET /api/cameras` → `[{id, name, plugin, config:{url, fps}}]`. Hoy hay 2 (`oak_d_lab`, `rtsp_dvr_1`). |
 | "No tenés cámaras guardadas para esta fuente" | **DERIVABLE** | filtrar `cameras.filter(c => c.plugin === plugin)`. **Con datos reales hay cámaras**, así que el estado vacío del prototipo no es el habitual: hay que implementar la variante *con* lista (desplegable de cámaras + opción "escribir a mano"), que el prototipo no dibuja. |
-| dirección enmascarada `***` | **HAY, pero por otra vía** | `GET /api/cameras` devuelve la contraseña **en claro** (`rtsp://admin:KBXBIN@…`). El enmascarado aparece en **manifiestos guardados**. Mantener el chequeo `url.includes("***")` como validación de composición cargada desde manifiesto, no de la cámara. |
+| dirección enmascarada `***` | **HAY, pero por otra vía** | `GET /api/cameras` devuelve la contraseña **en claro** (`rtsp://***:***@…`). El enmascarado aparece en **manifiestos guardados**. Mantener el chequeo `url.includes("***")` como validación de composición cargada desde manifiesto, no de la cámara. |
 | `C.warm` (descartar primeros cuadros) | **HAY** | `ingest.config.warmup_frames` (aparece en `derive-defaults` como `warmup_frames: 20`). **Default por-run es 0** (trampa conocida, doc 69): el placeholder "20" del prototipo no es el default real. |
 
 ### 1.3 Bloque 2 — Qué buscar

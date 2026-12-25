@@ -1,5 +1,7 @@
 # Plataforma DBE containerizada + orquestación desde la consola — Diseño
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 - **Fecha:** 2026-07-05 · **Estado:** implementado y verificado — plan ejecutado (10/10 tareas), smoke integral de aceptación (Task 10) completo el 2026-07-05 (ver `docs/superpowers/plans/2026-07-05-plataforma-dbe-docker-orquestacion.md` y `.superpowers/sdd/progress-plataforma-docker.md`). Próxima fase: EBE dos nodos en contenedores.
 - **Repos:** `e-ovrt_experimental-setup` (compose de plataforma, BFF orquestador, UI) + `e-ovrt_media-plane` (ajustes a la imagen del servicio). Ramas actuales (`feature/webconsole` / `feature/inference-service`), **sin merge a main**.
 - **Depende de:** servicio media-plane Fase 1 + Feature C (evaluación BENCH por HTTP) + webconsole MVP — todo implementado y verificado.

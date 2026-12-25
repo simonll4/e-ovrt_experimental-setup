@@ -1,5 +1,7 @@
 # Tramo 0 — Contrato congelado
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Leé antes `01-reglas-codex.md`. Este tramo **no toca una sola línea de
 `src/` de producción**: sólo agrega tests.
 

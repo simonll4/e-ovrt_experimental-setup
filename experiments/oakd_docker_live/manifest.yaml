@@ -2,7 +2,7 @@
 # deploy Docker (infra/platform): media gdino-tiny-560 → control → distribución MQTT.
 #
 # Variante de ebe_oakd_live para Docker: los endpoints internos usan los nombres de
-# servicio de la red `eovrt` (README de infra/platform §Endpoints y buses) y las rutas
+# servicio de la red `eovrt` (infra/platform/README.md, «Cómo se comunican las partes») y las rutas
 # son las de Docker Desktop (paridad de rutas, EOVRT_WORKSPACE en infra/platform/.env).
 schema_version: experiment.manifest.v1
 slug: oakd_docker_live

@@ -6,8 +6,12 @@ install:
 	cd frontend && npm install
 
 test:
-	cd backend && .venv/bin/python -m pytest -q && .venv/bin/ruff check src tests
+	cd backend && .venv/bin/python -m pytest -q
 	cd frontend && npx vitest run
+
+# Las reglas van escritas: las que ruff trae por defecto cambian de una versión a otra.
+lint:
+	cd backend && .venv/bin/ruff check --select E4,E7,E9,F --ignore E741 src tests
 
 build:
 	cd frontend && npm run build

@@ -1,5 +1,7 @@
 # proto-ref-02 — Corridas y Detalle de corrida
 
+> **Es archivo: un análisis del prototipo de la consola, de julio de 2026.** No describe la consola de hoy; eso está en [su README](../../../webconsole/README.md).
+
 Análisis de las dos pantallas del prototipo (`rediseno-consola-eovrt/prototipo.html`,
 funciones `screenRuns()` y `screenRun()`) cruzado contra la API real del BFF
 (`http://localhost:8090`, 95 corridas reales, verificado 2026-07-26).

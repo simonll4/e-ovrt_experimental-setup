@@ -1,5 +1,9 @@
 # Eje 1 — Escenario de despliegue: DBE y EBE
 
+> **Etapa de desarrollo.** Los resultados finales del proyecto están en [`results/README.md`](../README.md). Las menciones a
+> «docs/», «doc N» u «operacion/N» son del cuaderno interno del equipo, que no se publica. Por qué algunas cifras difieren de las
+> finales: [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+
 Vista de lectura. Las cifras son las de los cuatro índices; acá sólo se dice **en
 qué escenario se midió cada cosa**.
 

@@ -1,8 +1,9 @@
-"""Cliente de la consola (BFF :8090): el único camino por el que corre la generación 2.
+"""Cliente de la consola (BFF :8090), por el que el driver lanza sus corridas.
 
-Toda corrida se dispara con `POST /api/experiments/run` y un manifiesto en línea; el runner
-de la consola orquesta media → control (y distribución en vivo) y deja los ids de cada plano
-en el estado del experimento. Solo biblioteca estándar.
+Cada una se dispara con `POST /api/experiments/run` y un manifiesto en línea; el runner de la
+consola orquesta media → control (y distribución en vivo) y deja los ids de cada plano en el
+estado del experimento. No pasan por acá las tomas de RT-04 a RT-09 (sesiones de `/demo`, que se
+importan) ni DIST-01. Solo biblioteca estándar.
 """
 from __future__ import annotations
 

@@ -19,7 +19,14 @@ import yaml
 REPO = Path(__file__).resolve().parents[2]
 FUENTE = REPO / "results" / "evidence-vista" / "documentacion.yaml"
 SALIDA = REPO.parent / "e-ovrt-vdp" / "evidencia" / "consola" / "como-leer.md"
-RESULTADOS = "https://github.com/simonll4/e-ovrt_experimental-setup/tree/main/results/"
+EN_GITHUB = "https://github.com/simonll4/e-ovrt_experimental-setup"
+
+
+def _resultado(rid: str) -> str:
+    """Enlace a la carpeta del resultado o, si no tiene una propia, al índice de su colección."""
+    if (REPO / "results" / rid).is_dir():
+        return f"[`{rid}`]({EN_GITHUB}/tree/main/results/{rid})"
+    return f"[`{rid}`]({EN_GITHUB}/blob/main/results/{rid.split('/')[0]}/index.md)"
 
 
 def _limpio(texto: object) -> str:
@@ -77,7 +84,7 @@ def exportar(doc: dict) -> str:
             linea = f"- {nombre}: {_limpio(t.get('definicion'))}"
             rids = [r for r in t.get("result_ids") or [] if isinstance(r, str)]
             if rids:
-                linea += " Resultados: " + ", ".join(f"[`{r}`]({RESULTADOS}{r})" for r in rids) + "."
+                linea += " Resultados: " + ", ".join(_resultado(r) for r in rids) + "."
             if isinstance(t.get("fuente"), str) and t["fuente"].startswith("https://github.com/"):
                 linea += f" [Fuente]({t['fuente']})."
             l.append(linea)

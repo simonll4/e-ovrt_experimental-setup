@@ -1,5 +1,7 @@
 # Vista correlacionada media↔control (Pieza B) — Diseño
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 **Fecha**: 2026-07-17
 **Estado**: aprobado en brainstorming; pendiente de plan de implementación
 **Repos**: `e-ovrt_experimental-setup` (webconsole BFF + SPA, el grueso) + `e-ovrt_control-plane`

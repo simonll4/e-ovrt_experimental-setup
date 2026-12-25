@@ -1,5 +1,7 @@
 # Reglas del trabajo — leer antes de cada tramo
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Se trabaja **un tramo por tarea**. No empieces el siguiente aunque sobre tiempo.
 
 ---

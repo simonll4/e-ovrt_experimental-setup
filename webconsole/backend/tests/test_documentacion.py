@@ -28,6 +28,11 @@ VISTA = REPO / 'results/evidence-vista'
 DOC = VISTA / 'documentacion.yaml'
 FRONTEND = REPO / 'webconsole/frontend/src'
 
+# `results/evidence-runs/collections/` no se publica: en un clon recién bajado no hay con qué comparar.
+necesita_el_registro = pytest.mark.skipif(
+    not (REPO / 'results/evidence-runs/collections').is_dir(),
+    reason='falta results/evidence-runs/collections/, que no se publica')
+
 
 def _doc() -> dict:
     # Se llama en tiempo de colección (`parametrize` evalúa su argumento al
@@ -181,6 +186,7 @@ def test_hay_al_menos_un_result_id_citado():
     assert _result_ids_citados(), 'ningún término cita un result_id'
 
 
+@necesita_el_registro
 @pytest.mark.parametrize('cita', _result_ids_citados(), ids=lambda c: f'{c[0]}:{c[1]}')
 def test_todo_result_id_citado_existe_en_el_registro(cita):
     donde, rid = cita
@@ -341,6 +347,7 @@ def test_un_termino_citado_que_no_existe_no_llega_a_la_pantalla(tmp_path):
     assert payload['metodo'][0]['terminos'] == ['existe']
 
 
+@necesita_el_registro
 def test_los_conteos_salen_del_registro_y_nunca_del_yaml(tmp_path):
     """Un total escrito a mano envejece en cuanto el inventario crece. Sin
     registro no se muestra número, en vez de mostrar uno viejo."""

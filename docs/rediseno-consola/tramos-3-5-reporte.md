@@ -1,5 +1,9 @@
 # Avance de tramos 3–5 — NO CERRADOS
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+> Las capturas que cita no se publican.
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 > Registro histórico del 2026-09-09, conservado como evidencia de implementación.
 > Estado vigente: [cierre actualizado](02-cierre-implementacion.md) y
 > [verificaciones del punch-list](punch-list-verificaciones.md). D-8 revierte el

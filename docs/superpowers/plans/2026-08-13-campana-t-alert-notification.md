@@ -1,5 +1,8 @@
 # Campaña de medición de `t_alert-notification` — Implementation Plan
 
+> **Es archivo: un plan de agosto de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 > **Ejecución:** implementar cada tarea en orden y no iniciar una fase de medición mientras su
 > gate anterior no esté verde. Este plan no autoriza commits; todos los cambios quedan sin
 > commitear hasta indicación expresa del usuario.

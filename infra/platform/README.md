@@ -1,267 +1,160 @@
-# Plataforma E-OVRT — deploy integral (single-host)
+# Levantar la plataforma completa
 
-Stack completo de la plataforma en Docker Compose (✎ 2026-08-19; antes solo consola +
-fleet media-plane): **consola web (:8090) + control-plane (:8081) + distribución de
-alertas (:8082) + broker MQTT mosquitto (:1883, loopback) + fleet de instancias del
-servicio media-plane** (una por modelo, mismo image, distinto `EOVRT_MODEL_REF`).
-Las instancias media arrancan **apagadas** (profile `models`); se encienden/apagan
-desde la página **Plataforma** de la consola, con la política *una activa a la vez*
-(switch atómico). Los servicios core (mosquitto, control-plane, distribution, console)
-son persistentes (`restart: unless-stopped`).
+**Un solo archivo de Docker Compose arranca todo: el detector, las reglas, el envío de avisos, el servidor de mensajes y la consola
+web.**
 
-## Paridad de rutas (la regla que hace esto reproducible)
+> Es una parte de **[E-OVRT-VDP](https://github.com/simonll4/e-ovrt-vdp)**, una plataforma experimental que mira video de
+> obra y avisa cuando una persona está sin casco o sin chaleco de alta visibilidad.
 
-Consola, control-plane y distribución montan el workspace de repos hermanos **en la
-misma ruta absoluta del host**: `${EOVRT_WORKSPACE}:${EOVRT_WORKSPACE}`. Motivo: los
-contratos de la plataforma intercambian rutas absolutas por filesystem compartido —
-los manifiestos usan rutas absolutas (ADR-009), y el `out_dir` del distribuidor es
-una ruta que el BFF elige y ambos procesos deben ver (ADR-019 §3). Con paridad de
-rutas, un path significa lo mismo en el host y en cualquier contenedor. Para
-desplegar en otro host alcanza con clonar los repos hermanos y ajustar
-`EOVRT_WORKSPACE` en `.env` — ninguna otra ruta está hardcodeada.
+La consola, el plano de control, la distribución y el servidor de mensajes quedan siempre prendidos. El detector tiene una versión por
+modelo; arrancan apagadas y se prende **una por vez**, desde la página **Plataforma** de la consola.
 
-La consola monta el workspace `:ro` con remounts `rw` solo donde escribe
-(`experiments/`, `prompts/`, `cameras/`, `runs/` del repo). Control y distribución
-montan `rw` (escriben artefactos en rutas arbitrarias del workspace por diseño).
+## Qué hace falta
 
-## Bootstrap (una vez)
+- **Docker** con Compose, en Linux o en Windows con WSL2.
+- **Los cinco repositorios** en la misma carpeta (abajo).
+- **Unos 35 GB libres** para construir la imagen del detector, que ocupa unos 13 GB. Las otras tres son livianas.
+- **Para detectar de verdad**, una GPU NVIDIA con `nvidia-container-toolkit` y los pesos de los modelos. Se probó con una RTX 4060 de
+  8 GB. Sin GPU, `mp-mock`, un detector simulado, permite comprobar que los servicios se hablan; lo que detecta es inventado y sus alertas
+  no significan nada. Para ver confirmarse una alerta sin GPU, sin cámara y sin Docker está
+  [el ejemplo del plano de control](https://github.com/Pandulc/e-ovrt_control-plane#probarlo).
+
+## En cuatro pasos
 
 ```bash
+# 1. Los repositorios, uno al lado del otro
+mkdir e-ovrt && cd e-ovrt
+git clone https://github.com/simonll4/e-ovrt_media-plane.git
+git clone https://github.com/Pandulc/e-ovrt_control-plane.git
+git clone https://github.com/simonll4/e-ovrt_alert-distribution.git
+git clone https://github.com/simonll4/e-ovrt_experimental-setup.git
+git clone https://github.com/Pandulc/e-ovrt_datasets.git
+
+# 2. Los pesos de los modelos. Son unos 4 GB, y el entorno de Python (3.11 o 3.12) para bajarlos ocupa otros 6
+#    Para mp-mock no hacen falta. Pero si después vas a usar YOLOE, bajalos antes de prender cualquier detector:
+#    si falta el archivo mobileclip2_b.ts, Docker crea una carpeta con ese nombre y YOLOE no carga
+cd e-ovrt_media-plane
+python3 -m venv .venv && source .venv/bin/activate
+pip install -c constraints.txt -e ".[gpu]"
+make download-models
+deactivate && cd ..
+
+# 3. Decir dónde están los repositorios y construir las cuatro imágenes
 cd e-ovrt_experimental-setup/infra/platform
-cp .env.example .env                 # ajustar EOVRT_WORKSPACE (raíz absoluta del workspace)
-mkdir -p ../../cameras               # gitignorado; evitar que el bind lo cree root
-docker compose build                 # 4 imágenes: media-plane, control-plane, distribution, console
+cp .env.example .env                 # editar EOVRT_WORKSPACE: la ruta absoluta de la carpeta e-ovrt
+mkdir -p ../../cameras ../../runs ../../defensa/figuras      # si no existen, Docker las crea con otro dueño
+docker compose build
+
+# 4. Prender lo permanente
 docker compose up -d mosquitto control-plane distribution console
 ```
 
-Abrir http://localhost:8090 → página **Plataforma** → Activar `mp-mock` (o un modelo).
+Abrir **<http://localhost:8090>**. Los resultados del proyecto se ven ahí sin prender ningún modelo. Para detectar, ir a **Plataforma** y
+activar `mp-mock` o un modelo.
 
-### Windows con Docker Desktop
+> **Siempre con el nombre de los servicios.** `docker compose up -d` a secas arranca los nueve detectores juntos y se queda sin memoria.
 
-Usar la ruta Linux del disco compartido en `.env`, por ejemplo:
+### En Windows con Docker Desktop
 
-```dotenv
-EOVRT_WORKSPACE=/run/desktop/mnt/host/c/Users/rocht/Documents/tfg
-COMPOSE_PROFILES=models
-```
-
-Desde PowerShell, `compose.ps1` ejecuta el cliente Compose en un contenedor temporal
-con esa misma ruta. Así los binds que crea la consola también resuelven en el daemon:
+En `.env` va la ruta de Linux del disco compartido, por ejemplo
+`EOVRT_WORKSPACE=/run/desktop/mnt/host/c/Users/<usuario>/e-ovrt`. `compose.ps1` corre Compose con esa misma ruta, para que lo que monta
+la consola también se encuentre:
 
 ```powershell
-cd e-ovrt_experimental-setup/infra/platform
-.\compose.ps1 build console control-plane distribution mp-mock
+cd e-ovrt_experimental-setup\infra\platform
+.\compose.ps1 build
 .\compose.ps1 up -d --no-build --wait mosquitto control-plane distribution console
 .\compose.ps1 ps -a
 ```
 
-Con `COMPOSE_PROFILES=models`, un `up -d` sin nombres intentaría iniciar todos los
-modelos. Indicar siempre los cuatro servicios core y activar un único modelo desde
-**Plataforma**. Todas las instancias media comparten la imagen construida por `mp-mock`.
+Para usar una cámara OAK-D desde los contenedores hay una [guía aparte](MANUAL-OAKD-WSL.md).
 
-Requisitos en el host:
-- Repos hermanos clonados bajo `EOVRT_WORKSPACE` (media-plane, control-plane,
-  alert-distribution, experimental-setup, datasets).
-- Pesos en `e-ovrt_media-plane/models/` (`make download-models`), y el text-encoder
-  `models/yoloe/original/mobileclip2_b.ts` para YOLOE (ver `models/README.md` del
-  media-plane).
-- `nvidia-container-toolkit` para instancias GPU (`mp-mock` corre sin GPU).
-- **OAK-D en Docker sobre WSL** (modo espejo, red `eovrt` con salida a internet, prueba
-  desde el contenedor): [`MANUAL-OAKD-WSL.md`](MANUAL-OAKD-WSL.md).
+## Qué queda andando
 
-## Endpoints y buses
-
-| Componente | En la red `eovrt` | Publicado al host |
+| Qué | Dirección desde el equipo | Dentro de la red de Docker |
 |---|---|---|
-| consola (BFF + SPA) | `console:8090` | `:8090` |
-| media-plane (instancia activa) | `mp-<modelo>:8080` | no (la consola orquesta y proxea) |
-| control-plane | `control-plane:8081` | `:8081` |
-| distribución | `distribution:8082` | `:8082` |
-| mosquitto | `mosquitto:1883` | `127.0.0.1:1883` |
-| bus detecciones (media XPUB) | `tcp://mp-<modelo>:5557` | no |
-| bus alertas (control XPUB) | `tcp://control-plane:5558` | `127.0.0.1:5558` |
+| Consola web | <http://localhost:8090> | `console:8090` |
+| Plano de control | <http://localhost:8081/docs> | `control-plane:8081` |
+| Distribución de alertas | <http://localhost:8082/docs> | `distribution:8082` |
+| Servidor de mensajes MQTT (mosquitto) | `127.0.0.1:1883` | `mosquitto:1883` |
+| Detector activo | no se publica; se usa desde la consola | `mp-<modelo>:8080` |
+| Canal de detecciones (medios → control) | no se publica | `tcp://mp-<modelo>:5557` |
+| Canal de alertas (control → distribución) | `127.0.0.1:5558` | `tcp://control-plane:5558` |
 
-En configs/manifiestos escritos para ESTE deploy, los endpoints internos usan los
-nombres de servicio de la red (`tcp://mp-gdino-tiny-560:5557`,
-`tcp://control-plane:5558`, canal MQTT `host: mosquitto`). Los manifiestos históricos
-con `tcp://127.0.0.1:...` son del despliegue como procesos del host y no son
-portables a contenedores — no reescribirlos: son registro de sus corridas.
+Los detectores son `mp-mock`, `mp-gdino-tiny-560` (el perfil operativo: el que usa la plataforma por defecto), `mp-gdino-base-560`,
+`mp-gdino-tiny`, `mp-gdino-base` y `mp-yoloe-26s`, `-26m`, `-26l` y `-26x`.
 
-Hay dos buses y no son intercambiables: `control.input.bus` (`:5557`) lleva
-detecciones media→control; `control.alert_bus` (`:5558`) lleva alertas
-control→distribución. `alert_bus.enabled` es **false por default**: sin habilitarlo
-en la config del control, la distribución lee 0 alertas aunque el control produzca.
-El orden de suscripción se conserva (distribución antes que control, control antes
-que media — PUB/SUB pierde lo anterior a la suscripción).
+## Un comando que deja todo listo
 
-> ✎ **2026-08-28 — corrección del orden (`docs/operacion/130`, R-01).** El orden literal
-> del párrafo anterior **no es el que ejecuta el runner**
-> (`webconsole/backend/src/eovrt_webconsole/experiment/runner.py:1095-1149`): lanza
-> **primero el control** (con `alert_bus.enabled: true` y `wait_for_subscriber_ms ≥ 10 s`),
-> **después la distribución** (`POST :8082/api/runs`, que necesita el `control_run_id`) y
-> **al final el media**. La no-pérdida en `:5558` no la garantiza la secuencia sino el
-> handshake XPUB del publicador (`wait_for_subscriber` en el control-plane: no publica
-> hasta ver al suscriptor o agotar la espera). Lo que sigue siendo obligatorio es que el
-> consumidor del bus de detecciones (`:5557`, el control) esté suscripto **antes** de
-> disparar el media.
-
-## Operación
-
-### Levantar y verificar la plataforma: `plataforma.sh` / `plataforma.ps1`
-
-Un solo comando que deja todo listo para ejecutar cualquier cosa (corridas, experimentos, demo,
-evidencia). Es idempotente: con todo arriba no toca nada (~3 s); en frío tarda ~50 s.
+Una vez construidas las imágenes, `plataforma.sh` prende lo que falte, activa el modelo y comprueba que todo responda. Con todo arriba no
+toca nada.
 
 ```bash
-infra/platform/plataforma.sh            # up: asegura la plataforma (default)
-infra/platform/plataforma.sh estado     # solo mira e informa (exit 1 si algo no está listo)
-infra/platform/plataforma.sh construir [svc...] [--con-media] [--recrear]
-infra/platform/plataforma.sh bajar      # detiene todo SIN borrar contenedores
+infra/platform/plataforma.sh            # deja la plataforma lista; termina con 0 solo si todo está en verde
+infra/platform/plataforma.sh estado     # solo mira e informa
+infra/platform/plataforma.sh construir [servicios...] [--con-media] [--recrear]
+infra/platform/plataforma.sh bajar      # detiene todo sin borrar los contenedores
 ```
 
-En PowerShell (la PC de la demo): `.\infra\platform\plataforma.ps1 [up|estado|construir|bajar]`, con
-`-Modelo`, `-SinModelo`, `-SinMotorFresco`, `-Forzar`, `-ConMedia`, `-Recrear`.
+`construir` sin nombres arma la consola, el control y la distribución. El detector se pide por su nombre y con `--con-media`, por
+ejemplo `plataforma.sh construir mp-mock --con-media`. La imagen es la misma para todos los modelos.
 
-`up` verifica en este orden: Docker responde → recursos (`C:` y memoria de la VM de WSL) → núcleo
-(mosquitto, control-plane, distribution, console: arranca los contenedores que existen, crea los que
-faltan y espera `healthy`) → consola → instancia del modelo activa y lista (`--modelo`, default el
-perfil operativo `mp-gdino-tiny-560`) → motor «fresco» (lo pide la demo, F-101.5) → `/api/preflight` y
-`/api/demo/preflight`. Termina con un resumen y **exit 0 solo si todo está en verde**; el único aviso
-esperable en la PC de desarrollo es el chequeo del host de la demo (`infra/demo/demo.sh check`), que no bloquea.
+En PowerShell es `.\infra\platform\plataforma.ps1`, con `-Modelo`, `-SinModelo`, `-SinMotorFresco`, `-Forzar`, `-ConMedia` y `-Recrear`.
 
-Lo que **no** hace, a propósito: nunca `docker compose up -d` a secas (el `.env` trae
-`COMPOSE_PROFILES=models` y arrancaría los 9 modelos juntos → OOM de la VM de WSL; acá siempre se
-nombran los servicios), nunca recrea un contenedor que ya existe (recrear es explícito:
-`construir … --recrear`, y en la Victus se hace en la preparación), ni construye el media-plane sin
-`--con-media` y ≥ 35 GB libres en `C:`. Con una sesión de demo o un experimento en curso no reinicia
-el motor ni baja nada salvo `--forzar`. En PowerShell 5.1 el script usa `127.0.0.1` y no `localhost`
-(ahí `localhost` puede colgarse por IPv6 aunque la consola esté sana).
+Lo que no hace, a propósito: no recrea un contenedor que ya existe salvo que se le pida, no construye el detector sin `--con-media` y
+espacio libre, y no reinicia el detector con una demo o un experimento en curso. En un equipo sin la cámara de la demo es normal que ese
+chequeo quede en aviso.
 
-### Detalles de la consola sobre compose
+## Comprobar que funciona
 
-- La consola ejecuta `docker compose --project-name eovrt up -d --no-build <instancia>`
-  / `stop` contra este directorio (visible por paridad de rutas en
-  `${EOVRT_WORKSPACE}/e-ovrt_experimental-setup/infra/platform`). El `.env` con
-  `EOVRT_WORKSPACE` viaja con el directorio: **paths absolutos de host**, necesarios
-  porque compose corre dentro del contenedor de la consola pero los binds los
-  resuelve el daemon en el host.
-- El BFF alcanza control y distribución por la red interna
-  (`EOVRT_CONSOLE_CONTROL_SERVICE_URL=http://control-plane:8081`,
-  `EOVRT_CONSOLE_DISTRIBUTION_SERVICE_URL=http://distribution:8082`, seteadas en el
-  compose). El transporte hacia la distribución es **HTTP por default (ADR-020,
-  deroga ADR-018)**; el fallback `subprocess` NO está disponible dentro del
-  contenedor (la imagen de la consola no instala `eovrt-distribute`) — es solo para
-  el despliegue como procesos del host.
-- `runs/` del media-plane es compartido entre TODAS las instancias: historial y
-  compare cross-model completos desde cualquier target.
-- Cambiar de modelo NO recarga in-process (Spec A): siempre es stop + up + carga.
-- Artefactos del control quedan en `e-ovrt_control-plane/runs/` del host
-  (`EOVRT_CONTROL_RUNS_DIR` con paridad de rutas); los del distribuidor en el
-  `out_dir` que el BFF eligió para la corrida.
-- **Demo en vivo de la defensa** (`/demo`): operación en `infra/demo/README.md`
-  (`demo.ps1` / `demo.sh`). La cámara de ensayo vive en el override
-  `docker-compose.demo.yml` (perfil `ensayo`), que no modifica ningún servicio de este
-  archivo. Para reiniciar el motor la consola usa `docker compose restart` (no recrea).
+1. `curl -sf localhost:8081/healthz && curl -sf localhost:8082/healthz`: responden los dos servicios.
+2. <http://localhost:8090> abre y la página **Plataforma** lista los detectores.
+3. Activar `mp-mock` y lanzar, desde <http://localhost:8090/#/compose>, una corrida corta con los datos `demo_v2` (son imágenes de CHV: cómo bajarlas está en
+   [`e-ovrt_datasets`](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/scripts/download/README.md)). Termina en `succeeded`.
+4. Activar `mp-gdino-tiny-560` y repetir: ahora detecta de verdad.
+5. Con una cámara, el experimento [`oakd_docker_live`](../../experiments/oakd_docker_live/) recorre la cadena hasta el aviso.
+   Antes hay que poner las rutas y la IP de tu equipo ([cómo](MANUAL-OAKD-WSL.md#paso-8--preset-de-cámara-y-primera-corrida)).
+   `distribution_summary.json` cuenta las entregas confirmadas.
 
-## Broker MQTT (distribución de alertas, spec 45 / ADR-016)
+Qué versiones y qué equipo se usaron para los resultados está en [PLAT-01](../../results/gen2/PLAT-01/README.md).
 
-`mosquitto` es el broker canónico de este deploy (✎ 2026-08-19; el bloque dejó de
-ser "declarado sin verificar" al containerizar el resto). Para el camino sin Docker
-(procesos del host) sigue valiendo la alternativa liviana:
+## Cómo se comunican las partes
 
-```bash
-pip install amqtt          # broker MQTT 3.1.1 puro Python, sin apt/sudo
-amqtt -c infra/platform/mosquitto/amqtt.yaml   # o el binario mosquitto si está instalado
-```
+**La misma ruta en todos lados.** La consola, el control y la distribución montan la carpeta de los repositorios en la misma ruta
+absoluta que tiene en el equipo. Se pasan archivos por su ruta, así que tiene que significar lo mismo para todos. Por eso alcanza con
+cambiar `EOVRT_WORKSPACE` para usar otro equipo. La consola la monta de solo lectura, salvo las carpetas donde escribe
+(`experiments/`, `prompts/`, `cameras/`, `runs/` y algunas de trabajo).
 
-`amqtt` respeta el mismo `mosquitto.conf` en espíritu (puerto 1883, anónimo, sin
-persistencia) y es lo que se usó para verificar el camino `live` real del canal MQTT
-del distribuidor (`docs/operacion/114`; PUBACK QoS 1 revalidado el 2026-08-13).
-Tanto el puerto publicado por Docker como el broker aMQTT del host quedan ligados a
-`127.0.0.1`: el acceso anónimo es solo para el laboratorio single-host. Credenciales,
-si se usan, solo por env (`EOVRT_MQTT_USERNAME`/`EOVRT_MQTT_PASSWORD` en `.env`).
+**El orden al lanzar.** La consola lanza primero el control, después la distribución y al final los medios. Los canales no guardan lo
+que se publicó antes de que alguien escuche. El control, además, espera a que la distribución esté conectada antes de publicar la
+primera alerta.
 
-### Manifiesto del runner
+**Los nombres de servicio.** En los archivos escritos para Docker, las direcciones usan los nombres de la segunda columna (`mosquitto`,
+`control-plane`). Los experimentos viejos con `127.0.0.1` son de cuando los servicios corrían sin contenedores; se conservan como
+registro.
 
-La distribución es opt-in. Su `mode` debe coincidir con el del control-plane:
+**Cambiar de modelo** es apagar un detector y prender otro. Todos escriben sus corridas en `e-ovrt_media-plane/runs/`, así que el
+historial es uno solo.
 
-```yaml
-runs:
-  media:
-    service: media-plane          # etiqueta; el target real lo resuelve la consola
-    config: experiments/mi_corrida/media.yaml
-    mode: run
-  control:
-    service: control-plane
-    config: experiments/mi_corrida/control.yaml
-    mode: live
-  distribution:
-    service: alert-distribution
-    config: experiments/mi_corrida/distribution.yaml   # canal MQTT: host: mosquitto
-    mode: live
-    # Opcional: si falta, se deriva de control.alert_bus.endpoint.
-    endpoint: tcp://control-plane:5558
-    idle_timeout_ms: 300000
-```
+Cómo se escribe un experimento está en [`docs/experiments.md`](../../docs/experiments.md).
 
-En live el runner habilita `alert_bus`, inicia control, lanza el distribuidor
-suscripto a `:5558` y recién después dispara media. En replay espera media y
-control, consolida, ejecuta el distribuidor sobre `control/alerts.jsonl` y
-finalmente genera el reporte.
+## El servidor de mensajes
 
-## Smoke de aceptación
+`mosquitto` recibe los avisos por MQTT, un protocolo de mensajería, con confirmación de entrega (QoS 1). Acepta conexiones sin clave y
+por eso escucha solo en `127.0.0.1`.
 
-1. `docker compose up -d mosquitto control-plane distribution console` → `curl -sf localhost:8081/healthz && curl -sf localhost:8082/healthz`
-   responden ok; http://localhost:8090 responde y `/platform` lista el fleet.
-2. Activar `mp-mock` → pasa a TARGET ready; lanzar una corrida `demo_v2` corta → succeeded.
-3. Activar `mp-gdino-tiny-560` (apaga mock solo) → correr un BENCH corto
-   (`max_units` 10) → Evaluar → métricas visibles.
-4. Corrida live con distribución: habilitar `alert_bus` en la config del control,
-   `POST :8082/api/runs` (mode live) → control → media; verificar
-   `distribution_summary.json` en el `out_dir` y los PUBACK contra mosquitto.
-5. `docker compose stop` para bajar todo.
+**Con usuario y clave.** `EOVRT_MQTT_USERNAME` y `EOVRT_MQTT_PASSWORD` van en `.env`, nunca en un archivo versionado. Las usa solo la
+distribución, para entregar los avisos en otro servidor que los pida. A este no alcanza con ponérselos: su chequeo de salud y la pantalla de
+la demo se conectan sin clave, y sin ese chequeo no arrancan ni la distribución ni la consola.
 
-**Historial de verificación:**
-- 2026-10-23: deploy integral verificado en Windows con Docker Desktop y RTX 4060.
-  Cuatro imágenes construidas; los cuatro servicios core y `mp-gdino-tiny-560`
-  quedan `healthy`. Inferencia CUDA real: Grounding DINO y YOLOE-26s procesaron
-  tres imágenes cada uno sin fallos. Smoke live con mock: diez eventos recibidos
-  sin pérdidas por control y catorce alertas entregadas por MQTT QoS 1.
-  Experimento DBE desde la consola completado con distribución y reporte
-  consolidado. Corregidos la raíz del runner instalado y la dependencia CLIP
-  de YOLOE; suite del runner: 42 passed, 2 skipped. Las demás variantes tienen
-  sus pesos descargados, pero no se ejecutaron individualmente.
-- 2026-07-05: consola + fleet media verificados end-to-end (imágenes 13.2GB/399MB;
-  mp-mock demo_v2 succeeded; switch a gdino-tiny; BENCH corto mAP50=0.6762 sobre
-  10 imgs). Detalle en `.superpowers/sdd/progress-plataforma-docker.md` (Task 10).
-- 2026-08-19/20: se agregan control-plane, distribution, mosquitto como camino canónico
-  y paridad de rutas. **Los builds y el smoke integral 1–5 quedan pendientes por
-  decisión** — se ejecutan cuando se cierren los repos, no ahora.
-
-  **Verificado estáticamente** (sin daemon, todo client-side) para que el build futuro
-  no falle por algo evitable:
-  - `docker compose config` valida los **13 servicios**.
-  - Los tres Dockerfiles (`media-plane`, `control-plane`, `alert-distribution`):
-    `[build-system]` declarado, `packages.find where=["src"]` (o sea que copiar `src/`
-    alcanza), y los entrypoints existen como console scripts —
-    `eovrt-control`, `eovrt-distribute`— o son `uvicorn --factory` en el media-plane.
-  - Ningún `pyproject.toml` declara `readme`, así que excluir `docs/` en el
-    `.dockerignore` **no** rompe el build (es el footgun clásico de este patrón).
-  - Todo lo que los Dockerfiles hacen `COPY` existe en su contexto de build.
-  - Los `HEALTHCHECK` en forma exec son JSON válido y los snippets de Python parsean;
-    el del media-plane usa `curl`, que su imagen sí instala (línea 8 de su Dockerfile).
-    Los tres servicios que otros esperan con `condition: service_healthy` tienen
-    healthcheck propio — sin eso, compose aborta el arranque de la consola.
-  - **Todos los bind mounts resuelven y con el tipo correcto**: `mobileclip2_b.ts` y
-    `mosquitto.conf` como ARCHIVO (si faltaran, Docker crearía un directorio en su
-    lugar y el fallo sería silencioso), el resto como directorios.
-
-  Lo único no verificable sin daemon: que las imágenes efectivamente compilen (resolución
-  de dependencias, ruedas de CUDA) y el comportamiento en runtime.
+Sin Docker se puede usar `amqtt`, escrito en Python: `pip install amqtt` y `amqtt -c infra/platform/mosquitto/amqtt.yaml`.
 
 ## Seguridad
 
-El socket de Docker montado en la consola es **root-equivalente en el host**. Aceptado
-para este despliegue de laboratorio (single-user, sin exposición externa). Mitigación:
-el BFF solo ejecuta 3 verbos compose con nombres validados contra el fleet declarado.
-No exponer los puertos 8090/8081/8082 fuera del host sin revisar esto.
+La consola tiene acceso al Docker del equipo, que equivale a ser administrador. Se aceptó porque es un despliegue de laboratorio, de un
+solo usuario y sin exposición a internet; la consola solo consulta, prende, apaga y reinicia detectores, y rechaza cualquier nombre que no
+sea uno de ellos.
+
+**Así como viene, cualquiera que esté en la misma red puede entrar, y no se le pide clave:** el Compose abre los puertos 8090, 8081 y 8082 en
+todas las conexiones de red del equipo. Conviene usarlo solo en una red de confianza. Para que respondan nada más que en este equipo, alcanza con
+anteponerles `127.0.0.1:` en `docker-compose.yml`, por ejemplo `"127.0.0.1:8090:8090"`.

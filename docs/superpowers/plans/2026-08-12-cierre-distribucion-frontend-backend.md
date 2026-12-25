@@ -1,5 +1,7 @@
 # Cierre de la distribución de alertas (backend + frontend)
 
+> **Es archivo: un plan de agosto de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** cerrar el servicio de distribución en webconsole: orquestación del comando `eovrt-distribute`, inclusión de resultados por alerta en el reporte y visualización en detalle de experimento.

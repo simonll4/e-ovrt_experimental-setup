@@ -1,6 +1,10 @@
 # Campaña `t_alert-notification` live
 
-Resultado aceptado de la campaña del 2026-08-13. La cifra citable es
+> **Etapa de desarrollo.** La cifra final de la entrega de avisos es otra: p95 de 22,9 ms en 339 entregas, medida en el equipo de
+> referencia con otro servidor de mensajes ([DIST-01](../../gen2/DIST-01/README.md)). La diferencia no se lee como una mejora. Los
+> resultados finales están en [`results/README.md`](../../README.md).
+
+Resultado aceptado de la campaña del 2026-08-13. La cifra de esa campaña es
 **p95 = 64.534 ms** sobre **n = 460** entregas live confirmadas
 por PUBACK MQTT QoS 1.
 

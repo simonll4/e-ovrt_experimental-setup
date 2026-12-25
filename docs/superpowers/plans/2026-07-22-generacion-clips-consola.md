@@ -1,5 +1,8 @@
 # Generación de clips desde la consola — Plan de implementación
 
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Desde la ventana Clips de la consola, abrir un master de `raw/`, marcar el evento y su fin sobre el video, y que la consola corra `prepare_clip.sh` y escriba el `.clip.yaml` sin pedir un solo campo.

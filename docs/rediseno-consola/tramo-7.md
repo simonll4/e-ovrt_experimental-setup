@@ -1,5 +1,8 @@
 # Tramo 7 — La vista Evidencia
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Leé antes `01-reglas-codex.md`, `04-evidencia-diseno.md` y `tramo-6.md`
 (este tramo usa el lector del registro que aquél construyó).
 

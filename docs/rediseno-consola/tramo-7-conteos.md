@@ -1,5 +1,7 @@
 # Tramo 7 — contraste independiente del registro y la API
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Los conteos siguientes se calcularon leyendo los cuatro CSV directamente y se compararon con `/api/evidencia`. Se agrupa por prefijo de `result_id`.
 
 | Índice | Resultados | Filas |

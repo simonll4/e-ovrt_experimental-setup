@@ -1,5 +1,7 @@
 # Derivar experimentos con configuración propia — diseño
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+
 **Fecha**: 2026-07-25
 **Repo**: `e-ovrt_experimental-setup` (webconsole: backend BFF + frontend)
 **Estado**: aprobado, pendiente de plan de implementación

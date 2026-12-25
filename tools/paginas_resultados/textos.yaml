@@ -1,0 +1,1282 @@
+# El texto humano de las páginas de resultados. Los resultados no se escriben: van como marcadores y salen de la evidencia
+# (ver el encabezado de generar.py). A mano van solo los umbrales, los pronósticos y los valores anteriores a la campaña final.
+# Después de editar: `.venv/bin/python -m tools.paginas_resultados`.
+#
+# Para quién se escribe: alguien que no participó del proyecto. Frases cortas, y cada código explicado la primera vez.
+
+principal:
+  que_es: >-
+    **Qué se midió en el proyecto y qué dio.** El proyecto prueba si una cámara puede avisar que una persona está sin casco o sin
+    chaleco de alta visibilidad en una obra, con modelos a los que se les escribe qué buscar en lugar de entrenarlos. Si es tu
+    primera vez acá, empezá por la [portada del proyecto](https://github.com/simonll4/e-ovrt-vdp).
+  ir_a: >-
+    Ir a: [las siete respuestas](#las-siete-respuestas) · [cómo leer los números](#cómo-leer-los-números) ·
+    [las 55 pruebas](#las-55-pruebas) · [de una tabla del informe a la prueba](#de-una-tabla-del-informe-a-la-prueba) ·
+    [cómo citar un resultado](#cómo-citar-un-resultado) · [qué no dicen](#qué-no-dicen-estos-resultados) ·
+    [qué cambió desde la etapa de desarrollo](#qué-cambió-desde-la-etapa-de-desarrollo) ·
+    [qué hay en cada carpeta](#qué-hay-en-cada-carpeta)
+  antes_de_las_respuestas: >-
+    Se midió sobre tres materiales: [un banco de {INT-01:coinciden_1}
+    imágenes](https://github.com/simonll4/e-ovrt-vdp/blob/main/plataforma/05-metodo-experimental.md#el-banco-de-imágenes-bench_v3); **el rodaje**,
+    {ALR-01:clips} clips actuados con un guion, donde una persona se saca y se pone el casco o el chaleco; y **obra real**, {ALR-07:clips} clips de internet
+    de la construcción de un hospital, {ALR-07:clips_neg} de ellos sin ninguna infracción que avisar. Además, tomas en vivo con cámara.
+  ajuste_fino: >-
+    Aparte se probó si convenía **entrenar** uno de los modelos con fotos de obra. Ninguno de los dos entrenamientos cumplió todo lo
+    que se había exigido antes de medir, y no se adoptó: está en [`finetuning/`](../finetuning/README.md).
+  glosario:
+    Episodio: Una infracción con principio y fin en el video. Es lo que hay que avisar, una sola vez.
+    Falsa alarma: Una alerta que no corresponde a ninguna infracción de la referencia, o que sale antes o después de tiempo. Para ser un acierto tiene que salir entre 4 y 10 segundos después de que empieza la falta de casco, o entre 7 y 20 si es de chaleco, con medio segundo de tolerancia. Si sale durante una falta anotada demasiado corta para avisar, se cuenta aparte; con la configuración de la plataforma no pasó nunca.
+    Por escena / por sujeto: "Las dos formas de leer lo mismo. Por escena, el sistema mira el cuadro entero y alcanza cuando hay una persona. Por sujeto, sigue a cada persona y le lleva la cuenta por separado."
+    Precisión y recall: "Precisión: de lo que avisó, qué parte era cierto. Recall: de lo que tenía que avisar, qué parte avisó."
+    F1: Junta precisión y recall en un número de 0 a 1. En las alertas se calcula sobre los clips que tienen alguna infracción. No cuenta las falsas alarmas de los clips donde no pasa nada ni los avisos repetidos, que van en su propia columna.
+    Aviso repetido: Un aviso más por una infracción que ya se había avisado. No es una falsa alarma, pero molesta.
+    AP50 y mAP50: Qué tan bien encuentra el modelo un tipo de objeto en imágenes, de 0 a 1. Un acierto pide que la caja del modelo y la anotada se superpongan en la mitad o más (IoU de 0,5). El total promedia las fuentes de imágenes según cuántos objetos anotados tiene cada una. El mAP50 es el promedio de los cuatro tipos (persona, casco, chaleco y cabeza descubierta).
+    p50 y p95: La mitad de los casos, o 95 de cada 100, tardaron eso o menos.
+    fps: Cuadros por segundo.
+    G2A: La latencia por cuadro, desde que el detector toma el cuadro hasta que termina de analizarlo. No cuenta lo que el cuadro tarda en llegar desde la cámara.
+    CR-01 y CR-02: "Las dos condiciones que se evalúan: persona sin casco (la alerta se confirma a los 4 segundos) y persona sin chaleco de alta visibilidad (a los 7)."
+    Perfil operativo: "El modelo que la plataforma usa por defecto, Grounding DINO tiny, elegido con un criterio escrito antes de medir. Los otros tres (Grounding DINO base, YOLOE-26s y YOLOE-26x) se midieron para comparar."
+    Repetición / medición nueva: "Repetición: ya se sabía qué tenía que dar, y la prueba comprobó que en el equipo final da lo mismo, campo por campo (la evidencia la llama «idéntica»). Medición nueva: no había una medición igual con que compararla («otra combinación»)."
+    Firme: Una diferencia es firme cuando no depende de qué clips tocaron. Se sortean los clips miles de veces, y el intervalo del 95 % de los resultados no incluye el cero.
+  antes_de_las_pruebas: >-
+    Cada código lleva a la página de su prueba: qué se esperaba, todos los números, cuándo se escribió y los archivos. Las letras dicen de
+    qué trata: IMG, imágenes · EXT, clases nuevas · PER, estado de cada persona · ALR, alertas en los clips · DEN, menos cuadros por
+    segundo · RT, en vivo · DIST, envío del aviso · ERR, causas de error · SEG, identidad de cada persona · VIS, cuadros anotados ·
+    GT, la referencia · INT, integridad de los datos · PLAT, el equipo. Debajo del código dice si es una **repetición** o una **medición
+    nueva**. Las mismas cifras, para ordenar en una planilla, están en [`tablas/`](tablas/README.md).
+  antes_de_las_parciales: Las otras {campana:completas} se hicieron como estaban escritas. A estas tres les faltó una parte.
+  como_citar: >-
+    Con el código de la prueba y el commit en que quedó firmada la evidencia,
+    [`07b6a23`](https://github.com/simonll4/e-ovrt_experimental-setup/tree/07b6a23/results/gen2), del 29 de noviembre de 2026. Por ejemplo: «E-OVRT-VDP,
+    prueba ALR-01, F1 {ALR-01:f1|3}, commit 07b6a23», con el enlace a [su carpeta en ese
+    commit](https://github.com/simonll4/e-ovrt_experimental-setup/tree/07b6a23/results/gen2/ALR-01). Ese enlace muestra siempre lo mismo, aunque el
+    repositorio cambie. El archivo que vale es `resultado.json`; estas páginas se arman desde él.
+  cambio_de_algoritmo:
+    texto:
+      - >-
+        Siguiendo a cada persona, el sistema necesita un algoritmo que reconozca a la misma persona de un cuadro al otro. El primero era propio y
+        no tenía una justificación escrita. El 23 de noviembre, **con la campaña ya empezada y sus resultados por sujeto firmados desde el 31 de
+        octubre**, se lo comparó con cuatro publicados, usados con los valores de sus autores, y se lo reemplazó por BoT-SORT.
+      - >-
+        La regla se escribió antes de medir a SORT, OC-SORT y BoT-SORT; el algoritmo anterior y ByteTrack ya se habían medido. Primero, no detectar menos
+        episodios que el anterior, sumando el rodaje y la obra real. Entre los que cumplen, el mejor F1 en el rodaje. Si empatan, menos falsas alarmas en obra
+        real. OC-SORT daba menos falsas alarmas, pero detectaba un episodio menos, y ByteTrack empató en el rodaje.
+    columnas: [Algoritmo, "Episodios detectados, de 35", F1 en el rodaje, Falsas alarmas en obra real, Detecciones de persona sin identidad]
+    filas:
+      - [El de la primera versión, 33, "0,899", 323, 0 %]
+      - [SORT, 32, "0,882", 229, 10 %]
+      - [OC-SORT, 32, "0,955", 98, 54 %]
+      - [ByteTrack, 33, "0,955", 176, 34 %]
+      - ["**BoT-SORT**", 33, "0,955", 137, 43 %]
+    despues:
+      - >-
+        **Una variante daba menos falsas alarmas, y no era candidata.** El algoritmo de la primera versión, sin juzgar a nadie visto con menos de 0,70 de
+        confianza, detecta los mismos 33 episodios, da el mismo F1 en el rodaje y {ALR-08/asociador_anterior_persona_070:falsas_alarmas} falsas alarmas en
+        obra real. Se midió para otra cosa: separar cuánto de la mejora viene de seguir mejor a la gente y cuánto de no juzgarla. Juzga todavía menos que
+        BoT-SORT: deja afuera el 62 % de las detecciones de persona, contra el 43 %. Y ese 0,70 lo habríamos elegido nosotros, sobre los mismos videos con
+        los que se mide; el de BoT-SORT es el que publicaron sus autores. Con dos infracciones reales no se puede medir cuántas faltas se pierden por no juzgar.
+      - >-
+        **Mirando a quién señala cada aviso, la regla habría elegido a ByteTrack.** La cuenta de episodios compara la falta y el momento, no a la persona.
+        Con la campaña cerrada se revisó aviso por aviso: el único acierto de BoT-SORT en obra real es de un compañero que sí tenía casco, y ByteTrack tiene
+        además uno para quien no lo tenía. Contado así, el anterior y ByteTrack quedan en 33 y BoT-SORT en 32. Lo que se concluye es lo mismo: en el rodaje dan
+        igual, y en obra real avisan de más los dos.
+      - >-
+        El 25 de noviembre se volvieron a leer por sujeto 22 pruebas, sobre las mismas detecciones. Lo que se lee por escena no cambió. La
+        campaña repitió tres de estas filas ([[ALR-02]], [[ALR-08]], [[SEG-01]]); SORT y OC-SORT se midieron solo al elegir.
+      - >-
+        El cambio tuvo un costo. A quien no tiene identidad no se lo juzga, y BoT-SORT no le da una a nadie hasta que el detector lo ve con confianza alta. El
+        anterior se la daba a todos, aunque la regla tampoco juzga a quien se ve con muy poca. Además, en obra real deja de contar uno de los dos episodios,
+        una escena nocturna: BoT-SORT sigue a la persona sin casco y avisa, pero 1,6 segundos antes de que abra la ventana en que se espera el aviso. El
+        anterior lo acertaba porque a esa misma persona le había cambiado la identidad, y la cuenta había vuelto a empezar. Los resultados firmados antes no
+        se borraron: [[results/gen2/ALR-02.descartada-2026-11-25T192448+0000|rodaje]] y [[results/gen2/ALR-08.descartada-2026-11-25T193442+0000|obra real]].
+  antes_de_los_cambios: >-
+    Antes de la campaña final hubo una etapa de desarrollo (julio a septiembre de 2026), en otro equipo. Ahí se armó la plataforma, se eligió
+    el modelo y se midió por primera vez, sobre los mismos videos. Sus resultados se conservan, pero algunos cambiaron. Si encontrás una de las
+    cifras de la izquierda en otra página, la vigente es la de la derecha.
+  cambios:
+    - que: Alertas en el rodaje, por escena (F1)
+      antes: "0,789"
+      final: "[{ALR-01:f1|3}](gen2/ALR-01/README.md)"
+      por_que: >-
+        En octubre se [revisó la referencia](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/revision_dirigida_2026-10/README.md)
+        de ocho clips y se corrigió. El detector y la regla son los mismos.
+    - que: Alertas en el rodaje, por sujeto (F1)
+      antes: "0,930"
+      final: "[{ALR-02:f1|3}](gen2/ALR-02/README.md)"
+      por_que: >-
+        La misma corrección la bajó a {ALR-02/asociador_anterior:f1|3}. Después, con la campaña en marcha, se
+        [reemplazó el algoritmo que sigue a las personas](#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha).
+    - que: Falsas alarmas en obra real, por sujeto
+      antes: "323"
+      final: "[{ALR-08:falsas_alarmas}](gen2/ALR-08/README.md)"
+      por_que: >-
+        El mismo reemplazo: BoT-SORT no juzga a una persona hasta que el detector la ve con confianza alta. Aparte, detecta un episodio
+        menos, porque a esa persona la avisa antes de tiempo.
+    - que: En cuántas cadencias es firme la ventaja de seguir a cada persona
+      antes: 4 de 4
+      final: "[{DEN-07:sujeto_excluye} de 4](gen2/DEN-07/README.md)"
+      por_que: Las dos correcciones anteriores. La ventaja sigue en las cuatro, pero es menos segura de lo que se había dicho.
+    - que: Rodaje con Grounding DINO base, por escena (F1)
+      antes: "0,704"
+      final: "[{ALR-03:f1|3}](gen2/ALR-03/README.md)"
+      por_que: >-
+        La referencia corregida, y una parte de los pesos de ese modelo que la biblioteca no cargaba, sin avisar. Se detectó al verificar
+        las huellas ([INT-03](gen2/INT-03/README.md)) y se arregló antes de la campaña.
+    - que: YOLOE en vivo
+      antes: ninguna alerta confiable en 3 tomas, con YOLOE-26x
+      final: "[{RT-05:yoloe_26s_ok} de {RT-05:yoloe_26s_de} tomas como el guion con YOLOE-26s](gen2/RT-05/README.md), y {RT-05:yoloe_26x_ok} de {RT-05:yoloe_26x_de} con YOLOE-26x en una serie que quedó incompleta"
+      por_que: Cambiaron el equipo, la configuración de la cámara y la escena, con la persona cerca. En los clips del rodaje sigue lejos del perfil operativo.
+    - que: Cuadros por segundo en vivo
+      antes: 1,2 a 4,4
+      final: "[{RT-04:fps_efectivos|0} de 5](gen2/RT-04/README.md)"
+      por_que: "Otro equipo y otra configuración de cámara, y una cuenta corregida: antes se dividía por toda la corrida, incluido abrir y cerrar la cámara."
+    - que: Entrega del aviso (p95)
+      antes: 64,5 ms
+      final: "[{DIST-01:p95_ms|1} ms](gen2/DIST-01/README.md)"
+      por_que: Otro equipo y otro servidor de mensajes.
+  limites:
+    - "**No es un sistema listo para una obra.** En video real da demasiadas falsas alarmas ([qué pasa en obra real](preguntas/obra-real.md))."
+    - El rodaje son escenas actuadas, casi siempre con una sola persona. Permite medir con precisión, no prometer lo mismo en una obra.
+    - >-
+      **Los videos no son material nuevo.** Son los mismos {INT-02:coinciden_1} de la etapa de desarrollo; no se guardó una parte aparte para el final. El
+      modelo, las palabras y las reglas se fijaron antes de grabar el rodaje. El algoritmo que sigue a las personas, en cambio, se eligió sobre
+      estos mismos videos.
+    - En {campana:repeticiones} de las {campana:pruebas} pruebas ya se sabía qué tenían que dar. Muestran que el resultado se repite en otro equipo, no que se lo haya vuelto a descubrir.
+    - En vivo son pocas tomas. Se cuentan de a una; no dan porcentajes.
+    - Cada clip de la referencia lo anotó una sola persona, sin una segunda anotación que la controle. En octubre, antes de la campaña, ocho se corrigieron con resultados a la vista ([cuánto pesó](preguntas/confianza.md#qué-no-dicen-estos-resultados)).
+    - Los cuatro modelos no quedan ordenados del mejor al peor. Cada prueba mide otra cosa y ninguno gana en todas.
+  carpetas:
+    - ["[`gen2/`](gen2/README.md)", "La evidencia: una carpeta por prueba, con lo que se escribió antes, lo que dio y con qué corrió", vigente]
+    - ["[`preguntas/`](preguntas/)", "Las siete respuestas, con las tablas del informe", vigente]
+    - ["[`tablas/`](tablas/README.md)", "Las mismas cifras en archivos CSV, para una planilla", vigente]
+    - ["[`evidence-vista/`](evidence-vista/)", "Los textos y las tablas que muestra la consola web", vigente]
+    - ["[`index.md`](index.md), [`ejes/`](ejes/00-indice.md)", "El índice de la etapa de desarrollo y sus lecturas cruzadas", archivo]
+    - ["[`clip_bench/`](clip_bench/index.md), [`bench_imagenes/`](bench_imagenes/index.md), [`bench_nivel_a/`](bench_nivel_a/index.md), [`realtime/`](realtime/index.md)", "Los resultados de la etapa de desarrollo: alertas en clips, imágenes, estado por persona y en vivo", archivo]
+    - ["[`evidence-runs.md`](evidence-runs.md), `evidence-runs.yaml`, `evidence-runs/`", "El inventario de las corridas de la etapa de desarrollo; las corridas no se publican", archivo]
+
+# ------------------------------------------------------------------------------------------------ las siete preguntas
+
+preguntas:
+  que-se-construyo:
+    corta: >-
+      Una plataforma completa, en contenedores: cámara, detector, reglas y envío del aviso. En las corridas de control en vivo no se
+      perdió ningún evento entre los servicios, y volver a evaluar lo grabado dio las mismas alertas.
+    respuesta:
+      - >-
+        Se construyó la cadena entera. Un servicio detecta personas, cascos y chalecos en cada cuadro; otro aplica las reglas y confirma una
+        alerta cuando la falta se sostiene; un tercero entrega el aviso. Una consola web maneja todo y guarda lo que pasó.
+      - >-
+        En las dos corridas de control en vivo no se perdió ningún evento, y volver a evaluar lo guardado dio exactamente las mismas
+        alertas. Por eso cualquier resultado se puede revisar después.
+      - >-
+        La misma plataforma se probó con cuatro modelos y **ninguno gana en todo**: la segunda tabla los muestra escenario por escenario.
+    notas:
+      1: >-
+        Cada fila mide algo distinto. Una raya es una combinación que no se midió. Las falsas alarmas por sujeto de obra real **no sirven
+        para comparar modelos**: cada uno deja sin juzgar a una parte distinta de las personas que detecta. En vivo son pocas tomas, de cerca
+        y con una persona.
+    limites:
+      - Es un prototipo experimental. No se demostró que sirva para cuidar una obra.
+      - Las demoras de cada tramo se midieron con relojes distintos y no se suman.
+
+  que-detecta:
+    corta: >-
+      Personas y cascos, bien; chalecos, a medias; cabezas descubiertas, mal: encuentra 3 de cada 10. Algo nuevo, como maquinaria, se agrega escribiendo la palabra.
+    respuesta:
+      - >-
+        El proyecto no entrenó estos modelos: se les escribe qué buscar. Sobre {INT-01:coinciden_1} imágenes, el perfil
+        operativo llega a un AP50 de {IMG-01:ap50_person|2} en personas, {IMG-01:ap50_helmet|2} en cascos, {IMG-01:ap50_vest|2} en chalecos y
+        {IMG-01:ap50_bare_head|2} en cabezas descubiertas, en una escala de 0 a 1. El promedio (mAP50) es {IMG-01:map50|3}.
+      - >-
+        Las imágenes vienen de tres fuentes: 147 fotos de obra y dos conjuntos públicos, CHV (1.330) y SHEL5K (5.000). No todas anotan lo
+        mismo, así que cada tipo de objeto se evalúa solo donde está anotado. Las 147 salen de un conjunto público de 196: se miró una muestra
+        de 36 y se sacaron, por el nombre del archivo, 49 que no eran de obras. Después de la campaña se miraron las 147, y
+        [en 18 tampoco se ve una obra](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/curation_bench_obra.md#qué-quedó-adentro).
+      - >-
+        Agregar algo nuevo es escribir otra palabra: «maquinaria» sale con {EXT-01:ap50_machinery_obra|2}. Pero no toda palabra funciona:
+        «vehículo» casi no se detecta.
+    notas:
+      0: La segunda columna es otra cosa que la alerta de la plataforma. Mide cuántas personas sin casco se encuentran buscando directamente cabezas descubiertas, una vía que la plataforma no usa. La última fila no se compara directamente con la primera, porque además del tamaño cambia el umbral de confianza (0,35 en lugar de 0,30). Con el mismo umbral de 0,35, a 560 píxeles da {IMG-04:comparador_map50|3} ([[IMG-04]]).
+      2: CHV no anota cabezas descubiertas y SHEL5K no anota chalecos.
+      3: La ventaja de Grounding DINO base en cabeza descubierta sale de una sola fuente, SHEL5K. Para ese modelo no son fotos nuevas, porque sus autores declaran haberlo entrenado con una colección que las incluye. Cuánto pesó no se midió. En las fotos de obra los dos encuentran casi lo mismo.
+      4: Con Grounding DINO, «vehículo» deja de salir si además se le pide maquinaria. Con YOLOE da lo mismo.
+    limites:
+      - Cada número vale para estas imágenes y estas cuatro palabras. Con otras, el mismo modelo puede dar otra cosa.
+      - El promedio no pesa igual a las tres fuentes. El de chaleco sale casi todo de CHV y el de cabeza descubierta, de SHEL5K. Conviene leer el detalle por fuente.
+      - Una diferencia de dos o tres centésimas entre modelos no alcanza para decir cuál es mejor.
+      - El modelo por defecto se eligió en julio con esas mismas fotos de obra, entre otras. Para él no son material nuevo.
+      - Las 18 fotos que no son de obra tienen 26 de las 60 personas sin casco de esa fuente. Sin ellas, el promedio en obra cambia alrededor de una centésima y el orden de los modelos es el mismo.
+      - Una clase nueva se agrega sin entrenar, pero no sin probarla.
+
+  como-expresar:
+    corta: >-
+      Conviene buscar por separado a la persona y al casco, y deducir lo que falta. Pedirle al modelo directamente «persona sin casco» da mucho peor.
+    respuesta:
+      - >-
+        Se compararon dos formas de buscar una infracción. **Deducirla** (estrategia indirecta, E-IND): encontrar a la persona, el casco y el
+        chaleco, y ver qué falta sobre cada persona. **Pedirla directamente** (estrategia directa, E-DIR): escribirle al modelo «persona sin casco».
+      - >-
+        En imágenes, para la falta de casco, deducir da un F1 de {PER-01:shel5k/CR-01/f1_eind|3} y pedirla, {PER-01:shel5k/CR-01/f1_edir|3}.
+        Para la falta de chaleco la diferencia es chica y la comparación quedó abierta. La plataforma usa la primera forma.
+      - >-
+        En video de obra real, decidir mirando un solo cuadro no alcanza: de lo que se marca como infracción, casi nada lo es.
+    notas:
+      0: P, R y F1 son precisión, recall y F1, contando persona por persona. En video no se midió la forma directa.
+    limites:
+      - Para la falta de chaleco hay una sola fuente de imágenes y los intervalos se superponen. No hay una forma ganadora.
+      - Para la falta de casco, la diferencia clara es la de SHEL5K. En las fotos de obra apunta para el mismo lado, pero son solo {PER-01:obra_sin_casco} personas sin casco, 11 de ellas en fotos que no son de obra, y los intervalos también se superponen. Sin esas fotos la conclusión es la misma.
+      - En video de obra real las infracciones son muy pocas. Eso explica una parte de la precisión tan baja, no toda.
+      - La forma directa se descartó por una exigencia de precisión escrita antes de medir.
+
+  que-agrega:
+    corta: >-
+      Convierte miles de detecciones en unas pocas alertas. En el rodaje detecta {ALR-01:aciertos} de {ALR-01:episodios_evaluables}
+      infracciones mirando la escena y {ALR-02:aciertos} siguiendo a cada persona, sin falsas alarmas en los {ALR-01:clips_neg} clips donde no pasa nada.
+    respuesta:
+      - >-
+        Un modelo que detecta en cada cuadro no es una alarma: puede ver el casco en un cuadro y perderlo en el siguiente. Las reglas esperan a
+        que la falta se sostenga (4 segundos sin casco, 7 sin chaleco) y recién entonces avisan. Mientras la falta sigue, no avisan de nuevo
+        en cada cuadro.
+      - >-
+        En el rodaje, con una referencia de {ALR-01:episodios_evaluables} episodios, mirar la escena detecta {ALR-01:aciertos} y da
+        {ALR-01:falsas_alarmas_en_positivos} falsas alarmas (F1 {ALR-01:f1|3}); seguir a cada persona detecta {ALR-02:aciertos} y da
+        {ALR-02:falsas_alarmas_en_positivos} (F1 {ALR-02:f1|3}). En los {ALR-01:clips_neg} clips sin infracción, unos {ALR-01:minutos_neg|0} minutos en total,
+        no hubo ninguna falsa alarma. Aparte, cada lectura repitió {ALR-01:re_alertas} avisos de una infracción que ya había avisado: pasa cuando el detector
+        cree ver el casco o el chaleco por unos segundos y después lo pierde. No cuentan como falsas alarmas.
+      - >-
+        También se probaron otras formas de buscar la infracción, otros modelos y reglas más exigentes. En el rodaje, ninguna supera al perfil
+        operativo.
+    notas:
+      0: >-
+        El F1 no cuenta las falsas alarmas de los clips sin infracción, que van en la última columna, ni los avisos repetidos, que están en la página de cada
+        prueba. La demora incluye la espera que exige la regla. La cobertura (SDR) es la parte del episodio en que el detector mostró la falta de forma
+        sostenida. En dos filas, los {ALR-06:cr02_episodios} episodios de chaleco cuentan como perdidos sin que se los haya puesto a prueba: buscar cabezas
+        descubiertas mira solo la falta de casco, y al pedir la infracción directamente la frase del chaleco no recibió ninguna caja ([[ALR-04]]).
+      1: >-
+        Son las mismas detecciones, leídas con cada algoritmo de seguimiento. BoT-SORT no le da una identidad a una persona hasta que el
+        detector la ve con confianza alta, y a quien no tiene identidad no se lo juzga. La última fila aplica esa exigencia al algoritmo
+        anterior y llega a lo mismo en el rodaje: la mejora frente a él viene de ahí, no de asociar mejor. A todos les da una identidad, pero en obra
+        real deja sin juzgar al 62 % de las detecciones de persona
+        ([[results/README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha|por qué no se eligió]]). Con BoT-SORT, el
+        {SEG-01:obra_real.fraccion_sin_identidad|%} de las detecciones de persona queda sin identidad y sin juzgar. Una parte son tan dudosas que la
+        regla no las juzgaría con ningún algoritmo.
+    limites:
+      - Seguir a cada persona mejora en las cuatro cadencias medidas, pero la ventaja solo es firme en {DEN-07:sujeto_excluye} de 4 ([DEN-07](../gen2/DEN-07/README.md)). Esa cuenta sortea clips, que son tomas repetidas de 13 escenas. Sorteando escenas enteras queda firme en una sola, la de unos 4 cuadros por segundo, y corrigiendo por las 22 comparaciones que se miraron, en ninguna.
+      - >-
+        Entre modelos, la ventaja del perfil operativo es firme con 30 cuadros por segundo: se calculó después de la campaña, sobre las mismas evaluaciones.
+        Con 15 o menos no se distingue de Grounding DINO base. Entre los dos YOLOE la diferencia no es firme. Entre formas de buscar la infracción y entre
+        reglas no se calculó, y las diferencias de un episodio o dos conviene leerlas como un empate.
+      - >-
+        El evaluador empareja el aviso con la infracción por la falta y el momento, no por la persona. Se revisó aparte, aviso por aviso: en el rodaje
+        ([[ALR-02]]), los {ALR-02:aciertos} aciertos por sujeto señalan a quien estaba en falta. En obra real no ([ver](obra-real.md)).
+      - Cada clip de la referencia lo anotó una sola persona, sin doble anotación.
+      - El algoritmo que sigue a cada persona [se cambió con la campaña en marcha](../README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha), y se eligió sobre estos mismos clips.
+      - El rodaje son escenas actuadas. En obra real el resultado es otro ([ver](obra-real.md)).
+
+  en-vivo:
+    corta: >-
+      Sigue el ritmo de la cámara: en las {RT-04:tomas} tomas del guion analizó sus {RT-04:fps_efectivos|0} cuadros por segundo sin descartar ninguno, y avisa
+      unos {RT-04:cr01_accion_a_alerta_s|0} segundos después de pedirle a la persona que se saque el casco. Avisó {RT-04:cr01_ok} de {RT-04:cr01_de} faltas de
+      casco y solo {RT-04:cr02_ok} de {RT-04:cr02_de} de chaleco.
+    respuesta:
+      - >-
+        Con la cámara de la demostración, la cadena analiza {RT-04:fps_efectivos|0} cuadros por segundo. En las {RT-04:tomas} tomas del guion no descartó
+        ninguno; en las demás pruebas a ese ritmo, 10 de unos 7.200. Desde que se le pide a la persona sacarse el casco hasta que la alerta se confirma pasan
+        {RT-04:cr01_accion_a_alerta_s|1} segundos (mediana). La mayor parte es espera a propósito: la regla exige que la falta dure 4 segundos. El resto es lo
+        que tarda la persona en sacárselo y el detector en dejar de verlo. Aparte, uno de cada cinco cuadros tardó más de 0,25 segundos de la captura al
+        resultado, el límite que el equipo se había fijado; no cambia cuándo sale la alerta.
+      - >-
+        En {RT-04:tomas_como_se_esperaba} tomas pasó lo que decía el guion. Alertó en {RT-04:cr01_ok} de las {RT-04:cr01_de} donde alguien
+        quedaba sin casco, en {RT-04:cr02_ok} de las {RT-04:cr02_de} sin chaleco, y en ninguna de las {RT-04:quietas_de} donde no pasaba nada. Con una
+        cámara IP, en cambio, una de las {RT-06:quietas_de} tomas sin infracción dio dos avisos sin motivo ([[RT-06]]).
+      - >-
+        Mirar menos cuadros cuesta. Con unos 4 por segundo, un ritmo parecido al de la cámara, el F1 por escena en los clips del rodaje pasa de {ALR-01:f1|3}
+        a {DEN-01:f1|3}. Lo que se pierde es la falta de chaleco: de {ALR-01:cr02_episodios} episodios se detectan 2, contra
+        {ALR-01:cr02_aciertos} con todos los cuadros. La falta de casco se mantiene (23 de {ALR-01:cr01_episodios}, contra {ALR-01:cr01_aciertos}). Con uno por segundo la pérdida es grande en las dos, y el F1 baja a {DEN-05:f1|3}.
+    notas:
+      0: >-
+        Cada tramo se midió con su propio reloj, así que sus demoras no se suman. En vivo la alerta se cuenta desde que se le pide la acción a
+        la persona, con lo que tarda en hacerla. La demora por cuadro es de tres tomas ([[RT-03]]). En una hubo unos 12 segundos en que todo tardó más,
+        y no se encontró la causa; sin esa toma, 95 de cada 100 cuadros están listos en unos 0,3 segundos, como en las tomas del guion.
+        Los tiempos sin chaleco salen de muy pocos avisos: {RT-04:cr02_ok} con la OAK-D y {RT-06:cr02_ok} con la cámara IP.
+      1: >-
+        El mismo guion con cada modelo, una persona cerca de la cámara. Lo que la tabla muestra bien es la velocidad: con la cámara a 15 cuadros por
+        segundo, solo los dos YOLOE siguen el ritmo. Los aciertos son pocas tomas y no ordenan los modelos; en los clips del rodaje el orden es otro.
+    limites:
+      - Son pocas tomas por condición. Se cuentan de a una; no son porcentajes.
+      - Lo que otros modelos hicieron mejor en vivo fue de cerca y con una persona. En el rodaje no se repite.
+      - Con el perfil operativo, la alerta por falta de chaleco depende de la ropa que hay debajo ([RT-09](../gen2/RT-09/README.md)).
+
+  obra-real:
+    corta: >-
+      Todavía no sirve para una obra. En {ALR-08:minutos_neg|0} minutos de video sin infracciones que avisar dio {ALR-07:falsas_alarmas} falsas
+      alarmas mirando la escena y {ALR-08:falsas_alarmas} siguiendo a cada persona. En {ERR-01:principal.P-no-detectado+principal.P-intermitente}
+      de esas {ERR-01:principal.falsas_alarmas} el casco o el chaleco estaba, y el detector no lo vio o lo vio de a ratos. De las
+      {ALR-08:episodios_evaluables} infracciones que había en otros clips, avisó {ALR-08:aciertos}.
+    respuesta:
+      - >-
+        El buen resultado del rodaje no se traslada a una obra. En {ALR-08:clips_neg} clips reales sin infracciones que avisar ({ALR-08:minutos_neg|0} minutos
+        en total) hubo {ALR-07:falsas_alarmas} falsas alarmas mirando la escena y {ALR-08:falsas_alarmas} siguiendo a cada persona. Los otros dos clips tienen
+        una infracción cada uno, y las dos lecturas detectaron {ALR-08:aciertos} de {ALR-08:episodios_evaluables}.
+      - >-
+        Ese acierto hay que leerlo con cuidado. El evaluador mira qué falta y cuándo, no a quién señala el aviso. Siguiendo a cada persona, el que cuenta es
+        el de un compañero que sí tenía casco y el detector no se lo vio. A quien estaba sin casco, al lado, lo vio con poca confianza y no se lo juzgó. En el
+        otro clip fue al revés: avisó sobre la persona correcta, pero 1,6 segundos antes de lo que se cuenta como acierto.
+      - >-
+        Dicho de otro modo: en esos videos sonó sin motivo casi dos veces por minuto mirando la escena, y casi diez siguiendo a cada persona. Es lo que pasó
+        ahí, no una tasa que se pueda prometer.
+      - >-
+        Siguiendo a cada persona da más porque cada una suma la suya: mirando la escena, el cuadro entero tiene como mucho una alerta abierta por
+        cada falta; siguiendo a cada persona, puede haber una por cada una de las que están en el cuadro.
+      - >-
+        Cada una de esas {ERR-01:principal.falsas_alarmas} se comparó con la referencia. En {ERR-01:principal.P-no-detectado+principal.P-intermitente}
+        la persona tenía puesto lo que se le reclamaba: el detector no lo vio ({ERR-01:principal.P-no-detectado}) o lo vio de a ratos
+        ({ERR-01:principal.P-intermitente}). Esas personas ocupan poco del cuadro: la mitad mide menos de 195 píxeles de alto, sobre 1.080.
+      - >-
+        Agrandar la imagen o exigir más confianza no lo arregla: con el mismo modelo, esas variantes dan más falsas alarmas siguiendo a cada
+        persona, entre {ALR-14/chaleco_sujeto:falsas_alarmas} y {ALR-14/combinada_sujeto:falsas_alarmas}, y casi las mismas mirando la escena. Con
+        los otros tres modelos, todos esos clips también terminan en alarma.
+    notas:
+      0: >-
+        Mirando la escena, la cifra no baja de unas 22 con ningún modelo, porque todos los clips terminan alertando las dos faltas. Siguiendo a cada
+        persona, **no compara modelos**: cada uno deja sin juzgar a una parte distinta de las personas que detecta, y esa parte se midió solo con el perfil
+        operativo. En los otros dos clips, los que tienen una infracción, hubo más: con el perfil operativo, {ALR-07:falsas_alarmas_en_positivos} por escena y
+        {ALR-08:falsas_alarmas_en_positivos} por sujeto. Van aparte porque ahí sí había algo que avisar.
+      1: La última fila ya está contada en las causas; no se suma.
+      2: Con BoT-SORT y el perfil operativo. A una detección de persona sin identidad no se la juzga por sujeto.
+    limites:
+      - En obra real hay solo {ALR-07:episodios_evaluables} episodios de infracción. Alcanzan para ver que falla, no para calcular un F1 que diga algo.
+      - Los {ALR-07:clips} clips son de una sola obra, la construcción de un hospital, con cámaras fijas en altura. Tres son de noche; no se midieron aparte.
+      - Las {ALR-08:falsas_alarmas} no están repartidas. {campana:v06_falsas} salen de un solo clip, que junta dos tercios del tiempo de personas anotado en esos {ALR-08:clips_neg} ([[results/gen2/ALR-08/README.md#clip-por-clip|clip por clip]]).
+      - Con tan pocos minutos, la cantidad de falsas alarmas por hora no sirve como promesa de uso.
+      - El análisis de causas es del perfil operativo. Con los otros modelos solo consta que esos clips también terminan en alarma.
+
+  confianza:
+    corta: >-
+      Las {campana:pruebas} pruebas se escribieron antes de correrlas. En {campana:repeticiones} ya se sabía qué tenían que dar: 22 repiten en el
+      equipo final un resultado conocido y 5 son controles. Las otras {campana:nuevas} son mediciones nuevas. Cada clip de la referencia lo anotó una sola persona, sin una segunda que la controle.
+    respuesta:
+      - >-
+        Cada prueba se escribió antes de correrla: qué se iba a medir, con qué y qué se esperaba. Su página dice en qué commit del repositorio
+        quedó escrita y cuándo corrió.
+      - >-
+        Eso no quiere decir que siempre se midiera a ciegas. En {campana:repeticiones} pruebas ya se sabía qué tenían que dar: se corrieron en el
+        equipo final para comprobar que el resultado se repite, y se repitió campo por campo. En cinco de ellas no había una cifra anterior que
+        repetir: cuatro comprueban que los archivos y el despliegue son los declarados ([[INT-01]], [[INT-02]], [[INT-03]] y [[PLAT-01]]), y
+        [[RT-10]] es nueva y tenía escrito de antes lo que debía dar. Las otras {campana:nuevas} son combinaciones que no
+        se habían medido enteras. En seis de ellas ([[ALR-03]], [[ALR-09]], [[ALR-10]], [[ALR-13]], [[ALR-14]] y [[ERR-02]]) la lectura por
+        sujeto ya se conocía, de cuando se eligió el algoritmo de seguimiento, y se repitió igual. Cada una dice de qué clase es.
+      - >-
+        Datos, modelos y reglas se verificaron por huella: {INT-01:coinciden_1} imágenes, {INT-02:coinciden_1} videos y {INT-03:coinciden_1} archivos de los
+        modelos (los pesos y su configuración) son exactamente los declarados.
+      - >-
+        También se midió cuánto dependen las conclusiones de la anotación. Moviendo al azar los bordes de los episodios hasta medio segundo,
+        {GT-02:conclusiones_firmes} de las {GT-02:conclusiones} comparaciones se sostienen siempre. Una de ellas, la de obra real, no puede fallar: compara
+        clips sin infracción, donde no hay bordes que mover.
+    notas:
+      0: "«Idéntica» quiere decir que se repitieron los valores que la prueba tenía anotados de antes, no que la cifra sea igual a la que se publicó en la etapa de desarrollo: [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo)."
+      1: Cada porcentaje dice en qué parte de las referencias simuladas, con los bordes movidos, se sostiene la conclusión.
+    limites:
+      - Cada clip de la referencia lo anotó una sola persona. No hubo doble anotación ni medida de acuerdo entre anotadores.
+      - >-
+        La referencia se corrigió con resultados a la vista. En octubre, antes de la campaña, se revisaron ocho clips del rodaje con ayuda de una IA que
+        ya había visto las alertas de la etapa de desarrollo. Con las mismas alertas, el F1 por escena pasó de 0,789 a {ALR-01:f1|3} y por sujeto, de 0,930 a
+        {ALR-02/asociador_anterior:f1|3} ([cómo se hizo](https://github.com/simonll4/e-ovrt-vdp/blob/main/evidencia/material-de-video.md#qué-cambió-en-la-referencia-y-cuándo)).
+      - Los números sueltos dependen de esa referencia. Las comparaciones hechas sobre la misma referencia dependen menos.
+      - Las conclusiones más frágiles son las que comparan, mirando la escena, una cantidad de cuadros con la siguiente. La más débil se sostiene en el {GT-02:C7_R1>R3|%} de los casos con los bordes corridos hasta medio segundo, y en el {GT-02:ritmos_2s|%} con dos segundos.
+      - "Los videos son los mismos de la etapa de desarrollo: no se guardó una parte sin mirar para medir al final."
+
+# ------------------------------------------------------------------------------------------------ las 55 pruebas
+
+nombres:
+  PLAT-01: Con qué equipo y qué programas corrió la campaña
+  RT-02: En vivo y releída, por escena
+  RT-10: En vivo y releída, por sujeto
+  DIST-01: Cuánto tarda la entrega del aviso
+  IMG-01: Imágenes, con el perfil operativo
+  IMG-02: Imágenes, con Grounding DINO base
+  IMG-03: Imágenes, con YOLOE-26x
+  IMG-04: Imágenes, a mayor resolución
+  IMG-05: Imágenes, con YOLOE-26s
+  EXT-01: Una clase nueva sin entrenar
+  EXT-02: Una clase nueva sin entrenar, con YOLOE-26x
+  PER-01: Deducir la falta o pedirla, persona por persona
+  PER-02: Deducir la falta o pedirla, con Grounding DINO base
+  PER-03: El estado de cada persona en video de obra real
+  ALR-01: Alertas en el rodaje, por escena
+  ALR-02: Alertas en el rodaje, por sujeto
+  ALR-03: Alertas en el rodaje, con Grounding DINO base
+  ALR-04: Alertas pidiendo la infracción directamente
+  ALR-05: Alertas sumando las dos formas de buscar
+  ALR-06: Alertas buscando cabezas descubiertas
+  ALR-07: Obra real, por escena
+  ALR-08: Obra real, por sujeto
+  ALR-09: Obra real, a mayor resolución
+  ALR-10: Obra real, exigiendo más confianza al detector
+  ALR-11: Alertas en el rodaje, con YOLOE-26s
+  ALR-12: Obra real, con YOLOE-26s
+  ALR-13: Una regla más exigente, en el rodaje
+  ALR-14: Una regla más exigente, en obra real
+  ALR-15: Alertas en el rodaje, con YOLOE-26x
+  ALR-16: Obra real, con YOLOE-26x
+  ALR-17: Obra real, con Grounding DINO base
+  ERR-01: Por qué da falsas alarmas en obra real
+  ERR-02: Si agrandar la imagen cambia las causas
+  SEG-01: Si mantiene la identidad de cada persona
+  VIS-01: Cuadros anotados de aciertos y errores
+  DEN-01: Uno de cada 7 cuadros, por escena
+  DEN-02: Uno de cada 7 cuadros, por sujeto
+  DEN-03: Uno de cada 15 cuadros, por escena
+  DEN-04: Uno de cada 15 cuadros, por sujeto
+  DEN-05: Uno de cada 26 cuadros, por escena
+  DEN-06: Uno de cada 26 cuadros, por sujeto
+  DEN-07: Qué tan firmes son esas diferencias
+  RT-01: La demora propia de la plataforma
+  RT-03: La demora de cada cuadro en vivo
+  RT-04: El guion completo, en vivo
+  RT-05: Cuatro modelos en vivo
+  RT-06: En vivo con una cámara IP
+  RT-07: En vivo con otro chaleco
+  RT-08: Otro chaleco, con la cámara IP
+  RT-09: La ropa debajo del chaleco
+  GT-01: Las marcas del operador contra la referencia
+  GT-02: Si las conclusiones dependen de la anotación
+  INT-01: Las imágenes son las declaradas
+  INT-02: Los videos y la referencia son los declarados
+  INT-03: Los modelos y las reglas son los declarados
+
+pruebas:
+  PLAT-01:
+    pregunta: ¿En qué equipo y con qué programas se obtuvieron los resultados?
+    dio: La plataforma completa, levantada en contenedores en una notebook con una placa NVIDIA RTX 4060. Los servicios arriba, el detector listo y la configuración válida.
+    concluye: Queda registrado con qué se obtuvo cada resultado.
+    con: El despliegue de [`infra/platform/`](../../../infra/platform/README.md). `plataforma.json` guarda la huella de cada imagen y `logs/` el registro del armado.
+    esperaba: Que la consola respondiera, el detector quedara listo y todo coincidiera con lo que declara el repositorio.
+    nota: "`plataforma.json` guarda además la huella de los seis archivos con que se arma el despliegue. La del `Dockerfile` de distribución se tomó de una copia con fin de línea de Windows: convertido a ese formato, el del repositorio da la misma."
+  RT-02:
+    pregunta: ¿Se pierde algo cuando corre en vivo? ¿Volver a evaluar lo grabado da lo mismo?
+    dio: "{bus_dropped_events} eventos perdidos, y la relectura dio las mismas alertas."
+    concluye: Una corrida en vivo se puede volver a evaluar después con el mismo resultado.
+    con: Un clip del rodaje que pasa en vivo por toda la cadena y después se relee desde lo guardado, por escena.
+    esperaba: Ningún evento perdido y la misma salida.
+    nota: El clip pasa a la velocidad del detector, no a la de una cámara. Con cámara tampoco se perdió ningún evento en las tomas de RT-04 a RT-09.
+  RT-10:
+    pregunta: ¿Pasa lo mismo cuando el sistema sigue a cada persona?
+    dio: "Sí: {bus_dropped_events} eventos perdidos y las mismas {alertas} alertas, con las mismas identidades."
+    concluye: Releer por sujeto una toma en vivo equivale a haberla leído así en el momento.
+    con: Un clip del rodaje con dos personas que se cruzan, en vivo y releído, por sujeto con BoT-SORT.
+    esperaba: Ningún evento perdido y la misma salida.
+    nota: No mide cuánto tarda la lectura por sujeto en vivo.
+  DIST-01:
+    pregunta: ¿Cuánto tarda en salir el aviso una vez confirmada la alerta?
+    dio: "En 95 de cada 100 de las {entregadas} entregas, {p95_ms|1} milésimas de segundo o menos."
+    concluye: Enviar el aviso no demora la alerta; la espera la pone la regla.
+    con: Las alertas de las corridas de clips del perfil operativo, entregadas por MQTT (un protocolo de mensajería) hasta que el servidor de mensajes confirma que las recibió.
+    esperaba: Decenas de milésimas de segundo.
+    nota: >-
+      Fueron {alertas} alertas: {entregadas} se entregaron y las otras {suprimidas} las retuvo la propia distribución, que no repite el aviso de una misma
+      falta en una misma cámara hasta que pasan 30 segundos. Quedan registradas igual. Se midió el 31 de octubre, así que las alertas por sujeto son las del
+      algoritmo de seguimiento anterior; no se repitió, porque la demora de la entrega no depende de él.
+
+  IMG-01:
+    pregunta: ¿Qué detecta en imágenes el modelo que la plataforma usa por defecto?
+    dio: "Personas ({ap50_person|2}) y cascos ({ap50_helmet|2}), bien; chalecos ({ap50_vest|2}), a medias; cabezas descubiertas ({ap50_bare_head|2}), mal: buscándolas así encuentra al {recall_cr01|%} de las personas sin casco. El promedio es {map50|3}."
+    concluye: Es una razón más para deducir la falta de casco en lugar de buscar cabezas descubiertas.
+    con: Grounding DINO tiny, con las imágenes llevadas a 560 píxeles y cuatro palabras (persona, casco, chaleco, cabeza descubierta), sobre el banco de {INT-01:coinciden_1} imágenes.
+    esperaba: Los mismos valores que en la etapa de desarrollo, fuente por fuente.
+  IMG-02:
+    pregunta: ¿Detecta mejor el modelo más grande de la misma familia?
+    dio: "Algo menos en el promedio: {map50|3} contra {IMG-01:map50|3}. Encuentra más cabezas descubiertas ({ap50_bare_head|2} contra {IMG-01:ap50_bare_head|2}) y peor los cascos ({ap50_helmet|2} contra {IMG-01:ap50_helmet|2})."
+    concluye: La diferencia es demasiado chica para ordenarlos, y su ventaja en cabezas descubiertas sale de una sola fuente, SHEL5K, cuyas fotos están en una colección que sus autores declaran haber usado para entrenarlo.
+    con: Grounding DINO base, con las mismas imágenes y las mismas cuatro palabras que IMG-01.
+    esperaba: Valores parecidos a los de la etapa de desarrollo, no idénticos, porque se corrigió cómo se cargan los pesos de este modelo.
+  IMG-03:
+    pregunta: ¿Y un modelo de otra familia, YOLOE-26x?
+    dio: "El promedio es {map50|3}. Ve personas ({ap50_person|2}) y cascos ({ap50_helmet|2}) como el perfil operativo, mucho peor los chalecos ({ap50_vest|2}), y ninguna cabeza descubierta."
+    concluye: Queda atrás por el chaleco y la cabeza descubierta.
+    con: YOLOE-26x a 640 píxeles, con las mismas imágenes y palabras que IMG-01.
+    esperaba: Los mismos valores que en la etapa de desarrollo.
+  IMG-04:
+    pregunta: ¿Detecta mejor si se le da una imagen más grande?
+    dio: "No: con el mismo umbral, {map50|3} a 800 píxeles y {comparador_map50|3} a 560."
+    concluye: Trabajar a 560 píxeles no cuesta calidad en este banco, que exige poco en esto. Las 5.000 fotos de SHEL5K miden unos 416 píxeles y se agrandan en los dos casos.
+    con: Grounding DINO tiny a 800 píxeles, contra las detecciones de IMG-01 filtradas con el mismo umbral de confianza (0,35).
+    esperaba: Sin pronóstico. Se informa al lado de las otras, no en su lugar.
+    nota: >-
+      Donde las fotos son más grandes, en CHV, tampoco cambia: las diferencias por tipo de objeto son de una centésima o menos. En las 147 fotos de obra se
+      mueven más, unas a favor y otras en contra, pero son pocas cajas para concluir algo.
+  IMG-05:
+    pregunta: ¿Qué detecta el modelo más chico, YOLOE-26s?
+    dio: "El promedio es {map50|3}, apenas debajo del YOLOE grande ({IMG-03:map50|3}); mejor que él en chalecos ({ap50_vest|2}) y tampoco ve cabezas descubiertas."
+    concluye: Es el más bajo de los cuatro en imágenes, por poco.
+    con: YOLOE-26s a 640 píxeles, con las mismas imágenes y palabras que IMG-01.
+    esperaba: "Un promedio cercano a 0,42 y por debajo de los otros tres. Se cumplió. Por tipo de objeto, en cambio, personas dio menos de lo previsto (se esperaba 0,78), y chalecos y cascos, más (se esperaba 0,26 y 0,63)."
+  EXT-01:
+    pregunta: ¿Se puede agregar algo nuevo que buscar sin entrenar nada?
+    dio: "Sí: con solo escribir la palabra encuentra maquinaria en obra ({ap50_machinery_obra|2}). «Vehículo», en cambio, casi no sale ({ap50_vehicle_sin_machinery|2}), y nada si además se le pide maquinaria."
+    concluye: Una clase nueva se agrega escribiéndola, pero hay que probar cada palabra; a veces se estorban entre sí.
+    con: El perfil operativo, con palabras que nunca se habían usado en el proyecto, sobre fotos de obra anotadas.
+    esperaba: Los mismos valores que en la etapa de desarrollo.
+  EXT-02:
+    pregunta: ¿Funciona también en la otra familia de modelos?
+    dio: "Sí, con menos acierto: maquinaria {ap50_machinery_obra|2} contra {EXT-01:ap50_machinery_obra|2}. Vehículo da {ap50_vehicle_obra|2}, con y sin maquinaria en la lista."
+    concluye: Agregar una clase sin entrenar no depende de un modelo en particular. Con YOLOE no se vio que estas dos palabras se estorben, aunque «vehículo» casi no se detecta.
+    con: YOLOE-26x, con las mismas palabras e imágenes que EXT-01.
+    esperaba: Sin pronóstico; era la primera medición de una clase nueva con YOLOE.
+    nota: El {ap50_vehicle_obra|2} de vehículo son 6 aciertos sobre 76. No quiere decir que YOLOE los vea mejor que Grounding DINO, que sin maquinaria en la lista encontró 13, con muchas más cajas equivocadas.
+
+  PER-01:
+    pregunta: ¿Conviene pedirle al modelo «persona sin casco», o buscar persona y casco y deducir la falta?
+    dio: "Para la falta de casco, deducir da más del doble en las dos fuentes: F1 {shel5k/CR-01/f1_eind|3} contra {shel5k/CR-01/f1_edir|3} y {bench_obra/CR-01/f1_eind|3} contra {bench_obra/CR-01/f1_edir|3}. Para el chaleco la diferencia es chica ({bench_obra/CR-02/f1_eind|3} contra {bench_obra/CR-02/f1_edir|3})."
+    concluye: La plataforma busca por separado y deduce. Para el chaleco la comparación quedó abierta.
+    con: "El perfil operativo, persona por persona, sobre SHEL5K y las fotos de obra. Los umbrales se ajustan en la mitad de las imágenes y se mide en la otra mitad. La forma directa se probó con varias frases y se informa la que mejor dio en la mitad donde se mide, lo que la favorece: para la falta de casco en las fotos de obra, la mitad de ajuste elegía otra frase, que daba menos."
+    esperaba: Los mismos valores que en la etapa de desarrollo.
+    nota: En SHEL5K la diferencia es clara. En las fotos de obra apunta para el mismo lado, pero son solo {obra_sin_casco} personas sin casco y los intervalos se superponen.
+  PER-02:
+    pregunta: ¿Se repite con el modelo más grande de la familia?
+    dio: "Sí: para la falta de casco, F1 {shel5k/CR-01/f1_eind|3} contra {shel5k/CR-01/f1_edir|3} en SHEL5K y {bench_obra/CR-01/f1_eind|3} contra {bench_obra/CR-01/f1_edir|3} en obra."
+    concluye: Que convenga deducir la falta de casco se repite con el modelo más grande de la familia.
+    con: Grounding DINO base, con las mismas imágenes y el mismo cálculo que PER-01.
+    esperaba: La misma conclusión, con valores algo distintos, porque se corrigió cómo se cargan los pesos de este modelo.
+    nota: >-
+      Como en [[PER-01]], en las fotos de obra son solo {obra_sin_casco} personas sin casco y los intervalos se superponen. La pregunta escrita antes de
+      correr era si la dificultad viene de la capacidad del codificador de texto. Esta prueba no la responde: los dos modelos usan el mismo tipo de
+      codificador, y lo que cambia es la parte visual y los datos con que se entrenaron.
+  PER-03:
+    pregunta: ¿Alcanza con mirar un cuadro para saber si a alguien le falta algo, en videos de obra real?
+    dio: "No: F1 {CR-01/f1|3} en casco y {CR-02/f1|3} en chaleco. Encuentra una parte de las faltas (recall {CR-01/recall|2} y {CR-02/recall|2}), pero de lo que marca casi nada lo es (precisión {CR-01/precision|3} y {CR-02/precision|3})."
+    concluye: En obra real un cuadro suelto no decide nada. Las faltas son muy pocas, y eso explica una parte de la precisión tan baja, no toda.
+    con: El perfil operativo sobre {clips_leidos} clips de obra real (los {ALR-07:clips} de las alertas y otros cuatro), dos cuadros por segundo, sin las reglas temporales. Cuenta personas en cada cuadro, no personas distintas. Las que no se alcanzaban a juzgar no están en la referencia, pero si el sistema marca una falta sobre una de ellas cuenta como error.
+    esperaba: Los mismos valores que en la etapa de desarrollo.
+
+  ALR-01:
+    pregunta: ¿Cuántas infracciones del rodaje detecta mirando la escena entera?
+    dio: "{aciertos} de {episodios_evaluables}, con {falsas_alarmas_en_positivos} falsas alarmas en los clips con infracción y {falsas_alarmas} en los {clips_neg} clips donde no pasa nada (F1 {f1|3})."
+    concluye: Es el resultado principal de la lectura por escena, la que se usa cuando hay una persona en cuadro.
+    con: "El perfil operativo sobre los {clips} clips del rodaje, todos los cuadros. Tres palabras (persona, casco, chaleco) y las reglas `cr01_cr02_v2`."
+    esperaba: F1 0,841, el valor que daban las alertas de la etapa de desarrollo con la referencia ya corregida.
+    nota: >-
+      En la etapa de desarrollo esta cifra se publicó como 0,789. Cambió porque en octubre de 2026 se [revisó la
+      referencia](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/revision_dirigida_2026-10/README.md) de ocho clips; el detector y la
+      regla son los mismos.
+  ALR-02:
+    pregunta: ¿Mejora si el sistema sigue a cada persona en vez de mirar la escena?
+    dio: "Sí: detecta {aciertos} de {episodios_evaluables} y baja a {falsas_alarmas_en_positivos} las falsas alarmas (F1 {f1|3} contra {ALR-01:f1|3})."
+    concluye: La mejora tiene dos partes parecidas, llevar la cuenta de cada identidad por separado y no juzgar a quien se ve con poca confianza ([[DEN-07]]).
+    con: Las mismas detecciones que ALR-01, leídas siguiendo a cada persona con BoT-SORT. Las otras filas repiten la lectura con otros algoritmos de seguimiento.
+    esperaba: F1 0,955, lo medido al elegir BoT-SORT con una regla escrita antes de medirlo.
+    nota: >-
+      En la etapa de desarrollo se publicó 0,930. La referencia corregida la bajó a {asociador_anterior:f1|3} ({asociador_anterior:aciertos} de
+      {asociador_anterior:episodios_evaluables}), que es lo que esta prueba dio y se firmó el 31 de octubre. El 25 de noviembre se volvió a leer con
+      BoT-SORT y pasó a {f1|3}: [[results/README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha|por qué se cambió]].
+  ALR-03:
+    pregunta: ¿Avisa mejor con el modelo más grande de la familia?
+    dio: "No: F1 {f1|3} por escena y {sujeto:f1|3} por sujeto, contra {ALR-01:f1|3} y {ALR-02:f1|3} del perfil operativo."
+    concluye: "Un modelo más grande no avisa mejor: por escena se le escapan {perdidos} episodios, contra {ALR-01:perdidos}."
+    con: Grounding DINO base sobre los clips del rodaje, con las mismas palabras y reglas que ALR-01.
+    esperaba: Un valor distinto del de la etapa de desarrollo, porque se corrigió cómo se cargan los pesos de este modelo.
+    nota: >-
+      La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y acá dio lo mismo. Una cuenta posterior a la campaña, sobre estas mismas
+      evaluaciones, da que la diferencia con el perfil operativo es firme por escena y por sujeto, con los 30 cuadros por segundo del rodaje. Con 15 cuadros
+      por segundo o menos, los dos modelos no se distinguen.
+  ALR-04:
+    pregunta: ¿Y si se le pide directamente «persona sin casco», de punta a punta?
+    dio: "Detecta {aciertos} de {episodios_evaluables}, todas de casco, y da {falsas_alarmas_en_positivos} falsas alarmas en los clips con infracción (precisión {precision|2})."
+    concluye: Queda muy por debajo de la precisión de 0,5 que se había exigido antes de medir, y se descartó.
+    con: El perfil operativo con frases que describen la infracción entera, sobre los clips del rodaje.
+    esperaba: Los mismos valores que daban las alertas de la etapa de desarrollo con la referencia corregida.
+    nota: >-
+      Las frases se pidieron juntas y la de chaleco no recibió ninguna caja. Por eso los {cr02_episodios} episodios de chaleco perdidos hablan de cómo se armó
+      el pedido, no de lo que el modelo ve. El descarte no depende de eso: un control posterior, hecho en el equipo de desarrollo con cada frase por separado
+      y menos cuadros por segundo, tampoco pasó de 0,15 de precisión.
+  ALR-05:
+    pregunta: ¿Mejora sumar las dos formas, deducir la falta y además pedirla?
+    dio: "No: detecta {aciertos} de {episodios_evaluables} (F1 {f1|3}), contra {ALR-01:aciertos} de la forma deducida sola."
+    concluye: La forma directa marca sin casco a personas que lo tienen puesto. Eso dispara la alerta antes de tiempo y tapa la verdadera.
+    con: Las detecciones de ALR-01 y ALR-04 juntas, con una regla que acepta cualquiera de las dos. Sin volver a correr el modelo.
+    esperaba: Un F1 de 0,325, por debajo de la forma deducida.
+    nota: Con el chaleco la suma no se puso a prueba. La frase directa del chaleco no recibió ninguna caja en [[ALR-04]], y esos episodios los detecta la forma deducida.
+  ALR-06:
+    pregunta: ¿Sirve buscar cabezas descubiertas para avisar la falta de casco?
+    dio: "No: detecta {aciertos} de {cr01_episodios} faltas de casco, con {falsas_alarmas_en_positivos} falsas alarmas. Deduciendo la falta desde las mismas detecciones se detectan {eind_mismo_caption:cr01_aciertos} de esas {cr01_episodios}, con {eind_mismo_caption:cr01_fa_pos}."
+    concluye: Incluso con el modelo que más cabezas descubiertas encuentra en imágenes, conviene deducir la falta.
+    con: Grounding DINO base, pidiéndole además «cabeza descubierta», sobre los clips del rodaje.
+    esperaba: Un valor distinto del de la etapa de desarrollo, porque se corrigió cómo se cargan los pesos de este modelo.
+    nota: La lectura principal busca solo la falta de casco, y los {cr02_episodios} episodios sin chaleco le cuentan como perdidos. Por eso los dos F1 de la tabla no miden lo mismo.
+  ALR-11:
+    pregunta: ¿Avisa bien en el rodaje YOLOE-26s, que en vivo salió siempre como el guion?
+    dio: "No: F1 {f1|3} por escena y {sujeto:f1|3} por sujeto, con {falsas_alarmas} falsas alarmas por escena en los {clips_neg} clips donde no pasa nada."
+    concluye: Lo que hizo bien en vivo, de cerca y con una persona, no se sostiene en los clips.
+    con: YOLOE-26s sobre los clips del rodaje, con las mismas palabras y reglas que ALR-01.
+    esperaba: Un F1 por debajo del perfil operativo y, con BoT-SORT, menos episodios por sujeto que con el algoritmo anterior. Se cumplieron las dos cosas.
+    nota: Una cuenta posterior a la campaña, sobre estas mismas evaluaciones, da que la diferencia con el perfil operativo es firme por escena y por sujeto, con los 30 cuadros por segundo del rodaje.
+  ALR-13:
+    pregunta: ¿Mejora exigir más confianza para dar por puesto el casco o el chaleco?
+    dio: "No: por escena, F1 {f1|3} exigiendo más en los dos, {casco:f1|3} solo en el casco y {chaleco:f1|3} solo en el chaleco, contra {ALR-01:f1|3} de la regla oficial."
+    concluye: Las seis lecturas quedan por debajo de la regla oficial, que no se cambió.
+    con: Las detecciones de ALR-01, releídas con reglas que piden más confianza al casco (y miran una zona más chica de la cabeza) y al chaleco.
+    esperaba: "Un F1 igual o mejor en el rodaje, con el costo en obra real ([[ALR-14]]). No se cumplió: el F1 bajó en las seis lecturas."
+    nota: Las lecturas por sujeto ya se habían medido en noviembre, al elegir BoT-SORT, y acá dieron lo mismo.
+  ALR-15:
+    pregunta: ¿Y el YOLOE grande, que en imágenes ve los cascos como el perfil operativo?
+    dio: "Tampoco: F1 {f1|3} por escena y {sujeto:f1|3} por sujeto, con {falsas_alarmas} falsas alarmas por escena en los {clips_neg} clips donde no pasa nada."
+    concluye: Queda lejos del perfil operativo y no se distingue de YOLOE-26s. Ver bien el casco en imágenes sueltas no alcanza para alertar bien en video.
+    con: YOLOE-26x sobre los clips del rodaje, con las mismas palabras y reglas que ALR-01.
+    esperaba: Un F1 por debajo del perfil operativo. Se cumplió.
+    nota: Una cuenta posterior a la campaña, sobre estas mismas evaluaciones, da que la diferencia con el perfil operativo es firme por escena y por sujeto, con los 30 cuadros por segundo del rodaje.
+
+  RT-01:
+    pregunta: ¿Cuánto demora la plataforma en sí, sin contar al modelo?
+    dio: "{g2a_p50_ms|0} milésimas de segundo por cuadro en la mitad de los casos, y {g2a_p95_ms|0} o menos en 95 de cada 100."
+    concluye: Mover y registrar cada cuadro cuesta poco. Lo que tarda es el modelo.
+    con: La cadena completa en vivo, con un detector simulado que no calcula nada.
+    esperaba: Decenas de milésimas de segundo.
+  RT-03:
+    pregunta: ¿Cuánto tarda cada cuadro en vivo, desde que la cámara lo capta hasta que está analizado?
+    dio: "En 95 de cada 100 cuadros, {vidrio_a_resultado_p95_ms|0} milésimas de segundo o menos, y se analizan {fps_efectivos|2} de los 5 cuadros por segundo de la cámara."
+    concluye: A ese ritmo el análisis sigue a la cámara. En una de las tres tomas se atrasó durante unos 12 segundos, descartó 6 cuadros y se recuperó solo.
+    falto: "La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla."
+    falto_por: En ese equipo la red virtual limita a la cámara a unos 200 megabits por segundo. Se habría medido la red, no el sistema.
+    con: La cámara OAK-D a 960×540 y 5 cuadros por segundo, el perfil operativo y personas en cuadro.
+    nota: >-
+      La segunda toma tuvo unos 12 segundos en que todo tardó más, y no se encontró la causa. Las otras dos se parecen a las tomas del guion de
+      la segunda jornada, donde 95 de cada 100 cuadros estuvieron listos en {RT-04:vidrio_a_resultado_p95_ms|0} milésimas de segundo o menos
+      ([[RT-04]]).
+    esperaba: Sin valor pronosticado; cada toma debía tener al menos 250 cuadros.
+  RT-04:
+    pregunta: ¿El sistema en vivo hace lo que dice el guion en cada escena?
+    dio: "En {tomas_como_se_esperaba} tomas. Avisó la falta de casco en {cr01_ok} de las {cr01_de} donde correspondía y la de chaleco en {cr02_ok} de {cr02_de}; no avisó en ninguna de las {quietas_de} sin infracción."
+    concluye: >-
+      La falta de casco sale casi siempre. No salió en tres tomas: en dos la persona llevaba una gorra, que el detector toma por casco, y en otra
+      sostenía el casco a la altura de la cintura, donde la regla por momentos lo contó como puesto. Desde la toma siguiente se pidió que colgara al
+      costado: la falla cuenta, pero esa pose no se volvió a probar. La de chaleco es el punto débil. Al sacárselo, a veces sigue viendo uno sobre la ropa.
+    con: La cámara OAK-D, el perfil operativo y las escenas del rodaje repetidas en vivo, con dos personas del equipo y un guion que marca cada acción.
+    esperaba: Que avisaran las escenas con infracción sostenida y no las de control. Lo segundo se cumplió; lo primero, en 13 de 20 tomas.
+    nota: >-
+      Tres tomas se descartaron y se repitieron. En una el equipo no estaba listo. En las otras dos había una persona cortada en el borde del cuadro, y el
+      sistema avisó por ella antes de la acción, tres veces en total. Es una falla conocida: a alguien que se ve a medias lo cuenta como una persona sin
+      equipo.
+  RT-05:
+    pregunta: ¿Qué cambia en vivo con otro modelo o con una cámara más rápida?
+    dio: "Con la cámara a 15 cuadros por segundo, los dos Grounding DINO analizan unos 5 y los dos YOLOE, los 15. La falta de chaleco salió en {gdino_tiny_560_cr02} de {gdino_tiny_560_de} tomas con el perfil operativo y en todas con los otros tres."
+    concluye: De cerca y con una persona, los otros modelos anduvieron mejor con el chaleco. Son muy pocas tomas, y en los clips del rodaje el orden es otro.
+    falto: Son 19 tomas de las 24 previstas. De las 8 combinaciones de modelo y cámara, 5 tienen las 3 tomas; Grounding DINO base a 15 cuadros por segundo y YOLOE-26x en las dos velocidades quedaron con una o dos.
+    falto_por: "Faltaba tiempo, y el equipo recortó donde daba el resultado por decidido. Es un recorte hecho mirando resultados: por eso esas tres combinaciones no se leen como un resultado propio. El cierre firmado menciona solo lo segundo; lo del tiempo consta en las notas de ese día."
+    con: El guion corto (se saca el casco y después el chaleco) con cada uno de los cuatro modelos y la cámara OAK-D a 5 y a 15 cuadros por segundo.
+    esperaba: Que YOLOE analizara más cuadros y Grounding DINO avisara de forma más confiable. Lo primero se cumplió; lo segundo no.
+    nota: >-
+      La tabla cuenta si avisó, no si la alerta se cerró. En 8 de las 9 tomas con YOLOE la de chaleco seguía abierta al terminar, pocos segundos después de
+      pedirle a la persona que se lo pusiera; con los dos Grounding DINO se cerró en las 6 tomas en que había avisado. Además, en una toma con YOLOE-26x y la
+      cámara a 15 cuadros por segundo hubo un aviso de chaleco antes de que la persona se lo sacara.
+  RT-06:
+    pregunta: ¿Funciona igual con una cámara IP común?
+    dio: "Sí: {tomas_como_se_esperaba_secundario} tomas como el guion con el video secundario de la cámara y {tomas_como_se_esperaba_principal} con el principal. En la que falló, con dos personas muy juntas y todo puesto, avisó dos veces sin motivo."
+    concluye: La cadena funciona también con una cámara IP, cambiando solo la configuración. Son 8 tomas, que no alcanzan para comparar las dos cámaras. Esta entrega más cuadros de los que se analizan, y los que sobran se descartan.
+    con: Una cámara IP conectada por red, con tres escenas del guion, en sus dos calidades de video.
+    esperaba: "Lo mismo que con la OAK-D en esas escenas: aviso sin casco y sin chaleco, y ninguno con todo puesto. Se cumplió en 7 de 8 tomas."
+    nota: Con esta cámara no se puede medir la demora desde la captura, porque su video no trae la hora de cada cuadro.
+  RT-07:
+    pregunta: ¿Reconoce un chaleco distinto, amarillo y sin bandas reflectantes?
+    dio: "Puesto, sí: el detector lo marcó en casi todos los cuadros y con confianza alta. Pero al sacárselo no avisó en ninguna de las {cr02_de} tomas donde correspondía. En total, {tomas_como_se_esperaba} como el guion."
+    nota: >-
+      Que no haya falsas alarmas con el chaleco puesto no alcanza para decir que lo reconoce, porque el chaleco que marca de más sobre la remera también apaga
+      la alerta. Lo que los distingue es la confianza. En las cinco tomas en que no se lo saca (dos de esta prueba y tres de [[RT-08]]) la mediana fue de 0,86
+      a 0,89; la del falso, con esta cámara, de 0,56 a 0,75.
+    concluye: Sobre la remera el detector sigue marcando un chaleco que ya no está. Qué pasa con otra ropa lo mira [[RT-09]].
+    con: La cámara OAK-D, el perfil operativo y el chaleco amarillo, con una remera lisa y oscura debajo.
+    esperaba: Sin un pronóstico fuerte. Podía no reconocer el chaleco, o reconocerlo y avisar al sacárselo.
+  RT-08:
+    pregunta: ¿Pasa lo mismo con la cámara IP?
+    dio: "Sí: {tomas_como_se_esperaba_secundario} tomas como el guion con el video secundario y {tomas_como_se_esperaba_principal} con el principal. Otra vez falla la falta de chaleco ({cr02_ok} de {cr02_de})."
+    concluye: "Con la misma remera, la falla se repite con otra cámara: no es de una sola. No separa cuánto pesan la ropa, el modelo y el encuadre."
+    con: La cámara IP, el perfil operativo y el mismo chaleco amarillo.
+    esperaba: Lo mismo que en RT-07 si el efecto era de la prenda.
+  RT-09:
+    pregunta: ¿De qué depende que siga viendo un chaleco que la persona ya se sacó?
+    dio: >-
+      Cambió con la remera y con el modelo; también pesó la pose. Con remera negra, el perfil operativo avisó en {gdino_tiny_560_campeon_negra} de
+      {gdino_tiny_560_campeon_negra_de} tomas y Grounding DINO base, con otra persona, en {gdino_base_560_campeon_negra} de {gdino_base_560_campeon_negra_de}.
+      Con remera blanca, el operativo avisó en {gdino_tiny_560_campeon_blanca} de {gdino_tiny_560_campeon_blanca_de}, y pidiéndole el chaleco con otra frase,
+      en {gdino_tiny_560_reflective_blanca} de {gdino_tiny_560_reflective_blanca_de}.
+    concluye: >-
+      Un chaleco visto de más apaga una alerta verdadera sin que nadie lo note. La remera blanca tampoco lo resuelve del todo. El mismo día, con
+      ella puesta, falló varias veces en [[RT-04]].
+    falto: La otra frase para el chaleco («reflective vest») con la remera negra.
+    falto_por: La falla con la remera negra ya estaba documentada, y esa frase había dado peor con la blanca. Con la negra no se midió en vivo.
+    con: La cámara OAK-D y los chalecos reflectantes del rodaje. Se cambió la remera, el modelo o la frase que describe el chaleco. Las tomas con Grounding DINO base las hizo otra persona.
+    esperaba: "Que lo decisivo fuera si el chaleco falso se ve seguido, no cuántas veces aparece. También, que con la otra frase avisara aun con la remera negra: eso no se llegó a probar."
+  DEN-01:
+    pregunta: ¿Cuánto se pierde mirando uno de cada 7 cuadros (unos 4 por segundo)?
+    dio: "Detecta {aciertos} de {episodios_evaluables} episodios (F1 {f1|3}), contra {ALR-01:aciertos} con todos los cuadros."
+    concluye: "A un ritmo parecido al de la cámara en vivo, la falta de casco se sigue detectando (23 de {cr01_episodios}, contra {ALR-01:cr01_aciertos} con todos los cuadros) y la de chaleco casi se pierde (2 de {cr02_episodios}, contra {ALR-01:cr02_aciertos})."
+    con: Las condiciones de ALR-01, con uno de cada 7 cuadros.
+    esperaba: Los mismos valores que daban las alertas de la etapa de desarrollo con la referencia corregida.
+  DEN-02:
+    pregunta: ¿Y siguiendo a cada persona, a ese ritmo?
+    dio: "Detecta {aciertos} de {episodios_evaluables} (F1 {f1|3}), mejor que por escena ({DEN-01:f1|3})."
+    concluye: "Seguir a cada persona también ayuda con menos cuadros en la falta de casco (25 de {cr01_episodios}). La de chaleco queda en 2 de {cr02_episodios}, igual que por escena."
+    con: Las detecciones de DEN-01, leídas por sujeto con BoT-SORT.
+    esperaba: F1 0,844, lo medido al elegir BoT-SORT.
+  DEN-03:
+    pregunta: ¿Y con uno de cada 15 (2 por segundo)?
+    dio: "Detecta {aciertos} de {episodios_evaluables} (F1 {f1|3})."
+    concluye: Pierde algo más que a 4 por segundo. Es la diferencia menos segura de toda la serie ([[GT-02]]).
+    con: Las condiciones de ALR-01, con uno de cada 15 cuadros.
+    esperaba: Los mismos valores que daban las alertas de la etapa de desarrollo con la referencia corregida.
+  DEN-04:
+    pregunta: ¿Y siguiendo a cada persona, a 2 por segundo?
+    dio: "Detecta {aciertos} de {episodios_evaluables} (F1 {f1|3}), mejor que por escena ({DEN-03:f1|3})."
+    concluye: La ventaja se mantiene, aunque a este ritmo ya no es firme.
+    con: Las detecciones de DEN-03, leídas por sujeto con BoT-SORT.
+    esperaba: F1 0,820, lo medido al elegir BoT-SORT.
+  DEN-05:
+    pregunta: ¿Y con uno de cada 26 (cerca de 1 por segundo)?
+    dio: "Detecta {aciertos} de {episodios_evaluables} (F1 {f1|3})."
+    concluye: Con un cuadro por segundo la pérdida es grande, y es firme.
+    con: Las condiciones de ALR-01, con uno de cada 26 cuadros.
+    esperaba: Los mismos valores que daban las alertas de la etapa de desarrollo con la referencia corregida.
+  DEN-06:
+    pregunta: ¿Y siguiendo a cada persona, a 1 por segundo?
+    dio: "Detecta {aciertos} de {episodios_evaluables} (F1 {f1|3}), mejor que por escena ({DEN-05:f1|3})."
+    concluye: Detecta un episodio más y da menos falsas alarmas, pero a este ritmo la ventaja no es firme. No reemplaza a mirar más cuadros.
+    con: Las detecciones de DEN-05, leídas por sujeto con BoT-SORT.
+    esperaba: F1 0,700, lo medido al elegir BoT-SORT.
+  DEN-07:
+    pregunta: ¿Son firmes esas diferencias, o dependen de qué clips tocaron?
+    dio: "Seguir a cada persona suma en los cuatro ritmos, entre {sujeto_min|+3} y {sujeto_max|+3} de F1, pero la ventaja solo es firme en {sujeto_excluye} de 4."
+    concluye: La ventaja va siempre en el mismo sentido, sin ser segura a todos los ritmos. Se reparte en dos partes parecidas, llevar la cuenta de cada identidad por separado y no juzgar a quien se ve con poca confianza; ninguna de las dos, sola, es firme.
+    con: Los 30 clips del rodaje con episodios, sorteados 10.000 veces, siempre los mismos para las dos lecturas que se comparan.
+    esperaba: Los mismos valores que en la medición con que se eligió BoT-SORT.
+    nota: "«Firme» quiere decir que el intervalo del 95 % no incluye el cero. «Sin juzgar a quien se ve con poca confianza» es la lectura por escena que ignora a las personas detectadas con menos de 0,70, para separar los dos efectos. El sorteo es de clips, que son tomas repetidas de 13 escenas del guion. En una cuenta posterior que sorteó escenas enteras, la ventaja de seguir a cada persona quedó firme en un ritmo de los cuatro, el de unos 4 cuadros por segundo; corrigiendo por las 22 comparaciones que se miraron, en ninguno. Va siempre para el mismo lado, pero no es un efecto establecido."
+
+  ALR-07:
+    pregunta: ¿Qué pasa en videos de obra real, sin guion, mirando la escena?
+    dio: "{falsas_alarmas} falsas alarmas en {clips_neg} clips donde no había infracciones que avisar ({minutos_neg|0} minutos), y {aciertos} de los {episodios_evaluables} episodios detectados."
+    concluye: El buen resultado del rodaje no se traslada a una obra. Todos esos clips terminan en alarma.
+    con: El perfil operativo, con las mismas palabras y reglas que en el rodaje, sobre {clips} clips públicos de internet.
+    esperaba: Las mismas 26 falsas alarmas que en la etapa de desarrollo.
+    nota: Los videos son de terceros y no se redistribuyen; acá están solo sus resultados.
+  ALR-08:
+    pregunta: ¿Y siguiendo a cada persona?
+    dio: "{falsas_alarmas} falsas alarmas en los mismos {clips_neg} clips, y {aciertos} de los {episodios_evaluables} episodios."
+    concluye: "Es peor que mirar la escena, porque cada persona mal vista suma su propia alarma. Y eso sin juzgar al {SEG-01:obra_real.fraccion_sin_identidad|%} de las detecciones de persona, que el detector ve con poca confianza."
+    con: Las mismas detecciones que ALR-07, leídas por sujeto con BoT-SORT. Las otras filas repiten la lectura con otros algoritmos de seguimiento.
+    esperaba: 137 falsas alarmas y 1 de 2 episodios, lo medido al elegir BoT-SORT.
+    nota: >-
+      Con el algoritmo de seguimiento anterior daba {asociador_anterior:falsas_alarmas} falsas alarmas y {asociador_anterior:aciertos} de
+      {asociador_anterior:episodios_evaluables} episodios. Es lo que se publicó en la etapa de desarrollo y lo que esta prueba dio y se firmó el 31 de
+      octubre. Con BoT-SORT deja de contar un episodio, una escena nocturna, porque el aviso sale antes de que abra la ventana:
+      [[results/README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha|por qué se cambió]]. El que cuenta señala a otra persona:
+      [[results/preguntas/obra-real.md|qué pasó en cada uno]].
+  ALR-09:
+    pregunta: ¿Baja las falsas alarmas darle al modelo una imagen más grande?
+    dio: "No: por sujeto, {sujeto:falsas_alarmas} a 800 píxeles contra {ALR-10/sujeto:falsas_alarmas} a 560 con el mismo umbral."
+    concluye: El problema de obra real no se arregla con más resolución de entrada.
+    con: Grounding DINO tiny a 800 píxeles, con umbral de confianza 0,35, sobre los clips de obra real.
+    esperaba: Sin pronóstico. Se lee contra ALR-10 en [ERR-02](../ERR-02/README.md).
+    nota: La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y acá dio lo mismo.
+  ALR-10:
+    pregunta: ¿Baja las falsas alarmas exigirle más confianza al detector?
+    dio: "Siguiendo a cada persona, al contrario: {sujeto:falsas_alarmas} contra {ALR-08:falsas_alarmas}. Mirando la escena casi no cambia, {falsas_alarmas} contra {ALR-07:falsas_alarmas}."
+    concluye: Al exigir más se pierden cascos y chalecos que estaban puestos, y cada uno que se pierde parece una falta.
+    con: Las detecciones de ALR-07 filtradas con un umbral de 0,35 en lugar de 0,30.
+    esperaba: Menos falsas alarmas. Por sujeto pasó lo contrario.
+    nota: La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y acá dio lo mismo.
+  ALR-12:
+    pregunta: ¿Y con YOLOE-26s?
+    dio: "{falsas_alarmas} falsas alarmas mirando la escena y {sujeto:falsas_alarmas} siguiendo a cada persona."
+    concluye: Con otra familia de modelos el problema sigue. La cifra por sujeto no compara modelos ([[obra-real|por qué]]).
+    con: YOLOE-26s sobre los clips de obra real, con las mismas palabras y reglas.
+    esperaba: >-
+      Más falsas alarmas que con el perfil operativo, por el chaleco. Se cumplió por sujeto, no por escena, y lo que subió fue el casco. También se esperaba
+      perder episodios por sujeto con BoT-SORT, y no pasó.
+  ALR-14:
+    pregunta: ¿Y con una regla más exigente para dar por puesto el casco o el chaleco?
+    dio: "Empeora: por sujeto, {combinada_sujeto:falsas_alarmas} con los dos cambios, {casco_sujeto:falsas_alarmas} solo en el casco y {chaleco_sujeto:falsas_alarmas} solo en el chaleco, contra {ALR-08:falsas_alarmas} de la regla oficial."
+    concluye: Un casco o un chaleco visto con poca confianza pasa a contar como falta. En el casco, además, se achicó la zona de la cabeza, y no se midió cuánto pesa cada cambio. La regla oficial no se cambió.
+    con: Las detecciones de ALR-07, releídas con las reglas más exigentes de ALR-13.
+    esperaba: Más falsas alarmas, sobre todo por el casco. Se cumplió por sujeto. Por escena no, pero ahí la cifra está en su piso y no ordena.
+    nota: Las lecturas por sujeto ya se habían medido en noviembre, al elegir BoT-SORT, y acá dieron lo mismo.
+  ALR-16:
+    pregunta: ¿Y con YOLOE-26x?
+    dio: "{falsas_alarmas} falsas alarmas mirando la escena y {sujeto:falsas_alarmas} siguiendo a cada persona."
+    concluye: Tampoco lo resuelve un modelo más grande de la otra familia. La cifra por sujeto no compara modelos.
+    con: YOLOE-26x sobre los clips de obra real, con las mismas palabras y reglas.
+    esperaba: Más falsas alarmas que con el perfil operativo por sujeto. Se cumplió.
+  ALR-17:
+    pregunta: ¿Y con Grounding DINO base?
+    dio: "{falsas_alarmas} falsas alarmas mirando la escena y {sujeto:falsas_alarmas} siguiendo a cada persona."
+    concluye: Que por sujeto dé menos que el perfil operativo no quiere decir que avise mejor, porque cada modelo deja sin juzgar a otra parte de las personas que detecta.
+    con: Grounding DINO base sobre los clips de obra real, con las mismas palabras y reglas.
+    esperaba: Más falsas alarmas de casco que con el perfil operativo. No se cumplió por sujeto.
+  ERR-01:
+    pregunta: ¿Por qué se equivoca en obra real?
+    dio: "En {principal.P-no-detectado+principal.P-intermitente} de las {principal.falsas_alarmas} falsas alarmas el casco o el chaleco estaba puesto, y el detector no lo vio ({principal.P-no-detectado}) o lo vio de a ratos ({principal.P-intermitente})."
+    concluye: >-
+      El límite es que el detector no ve, o ve de a ratos, el casco o el chaleco que la persona tiene puesto. La zona que mira la regla explica
+      {principal.P-fuera-region}. Esas personas ocupan poco del cuadro (la mitad mide menos de 195 píxeles de alto, sobre 1.080), pero cuánto pesa el tamaño
+      no se midió aparte. Y {principal.alertas_extra_por_fragmentacion} son de más, sobre alguien que ya tenía una.
+    con: Las {principal.falsas_alarmas} falsas alarmas de ALR-08, comparadas una por una con la referencia y asignadas a una causa con un criterio escrito antes.
+    esperaba: Las mismas cantidades que en la medición con que se eligió BoT-SORT.
+    nota: Las {principal.alertas_extra_por_fragmentacion} de más ya están contadas en las causas. La segunda columna es la misma cuenta con el algoritmo de seguimiento anterior.
+    control: >-
+      La causa la asigna un programa. Para controlarlo se eligieron {revisadas} alertas, hasta cinco de cada causa, y se miró el cuadro de cada una sin saber
+      qué causa tenía. Una IA propuso qué se veía y una persona del equipo lo revisó, sin cambiar ninguna propuesta. **Coincidió con el programa en
+      {acuerdo|%} de los casos (kappa {kappa|3}).** En las {revisadas_puesto} donde el programa decía que el casco o el chaleco estaba puesto, se lo vio
+      puesto en {revisadas_puesto_ok}. En las {revisadas_nadie} donde decía que no había nadie anotado se vio a una persona: es la misma en las dos, medio
+      tapada por un semáforo, y la referencia no la tiene. La muestra es chica y se mira un solo cuadro, así que controla el criterio, no reemplaza a una
+      segunda revisión completa.
+  ERR-02:
+    pregunta: ¿Cambian las causas con una imagen más grande?
+    dio: "El total casi no cambia: {r560.falsas_alarmas} falsas alarmas a 560 píxeles y {r800.falsas_alarmas} a 800. Las causas sí se corren: con la imagen más grande, las de un casco o un chaleco visto de a ratos bajan de {r560.P-intermitente} a {r800.P-intermitente}, las de uno que no se vio suben de {r560.P-no-detectado} a {r800.P-no-detectado}, y las que no se pueden juzgar, de {r560.U} a {r800.U}."
+    concluye: La resolución de entrada no es la explicación. Lo que se había escrito antes como señal de que pesaba no ocurrió.
+    con: Las falsas alarmas de ALR-09 y ALR-10, clasificadas con el criterio de ERR-01.
+    esperaba: "Sin valores. Se dijo antes qué contaría como señal: que a 800 píxeles bajaran las de un casco o un chaleco no visto en personas de menos de 120 píxeles de alto."
+    nota: Estas cuentas ya se habían hecho en noviembre, al elegir BoT-SORT, y acá dieron lo mismo.
+  SEG-01:
+    pregunta: ¿El sistema sabe que una persona es la misma a lo largo del video?
+    dio: "En el rodaje, casi siempre: {rodaje.tracks_por_persona_media|2} identidades por persona. En obra real, {obra_real.tracks_por_persona_media|2}, y el {obra_real.fraccion_sin_identidad|%} de las detecciones de persona queda sin identidad."
+    concluye: En obra real la lectura por sujeto juzga solo a una parte de lo que se detecta. Por eso esa parte se dice siempre al lado de la cifra.
+    con: Las detecciones de ALR-01 y ALR-07, comparadas con las trayectorias anotadas, con tres algoritmos de seguimiento.
+    esperaba: Los mismos valores que en la medición con que se eligió BoT-SORT.
+    nota: >-
+      Las identidades por persona se promedian sobre las personas de la referencia que tuvieron al menos una: en obra real, 145 de las 217 anotadas con
+      BoT-SORT y 191 con el algoritmo de la primera versión. Las otras no entran: el detector no las vio, o las vio con muy poca confianza para seguirlas. Los
+      cambios por persona y minuto se dividen por todo el tiempo anotado, también el que la persona pasó sin identidad: contando solo el tiempo con
+      identidad, en obra real son 2,74 con BoT-SORT y 26,3 con el algoritmo de la primera versión. No son métricas de seguimiento como MOTA, IDF1 u HOTA. Esas exigen una referencia con todas las personas anotadas, y esta no lo garantiza.
+  VIS-01:
+    pregunta: ¿Cómo se ven un acierto y un error?
+    dio: "Se armaron {rodaje.exito+rodaje.fallo_falsa_alarma+rodaje.fallo_perdido} cuadros anotados del rodaje y {internet.exito+internet.fallo_perdido+internet.obra_real} de obra real, elegidos con una regla escrita antes."
+    concluye: Los cuadros muestran personas y videos de terceros, así que no se publican. Acá queda el índice, con la huella de cada uno.
+    con: Las alertas de ALR-01, ALR-02 y ALR-08, dibujadas sobre su cuadro.
+    esperaba: Sin valores. Se fijó antes qué cuadros se elegían, para no elegirlos a mano.
+
+  GT-01:
+    pregunta: ¿La referencia marca bien cuándo empieza cada infracción?
+    dio: "{dentro_de_0.5s} inicios coinciden a menos de medio segundo con la marca que hizo el operador al recortar el clip, y {dentro_de_1.0s} a menos de un segundo."
+    concluye: >-
+      Los dos registros coinciden, pero no son del todo independientes. En la revisión de octubre de 2026 una parte de los clips se eligió porque no
+      coincidían. Antes de corregirlos, 29 inicios estaban a menos de medio segundo de la marca y 30, a menos de uno. Cada corrección salió de mirar la
+      imagen, no de copiar la marca ([la revisión](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/revision_dirigida_2026-10/README.md)).
+      No reemplaza a una segunda persona anotando, que no hubo.
+    con: Las marcas del recorte de los clips del rodaje, contra los episodios de la referencia.
+    esperaba: Exactamente esa coincidencia, porque los dos registros están versionados.
+  GT-02:
+    pregunta: ¿Cambiarían las conclusiones si la anotación estuviera un poco corrida?
+    dio: "Moviendo al azar los bordes de los episodios hasta medio segundo, {conclusiones_firmes} de las {conclusiones} comparaciones se sostienen siempre. Las otras dos, en el {C7_T1>=R1|%} y el {C7_R1>R3|%} de los casos."
+    concluye: Casi todas las comparaciones aguantan medio segundo más o menos. La excepción es que 4 cuadros por segundo sean mejores que 2.
+    con: Las alertas de 14 lecturas de la campaña, vueltas a evaluar contra miles de referencias con los bordes movidos.
+    esperaba: Las 12 comparaciones, con la fracción en que se sostiene cada una.
+    nota: >-
+      Con los bordes corridos hasta dos segundos, las que comparan cantidades de cuadros se sostienen menos (la más débil, en el {ritmos_2s|%} de los
+      casos). Las demás, en el {resto_2s|%} o más. La de obra real se sostiene siempre por cómo está hecha: compara clips sin infracción, donde no hay
+      bordes que mover.
+  INT-01:
+    pregunta: ¿Las imágenes del banco son las declaradas?
+    dio: "Sí: las {coinciden_1} coinciden con su huella, y el banco se vuelve a armar idéntico a partir de los archivos de sus cuatro partes."
+    concluye: Los resultados en imágenes se obtuvieron sobre el banco publicado.
+    con: La lista de huellas del banco de imágenes, [`bench_v3`](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/bench_v3.md).
+    esperaba: Todas iguales.
+    nota: >-
+      Una parte de lo previsto no se hizo en el equipo final: volver a generar los archivos de CHV y SHEL5K desde las anotaciones convertidas. Faltaba ese
+      paso intermedio; el chequeo lo salteó y aun así figura como «sí». Se había comprobado el 19 de agosto, en la etapa de desarrollo. No cambia la
+      conclusión: si esos archivos fueran otros, el banco armado no daría la huella publicada.
+  INT-02:
+    pregunta: ¿Los videos y su referencia son los declarados?
+    dio: "Sí: los {coinciden_1} videos y los {coinciden_2} archivos de la referencia coinciden con su huella."
+    concluye: Los resultados en video se obtuvieron sobre la referencia corregida y publicada.
+    con: Las huellas de [`clip_bench`](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/clip_bench.md).
+    esperaba: Todos iguales.
+  INT-03:
+    pregunta: ¿Los modelos, las palabras y las reglas son los declarados?
+    dio: "Sí: los {coinciden_1} archivos de los modelos (los pesos y su configuración), las listas de palabras y las reglas coinciden con su huella."
+    concluye: >-
+      La campaña arrancó con los modelos, las palabras y las reglas declarados. Es una verificación del punto de partida: con qué corrió cada prueba está
+      en su página. Después se cambió el algoritmo que sigue a las personas
+      ([[results/README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha|por qué]]).
+    con: Los modelos descargados de sus fuentes originales, los dos pesos del ajuste fino propio y las configuraciones congeladas del repositorio.
+    esperaba: Todos iguales.
+    nota: >-
+      La primera vez que se corrió, un archivo no coincidía. La huella anotada era la de una copia guardada durante el desarrollo, no la del archivo
+      publicado: se cambió la huella esperada por la de la fuente y se verificó de nuevo antes de medir. Al buscar la causa apareció, además, que la
+      biblioteca no cargaba una parte de los pesos de Grounding DINO base, sin avisar; también se corrigió antes de medir.
+
+# ------------------------------------------------------------------------------------------------ nombres y rótulos
+
+concordancia:
+  identico: >-
+    **Idéntica.** Repitió, campo por campo, los valores que la prueba tenía anotados de antes. Quiere decir que el cálculo se
+    reproduce, no que la cifra sea igual a la que se publicó en la etapa de desarrollo.
+  equivalente_con_diferencia: "**Equivalente**, con la diferencia declarada."
+  otra_combinacion: >-
+    **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material.
+
+# Lo que se dice en lugar de lo de arriba, o de `archivos`, cuando no describe a esa prueba.
+concordancia_propia:
+  PLAT-01: "**Idéntica.** Los archivos con que se arma el despliegue son los que declara el repositorio: todas las huellas coinciden. No compara resultados."
+  RT-10: >-
+    **Idéntica.** Es una prueba nueva, sin medición anterior. Lo anotado de antes era lo que tenía que dar (ningún evento perdido y la misma salida), y es lo
+    que dio.
+
+clase: {identico: repetición, equivalente_con_diferencia: repetición con diferencia, otra_combinacion: medición nueva}
+
+subgrupos:
+  en-vivo: {RT: Con la cámara y en vivo, DEN: "Mirando menos cuadros, sobre los clips grabados del rodaje"}
+
+sin_intervalo:
+  pruebas: [ALR-04, ALR-05, ALR-06, ALR-13]
+  texto: No se calculó si la diferencia con [[ALR-01]] es firme. Son {ALR-01:episodios_evaluables} episodios, y una de uno o dos conviene leerla como un empate.
+
+tablas:
+  que_es: >-
+    Las cifras de [las páginas de resultados](../README.md), en archivos para abrir con una planilla o leer desde un programa. Salen de la misma
+    evidencia, [`gen2/`](../gen2/README.md), y no agregan nada nuevo. Los decimales van con punto y las columnas se separan con coma.
+  archivos:
+    alertas.csv: "Las alertas en los clips, del rodaje y de obra real: una fila por prueba y por lectura, con el modelo, las palabras y las reglas"
+    alertas-por-clip.csv: "Lo mismo, abierto clip por clip"
+    imagenes.csv: "El banco de imágenes: una fila por modelo y por fuente"
+    todas-las-cifras.csv: "Las cifras de resumen de todas las pruebas, una por fila"
+  columnas:
+    lectura: Una misma corrida se puede leer de varias maneras, por ejemplo mirando la escena o siguiendo a cada persona
+    pixeles: A cuántos píxeles de lado se llevó la imagen antes de dársela al modelo
+    un_cuadro_de_cada: "1 quiere decir todos los cuadros del video, 30 por segundo"
+    episodios: Las infracciones que hay en la referencia de esos clips
+    falsas_alarmas_en_clips_con_infraccion: Entran en la precisión y en el F1
+    falsas_alarmas_en_clips_sin_infraccion: No entran en la precisión ni en el F1
+    avisos_repetidos: Avisos de más sobre una infracción ya avisada. No entran en la precisión ni en el F1
+    "ap50_*": "El AP50 de cada tipo de objeto. Una celda vacía es algo que esa fuente no tiene anotado"
+
+# Con qué corrió cada prueba. Lo demás sale de la evidencia.
+configuracion:
+  modelos:  # nombre, y a cuántos píxeles de lado se lleva la imagen
+    grounding-dino/gdino-tiny-560: [Grounding DINO tiny, 560]
+    grounding-dino/gdino-tiny: [Grounding DINO tiny, 800]
+    grounding-dino/gdino-base-560: [Grounding DINO base, 560]
+    yoloe/yoloe-26s: [YOLOE-26s, 640]
+    yoloe/yoloe-26x: [YOLOE-26x, 640]
+    mock: [Un detector simulado, null]
+  umbrales:  # los que actúan en cada familia
+    grounding-dino: {box: caja, text: texto, iou: superposición entre cajas}
+    yoloe: {confidence: confianza}
+  seguimiento: {botsort: BoT-SORT, bytetrack: ByteTrack, simple_iou: el algoritmo de la primera versión}
+  clips: {rodaje: clips del rodaje, internet: clips de obra real}
+  material:
+    IMG: "[El banco de 6.477 imágenes](https://github.com/simonll4/e-ovrt-vdp/blob/main/plataforma/05-metodo-experimental.md#el-banco-de-imágenes-bench_v3), de tres fuentes"
+    EXT: "Las 147 fotos de obra del banco, que tienen máquinas y vehículos anotados, y las de validación de [MOCS](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/license_registry.md), que solo anota personas"
+    PER-01: SHEL5K (5.000 imágenes) y las 147 fotos de obra
+    PER-02: SHEL5K (5.000 imágenes) y las 147 fotos de obra
+    PER-03: "{clips_leidos} clips de obra real, uno de cada 15 cuadros"
+    RT-01: Un clip del rodaje, 300 cuadros
+    RT-02: Un clip del rodaje, leído de un archivo y enviado por el camino del vivo, sin descartar cuadros
+    RT-10: Un clip del rodaje con dos personas que se cruzan, leído de un archivo y enviado por el camino del vivo, sin descartar cuadros
+    RT: Tomas en vivo
+
+# Qué hace falta para volver a correrla. Vale la primera que nombra a la prueba o a su familia.
+repetir:
+  - [[IMG, EXT, PER-01, PER-02], "Con imágenes públicas y una GPU NVIDIA: [[experiments/evidencia/README.md#repetir-una-prueba|los pasos]]"]
+  - [[DEN-07], "Con los archivos publicados: sale de la carpeta `evals/` de las pruebas que lee"]
+  - [[INT-01, INT-03], "Con las imágenes y los pesos bajados de su fuente: [[experiments/evidencia/README.md#repetir-una-prueba|pasos 2 y 3]]"]
+  - [[GT-01], "Con los archivos publicados: compara dos registros de [`e-ovrt_datasets`](https://github.com/Pandulc/e-ovrt_datasets)"]
+  - [[PLAT-01], "Levantando la plataforma: [[infra/platform/README.md|los pasos]]"]
+  - [[RT-03, RT-04, RT-05, RT-06, RT-07, RT-08, RT-09], "Son tomas en vivo: hacen falta la cámara, los cascos, los chalecos y las personas. [[experiments/evidencia/RT-04/escenas.json|El guion de cada escena]] está publicado"]
+  - [[ALR, DEN, PER, ERR, SEG, VIS, GT, INT, RT, DIST], "Hacen falta los videos, que [no se publican](https://github.com/simonll4/e-ovrt-vdp/blob/main/evidencia/material-de-video.md). Lo que se midió sobre ellos se puede revisar en los archivos de abajo"]
+
+clip_por_clip:
+  pruebas: [ALR-01, ALR-02, ALR-07, ALR-08]
+  texto: >-
+    Cada clip lleva a su evaluación, con el momento de cada alerta. La misma cuenta, para todas las pruebas con clips y todas sus lecturas, está en
+    [`alertas-por-clip.csv`](../../tablas/alertas-por-clip.csv).
+
+archivos:
+  prueba.yaml: "Lo que se escribió antes de correr, completo ([[experiments/evidencia/README.md#cómo-leer-un-pruebayaml|cómo leerlo]])"
+  resultado.json: Todas las métricas y el cierre firmado
+  evals/: Las evaluaciones, clip por clip o fuente por fuente
+  metrics.json: Las métricas del evaluador
+  variantes/: Las otras lecturas de la misma prueba
+  comparador/: La medición con que se compara
+  tomas/: Las métricas de cada toma en vivo
+  descartes.json: Las tomas descartadas y por qué
+  indice_cuadros.json: El índice de los cuadros anotados, con sus huellas
+  muestra.json: Los casos elegidos para la revisión a ciegas
+  revision_humana.csv: El resultado de la revisión a ciegas
+  plataforma.json: Las imágenes de contenedor y sus huellas
+  configuracion.json: La configuración con que corrió
+  corridas.json: Cada corrida, con sus identificadores y tiempos
+  entorno.json: El equipo, las versiones y el commit de cada repositorio
+  comandos.txt: Los comandos ejecutados, con su hora
+  logs/: "Según la prueba, un ejemplo de la configuración enviada a los servicios, la salida del programa o las dos cosas"
+  enmiendas/: Lo que decía esta prueba antes de una enmienda. No es lo vigente
+version_anterior: Una versión anterior de esta prueba, guardada al volver a correrla. No es la vigente
+version_anterior_propia: {PLAT-01: Un registro anterior de la plataforma, con el que corrieron las pruebas de esa fecha}
+archivos_propios:
+  - [[RT-03, RT-07, RT-08], {entorno.json: "El equipo, las versiones y los commits de la última lectura. La plataforma del día de las tomas (1 de noviembre) está en [`PLAT-01.F7-jornada-1`](../PLAT-01.F7-jornada-1/)"}]
+  - [[RT-04, RT-05, RT-06, RT-09], {entorno.json: "El equipo, las versiones y los commits de la última lectura. La plataforma del día de las tomas (7 de noviembre) está en [`PLAT-01.hasta-etapa-5`](../PLAT-01.hasta-etapa-5/)"}]
+  - [[ALR-03, ALR-09, ALR-10], {entorno.json: "El equipo, las versiones y los commits de la última lectura, la que siguió a cada persona (25 de noviembre). Las imágenes de contenedor con que corrió lo demás (30 y 31 de octubre) están en [`PLAT-01.hasta-F6`](../PLAT-01.hasta-F6/)"}]
+  - [[ALR-11, ALR-12, ALR-13, ALR-14], {entorno.json: "El equipo, las versiones y los commits de la última lectura, la que siguió a cada persona (25 de noviembre). Las imágenes de contenedor con que corrió lo demás (12 de noviembre) están en [`PLAT-01.hasta-etapa-5`](../PLAT-01.hasta-etapa-5/)"}]
+
+# Las carpetas de results/gen2/ que no son una prueba. Vale la primera cuyo comienzo coincide con lo que sigue al código.
+carpetas_que_no_son_pruebas:
+  - - .descartada-2026-11-25
+    - >-
+      Es {id} como estaba hasta el 25 de noviembre de 2026, con el algoritmo de seguimiento anterior. Ese día se reemplazó por BoT-SORT y la prueba se
+      volvió a correr. [[results/README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha|Por qué se cambió]].
+  - - .descartada-2026-10-30
+    - >-
+      Es la primera corrida de {id}, del 29 de octubre de 2026. La huella de un modelo no coincidía con la declarada, que era la de una copia guardada
+      durante el desarrollo: se cambió por la del archivo publicado y la prueba se volvió a correr antes de medir. Al buscar la causa apareció, además,
+      que la biblioteca no cargaba una parte de los pesos de Grounding DINO base; también se corrigió.
+  - - .
+    - >-
+      Es un registro anterior de la plataforma. Se guarda uno cada vez que se vuelve a construir una parte, para saber con qué corrió cada prueba. La fecha
+      está en `resultado.json`, y las huellas de cada imagen de contenedor, en `plataforma.json`.
+  - - _calibraciones
+    - >-
+      Son las calibraciones del encuadre de la cámara en la jornada en vivo del 7 de noviembre de 2026. Cada archivo es un intento, con lo que se midió y si
+      alcanzó. Las tomas de ese día están en [[RT-04]], [[RT-05]], [[RT-06]] y [[RT-09]]. Ese día, después de dos intentos que fallaron solo por el
+      desnivel de la cabeza, ese criterio dejó de ser excluyente, antes de la primera toma que cuenta. El motivo está en
+      `experiments/demo_defensa/calibracion.json`.
+  - - _registro
+    - >-
+      Es la salida, tal como la escribió el programa, de los lanzamientos largos de la campaña, y la constancia de que se sacaron las rutas propias del
+      equipo de los archivos publicados.
+
+figuras:
+  figura-01-plataforma.png: La consola con los servicios de la plataforma arriba.
+  figura-03-mensaje-del-broker.png: El aviso que llega por MQTT cuando se confirma una alerta.
+  figura-07-falsas-alarmas-por-causa.png: Las falsas alarmas de obra real por sujeto, según su causa.
+  figura-08-f1-segun-cuadros-por-segundo.png: El F1 según cuántos cuadros por segundo se miran, por escena y por sujeto.
+
+lecturas:
+  ALR-02.principal: Siguiendo a cada persona, con BoT-SORT (el de la plataforma)
+  ALR-08.principal: Siguiendo a cada persona, con BoT-SORT (el de la plataforma)
+  ALR-13.principal: Regla más exigente en los dos, por escena
+  ALR-14.principal: Regla más exigente en los dos, por escena
+  ALR-06.principal: Buscando cabezas descubiertas
+  sujeto: Siguiendo a cada persona
+  asociador_anterior: Siguiendo a cada persona, con el algoritmo de la primera versión
+  bytetrack: Siguiendo a cada persona, con ByteTrack
+  asociador_anterior_persona_070: Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza
+  escena_persona_070: Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza
+  eind_mismo_caption: Deduciendo la falta, con las mismas detecciones
+  combinada_sujeto: Regla más exigente en los dos, por sujeto
+  casco: Más exigente solo con el casco, por escena
+  casco_sujeto: Más exigente solo con el casco, por sujeto
+  chaleco: Más exigente solo con el chaleco, por escena
+  chaleco_sujeto: Más exigente solo con el chaleco, por sujeto
+
+clases: {person: Persona, helmet: Casco, vest: Chaleco, bare_head: Cabeza descubierta}
+fuentes: {obra_val: "Fotos de obra, validación (85)", obra_test: "Fotos de obra, prueba (62)", chv: CHV (1.330), shel5k: SHEL5K (5.000)}
+perfiles:
+  mp-gdino-tiny-560: Grounding DINO tiny (perfil operativo)
+  mp-gdino-base-560: Grounding DINO base
+  mp-yoloe-26s: YOLOE-26s
+  mp-yoloe-26x: YOLOE-26x
+estado_por_persona:
+  shel5k/CR-01: Falta de casco, SHEL5K
+  bench_obra/CR-01: Falta de casco, fotos de obra
+  bench_obra/CR-02: Falta de chaleco, fotos de obra
+frases_del_chaleco: {campeon: «vest» (la oficial), reflective: «reflective vest»}
+
+causas:
+  P-intermitente: [El casco o el chaleco se vio de a ratos, ". Estaba puesto, pero no se lo vio lo bastante seguido para dar la falta por resuelta"]
+  P-no-detectado: [El casco o el chaleco no se vio, ". Estaba puesto y el detector no lo encontró sobre la persona"]
+  U: [No se puede saber, ". La referencia dice que en esa persona no se distingue"]
+  F-sin-persona: [No es una persona de la referencia, ". La caja no coincide con nadie anotado"]
+  F-parcial: [Persona parcial, ". La caja cubre solo una parte de alguien"]
+  P-fuera-region: [El casco o el chaleco quedó fuera de la zona que mira la regla, ""]
+  P-disputado: [El casco o el chaleco podía ser de dos personas, ""]
+  V: [La referencia marca la falta, ", breve o fuera de un episodio"]
+  falsas_alarmas: [Total, ""]
+  alertas_extra_por_fragmentacion: ["De ellas, de más sobre una persona que ya tenía una", ""]
+lecturas_de_errores:
+  ERR-01: {principal: Con BoT-SORT (el de la plataforma), asociador_anterior: Con el algoritmo de la primera versión}
+  ERR-02: {r560: 560 píxeles, r800: 800 píxeles}
+
+identidad:
+  filas:
+    "rodaje.": Rodaje, BoT-SORT (el de la plataforma)
+    "bytetrack.rodaje.": Rodaje, ByteTrack
+    "asociador_anterior.rodaje.": Rodaje, el de la primera versión
+    "obra_real.": Obra real, BoT-SORT (el de la plataforma)
+    "bytetrack.obra_real.": Obra real, ByteTrack
+    "asociador_anterior.obra_real.": Obra real, el de la primera versión
+  medidas:
+    tracks_por_persona_media: [Identidades por persona, "2"]
+    cambios_de_identidad: [Cambios de identidad, "0"]
+    cambios_por_persona_minuto: [Cambios por persona y minuto, "2"]
+    cobertura: [Parte del tiempo en que la persona anotada tiene identidad, "%"]
+    fraccion_sin_identidad: [Detecciones de persona sin identidad, "%"]
+
+contrastes:
+  cadencias: [Todos los cuadros (30 por segundo), Uno de cada 7 (4), Uno de cada 15 (2), Uno de cada 26 (1)]
+  sujeto: ["G1−T1", "R2−R1", "R4−R3", "R6−R5"]
+  identidad: ["G1−T1p", "R2−R1p", "R4−R3p", "R6−R5p"]
+  juzgabilidad: ["T1p−T1", "R1p−R1", "R3p−R3", "R5p−R5"]
+  asociador: ["G1−G1a", "R2−R2a", "R4−R4a", "R6−R6a"]
+  filas:
+    sujeto: Seguir a cada persona contra mirar la escena
+    identidad: "Primera parte: llevar la cuenta de cada identidad por separado"
+    juzgabilidad: "Segunda parte: no juzgar a quien se ve con poca confianza"
+    asociador: BoT-SORT contra el algoritmo de la primera versión
+  perdida_escena: ["R1−T1", "R3−T1", "R5−T1"]
+  perdida_sujeto: ["R2−G1", "R4−G1", "R6−G1"]
+  filas_perdida:
+    perdida_escena: Mirando la escena
+    perdida_sujeto: Siguiendo a cada persona
+
+escenas:
+  P1: Se saca el casco
+  P1b: Se saca el casco, lejos de la cámara
+  P1c: Se saca el casco, en parte tapado
+  P2: Se saca el chaleco
+  P3: Se saca algo un instante (no debe avisar)
+  P4: Se saca el casco, se lo pone y sigue en cuadro
+  P5: Dos personas con todo puesto (no debe avisar)
+  P6: Se saca el casco y el chaleco
+  P7a: Dos personas; se lo saca la primera
+  P7b: Dos personas que se cruzan; se lo saca la primera
+  P7c: Dos personas; se lo saca la segunda
+  P8: Sale sin casco y vuelve a entrar
+  P9a: Con una gorra en lugar del casco
+  P9b: Con el casco en la mano
+  DEMO: El guion corto de la demostración, casco y después chaleco
+
+cifras_que_no_se_muestran:
+  - tomas_encuadre
+  - tomas_encuadre_secundario
+  - tomas_encuadre_principal
+  - ensayos_demo_aprobados
+
+tablas_del_informe:
+  "51": Qué detecta cada modelo en imágenes
+  "52": Deducir la falta o pedirla, persona por persona
+  "53": Alertas por episodio en el rodaje y, en el texto que la sigue, en obra real
+  "54": "El camino en vivo: ritmo, demoras y entrega del aviso"
+  B.1: El equipo
+  B.3: El despliegue
+  B.6: Los pesos de los modelos
+
+# Los rótulos de la consola, dichos para quien llega de afuera. Se aplican en orden y solo a palabras enteras.
+renombrar:
+  # los modelos y las formas de buscar
+  - ["Patrones con umbrales de EPP más exigentes: combinada", "Regla más exigente en los dos"]
+  - ["Patrones con umbrales de EPP más exigentes, combinada", "Regla más exigente en los dos"]
+  - ["Patrones con umbrales de EPP más exigentes: solo", "Regla más exigente, solo en el"]
+  - ["Patrones con umbrales de EPP más exigentes, solo", "Regla más exigente, solo en el"]
+  - ["Perfil operativo, patrones oficiales", "Perfil operativo, regla oficial"]
+  - ["Núcleo E-IND", "Perfil operativo"]
+  - ["Contraste base-560, sujeto", "Grounding DINO base, por sujeto"]
+  - ["Contraste base-560", "Grounding DINO base, por escena"]
+  - ["del contraste base-560", "de Grounding DINO base"]
+  - ["E-DIR de extremo a extremo", "Pedir la infracción directamente (E-DIR)"]
+  - ["E-HYB por disyunción", "Sumar las dos formas (E-HYB)"]
+  - ["Vocabulario nativo bare_head", "Buscar cabezas descubiertas"]
+  - ["Estrategia indirecta (E-IND)", "Deducir la falta (E-IND)"]
+  - ["Estrategia directa (E-DIR)", "Pedirla directamente (E-DIR)"]
+  - ["El núcleo supera a la disyunción", "Deducir la falta supera a sumar las dos formas"]
+  - ["El núcleo supera al vocabulario nativo de cabeza descubierta", "Deducir la falta supera a buscar cabezas descubiertas"]
+  - ["La detección directa queda debajo de la precisión exigida", "Pedir la infracción directamente no llega a la precisión exigida"]
+  - ["gdino-base-560, el contraste", "Grounding DINO base"]
+  - ["gdino-tiny-560", "Grounding DINO tiny"]
+  - ["gdino-base-560", "Grounding DINO base"]
+  - ["gdino-tiny", "Grounding DINO tiny"]
+  - ["yoloe-26s", "YOLOE-26s"]
+  - ["yoloe-26x", "YOLOE-26x"]
+  # imágenes y estado por persona
+  - ["Percepción por combinación en el banco de imágenes", "Los modelos en el banco de imágenes"]
+  - ["mAP50 agregado", "mAP50"]
+  - ["Recall de CR-01 por evidencia directa", "Personas sin casco encontradas buscando cabezas descubiertas (recall)"]
+  - ["recall por evidencia directa", "recall"]
+  - ["tiny a 800 px con caja 0,35", "Grounding DINO tiny a 800 píxeles, con umbral 0,35"]
+  - ["px, caja 0,35", "píxeles, con umbral 0,35"]
+  - ["Imágenes, CR-01", "Imágenes de SHEL5K, sin casco"]
+  - ["Núcleo curado", "Fotos de obra"]
+  - ["Obra curada", "Fotos de obra"]
+  - ["Video de obra real - ", "Video de obra real, "]
+  - [" por persona-cuadro — ", ", "]
+  # alertas y seguimiento
+  - ["F1 por episodio, escena", "F1 mirando la escena"]
+  - ["F1 por episodio, sujeto", "F1 siguiendo a cada persona"]
+  - ["p95 en el rodaje guionado", "p95 en las tomas del guion"]
+  - ["rodaje guionado", "rodaje"]
+  - ["Rodaje guionado", "Rodaje"]
+  - ["Latencia de alerta", "Demora de la alerta"]
+  - ["SDR (cobertura del episodio)", "Cobertura del episodio (SDR)"]
+  - ["clips negativos de obra real (sin infracción)", "clips de obra real sin infracción"]
+  - ["clips negativos (sin infracción)", "clips sin infracción"]
+  - ["clips negativos", "clips sin infracción"]
+  - ["El asociador de la lectura por sujeto", "Los algoritmos que siguen a cada persona"]
+  - ["Asociador de la primera versión", "El de la primera versión"]
+  - ["Identidad: cuatro densidades", "Cuánto suma seguir a cada persona, en F1"]
+  - ["Identidad sola, sin la juzgabilidad: cuatro densidades", "De eso, cuánto es por llevar la cuenta de cada identidad por separado"]
+  - ["el intervalo excluye el cero en", "es firme en"]
+  # causas de las falsas alarmas
+  - ["EPP visto de a ratos", "El casco o el chaleco se vio de a ratos"]
+  - ["EPP no detectado", "El casco o el chaleco no se vio"]
+  - ["Sin persona en la referencia", "No es una persona de la referencia"]
+  - ["Atributo que no se puede ver", "No se puede saber"]
+  - ["EPP disputado entre personas", "El casco o el chaleco podía ser de dos personas"]
+  - ["EPP fuera de la región de evaluación", "El casco o el chaleco quedó fuera de la zona que mira la regla"]
+  - ["Falta real, breve o fuera de episodio", "La referencia marca la falta, breve o fuera de un episodio"]
+  - ["De ellas, de más por fragmentación de identidad", "De ellas, de más sobre una persona que ya tenía una"]
+  # en vivo
+  - ["Los perfiles, escenario por escenario", "Los cuatro modelos, escenario por escenario"]
+  - ["Los cuatro perfiles en vivo", "Los cuatro modelos en vivo"]
+  - ["El camino en vivo por densidad, integridad y tramo temporal", "El camino en vivo: ritmo, integridad y demoras"]
+  - ["Densidad: todos los cuadros del banco, 30 fps", "F1 con todos los cuadros (30 por segundo)"]
+  - ["Densidad: uno de cada 7 cuadros, aproximadamente 4,29 fps", "F1 con uno de cada 7 cuadros (unos 4 por segundo)"]
+  - ["Densidad: uno de cada 15 cuadros, aproximadamente 2,00 fps", "F1 con uno de cada 15 cuadros (2 por segundo)"]
+  - ["Densidad: uno de cada 26 cuadros, aproximadamente 1,15 fps", "F1 con uno de cada 26 cuadros (cerca de 1 por segundo)"]
+  - ["Integridad: relectura frente a transmisión", "Volver a evaluar lo grabado, contra el vivo"]
+  - ["Relectura frente a transmisión", "Volver a evaluar lo grabado, contra el vivo"]
+  - ["paridad", "misma salida"]
+  - ["Latencia: sobrecarga con detector simulado", "Demora de la plataforma, con un detector simulado"]
+  - ["Latencia: detector open-vocabulary en vivo", "Demora por cuadro, con el perfil operativo"]
+  - ["Captura: antes del retiro de la unidad", "De la cámara al equipo, por cuadro"]
+  - ["captura → host p50", "p50"]
+  - ["Captura → host, p50", "De la cámara al equipo, p50"]
+  - ["De punta a punta por cuadro (vidrio → resultado)", "De la captura al resultado, por cuadro"]
+  - ["p95 en la prueba de latencia", "p95 en la prueba de demoras"]
+  - ["Vidrio → resultado p95", "De la captura al resultado, p95"]
+  - ["vidrio → resultado p95", "de la captura al resultado, p95"]
+  - ["Vidrio → resultado", "De la captura al resultado"]
+  - ["Cadencia procesada, OAK-D a 5 fps", "Cuadros analizados por segundo, con la cámara a 5"]
+  - ["Cadencia procesada, cámara IP", "Cuadros analizados por segundo, con la cámara IP"]
+  - ["secundario, de 10 fps", "video secundario (de 10)"]
+  - ["principal, de 15 fps", "video principal (de 15)"]
+  - ["Alerta: CR-01 en vivo", "Hasta la alerta en vivo, sin casco"]
+  - ["Alerta: CR-02 en vivo", "Hasta la alerta en vivo, sin chaleco"]
+  - ["de la consigna a la alerta con la OAK-D", "desde que se le pide la acción, con la OAK-D"]
+  - ["cámara IP secundario", "con la cámara IP, video secundario"]
+  - ["Canal: bus de alertas a confirmación del canal", "De la alerta a la entrega del aviso"]
+  - ["Del bus de alertas a la confirmación del canal", "De la alerta a la entrega del aviso"]
+  - ["tomas con la alerta confirmada", "tomas que avisaron"]
+  - ["Tomas con la alerta confirmada", "Tomas que avisaron"]
+  - ["cuadros procesados por segundo", "cuadros analizados por segundo"]
+  - ["Cuadros procesados por segundo", "Cuadros analizados por segundo"]
+  - ["Cuadros por segundo procesados", "Cuadros analizados por segundo"]
+  - ["Tomas que se comportaron como su guion (escena)", "Tomas como el guion, mirando la escena"]
+  - ["Las mismas tomas releídas por sujeto", "Las mismas tomas, siguiendo a cada persona"]
+  - ["De la confirmación al broker MQTT, p95", "De la alerta confirmada a la entrega del aviso, p95"]
+  - ["Alerta → PUBACK MQTT QoS 1, p95 (todas las entregas)", "De la alerta a la entrega confirmada, p95"]
+  - ["Notificaciones entregadas", "Avisos entregados"]
+  - [" — stream ", ", video "]
+  - ["· de: ", "· tomas: "]
+  # confianza
+  - ["Estratos idénticos byte a byte", "Verificador de las partes del banco, sin errores (no llegó a comparar: ver la nota)"]
+  - ["Banco reconstruido desde la fuente", "Banco armado desde los archivos de sus cuatro partes"]
+  - ["Idénticas a la referencia del pre-registro", "Idénticas a lo que tenían anotado de antes"]
+  - ["Otra combinación, al lado y nunca en reemplazo", "Otra combinación, sin una medición igual con que compararlas"]
+  - ["Huellas del banco de imágenes", "Imágenes que coinciden con su huella"]
+  - ["Huellas del banco temporal", "Videos y referencia que coinciden con su huella"]
+  - ["Huella de los prompts", "Huella de la lista de palabras"]
+  - ["a ≤ 0.5 s del inicio en el GT", "a medio segundo o menos del inicio anotado"]
+  - ["a ≤ 1.0 s del inicio en el GT", "a un segundo o menos del inicio anotado"]
+  # lo que queda, palabra por palabra
+  - ["CR-01", "sin casco"]
+  - ["CR-02", "sin chaleco"]
+  - [", escena", ", por escena"]
+  - [", sujeto", ", por sujeto"]
+  - ["escena: ", "por escena: "]
+  - ["sujeto: ", "por sujeto: "]
+  - ["por por ", "por "]

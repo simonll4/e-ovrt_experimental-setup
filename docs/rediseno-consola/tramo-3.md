@@ -1,5 +1,7 @@
 # Tramo 3 — `ui.css` y las tres pantallas troncales
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Leé antes `01-reglas-codex.md`. Acá entra el rediseño visual de verdad.
 
 ---

@@ -84,9 +84,12 @@ metodo:
       cómo está redactada cambia el resultado sin tocar el modelo, así que hay
       que medirla como se mide un componente, no elegirla por gusto.
     quedo: >
-      Gana deducir la ausencia del EPP, en imágenes y en el rodaje. La detección
-      directa quedó vetada por el criterio de precisión escrito antes de medir.
-      Lo que manda es la formulación, no el mecanismo.
+      Para la falta de casco gana deducir la ausencia del EPP, en imágenes y en
+      el rodaje. Para la de chaleco la comparación quedó abierta: en imágenes hay
+      una sola fuente y los intervalos se superponen, y en el rodaje la frase
+      directa no recibió ninguna caja. La detección directa quedó vetada por el
+      criterio de precisión escrito antes de medir. Lo que manda es la
+      formulación, no el mecanismo.
     evidencia_href: /preguntas/como-expresar
     evidencia_label: ¿Cómo conviene expresar la infracción?
     terminos: [E-IND, E-DIR, E-HYB, prompt_set, D1, NA1, precision, nivel_a, nivel_b]
@@ -504,16 +507,22 @@ vocabulario:
         result_ids: [clip_bench/g1_gdinotiny560_v2short_subject]
         definicion: >
           Cambia la GRANULARIDAD: por sujeto en vez de por escena, con las
-          detecciones bit a bit idénticas a T1. Es el mejor resultado del banco,
-          y toda la ganancia es del motor. En la campaña final, ALR-02.
+          detecciones bit a bit idénticas a T1. Es la campaña con el F1 más alto
+          en el rodaje, y la mejora sale del motor de reglas, no del modelo. En
+          obra real la misma lectura da más falsas alarmas que la escena. En la
+          campaña final, ALR-02, donde la mejora junta dos cosas: seguir a cada
+          persona y no juzgar a la que el detector todavía no vio con confianza
+          alta.
       - id: B1
         termino: B1
         nivel: B
         result_ids: [clip_bench/b1_gdinobase560_barehead_scene]
         definicion: >
           Cambia el VOCABULARIO: pregunta por cabeza descubierta de forma
-          directa, con el modelo grande. Gana cobertura del episodio y pierde
-          precision. En la campaña final, ALR-06.
+          directa, con el modelo grande, así que mira solo la falta de casco.
+          Cubre más tiempo de los episodios que encuentra, pero encuentra menos
+          que deduciendo la ausencia de las mismas detecciones, y con más falsas
+          alarmas. En la campaña final, ALR-06.
       - id: R1
         termino: R1
         nivel: B
@@ -566,10 +575,12 @@ vocabulario:
         nivel: B
         result_ids: [clip_bench/i2_gdinotiny560_v2short_subject_internet]
         definicion: >
-          Obra real no guionada, por sujeto. El par de I1. Acá el seguidor de
-          la primera versión fragmenta identidades en multitud, y eso explica
-          su precision. En la campaña final, ALR-08, con el asociador de la
-          plataforma.
+          Obra real no guionada, por sujeto. El par de I1. Su precisión es baja
+          sobre todo porque el detector no ve el EPP que la persona lleva puesto,
+          o lo ve de a ratos; el seguidor de la primera versión además
+          fragmentaba identidades y sumaba alertas de más sobre la misma persona.
+          En la campaña final, ALR-08, con el asociador de la plataforma; las
+          causas, en ERR-01.
       - id: NA1
         termino: NA1
         nivel: A
@@ -748,7 +759,7 @@ vocabulario:
       - id: L3
         termino: L3
         definicion: >
-          Los bordes del ground truth se adjudicaron a mano en 6 clips por
+          Los bordes del ground truth se adjudicaron a mano en 8 clips por
           oclusión, con firma en el archivo del clip. No hubo cambio de estado,
           sólo de borde.
       - id: L4
@@ -817,8 +828,10 @@ vocabulario:
         termino: Por escena
         definicion: >
           La condición se juzga sobre el cuadro entero, sin identidad de
-          personas. Es el núcleo validable. En los documentos internos se la
-          llama G0.
+          personas. Es la lectura que corresponde cuando hay una persona en
+          cuadro: no depende de un asociador. Con varias, casi siempre hay alguien
+          en falta y deja de distinguir. En los documentos internos se la llama
+          G0.
       # `id` distinto del de la campaña G1 a propósito: el símbolo se repite y
       # el índice de términos es plano, así que con el mismo id uno pisaba al
       # otro y un G1 marcado en una tabla de campañas explicaba la granularidad.
@@ -826,9 +839,11 @@ vocabulario:
       - id: granularidad_g1
         termino: Por sujeto
         definicion: >
-          La condición se juzga por persona seguida. Es la que mide la campaña G1
-          (en la campaña final, ALR-02). En los documentos internos se la llama
-          G1, como la campaña.
+          La condición se juzga por persona seguida. Es la lectura que corresponde
+          cuando hay varias personas a la vez; no juzga a la que el detector
+          todavía no vio con confianza alta. Es la que mide la campaña G1 (en la
+          campaña final, ALR-02). En los documentos internos se la llama G1, como
+          la campaña.
       - id: OVD
         termino: OVD
         mono: true

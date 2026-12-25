@@ -1,7 +1,11 @@
-# Prompt sets
+# Prompt sets: las listas de palabras que se le dan al modelo
 
-Un **prompt set** declara el vocabulario open-vocabulary de un experimento: las **clases** a detectar
-y, por cada clase, el **fraseo por backend** que se le alimenta al modelo. Viven en `prompts/`.
+Los modelos de vocabulario abierto buscan lo que se les escribe. Un **prompt set** es esa lista: las **clases** a detectar y, por
+cada una, la **frase** que recibe cada familia de modelos. Viven en `prompts/`, y la de la plataforma es `cr01_cr02_v2_short`:
+`person`, `helmet` y `vest`. La falta de casco (CR-01) o de chaleco (CR-02) la deduce después el plano de control.
+
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica. No
+> hacen falta para entender esta página.
 
 ## 1. Por qué fraseo por backend
 
@@ -17,8 +21,7 @@ fraseos distintos:
 Por eso una clase declara `phrasings` por backend: el mismo experimento sirve óptimamente a ambas
 arquitecturas sin duplicar archivos.
 
-> ✎ 2026-12-07 — los fraseos de los ejemplos de este documento ilustran el formato; no son los que mejor
-> midieron. Con Grounding DINO, en imágenes, `helmet` rindió más que `hard hat` y que `safety helmet` (control de
+> Los fraseos de los ejemplos de este documento ilustran el formato; no son los que mejor midieron. Con Grounding DINO, en imágenes, `helmet` rindió más que `hard hat` y que `safety helmet` (control de
 > desarrollo, una frase por vez). Qué frase conviene se mide; no se deduce de la arquitectura.
 
 ## 2. Formato
@@ -70,8 +73,8 @@ ancla por sha256 del **archivo** en `finetuning/manifests/*.json` y por eso son 
   agregar sinónimos, correr un A/B) sin romper nada río abajo, porque lo que ancla al resto de
   la plataforma es el `id`, no el texto que se le manda al modelo.
 - `canonical`: clase del vocabulario de evaluación (canonical_v2: `person`/`helmet`/`vest`/`bare_head`).
-  Default = `id`. Se propaga a `Detection.label`. **Alinea las detecciones con el BENCH de forma
-  determinista** (binding por construcción, sin heurísticos).
+  Default = `id`. Se propaga a `Detection.label`. **Alinea las detecciones con el banco**:
+  la clase de evaluación la declara la lista, no se adivina después.
 - `phrasings`: cadena de fallback `phrasings[backend]` → `phrasings["default"]`. Si falta toda entrada
   para una clase activa, es **error de validación**. Una entrada presente pero **vacía** (`gdino: []`)
   también es error (no cae silenciosamente a `default`).
@@ -103,7 +106,12 @@ del adaptador instanciado (`config.build_prompt_plan(adapter.PROMPT_BACKEND)`):
 4. **GDINO**: caption = `". ".join(plan.texts()) + "."`; el span devuelto se resuelve contra el plan
    (exacto → substring → solapamiento); si no resuelve, la detección se descarta (no binding nulo).
 
-Resultado: cada detección sale ligada por construcción (`label` canónico + `prompt_id`).
+Resultado: cada detección sale con su clase (`label` canónico) y su `prompt_id`. Con YOLOE la asignación es exacta. Con
+Grounding DINO depende del texto que devuelve el modelo: si coincide con más de una frase, o junta palabras de dos clases, la
+caja va por lo general a la primera de la lista. Con las tres palabras de la plataforma, juntar palabras de dos clases le
+pasa al 0,03 % de las cajas, y con las cuatro frases del banco de imágenes, al 1,2 %; con frases largas y parecidas pesa
+mucho más, como en
+[ALR-04](../results/gen2/ALR-04/README.md).
 
 ## 4. Sets actuales
 
@@ -112,28 +120,30 @@ referenciar por `ref`:
 
 | Set | Estado | Clases | Notas |
 |---|---|---|---|
-| `cr01_cr02_v2_short` | **`frozen`** | person, helmet, vest | Etiquetas cortas v2 (mejor activación de YOLOE/CLIP que las frases compuestas de v1; precisión del 2026-12-07: fijadas el 2026-06-10 con un sondeo de YOLOE-26s sin GT, 37 imágenes de obra, contando detecciones — `helmet` 75 contra `safety helmet` 0; para el chaleco ninguna frase pasó 0,25. Con Grounding DINO no se compararon formulaciones antes de congelar). Solo `phrasings.default`. `frozen_sha256: df81fd48…`. Set del rodaje y del bench. El banco de imágenes de la campaña final se consulta con `cr01_cr02_bench_v2`, que le suma `bare_head`. |
-| `cr01_cr02_bench_v2` | `exploratory` | person, helmet, vest, **bare_head** | Set de evaluación BENCH v2. `bare_head` (`role: visual_risk_indicator`) para cabeza sin casco. Recreado 2026-07-18 con `strategy` por clase; pendiente de pedir congelamiento. |
-| `eind_v1` | **`frozen`** | person, helmet, vest | Carril 1 (núcleo E-IND): vocabulario positivo canónico, `canonical_positive`, phrasings idénticos ambos backends. Deriva de `cr01_cr02_v2_short`. Congelado 2026-07-29 por acta (`docs/operacion/76` del repo docs); `frozen_sha256: 7a0126f4…`. |
-| `edir_v1` | **`frozen`** | 8 formulaciones (4 por condición) | Carril E-DIR (`track: comparative`): un prompt por eje pre-registrado (negación sintáctica, especificidad, estado observable, template diagnóstico `enabled_by_default: false`) para CR-01 y CR-02, literal de doc 12 §2.2. Congelado 2026-07-29 por la misma acta (doc 76); `frozen_sha256: a1278d0c…`. Nada se reformula post-freeze. |
-| `cr01_cr02_v2_safety_vest` | `exploratory` | person, helmet, vest | A/B del phrasing de `vest` → "safety vest" (hipótesis anti sobre-marca F-G2.1, docs/operacion/67). Deriva de `cr01_cr02_v2_short`; solo cambia vest. |
-| `coco_val2017_80` | **`frozen`** | 80 categorías COCO | `track: retention` (§2.1): arnés de retención de vocabulario abierto del tier T2 (T-FT-062 / D-FT-04). Generado por `finetuning/scripts/build_coco_retention_harness.py` — **no editar a mano**; el `id` de cada clase es el nombre COCO exacto. Congelado por archivo: `sha256: 074558773ae3…` en `finetuning/manifests/t2_coco_retention_protocol.json` y en el brazo base congelado, así que no lleva `frozen_sha256`. |
+| `cr01_cr02_v2_short` | **`frozen`** | person, helmet, vest | **La de la plataforma**, y la de los clips y las tomas en vivo. Etiquetas cortas, fijadas el 2026-06-10 con un sondeo de YOLOE-26s sobre 37 imágenes de obra sin referencia, contando detecciones (`helmet` 75, `safety helmet` 0; para el chaleco ninguna frase pasó 0,25). Con Grounding DINO no se compararon frases antes de congelarla. |
+| `cr01_cr02_bench_v2` | `exploratory` | person, helmet, vest, **bare_head** | La anterior más la cabeza descubierta (`bare head`). Es la de las pruebas del banco de imágenes, que guardan su huella. |
+| `eind_v1` | **`frozen`** | person, helmet, vest | Las mismas tres palabras, para comparar entre deducir la falta (E-IND) y pedirla directamente (E-DIR). Congelada el 2026-07-29. |
+| `edir_v1` | **`frozen`** | 8 frases (4 por condición) | Pide la infracción directamente: cuatro formas de decir «sin casco» y cuatro de decir «sin chaleco» (negación, especificidad, estado visible y una plantilla de diagnóstico, que viene apagada). Congelada el 2026-07-29; ninguna frase se cambió después. |
+| `clase_nueva_v1` | `exploratory` | person, helmet, vest y maquinaria | Lo que se agregó para buscar maquinaria sin entrenar: máquinas, vehículos, excavadoras, camiones volcadores y grúas. La usan [EXT-01](../results/gen2/EXT-01/README.md) y [EXT-02](../results/gen2/EXT-02/README.md). |
+| `cr01_cr02_v2_reflective` | `exploratory` | person, helmet, vest | La de la plataforma con «reflective vest» en vez de «vest». Se probó en vivo en [RT-09](../results/gen2/RT-09/README.md). |
+| `cr01_cr02_v2_safety_vest` | `exploratory` | person, helmet, vest | La de la plataforma con «safety vest» en vez de «vest». Se armó en julio para probar si marcaba menos chalecos falsos sobre camperas. |
+| `cr01_cr02_v2_tshirt` | `exploratory` | person, helmet, vest, t-shirt | Suma «t-shirt» para que la remera no se confunda con un chaleco. Se descartó: en la prueba inicial la confundía más. |
+| `coco_val2017_80` | **`frozen`** | 80 categorías COCO | `track: retention` (§2.1): mide si el [ajuste fino](../finetuning/README.md) hace olvidar lo que el modelo ya sabía. Generado por `finetuning/scripts/build_coco_retention_harness.py` — **no editar a mano**; el `id` de cada clase es el nombre COCO exacto. Congelado por archivo: `sha256: 074558773ae3…` en `finetuning/manifests/t2_coco_retention_protocol.json` y en el brazo base congelado, así que no lleva `frozen_sha256`. |
 
 **Archivados** (2026-07-18, `prompts/_archive/`) — candidatos exploratorios del Carril 2
 (E-DIR) previos al set congelado `edir_v1`; fuera del catálogo activo (ver
 `prompts/_archive/README.md`): `ppe_v2_descriptive`, `edir_exp_cr01_candidates`,
 `edir_exp_cr02_candidates`, `edir_exp_weak_classes`.
 
-> Tabla actualizada 2026-07-29 (acta de congelamiento `edir_v1`+`eind_v1`, doc 76 del
-> repo docs). Fuente de verdad siempre: `prompts/*.yaml`.
+> Ante cualquier diferencia, manda el archivo: `prompts/*.yaml`.
 
 ### Congelado vs experimental
 
 Detalle del ciclo de vida (estados, `frozen_sha256`, lineage, regla de promoción, programa de
 estudios en tres carriles): [`docs/prompt-strategy.md`](prompt-strategy.md). En síntesis: un
 `frozen` es byte-equivalente y no se toca — cualquier cambio rompería la comparabilidad
-histórica del BENCH; si un set frozen necesita metadata nueva, se borra y se recrea (no se
-edita in place). En los `exploratory` se itera el fraseo; para A/B, correr el mismo
+histórica del BENCH; si un set frozen necesita un cambio, aunque sea de metadata, se deriva uno
+nuevo con otro id y el congelado queda como está. En los `exploratory` se itera el fraseo; para A/B, correr el mismo
 modelo/split con un set congelado y con el exploratorio, y comparar con
 `python -m eovrt_media.tools.inspect_runs compare runs/` (desde el media-plane) / el
 `evaluate_bench.py` del repo `e-ovrt_datasets`.
@@ -208,8 +218,8 @@ promoción, `docs/prompt-strategy.md` §3.3) — no antes. Mientras estés itera
    nuevo, y guarda `derives_from: <id origen>` — así se reconstruye la genealogía completa del
    fraseo desde los YAML solos (§3.2 de `prompt-strategy.md`).
 9. Si un set frozen resulta tener un error real (no un cambio de fraseo, sino algo mal puesto:
-   falta `strategy`, `role` mal clasificado, etc.) **no se edita in place** — se borra y se
-   recrea desde cero. La inmutabilidad de un frozen es una garantía dura, no hay excepción de
+   falta `strategy`, `role` mal clasificado, etc.) **tampoco se edita ni se borra**: se deriva uno
+   nuevo con la corrección, y el motivo va en «cambios». La inmutabilidad de un frozen es una garantía dura, no hay excepción de
    "solo esta vez".
 
 ### 6.4 Usarlo en un experimento

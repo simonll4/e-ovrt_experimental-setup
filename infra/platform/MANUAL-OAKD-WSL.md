@@ -1,13 +1,16 @@
-# OAK-D en el deploy Docker sobre WSL — manual de conexión
+# Usar la cámara OAK-D desde Docker en Windows (WSL)
 
-Para quien levanta la plataforma completa (`infra/platform`, los 13 servicios) en
-**Docker sobre WSL2** y necesita que la **OAK-D Pro PoE** llegue a los contenedores del
-media-plane, con la red de esos contenedores **saliendo a internet**.
+Para quien ya tiene [la plataforma levantada](README.md) en **Docker sobre WSL2** y necesita que la
+**OAK-D Pro PoE** llegue a los contenedores del plano de medios, con la red de esos contenedores
+**saliendo a internet**. La OAK-D es una cámara que se conecta por cable de red (PoE).
 
-> **Estado (2026-10-24).** Lo que está probado: la OAK-D desde WSL *nativo* en modo
-> espejo (julio–agosto de 2026; ver `docs/operacion/68` §2.1) y, desde el 2026-10-24,
-> **la OAK-D desde un contenedor** con Docker Desktop: pasos 2 a 8 OK (ver el historial
-> del final). Si en otra máquina el paso 7 falla, la tabla de diagnóstico dice qué mirar.
+> **Está probado.** La cámara funcionó desde WSL sin Docker (julio y agosto de 2026) y, desde el
+> 2026-10-24, **desde un contenedor** con Docker Desktop: así se hicieron las tomas en vivo de los
+> resultados finales. El detalle está en el [historial](#historial-de-verificación). Si en otra máquina
+> falla el paso 7, la [tabla de diagnóstico](#diagnóstico) dice qué mirar.
+>
+> Los códigos como F-101.5 son de los hallazgos en el cuaderno interno del equipo, que no se publica; lo
+> que hay que saber de cada uno está explicado acá.
 
 ---
 
@@ -51,7 +54,7 @@ media-plane, con la red de esos contenedores **saliendo a internet**.
 | WSL 2.0.0 o posterior | `wsl --version` (PowerShell) |
 | Docker Desktop 4.26 o posterior, motor WSL 2 | `docker version` → la línea `Server: Docker Desktop 4.xx` |
 | GPU NVIDIA con driver de Windows al día | paso 4 (con Docker Desktop **no** hace falta `nvidia-container-toolkit`) |
-| Repos hermanos clonados bajo `EOVRT_WORKSPACE` | `infra/platform/README.md` §Bootstrap |
+| Los repositorios, uno al lado del otro, bajo `EOVRT_WORKSPACE` | [«En cuatro pasos»](README.md#en-cuatro-pasos) |
 | El Dockerfile del media-plane instala `.[gpu,edge]` | `grep -n 'gpu,edge' e-ovrt_media-plane/infra/docker/Dockerfile` tiene que mostrar una línea |
 | OAK-D Pro PoE, inyector PoE 802.3af (o switch PoE), dos cables Ethernet | — |
 | Notebook con Ethernet (o adaptador USB-Ethernet) **y** Wi-Fi | — |
@@ -161,7 +164,7 @@ paso de `pip install` cambió y Docker lo rehace.
 ## Paso 6 — La red `eovrt` y su salida a internet
 
 ```bash
-docker compose up -d
+docker compose up -d mosquitto control-plane distribution console   # siempre con los nombres
 docker network inspect eovrt_eovrt \
   --format 'driver={{.Driver}} internal={{.Internal}} subred={{(index .IPAM.Config 0).Subnet}}'
 # → driver=bridge internal=false subred=172.x.0.0/16
@@ -194,7 +197,7 @@ Salida esperada (con la cámara del laboratorio):
 
 ```
 depthai 2.32.0.0 → conectando a 169.254.31.137 (tarda ~10 s)...
-conectada en 9.4 s: OAK-D-PRO-POE 194430105168741300
+conectada en 9.4 s: OAK-D-PRO-POE <número de serie>
 OK: cuadro 320x180 recibido.
 ```
 
@@ -245,21 +248,22 @@ docker compose exec -T mp-mock curl -s localhost:8080/api/runs/<id>
 Después de **cada** corrida con la OAK-D, reiniciá la instancia antes de la siguiente
 (`docker compose restart mp-mock`, o apagar y encender desde **Plataforma** en la
 consola). Al detener la *segunda* corrida OAK-D de una misma vida del servicio, depthai
-puede tirar abajo el proceso (F-101.5, `docs/operacion/101`).
+puede tirar abajo el proceso (F-101.5).
 
 Con esto andando, el resto se hace desde la consola (`http://localhost:8090`):
-**Plataforma** para activar el modelo, **Cámaras** para el preset y **Nueva corrida**
-con la cámara OAK-D.
+**Plataforma** para activar el modelo, `http://localhost:8090/#/cameras` para el preset de la
+cámara y `http://localhost:8090/#/compose` para una corrida nueva con la OAK-D. Estas dos últimas
+no están en la barra: se abren por su dirección.
 
-> **`experiments/ebe_oakd_live` no sirve tal cual en Docker.** Es del setup nativo:
-> rutas absolutas de otra máquina y el bus en `tcp://127.0.0.1:5557`. En el compose el
-> control-plane consume `tcp://<servicio-mp>:5557` (README §Endpoints y buses). La
-> cadena viva completa —control, distribución y broker— está en el paso 4 del smoke del
-> README y queda fuera de este manual.
->
-> ✎ 2026-10-24: la cadena viva completa con la OAK-D en Docker se corrió con
-> `experiments/oakd_docker_live` (endpoints con nombres de servicio y MQTT a `mosquitto`),
-> lanzado desde **Experimentos → Ejecutar** en la consola.
+**La cadena completa en vivo** —control, distribución y servidor de mensajes— se corre con
+`experiments/oakd_docker_live`, desde `http://localhost:8090/#/experiments`, con el botón **Ejecutar**. Usa los
+nombres de los servicios en vez de direcciones
+([«Cómo se comunican las partes»](README.md#cómo-se-comunican-las-partes)). Antes hay que cambiar cinco rutas, que son
+las del equipo de la demo: las tres de `manifest.yaml` y dos de `control.yaml` (`patterns.file` y
+`outputs.base_dir`). Si tu cámara tiene otra IP, también la `url` de `media.yaml`.
+
+> **`experiments/ebe_oakd_live` no sirve tal cual en Docker.** Es de la etapa de desarrollo, sin
+> contenedores: tiene rutas absolutas de otra máquina y el bus en `tcp://127.0.0.1:5557`.
 
 ## Rendimiento: resolución y fps en Docker
 
@@ -407,12 +411,9 @@ respondiendo al ping: ahí depthai falla con `Failed to find device after bootin
 
 ---
 
-## Notas para quien revise
+## Lo que no anda igual en Docker
 
-- **Cambios en el repo que acompañan este manual:** el Dockerfile del media-plane pasa
-  de `.[gpu]` a `.[gpu,edge]`; `constraints.txt` fija `depthai==2.32.0.0` y
-  `blobconverter==1.4.3`; nuevo `infra/platform/oakd_probe.py`.
-- **Prefilter EN-2 (opcional, apagado por default):** dentro del contenedor la ruta
+- **El filtro previo en la cámara (EN-2; opcional, apagado por defecto):** dentro del contenedor la ruta
   relativa de `prefilter.model_blob` se resuelve contra el directorio del paquete
   instalado y no encuentra el archivo. Si se activa, hay que pasar la absoluta
   `/app/models/edge/person-detection-retail-0013_6shave.blob` (los modelos se montan en
@@ -425,10 +426,9 @@ respondiendo al ping: ahí depthai falla con `Failed to find device after bootin
 - **2026-10-24 — escrito.** Verificado: `depthai 2.32.0.0` y `blobconverter 1.4.3`
   resuelven contra `constraints.txt` para Python 3.11 / manylinux (resolución de pip en
   seco), y `oakd_probe.py` corrido en nativo con la cámara desconectada devuelve el error
-  y la pista correctos. **Sin verificar:** el build de la imagen con `edge` y los pasos
-  6 a 8 con la cámara. La primera corrida completa de este manual es el **G0** de la spec
-  de la demo (`docs/superpowers/specs/2026-10-23-demo-defensa-design.md`).
-- **2026-10-24 — primera vez OK desde un contenedor (G0).** Windows 11 (26200), WSL
+  y la pista correctos. En ese momento quedaban sin verificar el build de la imagen con `edge` y los
+  pasos 6 a 8 con la cámara.
+- **2026-10-24 — primera vez OK desde un contenedor.** Windows 11 (26200), WSL
   2.5.9 en modo espejo, Docker Desktop 4.91.0 (motor 29.8.0), RTX 4060 Laptop. Imagen
   `eovrt/media-plane:latest` construida desde el `main` del media-plane con `.[gpu,edge]`
   (más el paso de CLIP de YOLOE), `depthai 2.32.0.0` dentro. Compose corrido desde
@@ -439,15 +439,14 @@ respondiendo al ping: ahí depthai falla con `Failed to find device after bootin
   - Paso 3: `wslinfo` → `mirrored`; `eth1 169.254.1.100/16`; `ip route get` →
     `169.254.31.137 dev eth1 src 169.254.1.100`, sin `via`; ping `ttl=64`.
   - Paso 6: `driver=bridge internal=false subred=172.20.0.0/16`; `internet: HTTP 200`.
-  - Paso 7: `conectada en 7.5 s: OAK-D-PRO-POE 194430105168741300` →
+  - Paso 7: `conectada en 7.5 s: OAK-D-PRO-POE <número de serie>` →
     `OK: cuadro 320x180 recibido.` Con la cámara desenchufada, la misma prueba da
     `Cannot find any device with given deviceInfo` con la pista de red.
   - Paso 8: `oak_d` `available:true` en `mp-mock`; corrida
     `run_20261024_182609_dbe_mock_9cbb5f` (`oakd_docker_smoke`) `succeeded`: 30/30
     unidades, 0 fallidas, 0 descartadas, 15.7 s, `capture_to_host` p50 795 ms / p95
     872 ms. `mp-mock` se apagó después de la corrida.
-  - No hizo falta tocar el firewall de Hyper-V. **Sin probar:** la cadena viva completa
-    (control, distribución, broker) con la OAK-D y una corrida con un modelo GPU.
+  - No hizo falta tocar el firewall de Hyper-V.
 - **2026-10-24 — cadena viva completa y config de rendimiento.** `oakd_docker_live` con
   gdino-tiny-560 a 1080p@30: media, control y distribución `succeeded`, 5 alertas
   (4 CR-01, 1 CR-02), 2 entregadas por MQTT y 3 suprimidas por cooldown; pero 330 ms de

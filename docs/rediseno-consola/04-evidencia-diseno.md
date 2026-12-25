@@ -1,5 +1,8 @@
 # La consola como vitrina de evidencia
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 **Fecha:** 2026-09-10
 **Objetivo:** que el día de la defensa la consola muestre **lo que el informe
 reporta**, y nada más. Todo lo que fue prueba de plataforma se archiva: deja de

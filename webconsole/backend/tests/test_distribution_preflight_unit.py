@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import httpx
-import pytest
 import yaml
 
 from eovrt_webconsole.experiment.manifest import ExperimentManifest

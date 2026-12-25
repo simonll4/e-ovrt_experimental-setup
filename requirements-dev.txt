@@ -14,11 +14,11 @@
 #   python3.11 -m venv .venv
 #   .venv/bin/pip install -r requirements-dev.txt
 #
-# QUÉ HABILITA (verificado 2026-08-15, los tres desde este único venv):
-#   .venv/bin/python -m pytest tests/                 ->  88 passed
-#   .venv/bin/python -m pytest finetuning/tests/      ->  46 passed
-#   cd webconsole/backend && ../../.venv/bin/python -m pytest  ->  643 passed
-#       (✎ 2026-08-28: 668 recolectados con --collect-only; 643 era la foto del 08-15 — docs/operacion/130)
+# QUÉ HABILITA (los tres desde este único venv):
+#   .venv/bin/python -m pytest tests/
+#   .venv/bin/python -m pytest finetuning/tests/
+#   cd webconsole/backend && ../../.venv/bin/python -m pytest
+# Cuántas tienen que pasar: https://github.com/simonll4/e-ovrt-vdp/blob/main/evidencia/verificacion.md
 #
 # Los tres hermanos van en editable: la suite ejercita el código vivo de cada plano,
 # no una copia. Asume el layout de repos hermanos en disco (ver CLAUDE.md del workspace).

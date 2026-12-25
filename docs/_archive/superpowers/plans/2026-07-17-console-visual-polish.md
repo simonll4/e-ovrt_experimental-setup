@@ -1,5 +1,7 @@
 # Pulido visual de la consola + trace enriquecido — Spec-plan combinado
 
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 > **For agentic workers:** REQUIRED SUB-SKILL: superpowers:subagent-driven-development. Alcance chico: spec y plan en un solo doc.
 
 **Fecha**: 2026-07-17 · **Estado**: aprobado (alcance "ambas" elegido por el usuario)

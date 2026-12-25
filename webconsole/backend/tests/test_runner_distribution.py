@@ -317,6 +317,7 @@ async def test_subprocess_failure_does_not_expose_child_output(monkeypatch, tmp_
             out_dir=tmp_path / "distribution",
             config_path="distribution.yaml",
             endpoint=None,
+            executable="eovrt-distribute",
         )
 
     message = str(exc_info.value)

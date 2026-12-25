@@ -1,5 +1,7 @@
 # Campaña de medición de `t_alert-notification` — diseño
 
+> **Es archivo: un diseño de agosto de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+
 Fecha: 2026-08-13  
 Repo dueño de la campaña: `e-ovrt_experimental-setup`  
 Repos participantes: `e-ovrt_control-plane`, `e-ovrt_alert-distribution`,

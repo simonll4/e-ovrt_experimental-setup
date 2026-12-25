@@ -1,5 +1,7 @@
 # Pendientes — lo que falta cerrar
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 > **Actualización del 2026-09-10:** P-2 y P-1 cerrados en ese orden; P-3/P-5
 > completados. P-4 está registrado en el cierre como **dos decisiones de alcance
 > pendientes del usuario**, no aprobadas. Ver [cierre vigente](02-cierre-implementacion.md)

@@ -1,12 +1,14 @@
 # Ejes de lectura de la evidencia
 
+> **Etapa de desarrollo.** Los resultados finales del proyecto están en [`results/README.md`](../README.md). Las menciones a
+> «docs/», «doc N» u «operacion/N» son del cuaderno interno del equipo, que no se publica. Por qué algunas cifras difieren de las
+> finales: [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+
 **Fecha:** 2026-09-10
 
-`results/` está organizado por **material** (imágenes / video / tiempo real) y ésa
-sigue siendo la organización canónica: los cuatro índices son la fuente de las
-cifras. Esta carpeta no agrega ni una medición — **son vistas de lectura** que
-cortan la misma evidencia por otros ejes, los que hacen falta para explicar el
-trabajo en la defensa.
+La etapa de desarrollo está organizada por **material** (imágenes / video / tiempo real): sus
+cuatro índices son la fuente de las cifras de esa etapa. Esta carpeta no agrega ni una
+medición — **son vistas de lectura** que cortan la misma evidencia por otros ejes.
 
 | Eje | Documento | Pregunta que responde |
 |---|---|---|

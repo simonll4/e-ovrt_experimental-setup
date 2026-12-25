@@ -1,13 +1,22 @@
 # Estrategia de prompts — metodología, ciclo de vida y programa de estudios
 
+> Es la metodología que se fijó en julio de 2026, antes de comparar frases. Los estados, los nombres y las reglas de congelamiento
+> siguen vigentes. El programa de estudios (§4) es lo que se planeó: qué dio está en
+> [¿cómo conviene expresar la infracción?](../results/preguntas/como-expresar.md). De lo planeado, la réplica con YOLOE-26s no se
+> corrió: la que se hizo fue con Grounding DINO base ([PER-02](../results/gen2/PER-02/README.md)). La comparación en alertas y la
+> forma híbrida están en [¿qué agrega la plataforma?](../results/preguntas/que-agrega.md). Los dos sets de demostración del
+> Carril 3 no se armaron: la clase nueva se midió con `clase_nueva_v1` ([EXT-01](../results/gen2/EXT-01/README.md)).
+>
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica. No
+> hacen falta para entender esta página.
+
 ## 1. Qué es este documento
 
 Este documento define la **metodología** con la que se diseñan, versionan y estudian los
-prompt sets de esta plataforma, y el **programa de estudios** que los organiza. Se subordina
-al **doc núcleo 12** del repo `docs` (`12-diseno-prompts-y-fusion-ehyb.md`, enmendado
-2026-07-17 para la **pista doble** GDINO-tiny primaria + YOLOE-26s réplica) — el protocolo
-experimental es el del doc 12, no uno nuevo — y al spec de diseño
-[`docs/_archive/superpowers/specs/2026-07-17-prompt-strategy-design.md`](superpowers/specs/2026-07-17-prompt-strategy-design.md).
+prompt sets de esta plataforma, y el **programa de estudios** que los organiza. Aplica el
+protocolo experimental del cuaderno interno (doc 12), con dos pistas: Grounding DINO tiny como
+principal y YOLOE-26s como réplica. El diseño está en
+[`docs/_archive/superpowers/specs/2026-07-17-prompt-strategy-design.md`](_archive/superpowers/specs/2026-07-17-prompt-strategy-design.md).
 
 [`docs/prompt-sets.md`](prompt-sets.md) queda como referencia de **formato** (estructura del
 YAML, resolución de `phrasings`, cómo los consume el media-plane); este documento cubre lo que
@@ -73,7 +82,7 @@ Campo `status` en el YAML del set; transiciones en un solo sentido:
 **Alcance de la inmutabilidad:** lo inmutable es el **payload semántico** (el bloque `classes`
 completo: ids, canonical, phrasings, strategy). Al congelar se calcula `frozen_sha256`, y se
 guarda en el propio set. No se retro-etiqueta: un set frozen que necesita metadata nueva se
-recrea desde cero (borrar + crear) o se deriva (§4) — nunca se edita in place.
+deriva con otro id (§3.2); nunca se edita ni se borra.
 
 **Fórmula del hash** (única convención, usarla siempre igual):
 
@@ -195,4 +204,4 @@ cubren el ciclo de vida completo:
 - `POST /api/prompt-sets/{set_id}/derive` — crea un set nuevo a partir de uno existente,
   con `derives_from` apuntando al origen.
 
-Detalle de uso en `webconsole/README.md` §"Gestión de prompt sets".
+Detalle de uso en [el README de la consola](../webconsole/README.md#las-listas-de-palabras).

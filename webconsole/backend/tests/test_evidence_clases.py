@@ -19,6 +19,11 @@ from eovrt_webconsole.evidence_metrics import campo_de
 REPO = Path(__file__).resolve().parents[3]
 VISTA = REPO / 'results/evidence-vista'
 
+# `results/evidence-runs/collections/` no se publica: en un clon recién bajado no hay con qué comparar.
+necesita_el_registro = pytest.mark.skipif(
+    not (REPO / 'results/evidence-runs/collections').is_dir(),
+    reason='falta results/evidence-runs/collections/, que no se publica')
+
 
 def roles_del_registro() -> set[str]:
     roles = set()
@@ -209,6 +214,7 @@ def _resultados_del_registro() -> set[str]:
     return ids
 
 
+@necesita_el_registro
 def test_recorrido_particiona_los_resultados():
     """Total y disyunta: ninguno invisible, ninguno contado dos veces."""
     data = _recorrido()
@@ -218,6 +224,7 @@ def test_recorrido_particiona_los_resultados():
     assert set(asignados) == _resultados_del_registro()
 
 
+@necesita_el_registro
 def test_titulos_cubren_los_resultados():
     data = yaml.safe_load((VISTA / 'titulos.yaml').read_text(encoding='utf-8'))
     filas = {row['result_id']: row for row in data['resultados']}

@@ -1,7 +1,9 @@
 """Huellas: sha256 de insumos y la verificación de la configuración congelada.
 
-Regla del doc 134 §1: si una huella declarada en el pre-registro no coincide, la prueba NO
-corre. Los prompts se arman desde los YAML congelados de `prompts/` (verificando su
+Regla del doc 134 §1: si la huella congelada de un conjunto de prompts no coincide, la prueba NO
+corre. La huella de las reglas y la de la referencia no se comparan acá: se registran en
+`corridas.json`. INT-03 comprueba la de las reglas principales (no la de las variantes de
+sensibilidad) e INT-02, la de la referencia. Los prompts se arman desde los YAML congelados de `prompts/` (verificando su
 `frozen_sha256`) con la misma forma `set_inline` que usaron los runners de la generación 1.
 """
 from __future__ import annotations

@@ -1,5 +1,8 @@
 # Punch-list: salidas completas de verificación — 2026-09-10
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Ejecuciones reales para P-2 → P-1 → P-3/P-4/P-5. No se ejecutaron los tramos 6/7.
 
 Los seis cortes se materializaron desde el índice de Git en un checkout temporal mediante `git write-tree` y `git read-tree --reset -u <tree>`. Las dependencias instaladas se reutilizaron por enlaces; se ejecutaron los archivos de cada corte. Antes de cada commit se comprobó que su árbol coincidiera con el verificado. El directorio principal conservó el código final y los cambios ajenos.

@@ -1,5 +1,7 @@
 # Consola como evidencia de tesis — diseño
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+
 Fecha: 2026-07-28
 Repo: `e-ovrt_experimental-setup` · alcance: `webconsole/frontend/`
 Supersede parcialmente: `2026-07-26-rediseno-consola-design.md` (ver §1)

@@ -1,7 +1,13 @@
-# Resultados del proyecto — punto de entrada
+# Resultados de la etapa de desarrollo — índice
 
-Todo lo medido, organizado por **material** (imágenes / video / tiempo real). Es el
-insumo directo del capítulo de resultados del informe: cada tabla de acá tiene su
+> **Los resultados finales del proyecto están en [`README.md`](README.md).** Esta página es el registro de lo medido hasta octubre de
+> 2026 en el equipo de desarrollo. Sus cifras se conservan porque muestran el camino; no son las que hay que citar. Por qué algunas
+> difieren de las finales: [qué cambió](README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+>
+> Las menciones a «docs/», «doc N», «operacion/N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica. No
+> hacen falta para entender esta página.
+
+Todo lo medido en esa etapa, organizado por **material** (imágenes / video / tiempo real): cada tabla de acá tiene su
 artefacto en disco y su doc de procedencia.
 
 > **Estado: 2026-08-14.** El tramo experimental está **completo** — 17 campañas con
@@ -26,7 +32,7 @@ artefacto en disco y su doc de procedencia.
 |---|---|---|
 | **[`bench_imagenes/`](bench_imagenes/index.md)** | Selección de modelos, AP por clase y estrato sobre `bench_v3` (6.477 imgs, 3 fuentes), y el costo de agregar una clase nueva | percepción espacial |
 | **[`bench_nivel_a/`](bench_nivel_a/index.md)** | Estado "sin EPP" por persona: el nivel donde se decide entre estrategias de prompts (E-DIR vs E-IND) | percepción, por sujeto |
-| **[`clip_bench/`](clip_bench/index.md)** | Alertas contra GT temporal humano. Banco vigente **47 clips** (34 del rodaje + 13 del estrato B), 32 pos / 15 neg, **37 episodios**. **14 campañas: 6 de combinación + 6 de densidad + 2 de estrato B** | plataforma (Nivel B) |
+| **[`clip_bench/`](clip_bench/index.md)** | Alertas contra GT temporal humano. Banco de esa etapa: **47 clips** (34 del rodaje + 13 del estrato B), 32 pos / 15 neg, **37 episodios**. **14 campañas: 6 de combinación + 6 de densidad + 2 de estrato B** | plataforma (Nivel B) |
 | **[`realtime/`](realtime/index.md)** | Camino en vivo: integridad del bus, latencia operativa, techo de fps y su causa, y calidad bajo restricción de tiempo real | operación (EBE) |
 
 La campaña específica de distribución bajo [`realtime/t_alert_notification/`](realtime/t_alert_notification/README.md)
@@ -41,7 +47,7 @@ Con la distribución medida, la plataforma tiene **toda la cadena instrumentada*
 tramo tiene su propio origen de reloj, su propio dueño y su propia cifra, y **no se suman
 percentiles entre tramos** (los p95 no son aditivos). La formulación correcta para el informe:
 
-| Tramo | Qué mide | Cifra citable | Fuente |
+| Tramo | Qué mide | Cifra de esa etapa | Fuente |
 |---|---|---|---|
 | `capture_to_host` | fotón → dequeue en el host (F-101.8: el G2A arranca en el dequeue, no en el fotón) | **202–217 ms** en las 6 corridas del rodaje; hasta ~1,6 s degradado | [`realtime/`](realtime/index.md) §2 |
 | **G2A** | captura (dequeue) → alerta, por frame | por contexto: 31,8 ms p95 single-host video · **630–890 ms** GDINO live · 225–249 ms YOLOE live | [`realtime/`](realtime/index.md) §2 |
@@ -72,8 +78,8 @@ servicio**; su valor declarado es una curva de tres puntos.
 ## Runs de evidencia
 
 El [`inventario canónico generado`](evidence-runs.md) enumera, sin globs ni IDs abreviados,
-todos los runs citados por estos resultados DBE y EBE. La copia versionable correspondiente vive
-en [`evidence-runs/`](evidence-runs/README.md): conserva únicamente artefactos textuales curados,
+todos los runs citados por estos resultados DBE y EBE. Su copia textual queda en `results/evidence-runs/`
+del equipo donde se midió y no se publica acá: conserva únicamente artefactos textuales curados,
 comprime los JSONL y excluye imágenes, video, previews, presets de cámara y secretos. Un run que
 no figure en el inventario no pasa a ser evidencia canónica por el solo hecho de existir.
 
@@ -143,7 +149,7 @@ documentos y en el informe.
 |---|---|
 | **L1** | **FAR/hora: se reporta como conteo crudo y no sostiene cota** (enmienda a D-90.1; formulación original: “no reportable”). ✎ **2026-08-09 — se precisa, NO se deroga** (doc `operacion/111` §6.3): con el clip soak `v06_c01` (0,1027 h) el FAR/hora **pasó a ser computable y se publica** — **29,2** (escena) y **1.850,8** (sujeto), derivados de **3 y 190 FP en 6:09,6**. Lo que no cambia es la limitación: harían falta **3 h de cumplimiento anotado** y el banco llega a **0,27 h de tiempo negativo total** (0,1027 h de soak), dos órdenes de magnitud por debajo de lo que exige la regla de 3, así que el valor **no sostiene ninguna cota** (“≤1 FA/hora”) — **sí refuta la operabilidad**. La evidencia principal sigue siendo el **control de negativos**, que discrimina (**T1/T2/G1: 0 FP de 4; D1/H1/B1: 2–3**). **Al citar: “3 FP en 6:09,6 del único clip soak”, con la tasa horaria como derivada** (AF-11 sin cambios). |
 | **L2** | Sin doble anotación al azar ni kappa; en su lugar, **revisión dirigida** de 8 clips (2026-10, asistida por IA y validada por el revisor; registro `e-ovrt_datasets/datasets/registry/revision_dirigida_2026-10/`) y análisis de sensibilidad a los bordes. ⚠ Las cifras de esta página se calcularon con el GT **anterior** a esa revisión |
-| **L3** | **Bordes del GT adjudicados en 6 clips** por oclusión (no cambio de estado), con firma en `clip.yaml` |
+| **L3** | **Bordes del GT adjudicados en 6 clips** por oclusión (no cambio de estado), con firma en `clip.yaml`. ✎ 2026-12-25: con la revisión de octubre son 8 |
 | **L4** | **Un solo bloque guionado, sin obra real en video.** ✎ **2026-08-09 — PRECISADA con el cierre del estrato B (DECISIÓN FIRMADA, D-113.1: se precisa esta etiqueta, NO se crea `L9`; el set L1–L8 de `informe/99` §6 sigue cerrado).** El lote de internet aportó obra real no guionada, 13 clips (banco **47**, docs `operacion/109`/`111`/`112`), y la limitación queda así: **hay medición en obra real, pero acotada** — tras la **revisión ciega del GT** (doc 113 §B, 2026-08-09: **5 de las 7 declaraciones de episodio del lote resultaron errores de anotación**, todas sobre-declarando donde el estado no era observable — la calidad del GT es un resultado en sí y la re-revisión a ciegas lo auditó), quedan **2 episodios evaluables**: Nivel B `scene` F1 **0,333** / `subject` **0,190** (n insuficiente para CUALQUIER ranking entre granularidades — F-111.1 enmendado; lo robusto es la asimetría de FP: 26 vs 323 en los 11 negativos, **12×**); Nivel A sobre 17 clips de video: CR-01 **0,031** / CR-02 **0,018** contra 0,408/0,479 en imágenes (derrumbe de **precision**; el recall sube a 0,47/0,32 al salir del denominador los no-observables). **Contenido nuevo de la limitación: la frontera de juzgabilidad**, con tres ejes medidos (escala × iluminación × oclusión) y una propiedad negativa verificada — **el `unknown` del anotador no la predice** (F-105.2/3/4): no hay un índice escalar barato para saber de antemano si el material es juzgable. **Citar como:** *"L4 se precisó: existe medición en obra real no guionada, y esa medición caracteriza por mecanismo dónde el sistema deja de ser evaluable — no la valida sobre obra real"* (doc `operacion/112` §6) |
 | **L5** | **Escenarios desbalanceados** ⇒ obliga a reportar siempre por escenario y por estrato |
 | **L6** | **El tracker no está medido en obra real con multitud** — G1 se verificó en vivo con pocos sujetos; el `track_id` es post-hoc/decorador. ✎ **2026-08-09 — la parte descriptiva quedó levantada** (doc `operacion/103`, F-103.2): `v06_c01`, con **127 personas en el GT**, sí puso al tracker en multitud real y **el resultado es un dato, no un hueco**: **182 identidades con FP contra 127 personas reales** — fragmenta identidades, y esa fragmentación es el mecanismo que explica la precision **0,111** de `subject` en el estrato B. Sigue en pie el resto: no hay métricas MOT (E-10, excluida por ADR-015) y el `track_id` sigue siendo post-hoc |
@@ -199,9 +205,9 @@ gitignoreado en el media-plane.
 Cada campaña trae `campaign.yaml` con la combinación declarada y los sha256 del prompt
 set congelado y del manifest del banco; `metrics.json`; y **procedencia por corrida**
 apuntando a los runs del media-plane, que son la fuente de verdad de las detecciones
-(DA-03). Los originales permanecen fuera de este repo; el archivo común
-[`evidence-runs/`](evidence-runs/README.md) conserva la copia textual curada de los runs citados,
-sin imágenes ni video procesados.
+(DA-03). Los originales permanecen fuera de este repo; la carpeta `results/evidence-runs/`, que
+tampoco se publica, conserva la copia textual curada de los runs citados, sin imágenes ni video
+procesados.
 
 Alcance exacto, para no prometer de más (✎ 2026-08-09):
 

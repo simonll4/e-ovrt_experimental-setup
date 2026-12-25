@@ -1,5 +1,10 @@
 # Real-time / EBE — resultados consolidados
 
+> **Etapa de desarrollo.** Los resultados finales están en [`results/README.md`](../README.md); los de tiempo real, en
+> [¿funciona en vivo?](../preguntas/en-vivo.md). Por qué algunas cifras difieren: [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+>
+> Las menciones a «docs/», «doc N», «operacion/N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Índice de lo medido sobre el **camino en vivo** (EBE: cámara → bus ZeroMQ →
 control-plane) y sobre el comportamiento temporal de la plataforma. Complementa a
 `results/bench_imagenes/` (percepción espacial) y `results/clip_bench/` (alertas
@@ -70,6 +75,14 @@ en presupuesto temporal (YOLOE) es el que **no sirve para la condición** (recal
 dos alertas con tiempo corrompido). El que detecta (GDINO) no entra en presupuesto.
 Esa tensión calidad↔latencia es un hallazgo de primera línea del trabajo.
 
+> ✎ **2026-12-25 — precisión.** El 0,000 de `bare_head` no es el motivo: la plataforma no usa esa clase, deduce la
+> falta desde la persona y el casco. En esas dos, el modelo de estas tomas, YOLOE-26x, detecta en imágenes como
+> Grounding DINO tiny ([IMG-03](../gen2/IMG-03/README.md)). Lo que se sostiene es que alerta peor en los clips del
+> rodaje: F1 por escena 0,356 con YOLOE-26x y 0,374 con YOLOE-26s, contra 0,841 del perfil operativo
+> ([ALR-15](../gen2/ALR-15/README.md), [ALR-11](../gen2/ALR-11/README.md)). En la campaña final, en vivo, de cerca y con
+> una persona, YOLOE salió como el guion en las 9 tomas: 6 con la 26s y 3 con la 26x
+> ([RT-05](../gen2/RT-05/README.md)).
+
 > **F-101.8 — el G2A se mide desde el DEQUEUE, no desde el fotón, y el informe debe
 > decirlo.** `capture_wallclock_ms` se estampa cuando el host saca el frame de la
 > cola; el wallclock del fotón es `capture_wallclock_ms − capture_to_host_ms`. O sea
@@ -95,6 +108,12 @@ Esa tensión calidad↔latencia es un hallazgo de primera línea del trabajo.
 | YOLOE P1 | 254/615 (71%) | **5,55** | 116 ms | 232 ms ✓ |
 | YOLOE P2 | 295/710 (71%) | 5,98 | 118 ms | 225 ms ✓ |
 | YOLOE P3 | 152/322 (68%) | 5,12 | 112 ms | 249 ms ✓ |
+
+> ✎ **2026-12-25 — precisión.** `fps_eff` divide los cuadros por la duración entera de la corrida, incluido abrir y
+> cerrar la cámara, y por eso queda por debajo del ritmo real. Entre el primer y el último cuadro, estas corridas
+> procesaron 1,67, 2,23 y 2,32 cuadros por segundo con Grounding DINO (P1, P2 y P3) y 8,27, 7,71 y 8,20 con YOLOE. La
+> cuenta se corrigió en noviembre de 2026 y las cifras finales ya se miden entre cuadros
+> ([en vivo](../preguntas/en-vivo.md)). Las demoras de la tabla no cambian.
 
 **Variación a lo largo de la jornada**: la misma configuración rindió **2,62 fps a
 las 13:33 y 1,16 fps a las 20:10 (2,26×)**. ✎ 2026-08-06: *la lectura original
@@ -212,6 +231,11 @@ medir G1.
   documentado con su caso positivo y su caso negativo: campera a franjas conf 0,54 /
   torso liso 0,31 (ambos ≥ umbral 0,25) suprimen o retrasan; con remera negra lisa
   hubo **0 detecciones de `vest` en 309 frames** y CR-02 confirmó limpia.
+  > ✎ **2026-12-25 — precisión.** Ese caso limpio no se repitió. En la campaña final, con una remera negra lisa el
+  > perfil operativo siguió viendo un chaleco sobre la ropa y no avisó en ninguna de las 2 tomas de
+  > [RT-09](../gen2/RT-09/README.md) ni en las 7 de [RT-07](../gen2/RT-07/README.md) en que la persona se saca el
+  > chaleco. En el propio rodaje, el chaleco falso sobre una remera negra lisa llegó a 0,73 de confianza y esa toma no
+  > alertó. Depende de la prenda, la cámara y la pose: no hay que tomar la remera negra como la segura.
 - **F-RT2 — la ventana temporal exige estabilidad perceptual** con huecos <
   `resolve_after_ms`. GDINO la cumple; YOLOE no. Es una **condición de validez
   descubierta**, exactamente el tipo de aporte que el trabajo argumenta.

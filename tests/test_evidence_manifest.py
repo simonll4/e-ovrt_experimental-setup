@@ -226,6 +226,10 @@ def test_real_campaign_baseline_has_every_media_and_control_run() -> None:
     )
 
 
+@pytest.mark.skipif(
+    not (REAL_REPO.parent / "docs" / "operacion" / "datos").is_dir(),
+    reason="necesita el cuaderno interno del equipo (docs/), que no se publica",
+)
 def test_real_manifest_resolves_all_structured_and_manual_sources() -> None:
     manifest = load_manifest(REAL_REPO / "results/evidence-runs.yaml")
 

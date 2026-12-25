@@ -560,6 +560,10 @@ def test_cli_correr_sin_consola_falla_claro_si_la_prueba_la_necesita(capsys, mon
     assert "la consola no responde" in capsys.readouterr().err
 
 
+@pytest.mark.skipif(
+    not (REPO.parent / "e-ovrt_datasets" / "datasets" / "processed" / "clip_bench" / "manifest.yaml").is_file(),
+    reason="necesita el repositorio e-ovrt_datasets al lado de este",
+)
 def test_herramientas_clips_de_rodaje_e_internet():
     ent = Entorno(ws=REPO.parent, repo=REPO, modo="nativo", consola_url="x", datasets_medios="x")
     assert len(herramientas.clips_de(ent, "rodaje")) == 34

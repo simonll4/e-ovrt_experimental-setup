@@ -1,5 +1,7 @@
 # Rediseño visual de la consola web — diseño
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+
 ## Contexto
 
 El equipo de diseño produjo un prototipo navegable (`rediseno-consola-eovrt/prototipo.html`,

@@ -53,7 +53,13 @@ CSV_COLUMNAS = ("n", "imagen", "condicion", "es_persona", "epp_visible", "nota")
 
 
 def extraer_cuadro(video: Path, cuadro: int, fps: float, salida: Path) -> Path:
-    """Un cuadro del video por su índice (búsqueda exacta de ffmpeg con `-ss` antes de `-i`)."""
+    """Un cuadro del video por su índice, con `-ss` antes de `-i`.
+
+    El tiempo va redondeado a 4 decimales: cuando redondea hacia arriba, ffmpeg entrega el cuadro
+    siguiente (33 ms después a 30 fps). Comprobado en la PC de desarrollo: pasa en 14 de los 43 cuadros
+    de VIS-01 y en 8 de los 20 de la muestra de ERR-01. Las cajas son las del cuadro pedido. Solo afecta
+    a la imagen que se dibuja, a ninguna métrica.
+    """
     salida.parent.mkdir(parents=True, exist_ok=True)
     cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{cuadro / fps:.4f}", "-i", str(video),
            "-frames:v", "1", str(salida)]

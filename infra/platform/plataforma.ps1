@@ -141,7 +141,7 @@ function AsegurarModelo {
     if ($fila.ready -and $fila.is_target -and (EstadoContenedor $Modelo) -eq 'running') { Ok "$Modelo ya es el target y esta listo"; return }
     if ((EstadoContenedor $Modelo) -eq 'ausente') {
         if (-not (ExisteImagen (ImagenDe $Modelo))) {
-            Fa "falta la imagen $(ImagenDe $Modelo) -> plataforma.ps1 construir media-plane -ConMedia (necesita >= $DiscoBuildMediaGb GB libres)"
+            Fa "falta la imagen $(ImagenDe $Modelo) -> plataforma.ps1 construir $Modelo -ConMedia (necesita >= $DiscoBuildMediaGb GB libres)"
             return
         }
         Av "$Modelo no existe: se CREA (sin arrancar) con compose. Hacelo en la preparacion, no el dia de la demo."

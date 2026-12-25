@@ -1,0 +1,1430 @@
+prueba,lectura,clip,segundos,infracciones,detectadas,falsas_alarmas,avisos_repetidos
+ALR-01,Mirando la escena,a_p1_c02,37.4,1,1,0,1
+ALR-01,Mirando la escena,a_p1_c03,20.6,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c04,30.7,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c05,21.7,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c06,25.2,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c07,20.5,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c08,23.6,1,1,0,1
+ALR-01,Mirando la escena,a_p1_c09,24.1,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c10,28.6,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c11,25.9,1,1,0,0
+ALR-01,Mirando la escena,a_p1_c12,25.1,1,1,0,0
+ALR-01,Mirando la escena,a_p2_c01,36.4,1,1,0,1
+ALR-01,Mirando la escena,a_p2_c02,38.2,1,1,0,0
+ALR-01,Mirando la escena,a_p2_c03,37.5,1,1,0,0
+ALR-01,Mirando la escena,a_p2_c04,42.3,1,1,0,1
+ALR-01,Mirando la escena,a_p2_c05,39.5,1,1,1,1
+ALR-01,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+ALR-01,Mirando la escena,a_p3_c02,18.5,0,0,0,0
+ALR-01,Mirando la escena,a_p4_c01,29.7,1,1,0,0
+ALR-01,Mirando la escena,a_p4_c02,31.7,1,1,0,0
+ALR-01,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+ALR-01,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+ALR-01,Mirando la escena,a_p6_c01,43.2,2,2,0,1
+ALR-01,Mirando la escena,a_p6_c02,56.5,2,2,0,1
+ALR-01,Mirando la escena,a_p7_c01,36.2,1,0,1,0
+ALR-01,Mirando la escena,a_p7_c02,33.8,1,1,1,0
+ALR-01,Mirando la escena,a_p7_c03,32.5,1,1,1,1
+ALR-01,Mirando la escena,a_p7_c04,32.8,1,1,0,0
+ALR-01,Mirando la escena,a_p8_c01,47.2,2,1,1,0
+ALR-01,Mirando la escena,a_p9_c01,26.6,1,1,0,0
+ALR-01,Mirando la escena,a_p9_c02,25.7,1,1,0,0
+ALR-01,Mirando la escena,a_p9_c03,23.6,1,1,0,0
+ALR-01,Mirando la escena,a_p9_c06,24.6,1,0,1,0
+ALR-01,Mirando la escena,a_p9_c08,22.7,1,0,1,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c02,37.4,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c03,20.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c04,30.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c05,21.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c06,25.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c07,20.5,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c08,23.6,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c09,24.1,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c10,28.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c11,25.9,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p1_c12,25.1,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p2_c01,36.4,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p2_c02,38.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p2_c03,37.5,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p2_c04,42.3,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p2_c05,39.5,1,1,1,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p3_c01,18.4,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p3_c02,18.5,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p4_c01,29.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p4_c02,31.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p5_c01,39.2,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p5_c02,52.8,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p6_c01,43.2,2,2,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p6_c02,56.5,2,2,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p7_c01,36.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p7_c02,33.8,1,0,1,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p7_c03,32.5,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p7_c04,32.8,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p8_c01,47.2,2,2,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p9_c01,26.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p9_c02,25.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p9_c03,23.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p9_c06,24.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",a_p9_c08,22.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c02,37.4,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c03,20.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c04,30.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c05,21.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c06,25.2,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c07,20.5,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c08,23.6,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c09,24.1,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c10,28.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c11,25.9,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c12,25.1,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c01,36.4,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c02,38.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c03,37.5,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c04,42.3,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c05,39.5,1,1,1,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c01,18.4,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c02,18.5,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c01,29.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c02,31.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c01,39.2,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c02,52.8,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c01,43.2,2,2,0,2
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c02,56.5,2,2,0,1
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c01,36.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c02,33.8,1,0,2,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c03,32.5,1,1,0,2
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c04,32.8,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p8_c01,47.2,2,2,1,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c01,26.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c02,25.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c03,23.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c06,24.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c08,22.7,1,0,1,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c02,37.4,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c03,20.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c04,30.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c05,21.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c06,25.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c07,20.5,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c08,23.6,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c09,24.1,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c10,28.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c11,25.9,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p1_c12,25.1,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p2_c01,36.4,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p2_c02,38.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p2_c03,37.5,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p2_c04,42.3,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p2_c05,39.5,1,1,1,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p3_c01,18.4,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p3_c02,18.5,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p4_c01,29.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p4_c02,31.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p5_c01,39.2,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p5_c02,52.8,0,0,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p6_c01,43.2,2,2,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p6_c02,56.5,2,2,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p7_c01,36.2,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p7_c02,33.8,1,0,1,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p7_c03,32.5,1,1,0,1
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p7_c04,32.8,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p8_c01,47.2,2,2,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p9_c01,26.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p9_c02,25.7,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p9_c03,23.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p9_c06,24.6,1,1,0,0
+ALR-02,"Siguiendo a cada persona, con ByteTrack",a_p9_c08,22.7,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c02,37.4,1,1,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c03,20.6,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c04,30.7,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c05,21.7,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c06,25.2,1,1,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c07,20.5,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c08,23.6,1,1,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c09,24.1,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c10,28.6,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c11,25.9,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c12,25.1,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c01,36.4,1,1,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c02,38.2,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c03,37.5,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c04,42.3,1,1,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c05,39.5,1,1,1,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c01,18.4,0,0,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c02,18.5,0,0,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c01,29.7,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c02,31.7,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c01,39.2,0,0,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c02,52.8,0,0,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c01,43.2,2,2,0,2
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c02,56.5,2,2,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c01,36.2,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c02,33.8,1,0,1,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c03,32.5,1,1,0,1
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c04,32.8,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p8_c01,47.2,2,2,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c01,26.6,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c02,25.7,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c03,23.6,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c06,24.6,1,1,0,0
+ALR-02,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c08,22.7,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c02,37.4,1,1,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c03,20.6,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c04,30.7,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c05,21.7,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c06,25.2,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c07,20.5,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c08,23.6,1,1,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c09,24.1,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c10,28.6,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c11,25.9,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c12,25.1,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c01,36.4,1,1,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c02,38.2,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c03,37.5,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c04,42.3,1,1,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c05,39.5,1,1,1,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c01,18.4,0,0,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c02,18.5,0,0,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c01,29.7,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c02,31.7,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c01,39.2,0,0,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c02,52.8,0,0,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c01,43.2,2,2,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c02,56.5,2,2,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c01,36.2,1,0,1,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c02,33.8,1,0,2,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c03,32.5,1,1,0,1
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c04,32.8,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p8_c01,47.2,2,1,1,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c01,26.6,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c02,25.7,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c03,23.6,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c06,24.6,1,1,0,0
+ALR-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c08,22.7,1,1,0,0
+ALR-03,Mirando la escena,a_p1_c02,37.4,1,0,1,0
+ALR-03,Mirando la escena,a_p1_c03,20.6,1,1,0,0
+ALR-03,Mirando la escena,a_p1_c04,30.7,1,0,1,0
+ALR-03,Mirando la escena,a_p1_c05,21.7,1,1,0,0
+ALR-03,Mirando la escena,a_p1_c06,25.2,1,1,0,0
+ALR-03,Mirando la escena,a_p1_c07,20.5,1,1,0,0
+ALR-03,Mirando la escena,a_p1_c08,23.6,1,1,0,1
+ALR-03,Mirando la escena,a_p1_c09,24.1,1,1,0,0
+ALR-03,Mirando la escena,a_p1_c10,28.6,1,1,1,0
+ALR-03,Mirando la escena,a_p1_c11,25.9,1,1,1,0
+ALR-03,Mirando la escena,a_p1_c12,25.1,1,1,0,0
+ALR-03,Mirando la escena,a_p2_c01,36.4,1,1,0,0
+ALR-03,Mirando la escena,a_p2_c02,38.2,1,1,0,0
+ALR-03,Mirando la escena,a_p2_c03,37.5,1,1,0,0
+ALR-03,Mirando la escena,a_p2_c04,42.3,1,1,0,0
+ALR-03,Mirando la escena,a_p2_c05,39.5,1,1,1,0
+ALR-03,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+ALR-03,Mirando la escena,a_p3_c02,18.5,0,0,0,0
+ALR-03,Mirando la escena,a_p4_c01,29.7,1,1,0,0
+ALR-03,Mirando la escena,a_p4_c02,31.7,1,1,0,0
+ALR-03,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+ALR-03,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+ALR-03,Mirando la escena,a_p6_c01,43.2,2,2,0,0
+ALR-03,Mirando la escena,a_p6_c02,56.5,2,2,0,0
+ALR-03,Mirando la escena,a_p7_c01,36.2,1,0,1,0
+ALR-03,Mirando la escena,a_p7_c02,33.8,1,0,2,0
+ALR-03,Mirando la escena,a_p7_c03,32.5,1,1,0,1
+ALR-03,Mirando la escena,a_p7_c04,32.8,1,1,0,0
+ALR-03,Mirando la escena,a_p8_c01,47.2,2,1,1,0
+ALR-03,Mirando la escena,a_p9_c01,26.6,1,1,0,0
+ALR-03,Mirando la escena,a_p9_c02,25.7,1,0,2,0
+ALR-03,Mirando la escena,a_p9_c03,23.6,1,0,1,0
+ALR-03,Mirando la escena,a_p9_c06,24.6,1,0,1,0
+ALR-03,Mirando la escena,a_p9_c08,22.7,1,0,1,0
+ALR-03,Siguiendo a cada persona,a_p1_c02,37.4,1,0,1,0
+ALR-03,Siguiendo a cada persona,a_p1_c03,20.6,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c04,30.7,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c05,21.7,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c06,25.2,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c07,20.5,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c08,23.6,1,1,0,1
+ALR-03,Siguiendo a cada persona,a_p1_c09,24.1,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c10,28.6,1,1,1,0
+ALR-03,Siguiendo a cada persona,a_p1_c11,25.9,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p1_c12,25.1,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p2_c01,36.4,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p2_c02,38.2,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p2_c03,37.5,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p2_c04,42.3,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p2_c05,39.5,1,1,1,0
+ALR-03,Siguiendo a cada persona,a_p3_c01,18.4,0,0,0,0
+ALR-03,Siguiendo a cada persona,a_p3_c02,18.5,0,0,0,0
+ALR-03,Siguiendo a cada persona,a_p4_c01,29.7,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p4_c02,31.7,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p5_c01,39.2,0,0,0,0
+ALR-03,Siguiendo a cada persona,a_p5_c02,52.8,0,0,0,0
+ALR-03,Siguiendo a cada persona,a_p6_c01,43.2,2,2,0,0
+ALR-03,Siguiendo a cada persona,a_p6_c02,56.5,2,2,0,0
+ALR-03,Siguiendo a cada persona,a_p7_c01,36.2,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p7_c02,33.8,1,0,2,0
+ALR-03,Siguiendo a cada persona,a_p7_c03,32.5,1,1,0,1
+ALR-03,Siguiendo a cada persona,a_p7_c04,32.8,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p8_c01,47.2,2,1,0,0
+ALR-03,Siguiendo a cada persona,a_p9_c01,26.6,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p9_c02,25.7,1,1,0,1
+ALR-03,Siguiendo a cada persona,a_p9_c03,23.6,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p9_c06,24.6,1,1,0,0
+ALR-03,Siguiendo a cada persona,a_p9_c08,22.7,1,1,0,0
+ALR-04,Mirando la escena,a_p1_c02,37.4,1,0,2,0
+ALR-04,Mirando la escena,a_p1_c03,20.6,1,0,1,0
+ALR-04,Mirando la escena,a_p1_c04,30.7,1,1,0,0
+ALR-04,Mirando la escena,a_p1_c05,21.7,1,0,1,0
+ALR-04,Mirando la escena,a_p1_c06,25.2,1,0,1,0
+ALR-04,Mirando la escena,a_p1_c07,20.5,1,0,2,0
+ALR-04,Mirando la escena,a_p1_c08,23.6,1,0,1,0
+ALR-04,Mirando la escena,a_p1_c09,24.1,1,0,2,0
+ALR-04,Mirando la escena,a_p1_c10,28.6,1,0,2,0
+ALR-04,Mirando la escena,a_p1_c11,25.9,1,0,2,0
+ALR-04,Mirando la escena,a_p1_c12,25.1,1,0,2,0
+ALR-04,Mirando la escena,a_p2_c01,36.4,1,0,2,0
+ALR-04,Mirando la escena,a_p2_c02,38.2,1,0,2,0
+ALR-04,Mirando la escena,a_p2_c03,37.5,1,0,0,0
+ALR-04,Mirando la escena,a_p2_c04,42.3,1,0,1,0
+ALR-04,Mirando la escena,a_p2_c05,39.5,1,0,3,0
+ALR-04,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+ALR-04,Mirando la escena,a_p3_c02,18.5,0,0,2,0
+ALR-04,Mirando la escena,a_p4_c01,29.7,1,0,1,0
+ALR-04,Mirando la escena,a_p4_c02,31.7,1,1,0,0
+ALR-04,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+ALR-04,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+ALR-04,Mirando la escena,a_p6_c01,43.2,2,0,2,0
+ALR-04,Mirando la escena,a_p6_c02,56.5,2,0,4,0
+ALR-04,Mirando la escena,a_p7_c01,36.2,1,0,0,0
+ALR-04,Mirando la escena,a_p7_c02,33.8,1,0,1,0
+ALR-04,Mirando la escena,a_p7_c03,32.5,1,0,0,0
+ALR-04,Mirando la escena,a_p7_c04,32.8,1,0,0,0
+ALR-04,Mirando la escena,a_p8_c01,47.2,2,0,2,0
+ALR-04,Mirando la escena,a_p9_c01,26.6,1,0,1,0
+ALR-04,Mirando la escena,a_p9_c02,25.7,1,1,0,0
+ALR-04,Mirando la escena,a_p9_c03,23.6,1,1,0,1
+ALR-04,Mirando la escena,a_p9_c06,24.6,1,1,0,1
+ALR-04,Mirando la escena,a_p9_c08,22.7,1,1,0,0
+ALR-05,Mirando la escena,a_p1_c02,37.4,1,0,2,0
+ALR-05,Mirando la escena,a_p1_c03,20.6,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c04,30.7,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c05,21.7,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c06,25.2,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c07,20.5,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c08,23.6,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c09,24.1,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c10,28.6,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c11,25.9,1,0,1,0
+ALR-05,Mirando la escena,a_p1_c12,25.1,1,0,1,0
+ALR-05,Mirando la escena,a_p2_c01,36.4,1,1,2,1
+ALR-05,Mirando la escena,a_p2_c02,38.2,1,1,2,0
+ALR-05,Mirando la escena,a_p2_c03,37.5,1,1,2,0
+ALR-05,Mirando la escena,a_p2_c04,42.3,1,1,2,1
+ALR-05,Mirando la escena,a_p2_c05,39.5,1,1,3,1
+ALR-05,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+ALR-05,Mirando la escena,a_p3_c02,18.5,0,0,2,0
+ALR-05,Mirando la escena,a_p4_c01,29.7,1,0,1,0
+ALR-05,Mirando la escena,a_p4_c02,31.7,1,0,1,0
+ALR-05,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+ALR-05,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+ALR-05,Mirando la escena,a_p6_c01,43.2,2,1,1,1
+ALR-05,Mirando la escena,a_p6_c02,56.5,2,1,1,1
+ALR-05,Mirando la escena,a_p7_c01,36.2,1,0,1,0
+ALR-05,Mirando la escena,a_p7_c02,33.8,1,1,1,0
+ALR-05,Mirando la escena,a_p7_c03,32.5,1,1,1,0
+ALR-05,Mirando la escena,a_p7_c04,32.8,1,1,0,0
+ALR-05,Mirando la escena,a_p8_c01,47.2,2,0,2,0
+ALR-05,Mirando la escena,a_p9_c01,26.6,1,1,0,0
+ALR-05,Mirando la escena,a_p9_c02,25.7,1,1,0,0
+ALR-05,Mirando la escena,a_p9_c03,23.6,1,1,0,0
+ALR-05,Mirando la escena,a_p9_c06,24.6,1,0,1,0
+ALR-05,Mirando la escena,a_p9_c08,22.7,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c02,37.4,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c03,20.6,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c04,30.7,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c05,21.7,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c06,25.2,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c07,20.5,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c08,23.6,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c09,24.1,1,1,0,1
+ALR-06,Buscando cabezas descubiertas,a_p1_c10,28.6,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c11,25.9,1,0,2,0
+ALR-06,Buscando cabezas descubiertas,a_p1_c12,25.1,1,0,2,0
+ALR-06,Buscando cabezas descubiertas,a_p2_c01,36.4,1,0,2,0
+ALR-06,Buscando cabezas descubiertas,a_p2_c02,38.2,1,0,2,0
+ALR-06,Buscando cabezas descubiertas,a_p2_c03,37.5,1,0,4,0
+ALR-06,Buscando cabezas descubiertas,a_p2_c04,42.3,1,0,0,0
+ALR-06,Buscando cabezas descubiertas,a_p2_c05,39.5,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p3_c01,18.4,0,0,0,0
+ALR-06,Buscando cabezas descubiertas,a_p3_c02,18.5,0,0,0,0
+ALR-06,Buscando cabezas descubiertas,a_p4_c01,29.7,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p4_c02,31.7,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p5_c01,39.2,0,0,0,0
+ALR-06,Buscando cabezas descubiertas,a_p5_c02,52.8,0,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p6_c01,43.2,2,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p6_c02,56.5,2,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p7_c01,36.2,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p7_c02,33.8,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p7_c03,32.5,1,0,1,0
+ALR-06,Buscando cabezas descubiertas,a_p7_c04,32.8,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p8_c01,47.2,2,2,0,0
+ALR-06,Buscando cabezas descubiertas,a_p9_c01,26.6,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p9_c02,25.7,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p9_c03,23.6,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p9_c06,24.6,1,1,0,0
+ALR-06,Buscando cabezas descubiertas,a_p9_c08,22.7,1,0,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c02,37.4,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c03,20.6,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c04,30.7,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c05,21.7,1,0,2,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c06,25.2,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c07,20.5,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c08,23.6,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c09,24.1,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c10,28.6,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c11,25.9,1,1,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p1_c12,25.1,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p2_c01,36.4,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p2_c02,38.2,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p2_c03,37.5,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p2_c04,42.3,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p2_c05,39.5,1,1,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p3_c01,18.4,0,0,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p3_c02,18.5,0,0,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p4_c01,29.7,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p4_c02,31.7,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p5_c01,39.2,0,0,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p5_c02,52.8,0,0,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p6_c01,43.2,2,2,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p6_c02,56.5,2,2,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p7_c01,36.2,1,0,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p7_c02,33.8,1,1,2,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p7_c03,32.5,1,1,0,1
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p7_c04,32.8,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p8_c01,47.2,2,1,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p9_c01,26.6,1,1,0,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p9_c02,25.7,1,0,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p9_c03,23.6,1,0,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p9_c06,24.6,1,0,1,0
+ALR-06,"Deduciendo la falta, con las mismas detecciones",a_p9_c08,22.7,1,0,2,0
+ALR-07,Mirando la escena,v01_c01,37.2,0,0,2,0
+ALR-07,Mirando la escena,v01_c02,32.8,1,1,1,0
+ALR-07,Mirando la escena,v02_c01,48.9,0,0,4,0
+ALR-07,Mirando la escena,v03_c01,22.0,0,0,2,0
+ALR-07,Mirando la escena,v03_c02,104.9,0,0,2,0
+ALR-07,Mirando la escena,v04_c01,19.1,1,0,2,0
+ALR-07,Mirando la escena,v04_c02,28.0,0,0,3,0
+ALR-07,Mirando la escena,v04_c03,32.1,0,0,2,0
+ALR-07,Mirando la escena,v05_c01,78.5,0,0,2,0
+ALR-07,Mirando la escena,v06_c01,369.6,0,0,3,0
+ALR-07,Mirando la escena,v07_c01,26.9,0,0,2,0
+ALR-07,Mirando la escena,v09_c01,45.2,0,0,2,0
+ALR-07,Mirando la escena,v10_c01,59.0,0,0,2,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v01_c01,37.2,0,0,6,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v01_c02,32.8,1,1,2,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v02_c01,48.9,0,0,2,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v03_c01,22.0,0,0,1,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v03_c02,104.9,0,0,2,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v04_c01,19.1,1,0,9,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v04_c02,28.0,0,0,4,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v04_c03,32.1,0,0,0,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v05_c01,78.5,0,0,4,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v06_c01,369.6,0,0,96,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v07_c01,26.9,0,0,11,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v09_c01,45.2,0,0,8,0
+ALR-08,"Siguiendo a cada persona, con BoT-SORT (el de la plataforma)",v10_c01,59.0,0,0,3,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v01_c01,37.2,0,0,15,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v01_c02,32.8,1,1,8,3
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v02_c01,48.9,0,0,4,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v03_c01,22.0,0,0,2,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v03_c02,104.9,0,0,20,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v04_c01,19.1,1,1,9,5
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v04_c02,28.0,0,0,4,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v04_c03,32.1,0,0,1,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v05_c01,78.5,0,0,23,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v06_c01,369.6,0,0,190,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v07_c01,26.9,0,0,22,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v09_c01,45.2,0,0,22,0
+ALR-08,"Siguiendo a cada persona, con el algoritmo de la primera versión",v10_c01,59.0,0,0,20,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v01_c01,37.2,0,0,9,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v01_c02,32.8,1,1,3,1
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v02_c01,48.9,0,0,4,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v03_c01,22.0,0,0,1,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v03_c02,104.9,0,0,8,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v04_c01,19.1,1,0,7,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v04_c02,28.0,0,0,4,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v04_c03,32.1,0,0,1,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v05_c01,78.5,0,0,7,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v06_c01,369.6,0,0,114,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v07_c01,26.9,0,0,12,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v09_c01,45.2,0,0,12,0
+ALR-08,"Siguiendo a cada persona, con ByteTrack",v10_c01,59.0,0,0,4,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v01_c01,37.2,0,0,5,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v01_c02,32.8,1,0,2,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v02_c01,48.9,0,0,0,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v03_c01,22.0,0,0,0,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v03_c02,104.9,0,0,0,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v04_c01,19.1,1,1,4,1
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v04_c02,28.0,0,0,2,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v04_c03,32.1,0,0,0,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v05_c01,78.5,0,0,3,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v06_c01,369.6,0,0,56,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v07_c01,26.9,0,0,2,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v09_c01,45.2,0,0,5,0
+ALR-08,"Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza",v10_c01,59.0,0,0,1,0
+ALR-09,Mirando la escena,v01_c01,37.2,0,0,2,0
+ALR-09,Mirando la escena,v01_c02,32.8,1,1,1,0
+ALR-09,Mirando la escena,v02_c01,48.9,0,0,3,0
+ALR-09,Mirando la escena,v03_c01,22.0,0,0,2,0
+ALR-09,Mirando la escena,v03_c02,104.9,0,0,2,0
+ALR-09,Mirando la escena,v04_c01,19.1,1,0,2,0
+ALR-09,Mirando la escena,v04_c02,28.0,0,0,3,0
+ALR-09,Mirando la escena,v04_c03,32.1,0,0,2,0
+ALR-09,Mirando la escena,v05_c01,78.5,0,0,2,0
+ALR-09,Mirando la escena,v06_c01,369.6,0,0,5,0
+ALR-09,Mirando la escena,v07_c01,26.9,0,0,2,0
+ALR-09,Mirando la escena,v09_c01,45.2,0,0,2,0
+ALR-09,Mirando la escena,v10_c01,59.0,0,0,2,0
+ALR-09,Siguiendo a cada persona,v01_c01,37.2,0,0,10,0
+ALR-09,Siguiendo a cada persona,v01_c02,32.8,1,1,5,2
+ALR-09,Siguiendo a cada persona,v02_c01,48.9,0,0,6,0
+ALR-09,Siguiendo a cada persona,v03_c01,22.0,0,0,1,0
+ALR-09,Siguiendo a cada persona,v03_c02,104.9,0,0,2,0
+ALR-09,Siguiendo a cada persona,v04_c01,19.1,1,0,7,0
+ALR-09,Siguiendo a cada persona,v04_c02,28.0,0,0,4,0
+ALR-09,Siguiendo a cada persona,v04_c03,32.1,0,0,1,0
+ALR-09,Siguiendo a cada persona,v05_c01,78.5,0,0,8,0
+ALR-09,Siguiendo a cada persona,v06_c01,369.6,0,0,114,0
+ALR-09,Siguiendo a cada persona,v07_c01,26.9,0,0,12,0
+ALR-09,Siguiendo a cada persona,v09_c01,45.2,0,0,15,0
+ALR-09,Siguiendo a cada persona,v10_c01,59.0,0,0,7,0
+ALR-10,Mirando la escena,v01_c01,37.2,0,0,2,0
+ALR-10,Mirando la escena,v01_c02,32.8,1,1,1,0
+ALR-10,Mirando la escena,v02_c01,48.9,0,0,4,0
+ALR-10,Mirando la escena,v03_c01,22.0,0,0,2,0
+ALR-10,Mirando la escena,v03_c02,104.9,0,0,2,0
+ALR-10,Mirando la escena,v04_c01,19.1,1,0,2,0
+ALR-10,Mirando la escena,v04_c02,28.0,0,0,3,0
+ALR-10,Mirando la escena,v04_c03,32.1,0,0,2,0
+ALR-10,Mirando la escena,v05_c01,78.5,0,0,2,0
+ALR-10,Mirando la escena,v06_c01,369.6,0,0,2,0
+ALR-10,Mirando la escena,v07_c01,26.9,0,0,2,0
+ALR-10,Mirando la escena,v09_c01,45.2,0,0,2,0
+ALR-10,Mirando la escena,v10_c01,59.0,0,0,2,0
+ALR-10,Siguiendo a cada persona,v01_c01,37.2,0,0,5,0
+ALR-10,Siguiendo a cada persona,v01_c02,32.8,1,1,1,0
+ALR-10,Siguiendo a cada persona,v02_c01,48.9,0,0,4,0
+ALR-10,Siguiendo a cada persona,v03_c01,22.0,0,0,1,0
+ALR-10,Siguiendo a cada persona,v03_c02,104.9,0,0,3,0
+ALR-10,Siguiendo a cada persona,v04_c01,19.1,1,0,9,0
+ALR-10,Siguiendo a cada persona,v04_c02,28.0,0,0,5,0
+ALR-10,Siguiendo a cada persona,v04_c03,32.1,0,0,1,0
+ALR-10,Siguiendo a cada persona,v05_c01,78.5,0,0,7,0
+ALR-10,Siguiendo a cada persona,v06_c01,369.6,0,0,126,0
+ALR-10,Siguiendo a cada persona,v07_c01,26.9,0,0,14,0
+ALR-10,Siguiendo a cada persona,v09_c01,45.2,0,0,9,0
+ALR-10,Siguiendo a cada persona,v10_c01,59.0,0,0,4,0
+ALR-11,Mirando la escena,a_p1_c02,37.4,1,1,1,0
+ALR-11,Mirando la escena,a_p1_c03,20.6,1,1,1,0
+ALR-11,Mirando la escena,a_p1_c04,30.7,1,0,1,0
+ALR-11,Mirando la escena,a_p1_c05,21.7,1,0,2,0
+ALR-11,Mirando la escena,a_p1_c06,25.2,1,0,3,0
+ALR-11,Mirando la escena,a_p1_c07,20.5,1,0,1,0
+ALR-11,Mirando la escena,a_p1_c08,23.6,1,0,2,0
+ALR-11,Mirando la escena,a_p1_c09,24.1,1,1,1,0
+ALR-11,Mirando la escena,a_p1_c10,28.6,1,1,1,0
+ALR-11,Mirando la escena,a_p1_c11,25.9,1,1,1,0
+ALR-11,Mirando la escena,a_p1_c12,25.1,1,0,2,0
+ALR-11,Mirando la escena,a_p2_c01,36.4,1,0,1,0
+ALR-11,Mirando la escena,a_p2_c02,38.2,1,0,2,0
+ALR-11,Mirando la escena,a_p2_c03,37.5,1,1,1,0
+ALR-11,Mirando la escena,a_p2_c04,42.3,1,1,0,0
+ALR-11,Mirando la escena,a_p2_c05,39.5,1,1,1,0
+ALR-11,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+ALR-11,Mirando la escena,a_p3_c02,18.5,0,0,2,0
+ALR-11,Mirando la escena,a_p4_c01,29.7,1,1,1,0
+ALR-11,Mirando la escena,a_p4_c02,31.7,1,1,2,0
+ALR-11,Mirando la escena,a_p5_c01,39.2,0,0,3,0
+ALR-11,Mirando la escena,a_p5_c02,52.8,0,0,2,0
+ALR-11,Mirando la escena,a_p6_c01,43.2,2,1,1,0
+ALR-11,Mirando la escena,a_p6_c02,56.5,2,1,1,0
+ALR-11,Mirando la escena,a_p7_c01,36.2,1,0,2,0
+ALR-11,Mirando la escena,a_p7_c02,33.8,1,0,2,0
+ALR-11,Mirando la escena,a_p7_c03,32.5,1,0,3,0
+ALR-11,Mirando la escena,a_p7_c04,32.8,1,1,1,0
+ALR-11,Mirando la escena,a_p8_c01,47.2,2,1,1,0
+ALR-11,Mirando la escena,a_p9_c01,26.6,1,1,1,0
+ALR-11,Mirando la escena,a_p9_c02,25.7,1,1,1,0
+ALR-11,Mirando la escena,a_p9_c03,23.6,1,1,1,0
+ALR-11,Mirando la escena,a_p9_c06,24.6,1,0,1,0
+ALR-11,Mirando la escena,a_p9_c08,22.7,1,0,2,0
+ALR-11,Siguiendo a cada persona,a_p1_c02,37.4,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c03,20.6,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c04,30.7,1,0,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c05,21.7,1,0,2,0
+ALR-11,Siguiendo a cada persona,a_p1_c06,25.2,1,0,2,0
+ALR-11,Siguiendo a cada persona,a_p1_c07,20.5,1,0,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c08,23.6,1,0,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c09,24.1,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c10,28.6,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c11,25.9,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p1_c12,25.1,1,0,2,0
+ALR-11,Siguiendo a cada persona,a_p2_c01,36.4,1,1,0,0
+ALR-11,Siguiendo a cada persona,a_p2_c02,38.2,1,0,1,0
+ALR-11,Siguiendo a cada persona,a_p2_c03,37.5,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p2_c04,42.3,1,1,0,0
+ALR-11,Siguiendo a cada persona,a_p2_c05,39.5,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p3_c01,18.4,0,0,0,0
+ALR-11,Siguiendo a cada persona,a_p3_c02,18.5,0,0,2,0
+ALR-11,Siguiendo a cada persona,a_p4_c01,29.7,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p4_c02,31.7,1,1,2,0
+ALR-11,Siguiendo a cada persona,a_p5_c01,39.2,0,0,2,0
+ALR-11,Siguiendo a cada persona,a_p5_c02,52.8,0,0,4,0
+ALR-11,Siguiendo a cada persona,a_p6_c01,43.2,2,1,1,0
+ALR-11,Siguiendo a cada persona,a_p6_c02,56.5,2,1,1,0
+ALR-11,Siguiendo a cada persona,a_p7_c01,36.2,1,1,2,1
+ALR-11,Siguiendo a cada persona,a_p7_c02,33.8,1,1,1,1
+ALR-11,Siguiendo a cada persona,a_p7_c03,32.5,1,0,4,0
+ALR-11,Siguiendo a cada persona,a_p7_c04,32.8,1,1,2,0
+ALR-11,Siguiendo a cada persona,a_p8_c01,47.2,2,2,2,0
+ALR-11,Siguiendo a cada persona,a_p9_c01,26.6,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p9_c02,25.7,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p9_c03,23.6,1,1,1,0
+ALR-11,Siguiendo a cada persona,a_p9_c06,24.6,1,1,0,0
+ALR-11,Siguiendo a cada persona,a_p9_c08,22.7,1,1,1,0
+ALR-12,Mirando la escena,v01_c01,37.2,0,0,2,0
+ALR-12,Mirando la escena,v01_c02,32.8,1,1,1,0
+ALR-12,Mirando la escena,v02_c01,48.9,0,0,2,0
+ALR-12,Mirando la escena,v03_c01,22.0,0,0,2,0
+ALR-12,Mirando la escena,v03_c02,104.9,0,0,3,0
+ALR-12,Mirando la escena,v04_c01,19.1,1,0,2,0
+ALR-12,Mirando la escena,v04_c02,28.0,0,0,2,0
+ALR-12,Mirando la escena,v04_c03,32.1,0,0,2,0
+ALR-12,Mirando la escena,v05_c01,78.5,0,0,2,0
+ALR-12,Mirando la escena,v06_c01,369.6,0,0,2,0
+ALR-12,Mirando la escena,v07_c01,26.9,0,0,2,0
+ALR-12,Mirando la escena,v09_c01,45.2,0,0,2,0
+ALR-12,Mirando la escena,v10_c01,59.0,0,0,2,0
+ALR-12,Siguiendo a cada persona,v01_c01,37.2,0,0,3,0
+ALR-12,Siguiendo a cada persona,v01_c02,32.8,1,1,2,0
+ALR-12,Siguiendo a cada persona,v02_c01,48.9,0,0,10,0
+ALR-12,Siguiendo a cada persona,v03_c01,22.0,0,0,2,0
+ALR-12,Siguiendo a cada persona,v03_c02,104.9,0,0,2,0
+ALR-12,Siguiendo a cada persona,v04_c01,19.1,1,1,8,1
+ALR-12,Siguiendo a cada persona,v04_c02,28.0,0,0,7,0
+ALR-12,Siguiendo a cada persona,v04_c03,32.1,0,0,4,0
+ALR-12,Siguiendo a cada persona,v05_c01,78.5,0,0,8,0
+ALR-12,Siguiendo a cada persona,v06_c01,369.6,0,0,154,0
+ALR-12,Siguiendo a cada persona,v07_c01,26.9,0,0,17,0
+ALR-12,Siguiendo a cada persona,v09_c01,45.2,0,0,7,0
+ALR-12,Siguiendo a cada persona,v10_c01,59.0,0,0,9,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c02,37.4,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c03,20.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c04,30.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c05,21.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c06,25.2,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c07,20.5,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c08,23.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c09,24.1,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c10,28.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c11,25.9,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p1_c12,25.1,1,0,1,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p2_c01,36.4,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p2_c02,38.2,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p2_c03,37.5,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p2_c04,42.3,1,1,0,1
+ALR-13,"Regla más exigente en los dos, por escena",a_p2_c05,39.5,1,1,1,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p3_c01,18.4,0,0,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p3_c02,18.5,0,0,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p4_c01,29.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p4_c02,31.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p5_c01,39.2,0,0,1,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p5_c02,52.8,0,0,1,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p6_c01,43.2,2,2,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p6_c02,56.5,2,2,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p7_c01,36.2,1,0,3,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p7_c02,33.8,1,0,2,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p7_c03,32.5,1,1,1,1
+ALR-13,"Regla más exigente en los dos, por escena",a_p7_c04,32.8,1,1,2,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p8_c01,47.2,2,1,1,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p9_c01,26.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p9_c02,25.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p9_c03,23.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p9_c06,24.6,1,0,1,0
+ALR-13,"Regla más exigente en los dos, por escena",a_p9_c08,22.7,1,0,2,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c02,37.4,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c03,20.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c04,30.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c05,21.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c06,25.2,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c07,20.5,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c08,23.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c09,24.1,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c10,28.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c11,25.9,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p1_c12,25.1,1,0,1,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p2_c01,36.4,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p2_c02,38.2,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p2_c03,37.5,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p2_c04,42.3,1,1,0,1
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p2_c05,39.5,1,1,1,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p3_c01,18.4,0,0,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p3_c02,18.5,0,0,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p4_c01,29.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p4_c02,31.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p5_c01,39.2,0,0,1,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p5_c02,52.8,0,0,1,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p6_c01,43.2,2,2,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p6_c02,56.5,2,2,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p7_c01,36.2,1,1,2,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p7_c02,33.8,1,0,2,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p7_c03,32.5,1,1,1,1
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p7_c04,32.8,1,1,2,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p8_c01,47.2,2,2,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p9_c01,26.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p9_c02,25.7,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p9_c03,23.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p9_c06,24.6,1,1,0,0
+ALR-13,"Regla más exigente en los dos, por sujeto",a_p9_c08,22.7,1,1,0,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c02,37.4,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c03,20.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c04,30.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c05,21.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c06,25.2,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c07,20.5,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c08,23.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c09,24.1,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c10,28.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c11,25.9,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p1_c12,25.1,1,0,1,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p2_c01,36.4,1,1,0,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p2_c02,38.2,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p2_c03,37.5,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p2_c04,42.3,1,1,0,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p2_c05,39.5,1,1,1,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p3_c01,18.4,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p3_c02,18.5,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p4_c01,29.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p4_c02,31.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p5_c01,39.2,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p5_c02,52.8,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p6_c01,43.2,2,2,0,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p6_c02,56.5,2,2,0,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p7_c01,36.2,1,0,1,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p7_c02,33.8,1,0,2,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p7_c03,32.5,1,1,1,1
+ALR-13,"Más exigente solo con el casco, por escena",a_p7_c04,32.8,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p8_c01,47.2,2,1,1,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p9_c01,26.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p9_c02,25.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p9_c03,23.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p9_c06,24.6,1,0,1,0
+ALR-13,"Más exigente solo con el casco, por escena",a_p9_c08,22.7,1,0,2,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c02,37.4,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c03,20.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c04,30.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c05,21.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c06,25.2,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c07,20.5,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c08,23.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c09,24.1,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c10,28.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c11,25.9,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p1_c12,25.1,1,0,1,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p2_c01,36.4,1,1,0,1
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p2_c02,38.2,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p2_c03,37.5,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p2_c04,42.3,1,1,0,1
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p2_c05,39.5,1,1,1,1
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p3_c01,18.4,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p3_c02,18.5,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p4_c01,29.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p4_c02,31.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p5_c01,39.2,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p5_c02,52.8,0,0,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p6_c01,43.2,2,2,0,1
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p6_c02,56.5,2,2,0,1
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p7_c01,36.2,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p7_c02,33.8,1,0,1,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p7_c03,32.5,1,1,0,1
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p7_c04,32.8,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p8_c01,47.2,2,2,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p9_c01,26.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p9_c02,25.7,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p9_c03,23.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p9_c06,24.6,1,1,0,0
+ALR-13,"Más exigente solo con el casco, por sujeto",a_p9_c08,22.7,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c02,37.4,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c03,20.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c04,30.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c05,21.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c06,25.2,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c07,20.5,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c08,23.6,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c09,24.1,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c10,28.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c11,25.9,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p1_c12,25.1,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p2_c01,36.4,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p2_c02,38.2,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p2_c03,37.5,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p2_c04,42.3,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p2_c05,39.5,1,1,1,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p3_c01,18.4,0,0,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p3_c02,18.5,0,0,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p4_c01,29.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p4_c02,31.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p5_c01,39.2,0,0,1,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p5_c02,52.8,0,0,1,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p6_c01,43.2,2,2,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p6_c02,56.5,2,2,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p7_c01,36.2,1,0,3,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p7_c02,33.8,1,1,1,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p7_c03,32.5,1,1,1,1
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p7_c04,32.8,1,1,2,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p8_c01,47.2,2,1,1,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p9_c01,26.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p9_c02,25.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p9_c03,23.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p9_c06,24.6,1,0,1,0
+ALR-13,"Más exigente solo con el chaleco, por escena",a_p9_c08,22.7,1,0,1,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c02,37.4,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c03,20.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c04,30.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c05,21.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c06,25.2,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c07,20.5,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c08,23.6,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c09,24.1,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c10,28.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c11,25.9,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p1_c12,25.1,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p2_c01,36.4,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p2_c02,38.2,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p2_c03,37.5,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p2_c04,42.3,1,1,0,1
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p2_c05,39.5,1,1,1,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p3_c01,18.4,0,0,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p3_c02,18.5,0,0,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p4_c01,29.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p4_c02,31.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p5_c01,39.2,0,0,1,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p5_c02,52.8,0,0,1,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p6_c01,43.2,2,2,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p6_c02,56.5,2,2,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p7_c01,36.2,1,1,2,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p7_c02,33.8,1,0,2,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p7_c03,32.5,1,1,1,1
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p7_c04,32.8,1,1,2,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p8_c01,47.2,2,2,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p9_c01,26.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p9_c02,25.7,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p9_c03,23.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p9_c06,24.6,1,1,0,0
+ALR-13,"Más exigente solo con el chaleco, por sujeto",a_p9_c08,22.7,1,1,0,0
+ALR-14,"Regla más exigente en los dos, por escena",v01_c01,37.2,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v01_c02,32.8,1,1,1,0
+ALR-14,"Regla más exigente en los dos, por escena",v02_c01,48.9,0,0,3,0
+ALR-14,"Regla más exigente en los dos, por escena",v03_c01,22.0,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v03_c02,104.9,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v04_c01,19.1,1,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v04_c02,28.0,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v04_c03,32.1,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v05_c01,78.5,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v06_c01,369.6,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v07_c01,26.9,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v09_c01,45.2,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por escena",v10_c01,59.0,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v01_c01,37.2,0,0,5,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v01_c02,32.8,1,1,2,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v02_c01,48.9,0,0,6,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v03_c01,22.0,0,0,1,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v03_c02,104.9,0,0,2,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v04_c01,19.1,1,0,9,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v04_c02,28.0,0,0,6,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v04_c03,32.1,0,0,1,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v05_c01,78.5,0,0,10,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v06_c01,369.6,0,0,170,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v07_c01,26.9,0,0,19,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v09_c01,45.2,0,0,11,0
+ALR-14,"Regla más exigente en los dos, por sujeto",v10_c01,59.0,0,0,10,0
+ALR-14,"Más exigente solo con el casco, por escena",v01_c01,37.2,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v01_c02,32.8,1,1,1,0
+ALR-14,"Más exigente solo con el casco, por escena",v02_c01,48.9,0,0,3,0
+ALR-14,"Más exigente solo con el casco, por escena",v03_c01,22.0,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v03_c02,104.9,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v04_c01,19.1,1,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v04_c02,28.0,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v04_c03,32.1,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v05_c01,78.5,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v06_c01,369.6,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v07_c01,26.9,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v09_c01,45.2,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por escena",v10_c01,59.0,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v01_c01,37.2,0,0,5,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v01_c02,32.8,1,1,1,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v02_c01,48.9,0,0,3,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v03_c01,22.0,0,0,1,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v03_c02,104.9,0,0,2,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v04_c01,19.1,1,0,9,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v04_c02,28.0,0,0,5,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v04_c03,32.1,0,0,0,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v05_c01,78.5,0,0,7,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v06_c01,369.6,0,0,146,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v07_c01,26.9,0,0,15,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v09_c01,45.2,0,0,11,0
+ALR-14,"Más exigente solo con el casco, por sujeto",v10_c01,59.0,0,0,8,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v01_c01,37.2,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v01_c02,32.8,1,1,1,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v02_c01,48.9,0,0,4,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v03_c01,22.0,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v03_c02,104.9,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v04_c01,19.1,1,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v04_c02,28.0,0,0,3,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v04_c03,32.1,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v05_c01,78.5,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v06_c01,369.6,0,0,3,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v07_c01,26.9,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v09_c01,45.2,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por escena",v10_c01,59.0,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v01_c01,37.2,0,0,6,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v01_c02,32.8,1,1,3,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v02_c01,48.9,0,0,5,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v03_c01,22.0,0,0,1,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v03_c02,104.9,0,0,2,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v04_c01,19.1,1,0,9,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v04_c02,28.0,0,0,5,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v04_c03,32.1,0,0,1,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v05_c01,78.5,0,0,7,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v06_c01,369.6,0,0,120,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v07_c01,26.9,0,0,15,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v09_c01,45.2,0,0,8,0
+ALR-14,"Más exigente solo con el chaleco, por sujeto",v10_c01,59.0,0,0,5,0
+ALR-15,Mirando la escena,a_p1_c02,37.4,1,1,1,0
+ALR-15,Mirando la escena,a_p1_c03,20.6,1,1,0,0
+ALR-15,Mirando la escena,a_p1_c04,30.7,1,0,2,0
+ALR-15,Mirando la escena,a_p1_c05,21.7,1,1,1,0
+ALR-15,Mirando la escena,a_p1_c06,25.2,1,0,2,0
+ALR-15,Mirando la escena,a_p1_c07,20.5,1,0,2,0
+ALR-15,Mirando la escena,a_p1_c08,23.6,1,1,1,0
+ALR-15,Mirando la escena,a_p1_c09,24.1,1,1,1,0
+ALR-15,Mirando la escena,a_p1_c10,28.6,1,1,1,0
+ALR-15,Mirando la escena,a_p1_c11,25.9,1,1,1,0
+ALR-15,Mirando la escena,a_p1_c12,25.1,1,1,1,0
+ALR-15,Mirando la escena,a_p2_c01,36.4,1,0,2,0
+ALR-15,Mirando la escena,a_p2_c02,38.2,1,0,1,0
+ALR-15,Mirando la escena,a_p2_c03,37.5,1,0,2,0
+ALR-15,Mirando la escena,a_p2_c04,42.3,1,0,1,0
+ALR-15,Mirando la escena,a_p2_c05,39.5,1,0,2,0
+ALR-15,Mirando la escena,a_p3_c01,18.4,0,0,1,0
+ALR-15,Mirando la escena,a_p3_c02,18.5,0,0,0,0
+ALR-15,Mirando la escena,a_p4_c01,29.7,1,1,1,0
+ALR-15,Mirando la escena,a_p4_c02,31.7,1,1,1,0
+ALR-15,Mirando la escena,a_p5_c01,39.2,0,0,2,0
+ALR-15,Mirando la escena,a_p5_c02,52.8,0,0,3,0
+ALR-15,Mirando la escena,a_p6_c01,43.2,2,1,1,0
+ALR-15,Mirando la escena,a_p6_c02,56.5,2,1,1,0
+ALR-15,Mirando la escena,a_p7_c01,36.2,1,0,2,0
+ALR-15,Mirando la escena,a_p7_c02,33.8,1,0,2,0
+ALR-15,Mirando la escena,a_p7_c03,32.5,1,1,1,0
+ALR-15,Mirando la escena,a_p7_c04,32.8,1,0,2,0
+ALR-15,Mirando la escena,a_p8_c01,47.2,2,0,2,0
+ALR-15,Mirando la escena,a_p9_c01,26.6,1,1,1,0
+ALR-15,Mirando la escena,a_p9_c02,25.7,1,1,1,0
+ALR-15,Mirando la escena,a_p9_c03,23.6,1,1,1,0
+ALR-15,Mirando la escena,a_p9_c06,24.6,1,0,2,0
+ALR-15,Mirando la escena,a_p9_c08,22.7,1,0,2,0
+ALR-15,Siguiendo a cada persona,a_p1_c02,37.4,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c03,20.6,1,1,0,0
+ALR-15,Siguiendo a cada persona,a_p1_c04,30.7,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c05,21.7,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c06,25.2,1,0,2,0
+ALR-15,Siguiendo a cada persona,a_p1_c07,20.5,1,0,2,0
+ALR-15,Siguiendo a cada persona,a_p1_c08,23.6,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c09,24.1,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c10,28.6,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c11,25.9,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p1_c12,25.1,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p2_c01,36.4,1,0,1,0
+ALR-15,Siguiendo a cada persona,a_p2_c02,38.2,1,0,1,0
+ALR-15,Siguiendo a cada persona,a_p2_c03,37.5,1,0,1,0
+ALR-15,Siguiendo a cada persona,a_p2_c04,42.3,1,0,1,0
+ALR-15,Siguiendo a cada persona,a_p2_c05,39.5,1,0,2,0
+ALR-15,Siguiendo a cada persona,a_p3_c01,18.4,0,0,1,0
+ALR-15,Siguiendo a cada persona,a_p3_c02,18.5,0,0,0,0
+ALR-15,Siguiendo a cada persona,a_p4_c01,29.7,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p4_c02,31.7,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p5_c01,39.2,0,0,3,0
+ALR-15,Siguiendo a cada persona,a_p5_c02,52.8,0,0,3,0
+ALR-15,Siguiendo a cada persona,a_p6_c01,43.2,2,1,1,0
+ALR-15,Siguiendo a cada persona,a_p6_c02,56.5,2,1,1,0
+ALR-15,Siguiendo a cada persona,a_p7_c01,36.2,1,1,3,0
+ALR-15,Siguiendo a cada persona,a_p7_c02,33.8,1,0,4,0
+ALR-15,Siguiendo a cada persona,a_p7_c03,32.5,1,1,1,2
+ALR-15,Siguiendo a cada persona,a_p7_c04,32.8,1,1,2,0
+ALR-15,Siguiendo a cada persona,a_p8_c01,47.2,2,1,3,0
+ALR-15,Siguiendo a cada persona,a_p9_c01,26.6,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p9_c02,25.7,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p9_c03,23.6,1,1,1,0
+ALR-15,Siguiendo a cada persona,a_p9_c06,24.6,1,0,2,0
+ALR-15,Siguiendo a cada persona,a_p9_c08,22.7,1,0,2,0
+ALR-16,Mirando la escena,v01_c01,37.2,0,0,2,0
+ALR-16,Mirando la escena,v01_c02,32.8,1,1,1,0
+ALR-16,Mirando la escena,v02_c01,48.9,0,0,2,0
+ALR-16,Mirando la escena,v03_c01,22.0,0,0,2,0
+ALR-16,Mirando la escena,v03_c02,104.9,0,0,2,0
+ALR-16,Mirando la escena,v04_c01,19.1,1,0,2,0
+ALR-16,Mirando la escena,v04_c02,28.0,0,0,1,0
+ALR-16,Mirando la escena,v04_c03,32.1,0,0,3,0
+ALR-16,Mirando la escena,v05_c01,78.5,0,0,2,0
+ALR-16,Mirando la escena,v06_c01,369.6,0,0,2,0
+ALR-16,Mirando la escena,v07_c01,26.9,0,0,2,0
+ALR-16,Mirando la escena,v09_c01,45.2,0,0,2,0
+ALR-16,Mirando la escena,v10_c01,59.0,0,0,3,0
+ALR-16,Siguiendo a cada persona,v01_c01,37.2,0,0,9,0
+ALR-16,Siguiendo a cada persona,v01_c02,32.8,1,1,8,2
+ALR-16,Siguiendo a cada persona,v02_c01,48.9,0,0,10,0
+ALR-16,Siguiendo a cada persona,v03_c01,22.0,0,0,2,0
+ALR-16,Siguiendo a cada persona,v03_c02,104.9,0,0,5,0
+ALR-16,Siguiendo a cada persona,v04_c01,19.1,1,0,7,0
+ALR-16,Siguiendo a cada persona,v04_c02,28.0,0,0,9,0
+ALR-16,Siguiendo a cada persona,v04_c03,32.1,0,0,3,0
+ALR-16,Siguiendo a cada persona,v05_c01,78.5,0,0,10,0
+ALR-16,Siguiendo a cada persona,v06_c01,369.6,0,0,158,0
+ALR-16,Siguiendo a cada persona,v07_c01,26.9,0,0,22,0
+ALR-16,Siguiendo a cada persona,v09_c01,45.2,0,0,17,0
+ALR-16,Siguiendo a cada persona,v10_c01,59.0,0,0,8,0
+ALR-17,Mirando la escena,v01_c01,37.2,0,0,2,0
+ALR-17,Mirando la escena,v01_c02,32.8,1,1,1,0
+ALR-17,Mirando la escena,v02_c01,48.9,0,0,4,0
+ALR-17,Mirando la escena,v03_c01,22.0,0,0,2,0
+ALR-17,Mirando la escena,v03_c02,104.9,0,0,2,0
+ALR-17,Mirando la escena,v04_c01,19.1,1,0,2,0
+ALR-17,Mirando la escena,v04_c02,28.0,0,0,2,0
+ALR-17,Mirando la escena,v04_c03,32.1,0,0,3,0
+ALR-17,Mirando la escena,v05_c01,78.5,0,0,2,0
+ALR-17,Mirando la escena,v06_c01,369.6,0,0,4,0
+ALR-17,Mirando la escena,v07_c01,26.9,0,0,2,0
+ALR-17,Mirando la escena,v09_c01,45.2,0,0,2,0
+ALR-17,Mirando la escena,v10_c01,59.0,0,0,4,0
+ALR-17,Siguiendo a cada persona,v01_c01,37.2,0,0,3,0
+ALR-17,Siguiendo a cada persona,v01_c02,32.8,1,0,2,0
+ALR-17,Siguiendo a cada persona,v02_c01,48.9,0,0,6,0
+ALR-17,Siguiendo a cada persona,v03_c01,22.0,0,0,1,0
+ALR-17,Siguiendo a cada persona,v03_c02,104.9,0,0,1,0
+ALR-17,Siguiendo a cada persona,v04_c01,19.1,1,1,0,1
+ALR-17,Siguiendo a cada persona,v04_c02,28.0,0,0,3,0
+ALR-17,Siguiendo a cada persona,v04_c03,32.1,0,0,1,0
+ALR-17,Siguiendo a cada persona,v05_c01,78.5,0,0,3,0
+ALR-17,Siguiendo a cada persona,v06_c01,369.6,0,0,64,0
+ALR-17,Siguiendo a cada persona,v07_c01,26.9,0,0,15,0
+ALR-17,Siguiendo a cada persona,v09_c01,45.2,0,0,8,0
+ALR-17,Siguiendo a cada persona,v10_c01,59.0,0,0,3,0
+DEN-01,Mirando la escena,a_p1_c02,37.4,1,1,0,1
+DEN-01,Mirando la escena,a_p1_c03,20.6,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c04,30.7,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c05,21.7,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c06,25.2,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c07,20.5,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c08,23.6,1,1,0,1
+DEN-01,Mirando la escena,a_p1_c09,24.1,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c10,28.6,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c11,25.9,1,1,0,0
+DEN-01,Mirando la escena,a_p1_c12,25.1,1,1,0,0
+DEN-01,Mirando la escena,a_p2_c01,36.4,1,0,1,0
+DEN-01,Mirando la escena,a_p2_c02,38.2,1,1,0,0
+DEN-01,Mirando la escena,a_p2_c03,37.5,1,1,0,0
+DEN-01,Mirando la escena,a_p2_c04,42.3,1,0,0,0
+DEN-01,Mirando la escena,a_p2_c05,39.5,1,0,1,0
+DEN-01,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+DEN-01,Mirando la escena,a_p3_c02,18.5,0,0,0,0
+DEN-01,Mirando la escena,a_p4_c01,29.7,1,1,0,0
+DEN-01,Mirando la escena,a_p4_c02,31.7,1,1,0,0
+DEN-01,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+DEN-01,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+DEN-01,Mirando la escena,a_p6_c01,43.2,2,1,0,0
+DEN-01,Mirando la escena,a_p6_c02,56.5,2,1,1,0
+DEN-01,Mirando la escena,a_p7_c01,36.2,1,0,1,0
+DEN-01,Mirando la escena,a_p7_c02,33.8,1,1,2,0
+DEN-01,Mirando la escena,a_p7_c03,32.5,1,1,1,1
+DEN-01,Mirando la escena,a_p7_c04,32.8,1,1,0,0
+DEN-01,Mirando la escena,a_p8_c01,47.2,2,1,1,0
+DEN-01,Mirando la escena,a_p9_c01,26.6,1,1,0,0
+DEN-01,Mirando la escena,a_p9_c02,25.7,1,1,0,0
+DEN-01,Mirando la escena,a_p9_c03,23.6,1,1,0,0
+DEN-01,Mirando la escena,a_p9_c06,24.6,1,1,0,0
+DEN-01,Mirando la escena,a_p9_c08,22.7,1,0,1,0
+DEN-02,Siguiendo a cada persona,a_p1_c02,37.4,1,1,0,1
+DEN-02,Siguiendo a cada persona,a_p1_c03,20.6,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c04,30.7,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c05,21.7,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c06,25.2,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c07,20.5,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c08,23.6,1,1,0,1
+DEN-02,Siguiendo a cada persona,a_p1_c09,24.1,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c10,28.6,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c11,25.9,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p1_c12,25.1,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p2_c01,36.4,1,0,1,0
+DEN-02,Siguiendo a cada persona,a_p2_c02,38.2,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p2_c03,37.5,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p2_c04,42.3,1,0,0,0
+DEN-02,Siguiendo a cada persona,a_p2_c05,39.5,1,0,1,0
+DEN-02,Siguiendo a cada persona,a_p3_c01,18.4,0,0,0,0
+DEN-02,Siguiendo a cada persona,a_p3_c02,18.5,0,0,0,0
+DEN-02,Siguiendo a cada persona,a_p4_c01,29.7,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p4_c02,31.7,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p5_c01,39.2,0,0,0,0
+DEN-02,Siguiendo a cada persona,a_p5_c02,52.8,0,0,0,0
+DEN-02,Siguiendo a cada persona,a_p6_c01,43.2,2,1,0,0
+DEN-02,Siguiendo a cada persona,a_p6_c02,56.5,2,1,1,0
+DEN-02,Siguiendo a cada persona,a_p7_c01,36.2,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p7_c02,33.8,1,0,1,0
+DEN-02,Siguiendo a cada persona,a_p7_c03,32.5,1,1,0,1
+DEN-02,Siguiendo a cada persona,a_p7_c04,32.8,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p8_c01,47.2,2,2,0,0
+DEN-02,Siguiendo a cada persona,a_p9_c01,26.6,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p9_c02,25.7,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p9_c03,23.6,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p9_c06,24.6,1,1,0,0
+DEN-02,Siguiendo a cada persona,a_p9_c08,22.7,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c02,37.4,1,1,0,1
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c03,20.6,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c04,30.7,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c05,21.7,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c06,25.2,1,1,0,1
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c07,20.5,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c08,23.6,1,1,0,1
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c09,24.1,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c10,28.6,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c11,25.9,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c12,25.1,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c01,36.4,1,0,1,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c02,38.2,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c03,37.5,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c04,42.3,1,0,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c05,39.5,1,0,1,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c01,18.4,0,0,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c02,18.5,0,0,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c01,29.7,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c02,31.7,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c01,39.2,0,0,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c02,52.8,0,0,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c01,43.2,2,1,0,1
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c02,56.5,2,1,1,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c01,36.2,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c02,33.8,1,0,1,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c03,32.5,1,1,0,1
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c04,32.8,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p8_c01,47.2,2,2,1,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c01,26.6,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c02,25.7,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c03,23.6,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c06,24.6,1,1,0,0
+DEN-02,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c08,22.7,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c02,37.4,1,1,0,1
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c03,20.6,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c04,30.7,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c05,21.7,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c06,25.2,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c07,20.5,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c08,23.6,1,1,0,1
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c09,24.1,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c10,28.6,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c11,25.9,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c12,25.1,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c01,36.4,1,0,1,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c02,38.2,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c03,37.5,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c04,42.3,1,0,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c05,39.5,1,0,1,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c01,18.4,0,0,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c02,18.5,0,0,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c01,29.7,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c02,31.7,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c01,39.2,0,0,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c02,52.8,0,0,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c01,43.2,2,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c02,56.5,2,1,1,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c01,36.2,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c02,33.8,1,0,3,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c03,32.5,1,1,0,1
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c04,32.8,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p8_c01,47.2,2,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c01,26.6,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c02,25.7,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c03,23.6,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c06,24.6,1,1,0,0
+DEN-02,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c08,22.7,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c02,37.4,1,1,0,1
+DEN-03,Mirando la escena,a_p1_c03,20.6,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c04,30.7,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c05,21.7,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c06,25.2,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c07,20.5,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c08,23.6,1,1,0,1
+DEN-03,Mirando la escena,a_p1_c09,24.1,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c10,28.6,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c11,25.9,1,1,0,0
+DEN-03,Mirando la escena,a_p1_c12,25.1,1,1,0,0
+DEN-03,Mirando la escena,a_p2_c01,36.4,1,0,0,0
+DEN-03,Mirando la escena,a_p2_c02,38.2,1,1,0,0
+DEN-03,Mirando la escena,a_p2_c03,37.5,1,0,0,0
+DEN-03,Mirando la escena,a_p2_c04,42.3,1,0,0,0
+DEN-03,Mirando la escena,a_p2_c05,39.5,1,0,1,0
+DEN-03,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+DEN-03,Mirando la escena,a_p3_c02,18.5,0,0,0,0
+DEN-03,Mirando la escena,a_p4_c01,29.7,1,1,0,0
+DEN-03,Mirando la escena,a_p4_c02,31.7,1,1,0,0
+DEN-03,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+DEN-03,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+DEN-03,Mirando la escena,a_p6_c01,43.2,2,1,1,0
+DEN-03,Mirando la escena,a_p6_c02,56.5,2,1,0,0
+DEN-03,Mirando la escena,a_p7_c01,36.2,1,0,1,0
+DEN-03,Mirando la escena,a_p7_c02,33.8,1,0,2,0
+DEN-03,Mirando la escena,a_p7_c03,32.5,1,1,1,1
+DEN-03,Mirando la escena,a_p7_c04,32.8,1,1,0,0
+DEN-03,Mirando la escena,a_p8_c01,47.2,2,1,1,0
+DEN-03,Mirando la escena,a_p9_c01,26.6,1,1,0,0
+DEN-03,Mirando la escena,a_p9_c02,25.7,1,1,0,0
+DEN-03,Mirando la escena,a_p9_c03,23.6,1,1,0,0
+DEN-03,Mirando la escena,a_p9_c06,24.6,1,1,0,0
+DEN-03,Mirando la escena,a_p9_c08,22.7,1,0,1,0
+DEN-04,Siguiendo a cada persona,a_p1_c02,37.4,1,1,0,1
+DEN-04,Siguiendo a cada persona,a_p1_c03,20.6,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p1_c04,30.7,1,1,0,1
+DEN-04,Siguiendo a cada persona,a_p1_c05,21.7,1,0,1,0
+DEN-04,Siguiendo a cada persona,a_p1_c06,25.2,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p1_c07,20.5,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p1_c08,23.6,1,1,0,1
+DEN-04,Siguiendo a cada persona,a_p1_c09,24.1,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p1_c10,28.6,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p1_c11,25.9,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p1_c12,25.1,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p2_c01,36.4,1,0,0,0
+DEN-04,Siguiendo a cada persona,a_p2_c02,38.2,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p2_c03,37.5,1,0,0,0
+DEN-04,Siguiendo a cada persona,a_p2_c04,42.3,1,0,0,0
+DEN-04,Siguiendo a cada persona,a_p2_c05,39.5,1,0,1,0
+DEN-04,Siguiendo a cada persona,a_p3_c01,18.4,0,0,0,0
+DEN-04,Siguiendo a cada persona,a_p3_c02,18.5,0,0,0,0
+DEN-04,Siguiendo a cada persona,a_p4_c01,29.7,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p4_c02,31.7,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p5_c01,39.2,0,0,0,0
+DEN-04,Siguiendo a cada persona,a_p5_c02,52.8,0,0,0,0
+DEN-04,Siguiendo a cada persona,a_p6_c01,43.2,2,1,0,1
+DEN-04,Siguiendo a cada persona,a_p6_c02,56.5,2,1,0,0
+DEN-04,Siguiendo a cada persona,a_p7_c01,36.2,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p7_c02,33.8,1,0,1,0
+DEN-04,Siguiendo a cada persona,a_p7_c03,32.5,1,1,0,2
+DEN-04,Siguiendo a cada persona,a_p7_c04,32.8,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p8_c01,47.2,2,2,0,0
+DEN-04,Siguiendo a cada persona,a_p9_c01,26.6,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p9_c02,25.7,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p9_c03,23.6,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p9_c06,24.6,1,1,0,0
+DEN-04,Siguiendo a cada persona,a_p9_c08,22.7,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c02,37.4,1,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c03,20.6,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c04,30.7,1,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c05,21.7,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c06,25.2,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c07,20.5,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c08,23.6,1,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c09,24.1,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c10,28.6,1,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c11,25.9,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c12,25.1,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c01,36.4,1,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c02,38.2,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c03,37.5,1,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c04,42.3,1,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c05,39.5,1,0,1,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c01,18.4,0,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c02,18.5,0,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c01,29.7,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c02,31.7,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c01,39.2,0,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c02,52.8,0,0,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c01,43.2,2,1,1,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c02,56.5,2,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c01,36.2,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c02,33.8,1,0,3,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c03,32.5,1,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c04,32.8,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p8_c01,47.2,2,2,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c01,26.6,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c02,25.7,1,1,0,1
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c03,23.6,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c06,24.6,1,1,0,0
+DEN-04,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c08,22.7,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c02,37.4,1,1,0,1
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c03,20.6,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c04,30.7,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c05,21.7,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c06,25.2,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c07,20.5,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c08,23.6,1,1,0,1
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c09,24.1,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c10,28.6,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c11,25.9,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c12,25.1,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c01,36.4,1,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c02,38.2,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c03,37.5,1,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c04,42.3,1,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c05,39.5,1,0,1,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c01,18.4,0,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c02,18.5,0,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c01,29.7,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c02,31.7,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c01,39.2,0,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c02,52.8,0,0,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c01,43.2,2,1,1,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c02,56.5,2,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c01,36.2,1,0,1,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c02,33.8,1,0,2,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c03,32.5,1,1,0,1
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c04,32.8,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p8_c01,47.2,2,1,1,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c01,26.6,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c02,25.7,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c03,23.6,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c06,24.6,1,1,0,0
+DEN-04,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c08,22.7,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c02,37.4,1,0,1,0
+DEN-05,Mirando la escena,a_p1_c03,20.6,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c04,30.7,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c05,21.7,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c06,25.2,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c07,20.5,1,0,1,0
+DEN-05,Mirando la escena,a_p1_c08,23.6,1,0,1,0
+DEN-05,Mirando la escena,a_p1_c09,24.1,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c10,28.6,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c11,25.9,1,1,0,0
+DEN-05,Mirando la escena,a_p1_c12,25.1,1,1,0,0
+DEN-05,Mirando la escena,a_p2_c01,36.4,1,0,0,0
+DEN-05,Mirando la escena,a_p2_c02,38.2,1,1,0,0
+DEN-05,Mirando la escena,a_p2_c03,37.5,1,0,0,0
+DEN-05,Mirando la escena,a_p2_c04,42.3,1,0,0,0
+DEN-05,Mirando la escena,a_p2_c05,39.5,1,0,1,0
+DEN-05,Mirando la escena,a_p3_c01,18.4,0,0,0,0
+DEN-05,Mirando la escena,a_p3_c02,18.5,0,0,0,0
+DEN-05,Mirando la escena,a_p4_c01,29.7,1,1,0,0
+DEN-05,Mirando la escena,a_p4_c02,31.7,1,1,0,0
+DEN-05,Mirando la escena,a_p5_c01,39.2,0,0,0,0
+DEN-05,Mirando la escena,a_p5_c02,52.8,0,0,0,0
+DEN-05,Mirando la escena,a_p6_c01,43.2,2,1,1,0
+DEN-05,Mirando la escena,a_p6_c02,56.5,2,1,0,0
+DEN-05,Mirando la escena,a_p7_c01,36.2,1,0,1,0
+DEN-05,Mirando la escena,a_p7_c02,33.8,1,0,3,0
+DEN-05,Mirando la escena,a_p7_c03,32.5,1,0,2,0
+DEN-05,Mirando la escena,a_p7_c04,32.8,1,1,0,0
+DEN-05,Mirando la escena,a_p8_c01,47.2,2,1,1,0
+DEN-05,Mirando la escena,a_p9_c01,26.6,1,1,0,0
+DEN-05,Mirando la escena,a_p9_c02,25.7,1,1,0,0
+DEN-05,Mirando la escena,a_p9_c03,23.6,1,1,0,0
+DEN-05,Mirando la escena,a_p9_c06,24.6,1,1,0,0
+DEN-05,Mirando la escena,a_p9_c08,22.7,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p1_c02,37.4,1,0,1,0
+DEN-06,Siguiendo a cada persona,a_p1_c03,20.6,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p1_c04,30.7,1,1,0,1
+DEN-06,Siguiendo a cada persona,a_p1_c05,21.7,1,1,0,1
+DEN-06,Siguiendo a cada persona,a_p1_c06,25.2,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p1_c07,20.5,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p1_c08,23.6,1,0,1,0
+DEN-06,Siguiendo a cada persona,a_p1_c09,24.1,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p1_c10,28.6,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p1_c11,25.9,1,1,0,1
+DEN-06,Siguiendo a cada persona,a_p1_c12,25.1,1,1,0,1
+DEN-06,Siguiendo a cada persona,a_p2_c01,36.4,1,0,0,0
+DEN-06,Siguiendo a cada persona,a_p2_c02,38.2,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p2_c03,37.5,1,0,0,0
+DEN-06,Siguiendo a cada persona,a_p2_c04,42.3,1,0,0,0
+DEN-06,Siguiendo a cada persona,a_p2_c05,39.5,1,0,1,0
+DEN-06,Siguiendo a cada persona,a_p3_c01,18.4,0,0,0,0
+DEN-06,Siguiendo a cada persona,a_p3_c02,18.5,0,0,0,0
+DEN-06,Siguiendo a cada persona,a_p4_c01,29.7,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p4_c02,31.7,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p5_c01,39.2,0,0,0,0
+DEN-06,Siguiendo a cada persona,a_p5_c02,52.8,0,0,0,0
+DEN-06,Siguiendo a cada persona,a_p6_c01,43.2,2,1,0,1
+DEN-06,Siguiendo a cada persona,a_p6_c02,56.5,2,1,0,2
+DEN-06,Siguiendo a cada persona,a_p7_c01,36.2,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p7_c02,33.8,1,0,1,0
+DEN-06,Siguiendo a cada persona,a_p7_c03,32.5,1,0,2,0
+DEN-06,Siguiendo a cada persona,a_p7_c04,32.8,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p8_c01,47.2,2,1,0,0
+DEN-06,Siguiendo a cada persona,a_p9_c01,26.6,1,1,0,1
+DEN-06,Siguiendo a cada persona,a_p9_c02,25.7,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p9_c03,23.6,1,1,0,0
+DEN-06,Siguiendo a cada persona,a_p9_c06,24.6,1,0,0,0
+DEN-06,Siguiendo a cada persona,a_p9_c08,22.7,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c02,37.4,1,0,1,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c03,20.6,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c04,30.7,1,1,0,1
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c05,21.7,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c06,25.2,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c07,20.5,1,0,1,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c08,23.6,1,0,1,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c09,24.1,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c10,28.6,1,1,0,1
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c11,25.9,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p1_c12,25.1,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c01,36.4,1,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c02,38.2,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c03,37.5,1,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c04,42.3,1,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p2_c05,39.5,1,0,1,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c01,18.4,0,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p3_c02,18.5,0,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c01,29.7,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p4_c02,31.7,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c01,39.2,0,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p5_c02,52.8,0,0,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c01,43.2,2,1,1,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p6_c02,56.5,2,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c01,36.2,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c02,33.8,1,0,2,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c03,32.5,1,0,1,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p7_c04,32.8,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p8_c01,47.2,2,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c01,26.6,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c02,25.7,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c03,23.6,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c06,24.6,1,1,0,0
+DEN-06,"Siguiendo a cada persona, con el algoritmo de la primera versión",a_p9_c08,22.7,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c02,37.4,1,0,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c03,20.6,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c04,30.7,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c05,21.7,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c06,25.2,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c07,20.5,1,0,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c08,23.6,1,0,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c09,24.1,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c10,28.6,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c11,25.9,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p1_c12,25.1,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c01,36.4,1,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c02,38.2,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c03,37.5,1,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c04,42.3,1,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p2_c05,39.5,1,0,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c01,18.4,0,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p3_c02,18.5,0,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c01,29.7,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p4_c02,31.7,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c01,39.2,0,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p5_c02,52.8,0,0,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c01,43.2,2,1,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p6_c02,56.5,2,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c01,36.2,1,0,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c02,33.8,1,0,2,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c03,32.5,1,0,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p7_c04,32.8,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p8_c01,47.2,2,1,1,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c01,26.6,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c02,25.7,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c03,23.6,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c06,24.6,1,1,0,0
+DEN-06,"Mirando la escena, sin juzgar a quien se ve con menos de 0,70 de confianza",a_p9_c08,22.7,1,1,0,0

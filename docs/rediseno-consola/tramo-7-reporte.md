@@ -1,5 +1,8 @@
 # Tramo 7 — cierre: vista de evidencia
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Fecha: 2026-09-10. Rama: `feature/webconsole-adopcion-front-design`.
 Base: `ee5a834` (tramo 6 aceptado). **Tramo 7 cerrado.** El usuario aceptó
 las dos condiciones de cierre y autorizó el commit. La corrección final da a

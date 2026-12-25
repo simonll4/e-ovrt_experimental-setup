@@ -1,5 +1,7 @@
 # Tramo 5 — Salud del distribuidor y repaso de punta a punta
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Leé antes `01-reglas-codex.md`.
 
 Único tramo que escribe código que **no** está en el árbol de referencia. Acá no

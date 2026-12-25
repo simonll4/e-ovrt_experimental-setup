@@ -1,5 +1,7 @@
 # Webconsole MVP (Spec B, Fase 1) — Implementation Plan
 
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Construir la consola web MVP (`webconsole/`): un BFF FastAPI + SPA React que compone, lanza, monitorea en vivo y explora corridas contra **una instancia local del servicio media-plane** (Spec A Fase 1, ya implementado en `e-ovrt_media-plane` rama `feature/inference-service`).

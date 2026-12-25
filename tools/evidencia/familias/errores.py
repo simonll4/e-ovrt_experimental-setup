@@ -7,14 +7,17 @@ trayectorias ya corregidas por la revisión dirigida; su huella es la `xml_sha25
 
 La identidad por cuadro no se persiste en la generación 2: la pone la plataforma con
 `input.track_persons` (doc 134 §13.2). Acá se reconstruye con
-`eovrt_control.tools.track_detections`, que es el mismo `SimpleIoUTracker` sobre el mismo
-stream en orden (equivalencia verificada en doc 134 §13.4). Cada alerta se coteja con la
+`eovrt_control.tools.track_detections`, con el asociador que declara el pre-registro (BoT-SORT;
+`simple_iou`, el de la primera versión, solo como contraste) sobre el mismo stream en orden
+(equivalencia verificada en doc 134 §13.4 con el de la primera versión). Cada alerta se coteja con la
 reconstrucción: si la caja del sujeto en la alerta no es la del track reconstruido en ese
 cuadro, se cuenta como discrepancia y se informa.
 
-Taxonomía de una falsa alarma por sujeto (doc 137 §3.1). Se decide por mayoría sobre los
-cuadros de su ventana, que va desde la última entrada del sujeto en `candidate` hasta la
-alerta (traza del motor; si falta, la ventana de confirmación del pattern set):
+Taxonomía de una falsa alarma por sujeto (doc 137 §3.1). Se decide por el valor más frecuente
+en los cuadros de su ventana: no exige más de la mitad, y un empate lo gana el que apareció
+primero. Que el track coincida con una persona de la referencia sí exige al menos la mitad de
+los cuadros. La ventana va desde la última entrada del sujeto en `candidate` hasta la alerta
+(traza del motor; si falta, la ventana de confirmación del pattern set):
 
   F-sin-persona   el track no coincide con ninguna persona de la referencia (IoU ≤ 0,1)
   F-parcial       se solapa con una persona de la referencia sin cubrirla (0,1 < IoU < 0,3)

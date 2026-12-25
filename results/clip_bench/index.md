@@ -1,14 +1,24 @@
 # Campañas sobre el banco de clips — tabla comparativa
 
+> **Etapa de desarrollo.** Los resultados finales están en [`results/README.md`](../README.md); los de alertas en video, en
+> [¿qué agrega seguir a cada persona?](../preguntas/que-agrega.md) y [¿funciona en una obra real?](../preguntas/obra-real.md).
+>
+> **Por qué estas cifras no son las finales.** En octubre de 2026 se corrigió la referencia de ocho clips: por escena, 0,789 pasó a
+> 0,841. En noviembre se cambió el algoritmo que sigue a cada persona: por sujeto, 0,930 había bajado a 0,899 con la referencia
+> corregida y quedó en 0,955. Y Grounding DINO base corría con una parte de sus pesos sin cargar: con eso arreglado y la referencia
+> corregida, 0,704 pasó a 0,676. La explicación completa: [qué cambió desde la etapa de desarrollo](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+>
+> Las menciones a «docs/», «doc N», «operacion/N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Banco: **34 clips** del rodaje (Bloque A, 2026-07-25), 35 episodios (CR-01 28 /
 CR-02 7), P1–P9, `manifest.yaml` sha256 `cef5082e…` — **ese sha es el freeze de 34
 que usaron todas las campañas de esta tabla**, recuperable en el commit `f7a27fe6` de
-`e-ovrt_datasets`. El banco **vigente** (✎ 2026-08-09) tiene **47 clips** — 34 del
+`e-ovrt_datasets`. El banco completo de esa etapa (✎ 2026-08-09) tiene **47 clips** — 34 del
 rodaje (Bloque A) + **13** del estrato B (Bloque B), **32 positivos / 15 negativos /
 37 episodios** (CR-01 30 / CR-02 7), manifest `manifest.yaml` sha256 `3f14f50a…`.
 **Las filas del rodaje nunca cambiaron**: tanto las altas del estrato B como la
 revisión ciega del GT del 08-09 (doc `operacion/113` §B) ocurrieron enteramente en el
-Bloque B. El estrato B tiene su propia sección al final. **Denominador citable: 34
+Bloque B. El estrato B tiene su propia sección al final. **Denominador de esa etapa: 34
 episodios evaluables sobre 35** — 1 censurado con causa
 (`clip_too_short_for_t_alert_window`, un CR-01 de P1; enmienda A2): todos los
 recall de esta página son sobre 34 (T1 28/34 = 0,824; G1 33/34 = 0,971 — quien
@@ -111,7 +121,7 @@ adelanto mediano de las "prematuras" de I2 es **221 s**, no medio segundo: la et
 técnica aplica pero el mecanismo es *otra persona fabricando la misma condición
 minutos antes del episodio*, la firma de la evidencia fabricada del doc 103.
 
-## Hallazgos vigentes
+## Hallazgos de la etapa de desarrollo
 
 - **F-81.1 — la histéresis del motor rescata una percepción intermitente.** CR-02
   llega a recall 1,000 con SDR 0,281 (0,160 en P2 puro): la evidencia de chaleco
@@ -159,6 +169,13 @@ minutos antes del episodio*, la firma de la evidencia fabricada del doc 103.
   **fuerte** de E-DIR en imágenes (ratio 0,87) y es donde **colapsa** en video (recall
   0,000, SDR 0,020); CR-01 al revés. Por eso el pre-registro exige las dos fases y
   decide en la segunda.
+  > ✎ **2026-12-25 — precisión.** La parte de CR-02 no se sostiene. En imágenes cada frase se
+  > pidió sola; en video se pidieron juntas, y así la de «sin chaleco» no recibió ninguna caja.
+  > El recall 0,000 dice cómo se armó el pedido, no cómo rinde el modelo en video. El SDR 0,020 y
+  > las falsas alarmas que la tabla por condición le asigna a CR-02 son de CR-01, en clips que
+  > tienen episodios de chaleco. El descarte de E-DIR no cambia: un control posterior, con cada
+  > frase por separado y menos cuadros por segundo, no pasó de 0,15 de precisión, y se exigía 0,5.
+  > Ver [ALR-04](../gen2/ALR-04/README.md). Ninguna cifra de este índice cambia.
 - **F-85.5 — P9 es la única victoria de E-DIR y está donde E-IND es más débil**
   (0,800 vs 0,600, con menos FP). Coherente con la complementariedad de Nivel A
   (18,5%): ubica a E-HYB en el pre-roll, no "en general".
@@ -382,7 +399,7 @@ quedan supersedidas — `metrics.gen2.json` preservado al lado.
 > 37 episodios**). MISMAS detecciones y alertas (determinismo verificado: 11/11 clips
 > sin cambio de GT dieron evals idénticos); se re-corrió solo `evaluate-alerts` +
 > agregación, y los **13 evals quedaron archivados** en `evals/` de cada campaña.
-> Las cifras de abajo son las VIGENTES; las de la gen. 3 original (F1 0,500/0,200
+> Las cifras de abajo son las últimas de esa etapa; las de la gen. 3 original (F1 0,500/0,200
 > sobre 4 evaluables) quedaron supersedidas y viven en el git y en la evidencia de
 > `docs/operacion/datos/110-estrato-b-gen3/`.
 
@@ -518,7 +535,8 @@ de los cuales 0,1027 h son soak citable.
 
 Tres campañas guardan un `.json` **además** de su `metrics.json`. Hasta hoy ninguno
 estaba nombrado en un índice, y un archivo de métricas sin etiqueta al lado del
-principal es una invitación a citar el número equivocado. Qué es cada uno:
+principal es una invitación a citar el número equivocado. Qué es cada uno (el `gen2` de estos nombres
+quiere decir «segunda versión de I1 e I2»; no tiene relación con la campaña final, que está en `results/gen2/`):
 
 | Archivo | Qué es | Estado | Doc |
 |---|---|---|---|

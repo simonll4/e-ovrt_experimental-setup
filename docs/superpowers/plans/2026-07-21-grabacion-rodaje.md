@@ -1,5 +1,8 @@
 # Grabación de rodaje (OAK-D / RTSP) — Implementation Plan
 
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Grabar tomas de rodaje desde la ventana Cámaras de la consola, con cámara RTSP u OAK-D Pro PoE, dejando un master crudo en `e-ovrt_datasets/datasets-videos/raw/` listo para `prepare_clip.sh`.

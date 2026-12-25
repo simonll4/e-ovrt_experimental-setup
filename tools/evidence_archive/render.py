@@ -155,11 +155,10 @@ def render_archive_files(files: Sequence[ArchivedFile], workspace_root: Path) ->
     )
 
 
-def _run_link(run: ResolvedRun) -> str:
+def _run_path(run: ResolvedRun) -> str:
+    """La carpeta de la corrida, como texto: `evidence-runs/` no se publica y un enlace quedaría roto."""
     artifact = _artifact_path(run)
-    if artifact is None:
-        return f"`{run.key.run_id}`"
-    return f"[`{run.key.run_id}`](evidence-runs/{artifact}/)"
+    return f"`{run.key.run_id}`" if artifact is None else f"`evidence-runs/{artifact}/`"
 
 
 def render_inventory_markdown(
@@ -213,6 +212,10 @@ def render_inventory_markdown(
         "",
         f"Generado de forma determinista desde `evidence-runs.yaml` ({generated_date}).",
         "",
+        "Son las corridas de la **etapa de desarrollo**. Los resultados finales del proyecto están en "
+        "[`README.md`](README.md). La carpeta `evidence-runs/` pesa 120 MB y no se publica: acá queda qué "
+        "corridas respaldan cada resultado.",
+        "",
         f"**{len(ordered)} runs únicos**: {by_plane['media-plane']} del media-plane y "
         f"{by_plane['control-plane']} del control-plane. Estados: "
         f"`copied`={by_status['copied']}, `archived_only`={by_status['archived_only']}, "
@@ -262,7 +265,7 @@ def render_inventory_markdown(
             for relation in sorted(run.relations)
         )
         lines.append(
-            f"| {run.key.plane} | {_run_link(run)} | `{run.status}` | {relations} |"
+            f"| {run.key.plane} | {_run_path(run)} | `{run.status}` | {relations} |"
         )
     lines.extend(
         [

@@ -1,5 +1,7 @@
 # Tramo 6 — clasificación A.4 regenerada
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Decisión del usuario del 2026-09-10: conservar sólo los paraguas con evidencia abrible; resultado esperado `talert_integrated_video`, 4 ejecuciones, 3 de evidencia. Las dos listas de `consola.yaml` siguen vacías.
 
 El clasificador descubre recursivamente cada `manifest.effective.yaml` y busca identidades en todo su subárbol JSON/JSONL/YAML. `_ejecuciones_por_slug` permanece intacto; sus conteos no se sustituyen.

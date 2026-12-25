@@ -1,5 +1,8 @@
 # proto-ref-04 — Definiciones y Sistema: Conjuntos de prompts, Catálogos, Plataforma, Cámaras, Clips
 
+> **Es archivo: un análisis del prototipo de la consola, de julio de 2026.** No describe la consola de hoy; eso está en [su README](../../../webconsole/README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Análisis de las cinco pantallas de los grupos **Definiciones** y **Sistema** del prototipo
 (`rediseno-consola-eovrt/prototipo.html`), cruzado contra la API real del BFF verificada en
 vivo sobre `http://localhost:8090` el **2026-07-26**.
@@ -394,7 +397,7 @@ visor manda el alto.
 
 Fuente `GET /api/cameras` → `[{id, name, plugin, config}]`. Hoy: `oak_d_lab`
 (`plugin:"oak_d"`, `config:{url:"169.254.31.137", fps:30}`) y `rtsp_dvr_1`
-(`plugin:"rtsp"`, `config:{url:"rtsp://admin:KBXBIN@169.254.31.140:554/..."}`).
+(`plugin:"rtsp"`, `config:{url:"rtsp://***:***@169.254.31.140:554/..."}`).
 
 | Dato | Cruce |
 |---|---|
@@ -405,7 +408,7 @@ Fuente `GET /api/cameras` → `[{id, name, plugin, config}]`. Hoy: `oak_d_lab`
 
 **Fuga de credenciales — corregir el texto del prototipo.** El formulario promete: "El
 usuario y la clave se guardan ocultos en los manifiestos". `GET /api/cameras` devuelve
-**`rtsp://admin:KBXBIN@…` en claro** (verificado en esta corrida). La función
+**`rtsp://***:***@…` en claro** (verificado en esta corrida). La función
 `redact_rtsp_credentials` existe, pero protege el sidecar de grabación y los `detail` de
 error 422 — **no el listado**. La UI no debe afirmar algo falso: o el BFF redacta en el
 listado (cambio chico, la función ya está), o el `hint` pasa a decir "La contraseña queda
@@ -570,7 +573,7 @@ vivo.
 | 13 | Plataforma | **"Encendida hace 2 h 14 m"** | No hay uptime en ningún endpoint | Reemplazar la celda por **Adaptador** (`model.adapter`) |
 | 14 | Plataforma | **"Memoria de GPU 6 142 MB"** | `runtime` solo trae `half_precision` y `warmup` | Reemplazar por **Dispositivo** + **Precisión** (media/completa) |
 | 15 | Plataforma | "Corridas hoy: 14" | No hay agregado | **DERIVABLE** de `GET /api/runs` por `started_at` del día |
-| 16 | Cámaras | "Usuario y clave se guardan **ocultos**" | `GET /api/cameras` devuelve `rtsp://admin:PASS@…` en claro | Redactar en el BFF con `redact_rtsp_credentials` (ya existe) **o** cambiar el texto: "la contraseña queda en el preset; `cameras/` está fuera del control de versiones" |
+| 16 | Cámaras | "Usuario y clave se guardan **ocultos**" | `GET /api/cameras` devuelve `rtsp://***:***@…` en claro | Redactar en el BFF con `redact_rtsp_credentials` (ya existe) **o** cambiar el texto: "la contraseña queda en el preset; `cameras/` está fuera del control de versiones" |
 | 17 | Cámaras | Chips de clase fijos (`person`/`vehicle`/`backpack`) | No hay catálogo global de clases; salen del conjunto de prompts | Selector de conjunto de prompts en "Qué mostrar"; los chips se generan de sus clases |
 | 18 | Cámaras | "9,8 cuadros/s" en el visor | `PreviewFrameHeader` no trae fps | **DERIVABLE**: media móvil de `Δseq/Δts` |
 | 19 | Cámaras | Mínimo de 30 s por toma | El backend solo tiene `max_duration_s` | Regla de producto del frontend; aviso, no bloqueo (como ya hace el prototipo) |

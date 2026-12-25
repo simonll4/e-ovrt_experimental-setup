@@ -1,5 +1,9 @@
 # Resultados de campañas sobre el banco de clips (Nivel B)
 
+> **Etapa de desarrollo.** Los resultados finales del proyecto están en [`results/README.md`](../README.md). Las menciones a «doc N» o a
+> una ADR sin enlace son del cuaderno interno del equipo, que no se publica. Por qué algunas cifras difieren de las finales:
+> [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+
 Cada **campaña** es una corrida del banco de clips completo con **UNA
 combinación declarada** de modelo × prompt set × pattern set × granularidad ×
 camino. Este directorio existe para que comparar dos combinaciones sea *leer dos
@@ -26,10 +30,10 @@ results/clip_bench/
 
 Las **detecciones** (`detections.jsonl`, ~1 GB por campaña) quedan en `runs/` del
 media-plane, que es su fuente de verdad (DA-03 / ADR-014 híbrido selectivo). Acá se
-referencian por `media_run_id`. Además, el archivo común
-[`../evidence-runs/`](../evidence-runs/README.md) conserva una copia versionable del subconjunto
-textual de cada run citado, con los JSONL comprimidos y sin imágenes, video, previews, presets ni
-secretos. El listado exhaustivo y regenerable está en [`../evidence-runs.md`](../evidence-runs.md).
+referencian por `media_run_id`. Además, `results/evidence-runs/` —que queda en el equipo donde se
+midió y no se publica— conserva una copia del subconjunto textual de cada run citado, con los
+JSONL comprimidos y sin imágenes, video, previews, presets ni secretos. El listado exhaustivo y
+regenerable está en [`../evidence-runs.md`](../evidence-runs.md).
 
 ## Convención de `campaign_id`
 

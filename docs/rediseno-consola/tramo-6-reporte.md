@@ -1,5 +1,7 @@
 # Tramo 6 — cierre: archivar lo que no es evidencia
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+
 Fecha: 2026-09-10. Rama: `feature/webconsole-adopcion-front-design`.
 **Tramo 6 terminado. Tramo 7 no iniciado.**
 

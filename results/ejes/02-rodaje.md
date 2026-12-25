@@ -1,5 +1,9 @@
 # Eje 2 — El día de rodaje
 
+> **Etapa de desarrollo.** Los resultados finales del proyecto están en [`results/README.md`](../README.md). Los códigos
+> como `F-101.8` son del cuaderno interno del equipo, que no se publica. Por qué algunas cifras difieren de las finales:
+> [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+
 **Rodaje: 2026-07-25, Bloque A.** La única jornada de captura propia con actores y
 hardware real. Todo lo que sigue sale de ese día; lo que no, está listado al final
 para que no se confunda.
@@ -15,10 +19,10 @@ anotado a mano en CVAT.
 todas las campañas del banco, recuperable en el commit `f7a27fe6` de
 `e-ovrt_datasets`.
 
-**Denominador citable: 34 episodios evaluables sobre 35** — uno censurado con
+**Denominador de esa etapa: 34 episodios evaluables sobre 35** — uno censurado con
 causa declarada.
 
-> El banco **vigente** tiene 47 clips (34 del rodaje + 13 del estrato B) y 37
+> El banco completo de esa etapa tenía 47 clips (34 del rodaje + 13 del estrato B) y 37
 > episodios, manifest `3f14f50a…`. Pero **las filas del rodaje nunca cambiaron**:
 > tanto las altas del estrato B como la revisión ciega del GT del 08-09 ocurrieron
 > enteramente en el Bloque B.
@@ -39,6 +43,12 @@ Lo que efectivamente corrió ese día, sobre OAK-D PoE, en EBE:
 | YOLOE P1 | 254/615 (71 %) | **5,55** | 116 ms | 232 ms | ✓ |
 | YOLOE P2 | 295/710 (71 %) | 5,98 | 118 ms | 225 ms | ✓ |
 | YOLOE P3 | 152/322 (68 %) | 5,12 | 112 ms | 249 ms | ✓ |
+
+> ✎ **2026-12-25 — precisión.** `fps_eff` divide los cuadros por la duración entera de la corrida, incluido abrir y
+> cerrar la cámara, y por eso queda por debajo del ritmo real. Entre el primer y el último cuadro, estas corridas
+> procesaron 1,67, 2,23 y 2,32 cuadros por segundo con Grounding DINO (P1, P2 y P3) y 8,27, 7,71 y 8,20 con YOLOE. La
+> cuenta se corrigió en noviembre de 2026 y las cifras finales ya se miden entre cuadros
+> ([en vivo](../preguntas/en-vivo.md)). Las demoras de la tabla no cambian.
 
 Dos hechos del día que se citan siempre juntos:
 

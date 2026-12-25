@@ -1,3 +1,5 @@
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 > **SUPERSEDED por `2026-07-03-webconsole-mvp.md` — no refleja lo implementado.** Este plan
 > nombra el paquete `eovrt_console` (el real es `eovrt_webconsole`) y describe `RunBackend`
 > como cliente HTTP síncrono vía `httpx.Client` (lo implementado usa `httpx.AsyncClient`,

@@ -183,7 +183,7 @@ asegurar_modelo() {
 
   if [ "$(estado_contenedor "$MODELO")" = ausente ]; then
     if ! docker image inspect "$(imagen_de "$MODELO")" >/dev/null 2>&1; then
-      fa "falta la imagen $(imagen_de "$MODELO") -> plataforma.sh construir media-plane --con-media (necesita >= $DISCO_BUILD_MEDIA_GB GB libres)"
+      fa "falta la imagen $(imagen_de "$MODELO") -> plataforma.sh construir $MODELO --con-media (necesita >= $DISCO_BUILD_MEDIA_GB GB libres)"
       return 1
     fi
     av "$MODELO no existe: se CREA (sin arrancar) con compose. Hacelo en la preparacion, no el dia de la demo."

@@ -1,3 +1,5 @@
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 > **SUPERSEDED por `2026-07-03-webconsole-mvp.md` — no refleja lo implementado.** Este plan
 > es hermano de `2026-07-01-webconsole-backend.md` (paquete `eovrt_console` vs. el real
 > `eovrt_webconsole`; BFF síncrono vs. el async implementado) y describe pantallas/rutas que

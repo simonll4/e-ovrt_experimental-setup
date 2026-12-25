@@ -1,5 +1,10 @@
 # Bench de imágenes — resultados consolidados
 
+> **Etapa de desarrollo.** Los resultados finales están en [`results/README.md`](../README.md); los de imágenes, en
+> [¿qué detecta un modelo sin entrenar?](../preguntas/que-detecta.md).
+>
+> Las menciones a «docs/», «doc N», «operacion/N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 Índice de los resultados del **material de imágenes**: selección de modelos (Fase S),
 caracterización del banco `bench_v3` y extensibilidad a clases nuevas. El estado por
 persona (Nivel A, el nivel donde se decide entre estrategias de prompts) vive en
@@ -167,8 +172,8 @@ no un artefacto del denominador chico.
 > formulaciones, una por vez, eligiendo en una mitad de CHV y confirmando en la otra: con `reflective vest` (tiny) o
 > `safety vest` (base) el AP@0,5 de `vest` sube entre 0,07 y 0,13 fuera de la selección. Se midió con la consulta
 > de tres frases del núcleo (`person. helmet. vest.`), no con la de cuatro de esta tabla. Una parte de la debilidad
-> de `vest` es de la frase. Las de `person` y `helmet` fueron las mejores de las probadas. Ninguna cifra de esta
-> tabla cambia, y el sistema conserva la frase congelada (las alertas no se midieron con las otras).
+> de `vest` es de la frase. En `person` y `helmet`, ninguna de las alternativas probadas mejoró a la congelada.
+> Ninguna cifra de esta tabla cambia, y el sistema conserva la frase congelada (las alertas no se midieron con las otras).
 
 | Modelo | Estrato | person | helmet | vest | bare_head | recall CR-01 |
 |---|---|---|---|---|---|---|

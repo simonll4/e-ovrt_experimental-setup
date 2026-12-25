@@ -14,7 +14,11 @@ donde quedó.
 
 Diferencia deliberada con la generación 1: la granularidad por sujeto no rastrea post-hoc
 (`track_event_stream` + `tracked.jsonl`) sino con la identidad de la plataforma
-(`input.track_persons: true`, `sources/tracking.py`), que usa el mismo `SimpleIoUTracker`.
+(`input.track_persons: true`, `sources/tracking.py`), con el asociador que declara cada lectura
+(`tracker.type`: BoT-SORT desde la enmienda del 2026-11-23, `simple_iou` como contraste).
+
+Con `--solo`, el estado se calcula sobre los clips pedidos: puede decir `completo` con una parte del
+banco. Es para el piloto; después se borra la carpeta y se corre entera (doc 134 §13.3).
 """
 from __future__ import annotations
 

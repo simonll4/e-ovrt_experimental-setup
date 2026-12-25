@@ -1,5 +1,8 @@
 # E-OVRT Web Console — Diseño (Spec B)
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 - **Fecha:** 2026-07-01 (reescrito tras el pivote a servicio) · **Revisión:** 2026-07-03
   (alineada contra el servicio Fase 1 **ya implementado**: telemetría real, fallback WS,
   proxy obligatorio sin CORS, `frozen` como convención del BFF, clave `config.dataset`)

@@ -1,5 +1,8 @@
 # Spec 44 C — Webconsole frontend: vistas de experimento (React)
 
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 > **EJECUTADO el 2026-07-11.** Las 5 tareas + 1 fix completas (webconsole/frontend **39→55 passed**,
 > `tsc --noEmit` limpio; revisión final **LISTO PARA MERGE**, sin Critical/Important). Resultados:
 > `docs/operacion/53` §9 (repo `docs`). Vistas de experimento (lista, disparo orquestado, alertas,

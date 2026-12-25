@@ -1,5 +1,9 @@
 # Cierre de implementación — tramos 0 a 5
 
+> **Es archivo: una nota de trabajo del rediseño de la consola, de septiembre de 2026.** No describe la consola de hoy; eso está en [su README](../../webconsole/README.md).
+> Las capturas que cita no se publican.
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 ## Cierre vigente del punch-list — 2026-09-10
 
 P-2, P-1, P-3 y P-5 cerrados. Las **dos ampliaciones de P-4 fueron aprobadas

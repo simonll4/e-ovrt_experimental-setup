@@ -1,11 +1,25 @@
-# Videos de la defensa (V1/V2/V3/V-G1)
+# Videos que ilustran una corrida (etapa de desarrollo)
 
-Material visual para la defensa oral, definido en `docs/nucleo/09` §6.2 y con el
-alcance resuelto en `docs/operacion/90` **D-90.7** (2026-08-05, por delegación):
-**V1–V3 = una persona, granularidad de escena, sin identidad** (ilustran la
-combinación núcleo T1) y **V-G1 = multitud con color por `track_id`** (ilustra G1,
-el mejor resultado del banco). Principio doc 81 §1: cada video ilustra una
-combinación MEDIDA — los insumos son artefactos reales de las campañas.
+Los programas que dibujan, sobre un clip del banco, lo que vio el detector y lo que decidió la regla. Cada video ilustra una
+combinación **medida**: los insumos son las salidas reales de una corrida, no una recreación.
+
+> **Es de la etapa de desarrollo (agosto y septiembre de 2026).** Las cifras de esta página son anteriores a la campaña final; las
+> vigentes están en los [resultados finales](../results/README.md). T1 y G1 son dos corridas de esa etapa: las mismas
+> detecciones, leídas por escena y por sujeto ([índice](../results/clip_bench/index.md)). Por qué difieren de las finales:
+> [qué cambió](../results/README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+>
+> Las menciones a «docs/operacion», «doc N», «operacion/N» o a códigos como F-89.1 sin enlace son del cuaderno interno del equipo,
+> que no se publica. No hacen falta para entender esta página.
+
+**Los videos no están en git**, porque muestran personas. Tampoco alcanza con clonar para regenerarlos: hacen falta los clips y las
+corridas originales, y `armar_videos.py` tiene escritas las rutas del equipo donde se hicieron. Queda publicado para que se vea cómo
+se armaron.
+
+La carpeta tiene además `sesiones/`, donde la consola guarda cada sesión de [la demo con cámara](../infra/demo/README.md). Tampoco se
+versiona.
+
+**V1 a V3** muestran a una persona, con la lectura por escena. **V-G1** muestra a varias, con un color por persona, con la lectura
+por sujeto.
 
 | Video | Clip | Combinación ilustrada | Mensaje |
 |---|---|---|---|
@@ -23,7 +37,7 @@ python3 armar_videos.py                # V1, V3, VG1, VG1e (sin GPU: replay + re
 python3 overlay_render.py --selfcheck  # verifica la lógica de timeline
 
 # montaje lado a lado (reusa los replays que dejó armar_videos.py en trabajo/)
-MP=/home/simonll4/projects/e-ovrt_media-plane
+MP=../../e-ovrt_media-plane
 $MP/.venv/bin/python montaje_lado_a_lado.py --clip a_p7_c01 \
   --video ../../e-ovrt_datasets/datasets-videos/clips/a_p7_c01.mp4 \
   --izq-detections $MP/runs/run_20260803_221102_dbe_grounding_dino_b3e9db/detections.jsonl \
@@ -94,8 +108,8 @@ detecciones de la clase nueva ANTES de renderizar. Un conteo de detecciones
 
 ## Estado
 
-- **Listos y verificados frame a frame (4):** `V1`, `V3`, `VG1` + `VG1e`, y el
+- **Listos y verificados cuadro a cuadro (4):** `V1`, `V3`, `VG1` + `VG1e`, y el
   montaje `VG1_lado_a_lado`.
-- **Pendiente (1):** `V2`, con el requisito de auditoría de arriba y la clase por
-  decidir.
-- El usuario descartó recortes de duración y subtítulos/narración (2026-08-05).
+- **No se hizo (1):** `V2`. Lo que pasa al sumar una clase nueva se midió después, en imágenes: pruebas
+  [EXT-01](../results/gen2/EXT-01/README.md) y [EXT-02](../results/gen2/EXT-02/README.md).
+- Se descartaron los recortes de duración y los subtítulos o la narración (2026-08-05).

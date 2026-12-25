@@ -1,5 +1,7 @@
 # Consola web: visibilidad read-only de runs two-node (Fase 2 EBE)
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 **Fecha:** 2026-07-06
 **Repos afectados:** `e-ovrt_media-plane` (fixes de finalización/listado) + `e-ovrt_experimental-setup/webconsole` (badge de topología)
 **Contexto previo:** [[project_webconsole]], [[project_ebe_docker_decision]], [[project_fase2_twonode_done]]

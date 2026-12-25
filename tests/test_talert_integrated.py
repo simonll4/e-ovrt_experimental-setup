@@ -11,6 +11,10 @@ from tools.talert_campaign.integrated import _camera_result, materialize_video_m
 from tools.talert_campaign.model import GateViolation
 
 
+@pytest.mark.skipif(
+    not (Path(__file__).resolve().parents[1] / "results" / "evidence-runs" / "resolved-runs.json").is_file(),
+    reason="necesita las corridas de la etapa de desarrollo (results/evidence-runs/), que no se publican",
+)
 def test_materialized_video_manifest_is_portable_and_contract_valid(tmp_path: Path) -> None:
     repo = Path(__file__).resolve().parents[1]
     config = CampaignConfig.load(

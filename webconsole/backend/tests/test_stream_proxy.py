@@ -1,6 +1,8 @@
 import dataclasses
 
+import pytest
 from fastapi.testclient import TestClient
+from starlette.websockets import WebSocketDisconnect
 
 from eovrt_webconsole.app import create_app
 from eovrt_webconsole.routers.stream import _CoalescingBuffer, _safe_close_code
@@ -108,6 +110,14 @@ def test_ws_run_desconocido_cierra_4404(live_client):
     # el cierre llegó sin eventos: el fake cerró 4404 y el proxy lo reenvió
 
 
+def _leer_hasta_el_cierre(ws) -> None:
+    """Lo que manda el fake después del cuadro: su estado y el cierre. Salir antes del `with` cancela el proxy a mitad de
+    camino, y a veces TestClient levanta esa cancelación como si fuera una falla de la prueba."""
+    assert ws.receive_json()["type"] == "state"
+    with pytest.raises(WebSocketDisconnect):
+        ws.receive_json()
+
+
 def test_ws_preview_reenvia_binario(live_client):
     import json
     import struct
@@ -118,6 +128,7 @@ def test_ws_preview_reenvia_binario(live_client):
         header = json.loads(msg[4 : 4 + hlen].decode("utf-8"))
         assert header["seq"] == 1
         assert msg[4 + hlen :] == b"\xff\xd8fake"
+        _leer_hasta_el_cierre(ws)
 
 
 def test_ws_preview_va_al_motor_activo_y_no_a_la_url_configurada(live_client):
@@ -134,6 +145,7 @@ def test_ws_preview_va_al_motor_activo_y_no_a_la_url_configurada(live_client):
         msg = ws.receive_bytes()
         hlen = struct.unpack(">I", msg[:4])[0]
         assert json.loads(msg[4 : 4 + hlen].decode("utf-8"))["seq"] == 1
+        _leer_hasta_el_cierre(ws)
 
 
 def test_ws_stream_de_corrida_va_al_motor_activo(live_client, fake_state):

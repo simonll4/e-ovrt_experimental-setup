@@ -1,5 +1,9 @@
 # Eje 3 — Modelo: zero-shot y fine-tuning
 
+> **Etapa de desarrollo.** Los resultados finales del proyecto están en [`results/README.md`](../README.md). Las menciones a
+> «docs/», «doc N» u «operacion/N» son del cuaderno interno del equipo, que no se publica. Por qué algunas cifras difieren de las
+> finales: [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo).
+
 ---
 
 ## La afirmación central, y hay que decirla primero
@@ -60,6 +64,11 @@ Percepción sobre `bench_v3` (AP50 por clase, IoU 0,5):
 | **T1** — linear probe | 0,4171 | 0,6932 | 0,6004 | 0,3292 | 0,0455 |
 | **T2** — full fine-tuning | 0,2374 | 0,3943 | 0,3734 | 0,0909 | **0,0909** |
 
+✎ 2026-12-25. El punto de partida es YOLOE-26s medido en agosto por el mismo camino que los modelos entrenados: mAP50 0,419, persona 0,784, casco
+0,629 y chaleco 0,264. Las caídas se calculan contra esa medición. La prueba final [IMG-05](../gen2/IMG-05/README.md) lo midió por
+otro camino, el de la plataforma: 0,426, persona 0,721, casco 0,654 y chaleco 0,328. No se aisló por qué difieren por clase. Para citar
+el modelo sin entrenar, vale IMG-05.
+
 Recall CR-01 (persona sin casco), por fuente:
 
 | Brazo | `bench_obra` | `shel5k` | Agregado |
@@ -96,6 +105,10 @@ de entrenamiento contra 10,35 M de parámetros. Con eso, la curva
 capacidad/retención queda **completa con tres puntos** y ése es el valor declarado
 de la jornada.
 
+> ✎ 2026-12-25 — «estructural» es una lectura, no algo probado: el volumen de datos no se varió. Lo medido es que más
+> parámetros entrenables, con los mismos datos, no dieron más de la clase objetivo: T2 encuentra a 29 de las 5.308
+> personas sin casco y T1, a 1.109.
+
 **No hay más brazos contra `bench_v3`** sin una pre-registración nueva (acta
 `128` §5).
 
@@ -106,6 +119,10 @@ de la jornada.
 **No hay una métrica única.** **T1 gana por recall CR-01** (0,2089 vs 0,0055) y
 **T2 gana por AP de `bare_head`** (0,0909 vs 0,0455). Presentar «el fine-tuning
 mejoró» o «empeoró» sin decir en qué métrica es falso en las dos direcciones.
+
+> ✎ 2026-12-25 — el AP de T2 no quiere decir que detecte más: 0,0909 es el valor mínimo del AP de 11 puntos cuando la caja
+> de mayor puntaje es correcta. T1 encuentra a muchas más personas, también en `shel5k` (1.099 de 5.248), la fuente que no
+> comparte con el ajuste.
 
 **La ganancia de `bare_head` de T2 es sólo en `shel5k`.** En `bench_obra` —el
 material de obra— el recall CR-01 de T2 es **0,0000**.

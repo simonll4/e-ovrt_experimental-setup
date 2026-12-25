@@ -1,5 +1,7 @@
 # Evaluación BENCH + compare-runs en la consola — Diseño (Fase 2 / feature C)
 
+> **Es archivo: un diseño de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+
 - **Fecha:** 2026-07-04 · **Revisión:** 2026-07-04 (corregido tras auditoría adversarial contra el código real)
 - **Estado:** aprobado para escribir plan de implementación
 - **Repos:** `e-ovrt_media-plane` (servicio: evaluación) + `e-ovrt_experimental-setup/webconsole/` (BFF + SPA). Feature cross-repo, un solo spec/plan.

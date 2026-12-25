@@ -1,5 +1,8 @@
 # Spec 44 A2 — Consolidación de artefactos (ADR-014) + generador de reporte (Tabla D.6)
 
+> **Es archivo: un plan de julio de 2026.** No cuenta cómo funciona hoy; eso está en [la documentación](../../../README.md).
+> Las menciones a «docs/operacion», «doc N» o a una ADR sin enlace son del cuaderno interno del equipo, que no se publica.
+
 > **EJECUTADO el 2026-07-11.** Las 5 tareas completas (webconsole/backend **204 passed**, ruff
 > limpio; revisión final **LISTO PARA MERGE**, sin Critical/Important). Resultados y deuda:
 > `docs/operacion/53-experimental-setup-runner-y-reporte.md` (repo `docs`). Invariante ADR-014

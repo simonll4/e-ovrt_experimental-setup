@@ -1,5 +1,7 @@
 # Referencia del prototipo — 01: armazón y componentes compartidos
 
+> **Es archivo: un análisis del prototipo de la consola, de julio de 2026.** No describe la consola de hoy; eso está en [su README](../../../webconsole/README.md).
+
 Extracción del **lenguaje de componentes transversal** del prototipo
 `rediseno-consola-eovrt/prototipo.html` (134 KB, autónomo, ~182 clases CSS).
 Este documento cubre el **armazón** (barra lateral, barra superior, encabezado de
