@@ -153,4 +153,5 @@ export const CAUSA_FALSA_ALARMA: Record<string, { nombre: string; que: string }>
 /** Qué fue una alerta de un clip, como lo cuenta el evaluador. */
 export const TIPO_DE_ALERTA: Record<string, string> = {
   acierto: 'Acierto', falsa_alarma: 'Falsa alarma', re_alerta: 'Re-alerta (no cuenta como falsa alarma)',
+  falta_corta: 'Durante una falta demasiado corta (se cuenta aparte)',
 }

@@ -165,6 +165,12 @@ def test_la_tabla_empareja_con_la_ventana_del_evaluador_y_no_marca_de_mas_una_re
                      "re": ("no_penalizada", False), "tarde": ("de_mas", False)}
 
 
+def test_una_alerta_durante_una_falta_demasiado_corta_no_se_llama_re_alerta():
+    corta = {"fps_nominal": 30, "episodes": [], "sub_threshold_events": [{"condition_id": "CR-01", "start_ms": 3300, "end_ms": 6400}]}
+    r = armar_resultado(corta, [{"alert_id": "a", "condition_id": "CR-01", "timestamp_ms": 4000.0}], {"unexpected_alerts": []}, [])
+    assert [a["tipo"] for a in r["alertas"]] == ["falta_corta"]
+
+
 def test_en_nativo_o_sin_el_perfil_operativo_no_corre(tmp_path, monkeypatch):
     _, correr, _ = _correr(tmp_path, monkeypatch, compose=False)
     with pytest.raises(ClipNoListo) as exc:

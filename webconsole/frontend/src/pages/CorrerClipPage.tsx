@@ -87,6 +87,8 @@ function Resultado({ c }: { c: CorridaClip }) {
                     ? <>desde el segundo {segundos(a.episodio.desde_ms)}</>
                     : a.tipo === 'no_penalizada'
                       ? <Badge tone="neutral">re-alerta, no es falsa alarma</Badge>
+                      : a.tipo === 'falta_corta'
+                      ? <Badge tone="neutral">durante una falta demasiado corta, se cuenta aparte</Badge>
                       : <Badge tone="warn">de más</Badge>}</td>
                   <td className="eo-num">{a.demora_ms != null ? `${segundos(a.demora_ms)} s` : '—'}</td>
                   <td className="eo-num">{a.broker?.demora_ms != null ? `${Math.round(a.broker.demora_ms)} ms` : '—'}</td>

@@ -68,6 +68,16 @@ describe('El run de un clip', () => {
     expect(screen.getByText('EPP visto de a ratos.', { exact: false })).toBeTruthy()
   })
 
+  it('una alerta durante una falta demasiado corta no se llama re-alerta', async () => {
+    const corta: ClipDePrueba = { ...CLIP, conteos: { ...CLIP.conteos!, falsas_alarmas: 0, faltas_cortas: 1 },
+      alertas: [{ ...CLIP.alertas[0], tipo: 'falta_corta', causa: null, motivo: null }] }
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify(corta))))
+    abrir('/resultados/ALR-08/clips/v01_c01')
+    expect(await screen.findByText('1 durante una falta demasiado corta')).toBeTruthy()
+    expect(screen.getByText(/lo correcto era no alertar/)).toBeTruthy()
+    expect(screen.queryByText(/^Re-alerta/)).toBeNull()
+  })
+
   it('cada marca de la línea de tiempo se elige con el teclado', async () => {
     abrir('/resultados/ALR-08/clips/v01_c01')
     const marca = await screen.findByRole('button', { name: /Falsa alarma de CR-02 a los 7,3 s/ })

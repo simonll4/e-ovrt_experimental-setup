@@ -14,7 +14,7 @@ type Seleccion = { tipo: 'alerta'; alerta: AlertaDeClip } | { tipo: 'episodio'; 
 const PRINCIPAL = '__principal__'
 const seg = (ms: number | null | undefined) =>
   ms == null ? '—' : `${(ms / 1000).toLocaleString('es-AR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} s`
-const TONO_ALERTA = { acierto: 'ok', falsa_alarma: 'error', re_alerta: 'neutral' } as const
+const TONO_ALERTA = { acierto: 'ok', falsa_alarma: 'error', re_alerta: 'neutral', falta_corta: 'neutral' } as const
 const ESTADO_EPISODIO = { acierto: 'Con alerta', perdido: 'Perdido: sin alerta a tiempo', censurado: 'No evaluable: el clip termina antes' }
 
 /** La selección inicial: la alerta que pide la dirección; si no, la primera falsa alarma, la primera alerta o el
@@ -130,6 +130,9 @@ function Clave({ k, conEpisodios }: { k: ClipDePrueba['conteos']; conEpisodios: 
         <span className="eo-clip-clave__item eo-clip-clave__item--punto-acierto">acierto</span>
         <span className="eo-clip-clave__item eo-clip-clave__item--punto-falsa">{n(k?.falsas_alarmas, 'falsa alarma', 'falsas alarmas')}</span>
         <span className="eo-clip-clave__item eo-clip-clave__item--punto-re">{n(k?.re_alertas, 're-alerta', 're-alertas')}</span>
+        {(k?.faltas_cortas ?? 0) > 0 && (
+          <span className="eo-clip-clave__item eo-clip-clave__item--punto-re">{k?.faltas_cortas} durante una falta demasiado corta</span>
+        )}
       </div>
     </div>
   )
@@ -184,6 +187,9 @@ function LoQueSeVe({ d, sel, lectura, alVideo }: { d: ClipDePrueba; sel: Selecci
             {sel.alerta.tipo === 'falsa_alarma' && !sel.alerta.causa && (
               <p>No cae en la ventana de ningún episodio de la referencia.</p>
             )}
+            {sel.alerta.tipo === 'falta_corta' && (
+              <p>La referencia marca una falta en ese momento, pero más corta que el tiempo que pide la regla: lo correcto era no alertar. No cuenta como falsa alarma ni como acierto.</p>
+            )}
             {sel.alerta.primera_evidencia_ms != null && (
               <p className="eo-note">Primera evidencia a los {seg(sel.alerta.primera_evidencia_ms)}; la regla la confirmó a los {seg(sel.alerta.ms)}.</p>
             )}
@@ -205,7 +211,7 @@ function LoQueSeVe({ d, sel, lectura, alVideo }: { d: ClipDePrueba; sel: Selecci
             <p className="eo-clip-sel__titular">
               <NombreCodigo codigo={sel.episodio.condicion} /> en la referencia, de <b>{seg(sel.episodio.desde_ms)}</b> a <b>{seg(sel.episodio.hasta_ms)}</b>
             </p>
-            <p>La regla tenía que alertar entre los {seg(sel.episodio.ventana_ms[0])} y los {seg(sel.episodio.ventana_ms[1])}: el cuadro es el del comienzo de esa ventana.</p>
+            <p>Para contar como acierto, la alerta tenía que salir entre los {seg(sel.episodio.ventana_ms[0])} y los {seg(sel.episodio.ventana_ms[1])}, con la tolerancia incluida: el cuadro es el del comienzo de esa ventana.</p>
           </>
         )}
         {d.video && alVideo && <Button className="eo-clip-sel__video" onClick={alVideo}><IconPlay /> Ver en el video</Button>}

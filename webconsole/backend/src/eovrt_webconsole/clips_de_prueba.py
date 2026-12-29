@@ -15,7 +15,7 @@ Junta lo que ya existe, sin calcular cifras nuevas:
 Lo que no está en el equipo se dice (`faltan`), no se inventa. Los conteos son los del evaluador; la clase de cada
 alerta sale de sus listas (`unexpected_alerts`, `missed_alerts`, `censored_episodes`) y de su ventana
 (`effective_matching_windows`): acertó el primer episodio que cae en [inicio + persistencia, inicio + t_alert_max],
-igual que en «Correr un clip».
+más la tolerancia que declara la referencia en cada extremo, igual que en «Correr un clip».
 """
 from __future__ import annotations
 
@@ -75,6 +75,14 @@ def _jsonl(ruta: Path) -> list[dict]:
         if isinstance(dato, dict):
             salida.append(dato)
     return salida
+
+
+def en_falta_corta(referencia: dict | None, condicion: Any, ms: Any) -> bool:
+    """Si la alerta sale durante una falta anotada que no llega al tiempo mínimo. Como el evaluador (control-plane
+    `temporal.py`): misma condición, entre el inicio y el fin anotados, sin tolerancia. No es falsa alarma ni acierto."""
+    return isinstance(ms, (int, float)) and any(
+        s.get("condition_id") == condicion and s["start_ms"] <= ms <= s["end_ms"]
+        for s in (referencia or {}).get("sub_threshold_events") or [])
 
 
 def tolerancia_de_bordes(referencia: dict | None) -> float:
@@ -220,9 +228,11 @@ class ClipsDePrueba:
                 if aid in inesperadas:
                     tipo = "falsa_alarma"
                 else:
-                    # La primera alerta dentro de la ventana de un episodio lo acierta; las demás que no son
-                    # falsas alarmas son re-alertas (o quedaron bajo umbral): el evaluador no las penaliza.
-                    tipo = "re_alerta"
+                    # La primera alerta dentro de la ventana de un episodio lo acierta; las demás que no son falsas
+                    # alarmas repiten un episodio o salieron durante una falta demasiado corta para avisar.
+                    en_ventana = any(e["condicion"] == cond and isinstance(ms, (int, float))
+                                     and e["ventana_ms"][0] <= ms <= e["ventana_ms"][1] for e in episodios)
+                    tipo = "falta_corta" if not en_ventana and en_falta_corta(ref, cond, ms) else "re_alerta"
                     for e in episodios:
                         lo, hi = e["ventana_ms"]
                         if (e["id"] not in creditados and e["condicion"] == cond and e["estado"] != "censurado"
@@ -280,7 +290,8 @@ class ClipsDePrueba:
             "conteos": None if evaluacion is None else {
                 "episodios": ev.get("expected_alerts_count"), "aciertos": ev.get("matched_alerts_count"),
                 "perdidos": ev.get("missed_alerts_count"), "falsas_alarmas": ev.get("unexpected_alerts_count"),
-                "re_alertas": ev.get("re_alerts_count"), "censurados": ev.get("censored_episodes_count"),
+                "re_alertas": ev.get("re_alerts_count"), "faltas_cortas": ev.get("sub_threshold_count"),
+                "censurados": ev.get("censored_episodes_count"),
             },
             "episodios": episodios,
             "alertas": alertas,

@@ -36,7 +36,8 @@
 .eo-clip-linea__alerta { stroke: var(--s1); stroke-width: 2.5; cursor: pointer; }
 .eo-clip-linea__alerta--acierto { fill: var(--ok); }
 .eo-clip-linea__alerta--falsa_alarma { fill: var(--er); }
-.eo-clip-linea__alerta--re_alerta { fill: var(--nt); }
+.eo-clip-linea__alerta--re_alerta,
+.eo-clip-linea__alerta--falta_corta { fill: var(--nt); }
 .eo-clip-linea__halo { fill: none; stroke: var(--ac); stroke-width: 2.5; pointer-events: none; }
 .eo-clip-linea__ahora { pointer-events: none; }
 .eo-clip-linea__ahora line { stroke: var(--ac); stroke-width: 1.5; stroke-dasharray: 4 3; }

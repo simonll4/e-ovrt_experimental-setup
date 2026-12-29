@@ -23,7 +23,7 @@ from typing import Any, Callable
 
 import httpx
 
-from eovrt_webconsole.clips_de_prueba import tolerancia_de_bordes
+from eovrt_webconsole.clips_de_prueba import en_falta_corta, tolerancia_de_bordes
 from eovrt_webconsole.demo import config as demo_config
 from eovrt_webconsole.demo.testigo import TestigoError, TestigoMqtt, ping_broker
 from eovrt_webconsole.experiment.manifest import ExperimentManifest
@@ -89,9 +89,9 @@ def armar_resultado(referencia: dict, alertas: list[dict], evaluacion: dict | No
     Las cifras de conteo son las del evaluador oficial (`temporal_evaluation.json`). El emparejamiento de cada
     alerta con su episodio es solo para mostrarlas juntas, pero con la ventana del evaluador: la misma
     condición, confirmada entre el comienzo del episodio más la persistencia mínima y el comienzo más
-    `t_alert_max` (control-plane, `temporal.py`). Las que el evaluador lista en `unexpected_alerts` son las de
-    más; una alerta que no se empareja y no está en esa lista es una re-alerta o quedó bajo umbral, que el
-    evaluador no cuenta como falsa alarma (ADR-011). La demora es desde que empieza el episodio.
+    `t_alert_max`, más la tolerancia de la referencia (control-plane, `temporal.py`). Las que el evaluador lista en `unexpected_alerts` son las de
+    más; una alerta que no se empareja y no está en esa lista repite un episodio (re-alerta) o salió durante una
+    falta demasiado corta para avisar: el evaluador no las cuenta como falsa alarma (ADR-011). La demora es desde que empieza el episodio.
     """
     fps = float(referencia.get("fps_nominal") or 30)
     episodios = [e for e in referencia.get("episodes") or [] if isinstance(e, dict)]
@@ -122,7 +122,9 @@ def armar_resultado(referencia: dict, alertas: list[dict], evaluacion: dict | No
         elif not isinstance(evaluacion, dict) or "unexpected_alerts" not in evaluacion or a.get("alert_id") in inesperadas:
             tipo = "de_mas"
         else:
-            tipo = "no_penalizada"
+            en_ventana = any(e.get("condition_id") == condicion and confirmada is not None
+                             and e.get("start_ms", 0) + minimo <= confirmada <= e.get("start_ms", 0) + maximo for e in episodios)
+            tipo = "falta_corta" if not en_ventana and en_falta_corta(referencia, condicion, confirmada) else "no_penalizada"
         mensaje = por_alerta.get(a.get("alert_id"))
         payload = (mensaje or {}).get("payload") or {}
         emitida = payload.get("confirmed_wall_ms")

@@ -1141,7 +1141,7 @@ export interface EpisodioDeClip {
 export interface AlertaDeClip {
   alert_id: string
   condicion: string
-  tipo: 'acierto' | 'falsa_alarma' | 're_alerta'
+  tipo: 'acierto' | 'falsa_alarma' | 're_alerta' | 'falta_corta'
   cuadro: number | null
   ms: number | null
   motivo: string | null
@@ -1160,7 +1160,7 @@ export interface ClipDePrueba {
   fps: number
   duracion_ms: number | null
   conteos: { episodios: number | null; aciertos: number | null; perdidos: number | null; falsas_alarmas: number | null
-    re_alertas: number | null; censurados: number | null } | null
+    re_alertas: number | null; faltas_cortas?: number | null; censurados: number | null } | null
   episodios: EpisodioDeClip[]
   alertas: AlertaDeClip[]
   alertas_completas: boolean
@@ -1341,9 +1341,9 @@ export interface PasoClip {
 export interface AlertaClip {
   alert_id: string
   condicion: string
-  /** Como la cuenta el evaluador: acierto, de más (`unexpected_alerts`) o re-alerta / bajo umbral, que no es
-   *  falsa alarma (ADR-011). */
-  tipo?: 'acierto' | 'de_mas' | 'no_penalizada'
+  /** Como la cuenta el evaluador: acierto, de más (`unexpected_alerts`), re-alerta, o durante una falta demasiado
+   *  corta para avisar. Las dos últimas no son falsas alarmas (ADR-011). */
+  tipo?: 'acierto' | 'de_mas' | 'no_penalizada' | 'falta_corta'
   confirmada_ms: number | null
   primera_evidencia_ms: number | null
   episodio: { condicion: string; desde_ms: number; hasta_ms: number | null } | null

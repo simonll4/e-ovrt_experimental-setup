@@ -67,6 +67,17 @@ def ws(tmp_path: Path) -> Path:
     return repo
 
 
+def test_una_alerta_durante_una_falta_demasiado_corta_no_se_muestra_como_re_alerta(ws: Path):
+    """ALR-03, `a_p3_c01`: el clip no tiene episodios y la alerta cae en una falta de 3,1 s. No repite nada."""
+    ref = ws.parent / "e-ovrt_datasets/datasets/processed/clip_bench/gt/a_p1_c01.json"
+    datos = json.loads(ref.read_text())
+    _escribir(ref, datos | {"episodes": [], "sub_threshold_events": [
+        {"condition_id": "CR-01", "start_ms": 460, "end_ms": 600}, {"condition_id": "CR-02", "start_ms": 0, "end_ms": 1000}]})
+    tipos = {a["alert_id"]: a["tipo"] for a in ClipsDePrueba(ws).clip("ALR-01", "a_p1_c01")["alertas"]}
+    # Los bordes entran, sin tolerancia, y la condición tiene que ser la misma.
+    assert tipos == {"acierto-1": "falta_corta", "re-1": "re_alerta", FA: "falsa_alarma"}
+
+
 def test_cada_alerta_y_cada_episodio_como_los_cuenta_el_evaluador(ws: Path):
     d = ClipsDePrueba(ws).clip("ALR-01", "a_p1_c01")
     tipos = {a["alert_id"]: a["tipo"] for a in d["alertas"]}
