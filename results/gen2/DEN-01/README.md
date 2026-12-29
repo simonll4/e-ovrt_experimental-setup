@@ -16,6 +16,8 @@
 |---|---|---|---|---|---|---|---|
 | Mirando la escena | 25 de 33 | 9 | 0 | 3 | 0,735 | 0,758 | **0,746** |
 
+Los cuadros se saltean con un paso fijo, siempre los mismos. No es igual que perderlos porque el modelo no da abasto: en vivo se tira el más viejo y los huecos salen desparejos. En un control posterior, fuera de las 55 pruebas, se eligieron con los huecos reales de las tomas que descartaron, en la misma cantidad: el F1 medio cambió dos centésimas o menos. Con la cámara de la demostración casi no hay descarte ([RT-04](../../gen2/RT-04/README.md)).
+
 ## Cómo se hizo
 
 |  |  |

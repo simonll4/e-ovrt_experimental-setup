@@ -49,7 +49,7 @@ Aparte se probó si convenía **entrenar** uno de los modelos con fotos de obra.
 | **AP50 y mAP50** | Qué tan bien encuentra el modelo un tipo de objeto en imágenes, de 0 a 1. Un acierto pide que la caja del modelo y la anotada se superpongan en la mitad o más (IoU de 0,5). El total promedia las fuentes de imágenes según cuántos objetos anotados tiene cada una. El mAP50 es el promedio de los cuatro tipos (persona, casco, chaleco y cabeza descubierta). |
 | **p50 y p95** | La mitad de los casos, o 95 de cada 100, tardaron eso o menos. |
 | **fps** | Cuadros por segundo. |
-| **G2A** | La latencia por cuadro, desde que el detector toma el cuadro hasta que termina de analizarlo. No cuenta lo que el cuadro tarda en llegar desde la cámara. |
+| **G2A** | La latencia por cuadro, desde que la plataforma lo lee hasta que el detector termina de analizarlo, con la espera en la cola incluida. No cuenta lo que el cuadro tarda en llegar desde la cámara ni la regla, que decide sobre varios segundos. |
 | **CR-01 y CR-02** | Las dos condiciones que se evalúan: persona sin casco (la alerta se confirma a los 4 segundos) y persona sin chaleco de alta visibilidad (a los 7). |
 | **Perfil operativo** | El modelo que la plataforma usa por defecto, Grounding DINO tiny, elegido con un criterio escrito antes de medir. Los otros tres (Grounding DINO base, YOLOE-26s y YOLOE-26x) se midieron para comparar. |
 | **Repetición / medición nueva** | Repetición: ya se sabía qué tenía que dar, y la prueba comprobó que en el equipo final da lo mismo, campo por campo (la evidencia la llama «idéntica»). Medición nueva: no había una medición igual con que compararla («otra combinación»). |
@@ -162,7 +162,7 @@ Las otras 52 se hicieron como estaban escritas. A estas tres les faltó una part
 
 | Prueba | Qué faltó | Por qué |
 |---|---|---|
-| [RT-03](gen2/RT-03/README.md) | La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. | En ese equipo la red virtual limita a la cámara a unos 200 megabits por segundo. Se habría medido la red, no el sistema. |
+| [RT-03](gen2/RT-03/README.md) | La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. | En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema. |
 | [RT-05](gen2/RT-05/README.md) | Son 19 tomas de las 24 previstas. De las 8 combinaciones de modelo y cámara, 5 tienen las 3 tomas; Grounding DINO base a 15 cuadros por segundo y YOLOE-26x en las dos velocidades quedaron con una o dos. | Faltaba tiempo, y el equipo recortó donde daba el resultado por decidido. Es un recorte hecho mirando resultados: por eso esas tres combinaciones no se leen como un resultado propio. El cierre firmado menciona solo lo segundo; lo del tiempo consta en las notas de ese día. |
 | [RT-09](gen2/RT-09/README.md) | La otra frase para el chaleco («reflective vest») con la remera negra. | La falla con la remera negra ya estaba documentada, y esa frase había dado peor con la blanca. Con la negra no se midió en vivo. |
 

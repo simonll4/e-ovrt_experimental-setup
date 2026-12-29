@@ -298,6 +298,10 @@ Las seis campañas del banco corrieron todas a 30 fps de evidencia; el camino li
 entrega 1,16–4,42 fps (docs 71/73). Estas seis miden qué sobrevive a esa restricción.
 Variable única contra T1/G1: el `stride`.
 
+> ✎ **2026-12-29 — precisión.** «1,16–4,42 fps» divide los cuadros por la corrida entera, incluido abrir y cerrar la cámara, y queda por
+> debajo del ritmo real ([la cuenta corregida](../realtime/index.md)). Las densidades valen como «uno de cada 7, 15 o 26
+> cuadros», no como el techo o el peor caso del vivo. Los F1 no cambian.
+
 | # | `campaign_id` | Gran. | fps ev. | Ancla del live | Recall | Prec. | F1 | t_alert | TTFD | FP neg. |
 |---|---|---|---|---|---|---|---|---|---|---|
 | T1 | `t1_…_scene` | escena | 30,00 | (referencia DBE) | 0,824 | 0,757 | **0,789** | 5.327 ms | 168 ms | 0/4 |
@@ -310,7 +314,7 @@ Variable única contra T1/G1: el `stride`.
 | R6 | `r6_…_subject_s26` | sujeto | **1,15** | ancla del peor caso (stride 26) | 0,676 | 0,821 | **0,742** | 5.577 ms | 1.463 ms | 0/4 |
 
 Anclas: los strides son 30/7 ≈ 4,29 y 30/26 ≈ 1,15 fps **nominales** — el techo
-medido fue 4,42 fps con F-RT5 (4,12 hoy, doc 101) y el peor caso medido 1,16 fps
+medido fue 4,42 fps con F-RT5, una mejora que no se integró (4,12 el 5 de agosto, doc 101), y el peor caso medido 1,16 fps
 (20:10). **R4 (0,875) > R2 (0,866) pese a tener la mitad de densidad: es ruido, no
 una inversión — se declara, no se explica (doc 96 §7).**
 
@@ -355,7 +359,8 @@ una inversión — se declara, no se explica (doc 96 §7).**
 > 0,36 rodaje) y el eje se re-corrió con decimado empírico (3 semillas, equivalencia
 > decimado≡re-inferencia verificada 34/34 contra R1): ningún contraste
 > jitter−regular detectable y la ganancia de la identidad conserva el signo en 6/6
-> realizaciones (F-101.3/4, con matiz declarado a 2,5 fps).
+> realizaciones (F-101.3/4, con matiz declarado a 2,5 fps). ✎ 2026-12-29: el descarte se reproduce
+> con huecos medidos; [qué se rehízo y qué quiere decir](../realtime/index.md#4-calidad-bajo-restricción-de-tiempo-real-doc-96--el-plano-que-faltaba).
 
 ## Campañas candidatas (el contraste que falta)
 

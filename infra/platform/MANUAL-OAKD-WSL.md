@@ -220,7 +220,7 @@ camera:
   plugin: oak_d
   config:
     url: 169.254.31.137   # la clave es `url`, NO `ip` (con `ip` el servicio devuelve 422)
-    isp_scale: [1, 2]     # 960x540: 1080p no entra por la red de WSL (ver §Rendimiento)
+    isp_scale: [1, 2]     # 960x540: a 1080p, en contenedores, llega con ~1 s de atraso (§Rendimiento)
     fps: 5                # debajo del ritmo de gdino-tiny-560: sin cola, G2A p50 ~150 ms
 ```
 
@@ -280,11 +280,15 @@ Medida el 2026-10-24 con gdino-tiny-560 en la RTX 4060, notebook con cargador:
 
 Por qué:
 
-- **La red de WSL en modo espejo corta en ~200 Mbit/s.** La misma cámara entrega
+- **A los contenedores de ese equipo les llegan menos de 200 Mbit/s.** La misma cámara entrega
   507 Mbit/s a Windows nativo (1080p a 20 fps) y ~190 Mbit/s al contenedor (7.6 fps);
-  con `--network host` da lo mismo, así que no es la NAT de Docker. 1080p@30 en NV12 pide
-  ~750 Mbit/s: los cuadros se encolan en la cámara y llegan con ~1 s de atraso. 960x540
-  @5 son ~31 Mbit/s.
+  con `--network host` da lo mismo. 1080p@30 en NV12 pide ~750 Mbit/s: unos seis cuadros
+  quedan siempre en la fila y llegan con ~1 s de atraso. 960x540@5 son ~31 Mbit/s.
+- **La causa no está aislada, y no es WSL en general.** En la PC de desarrollo, con WSL en modo
+  espejo y sin contenedores, la misma cámara entregó ~730 Mbit/s a 1080p@30. Lo más probable es
+  la red de Docker Desktop: `--network host` no la descarta, porque ahí el contenedor tampoco
+  accede directo a las placas de Windows. Para separarlo, correr la prueba de abajo en Ubuntu, sin
+  contenedor. En otro equipo, medir antes de asumir este número.
 - **Mandar más cuadros de los que el modelo procesa no suma:** en vivo el productor lee
   y prepara cada cuadro aunque después se descarte, y lo que sobra espera en la cola. Con
   gdino-tiny-560 (~150 ms por cuadro) el techo es ~6 cuadros/s; a 5 fps se procesan todos
@@ -334,7 +338,7 @@ para comparar contra el nativo.
 | Prueba: `Failed to find device after booting` | IP equivocada (¿la de fábrica, `169.254.1.222`?) o cámara colgada | La IP sale del preset, nunca del ping. Power-cycle: desenchufar el PoE 10 s |
 | Conecta pero no llegan cuadros, o el log muestra `ping was missed, closing the device connection` | La aplicación de la cámara se cayó (F-101.6); el ping sigue respondiendo igual | Power-cycle de la OAK-D |
 | Mensaje con `ALREADY_IN_USE` o `already` | Otro proceso tiene la cámara | Cerrar el otro cliente; una conexión a la vez |
-| Corrida OAK-D con `capture_to_host` ~1 s y la mitad de los cuadros descartados | 1080p (o fps alto) satura la red de WSL, o la notebook está a batería | Preset del paso 8 (960x540 a 5 fps) y cargador; ver §Rendimiento |
+| Corrida OAK-D con `capture_to_host` ~1 s y la mitad de los cuadros descartados | 1080p (o fps alto) no entra por la red de los contenedores, o la notebook está a batería | Preset del paso 8 (960x540 a 5 fps) y cargador; ver §Rendimiento |
 | El media-plane muere (SIGABRT) al detener una corrida OAK-D | F-101.5: segunda corrida OAK-D en la misma vida del servicio | Reiniciar la instancia entre corridas (paso 8) |
 | Cámara OK pero sin internet en el contenedor | DNS, VPN o subred de Docker que pisa la de tu red | Probar `curl` desde WSL; si WSL sale y el contenedor no, cambiar `default-address-pools` (paso 6) |
 | La consola no abre en `localhost:8090` desde Windows | Fricción conocida entre Docker y el modo espejo | Probar `http://127.0.0.1:8090` y reiniciar Docker Desktop; si persiste, ver la fila siguiente |

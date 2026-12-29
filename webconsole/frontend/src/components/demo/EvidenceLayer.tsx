@@ -149,8 +149,8 @@ export default function EvidenceLayer({
             <p>Sin telemetría del motor en este momento.</p>
           )}
           <p className="eo-demo-capa__nota">
-            La latencia es la del <Termino id="G2A">G2A</Termino> (latencia por cuadro): arranca cuando el cuadro sale de la cola en el
-            host. El tramo previo, de la cámara al host (<Termino id="capture_to_host">captura → host</Termino>), se
+            La latencia es la del <Termino id="G2A">G2A</Termino> (latencia por cuadro): arranca cuando la plataforma lee el cuadro
+            y termina cuando el detector devuelve el resultado, con la espera en la cola incluida. El tramo previo, de la cámara al host (<Termino id="capture_to_host">captura → host</Termino>), se
             mide aparte.
           </p>
           <ul className="eo-demo-capa__lista">

@@ -181,7 +181,8 @@ function columnas(
     {
       id: 'fps_effective',
       accessorKey: 'fps_effective',
-      header: 'Cuadros/s',
+      // Divide por la corrida entera, con el arranque: en vivo da menos que los FPS efectivos.
+      header: 'Cuadros/s (corrida entera)',
       meta: { numeric: true },
       cell: ({ row: { original: r } }) => dec(r.fps_effective, 2),
     },

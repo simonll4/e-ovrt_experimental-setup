@@ -17,7 +17,7 @@ conviene no confundirlos porque miden cosas diferentes:
 |---|---|---|
 | **Integridad del acople** | ¿el bus pierde eventos? ¿la corrida cierra 1:1? | ✅ cerrado |
 | **Latencia operativa** | ¿cuánto tarda de captura a alerta? ¿entra en presupuesto? | ✅ medido (GDINO fuera de budget, con causa) |
-| **Techo de throughput** | ¿cuántos fps sostiene esta máquina y por qué? | ✅ diagnosticado + una palanca aplicada |
+| **Techo de throughput** | ¿cuántos fps sostiene esta máquina y por qué? | ✅ diagnosticado; una mejora medida en una rama y no integrada |
 | **Calidad bajo restricción de tiempo real** | ¿qué rendimiento sobrevive a ver menos frames? | ✅ **medido 2026-08-05 (doc 96)** |
 | **Distribución de alertas** | ¿cuánto tarda el bus de alertas en obtener PUBACK MQTT QoS 1? | ✅ **p95 64,534 ms (n = 460)** |
 
@@ -124,16 +124,19 @@ por doc 73 §0.3 con los datos del propio rodaje*: 17:50 rindió 201 ms y 17:58
 426 ms, intercaladas en el tiempo), no el calor. Coherente con F-RT3 (abajo): el
 techo es contención de GIL, no térmico.
 
-### Causa raíz y palanca aplicada (docs 73/74)
+### Causa raíz y mejora medida (docs 73/74)
+
+> ✎ **2026-12-29 — precisión.** La mejora de F-RT5 se midió en una rama y **no se integró a la plataforma**: los
+> resultados finales se midieron sin ella. En la configuración final (960×540 a 5 cuadros por segundo) ahorraría
+> menos de 2 ms por cuadro. El GIL fue una de las causas del techo, no la única: quedó además un régimen 2,6 veces
+> más lento sin causa identificada. Y el perfil a ráfagas es una GPU que espera trabajo, no la firma del modelo.
 
 - **F-RT3 — el techo es contención de GIL**, no térmico ni la rama de texto.
   Verificado que la GPU sí se usa (triple chequeo: `torch.cuda`, 1,6 GB VRAM del
-  proceso, `dmon` con SM 6–41%); el perfil "bursty" es la firma de un transformer a
-  batch=1, no ociosidad.
-- **F-RT5 — palanca aplicada y significativa**: sacar el round-trip PIL del productor
+  proceso, `dmon` con SM 6–41%); entre ráfagas espera trabajo.
+- **F-RT5 — mejora significativa, no integrada**: sacar el round-trip PIL del productor
   da **+18% de fps (3,75 → 4,42) y −14,4% de latencia**, p = 0,0195 con 11 pares
-  pareados. Commit `3deb64c` en `perf/producer-pil-roundtrip` (merge = decisión del
-  usuario). Salida byte a byte idéntica: no requiere re-validar mAP.
+  pareados. Commit `3deb64c`, en la rama `perf/producer-pil-roundtrip`. Salida byte a byte idéntica: no requiere re-validar mAP.
 - **Las tres palancas que sí estaban planificadas** (cachear texto, 480 px, térmica)
   sumaban <15% y **quedaron descartadas con números**.
 
@@ -153,7 +156,7 @@ fail-open estructural: A/B real con GDINO da **87% de drop on-device**. Solo apl
 Hasta 2026-08-05 los tres planos anteriores estaban medidos pero **ninguna métrica de
 calidad contra GT** existía para el camino live: las 6 campañas del banco corrieron
 todas a `stride: 1` = **30 fps de evidencia**, mientras el live entrega **1,16–4,42
-fps**. Las campañas R1–R6 cierran ese hueco.
+fps** (dividiendo por la corrida entera: ver la precisión de más arriba). Las campañas R1–R6 cierran ese hueco.
 
 **Tabla completa y hallazgos: `results/clip_bench/index.md` § "Eje de densidad de
 evidencia".** Lo esencial:
@@ -187,6 +190,11 @@ en 34/34 contra R1), **ningún contraste jitter−regular es detectable** (12/12
 cruzan el cero, t_alert +11 ms entre supervivientes comunes, 0 FP en negativos en
 las 16 variantes) y **la ganancia de la identidad conserva el signo en 6/6
 realizaciones** (F-101.3/4; matiz declarado a 2,5 fps en doc 101 §3).
+
+> ✎ **2026-12-29.** El descarte irregular se **reprodujo** sobre los clips con huecos medidos en vivo; no es un sistema sobrecargado
+> evaluado contra la referencia. «No detectable» no es «equivalente». Se rehízo con la referencia corregida, BoT-SORT y los huecos de las
+> tomas de la campaña final: a 5 y a 4,29 cuadros por segundo, el F1 medio cambia dos centésimas o menos ([DEN-01](../gen2/DEN-01/README.md)).
+> En la configuración de despliegue casi no hay descarte ([RT-04](../gen2/RT-04/README.md)).
 
 ## 5. Confirmaciones de patrones en vivo (evidencia contra reloj real)
 

@@ -4,7 +4,7 @@
 
 [Resultados finales](../README.md) › Las siete preguntas · [cómo leer los números](../README.md#cómo-leer-los-números)
 
-Con la cámara de la demostración, la cadena analiza 5 cuadros por segundo. En las 23 tomas del guion no descartó ninguno; en las demás pruebas a ese ritmo, 10 de unos 7.200. Desde que se le pide a la persona sacarse el casco hasta que la alerta se confirma pasan 6,2 segundos (mediana). La mayor parte es espera a propósito: la regla exige que la falta dure 4 segundos. El resto es lo que tarda la persona en sacárselo y el detector en dejar de verlo. Aparte, uno de cada cinco cuadros tardó más de 0,25 segundos de la captura al resultado, el límite que el equipo se había fijado; no cambia cuándo sale la alerta.
+Con la cámara de la demostración, la cadena analiza 5 cuadros por segundo. En las 23 tomas del guion no descartó ninguno; en las demás pruebas a ese ritmo, 10 de unos 7.200. Desde que se le pide a la persona sacarse el casco hasta que la alerta se confirma pasan 6,2 segundos (mediana). La mayor parte es espera a propósito: la regla exige que la falta dure 4 segundos. El resto es lo que tarda la persona en sacárselo y el detector en dejar de verlo. Aparte, uno de cada cinco cuadros tardó más de 0,25 segundos de la captura al resultado, lo máximo que el equipo había estimado antes de medir; casi no cambia cuándo sale la alerta.
 
 En 16 de 23 tomas pasó lo que decía el guion. Alertó en 14 de las 17 donde alguien quedaba sin casco, en 2 de las 6 sin chaleco, y en ninguna de las 3 donde no pasaba nada. Con una cámara IP, en cambio, una de las 2 tomas sin infracción dio dos avisos sin motivo ([RT-06](../gen2/RT-06/README.md)).
 
@@ -31,7 +31,7 @@ Mirar menos cuadros cuesta. Con unos 4 por segundo, un ritmo parecido al de la c
 | Cuadros analizados por segundo, con la cámara IP | Video secundario (de 10): 6,93 · descartados: 684 · video principal (de 15): 6,52 · descartados: 613 | [RT-06](../gen2/RT-06/README.md) |
 | Hasta la alerta en vivo, sin casco | Desde que se le pide la acción, con la OAK-D: 6,2 s · con la cámara IP, video secundario: 7,6 s · principal: 6,9 s | [RT-04](../gen2/RT-04/README.md) [RT-06](../gen2/RT-06/README.md) |
 | Hasta la alerta en vivo, sin chaleco | Desde que se le pide la acción, con la OAK-D: 13,2 s · con la cámara IP, video secundario: 10,8 s · principal: 10,4 s | [RT-04](../gen2/RT-04/README.md) [RT-06](../gen2/RT-06/README.md) |
-| De la alerta a la entrega del aviso | p95: 22,9 ms · en vivo: 15,9 ms | [DIST-01](../gen2/DIST-01/README.md) [RT-04](../gen2/RT-04/README.md) |
+| De la alerta a la entrega del aviso | p95: 22,9 ms · en vivo, la más lenta de las 16: 15,9 ms | [DIST-01](../gen2/DIST-01/README.md) [RT-04](../gen2/RT-04/README.md) |
 
 Cada tramo se midió con su propio reloj, así que sus demoras no se suman. En vivo la alerta se cuenta desde que se le pide la acción a la persona, con lo que tarda en hacerla. La demora por cuadro es de tres tomas ([RT-03](../gen2/RT-03/README.md)). En una hubo unos 12 segundos en que todo tardó más, y no se encontró la causa; sin esa toma, 95 de cada 100 cuadros están listos en unos 0,3 segundos, como en las tomas del guion. Los tiempos sin chaleco salen de muy pocos avisos: 2 con la OAK-D y 3 con la cámara IP.
 

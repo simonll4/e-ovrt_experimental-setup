@@ -126,7 +126,8 @@ resultados:
     # clip_bench/index.md:255-262 asigna el techo live a stride 7 (R1/R2,
     # 4,29 fps nominales) y el peor caso a stride 26 (R5/R6, 1,15 nominales /
     # 1,16 medidos a las 20:10 del rodaje).
-    reclamo: El ancla del peor caso medido, 1,16 fps.
+    # ✎ 2026-12-29: decía «El ancla del peor caso medido, 1,16 fps». Ese 1,16 dividía por la corrida entera.
+    reclamo: Un frame de cada veintiséis, la densidad más baja que se midió.
   - result_id: clip_bench/r6_gdinotiny560_v2short_subject_s26
     etiqueta: "r6 gdinotiny560 v2short subject s26"
     titulo: Densidad stride 26, por sujeto
@@ -138,7 +139,8 @@ resultados:
   - result_id: realtime/descarte_irregular
     etiqueta: "descarte irregular"
     titulo: El descarte irregular del camino en vivo
-    reclamo: La ganancia de la identidad conserva el signo bajo el descarte real.
+    # ✎ 2026-12-29: decía «bajo el descarte real». El descarte se reprodujo sobre los clips, con huecos sorteados de los medidos.
+    reclamo: La ganancia de la identidad conserva el signo con huecos como los medidos en vivo.
   - result_id: realtime/matriz_modelo_fuente
     etiqueta: "matriz modelo fuente"
     titulo: La matriz modelo por fuente en vivo
@@ -174,7 +176,7 @@ resultados:
   - result_id: realtime/frt5_roundtrip_pil
     etiqueta: "frt5 roundtrip pil"
     titulo: El round-trip PIL (F-RT5)
-    reclamo: De dónde salían los fps perdidos en la ingesta.
+    reclamo: Una conversión que sobraba en la ingesta. Sacarla dio +18 % de cuadros por segundo en una rama que no se integró.
   - result_id: realtime/regresion_g1_live
     etiqueta: "regresion g1 live"
     titulo: Regresión de la granularidad por sujeto en vivo (G1)

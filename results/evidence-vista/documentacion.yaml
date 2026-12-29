@@ -685,9 +685,14 @@ vocabulario:
       - id: G2A
         termino: G2A (latencia por cuadro)
         definicion: >
-          Del momento en que el fotograma se saca de la cola en el host al
-          resultado del algoritmo, por fotograma. No incluye la captura ni el
-          transporte hasta el host, que se miden aparte.
+          Del momento en que la plataforma lee el fotograma al resultado del
+          detector, por fotograma, con la espera en la cola interna incluida.
+          No incluye la captura ni el transporte hasta el host, que se miden
+          aparte. Tampoco lo que sigue, que es el filtrado de las cajas, el bus
+          y la regla: mide lo que cuesta ver un cuadro, y la regla decide sobre
+          varios segundos. En la bibliografía, G2A termina antes, cuando la
+          imagen queda lista para el algoritmo. No sale de los FPS: con la misma
+          cadencia, dos modelos tardan distinto.
       - id: fps_efectivos
         termino: FPS efectivos
         definicion: >
@@ -820,8 +825,8 @@ vocabulario:
       - id: capture_to_host
         termino: captura → host
         definicion: >
-          El tramo que va desde que la cámara captura el cuadro hasta que el
-          cuadro sale de la cola en el host. Se mide aparte del G2A, que arranca
+          El tramo que va desde que la cámara captura el cuadro hasta que la
+          plataforma lo lee en el host. Se mide aparte del G2A, que arranca
           recién ahí: sumados, por cuadro, dan el recorrido de la imagen a la
           detección.
       - id: testigo_mqtt
@@ -904,8 +909,9 @@ vocabulario:
         termino: stride
         definicion: >
           Cada cuántos fotogramas se procesa uno. Stride 7 significa uno de cada
-          siete: es la palanca con la que se simula la densidad del camino en
-          vivo sobre material offline.
+          siete: así se mide, sobre los clips, qué pasa con menos fotogramas por
+          segundo. Deja huecos iguales. En vivo, si el modelo no da abasto, se
+          descarta el más viejo y los huecos salen desparejos.
       - id: nivel_a
         termino: Estado por persona
         definicion: >

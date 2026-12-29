@@ -69,7 +69,7 @@ pasos:
     titulo: Qué sobrevive al tiempo real
     claim: >
       La ganancia de la identidad excluye el cero en las cuatro densidades
-      medidas, y conserva la dirección bajo el descarte irregular del camino en
+      medidas, y conserva la dirección con huecos irregulares como los medidos en
       vivo. Es la única palanca del banco significativa bajo esa restricción.
     # La cifra es el par a stride 7, LEÍDO. El "4/4" vive en el claim, que es
     # prosa editorial: no se muestra como cifra porque el índice lo escribe con
@@ -104,7 +104,7 @@ respaldo_instrumental:
   resultados:
     # ✎ Intercambio 2026-09-12: el claim prometía «la instrumentación del G2A»
     # y el G2A estaba en el paso 4, mientras acá figuraba F-RT5 — que es una
-    # palanca APLICADA con efecto medido (+18 % de fps, p = 0,0195), o sea
+    # palanca con efecto medido (+18 % de fps, p = 0,0195; en una rama, no integrada), o sea
     # fenómeno, justo lo que este bloque dice no ser. `g2a_single_host` es
     # instrumentación pura (doc 39, 20 unidades con el modelo mock) y F-RT5
     # sostiene el ancla de stride 7 del paso 4. Los dos roles ya eran de clase

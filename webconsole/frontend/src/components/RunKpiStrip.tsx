@@ -141,6 +141,8 @@ export default function RunKpiStrip({
           value={fps != null ? dec(fps, 2) : '—'}
           spark={series.instantFps}
           delta={variacion(series.instantFps, 'fps_effective', 2)}
+          // Divide por toda la corrida, con el arranque y el cierre: en vivo da menos que los FPS efectivos.
+          foot={live ? undefined : <span className="eo-kpi__sub">sobre la corrida entera, con el arranque</span>}
         />
         <Kpi
           label="Latencia (mediana)"

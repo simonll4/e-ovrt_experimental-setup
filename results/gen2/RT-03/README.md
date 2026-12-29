@@ -10,7 +10,7 @@
 
 **Qué se concluye.** A ese ritmo el análisis sigue a la cámara. En una de las tres tomas se atrasó durante unos 12 segundos, descartó 6 cuadros y se recuperó solo.
 
-**Qué faltó.** La prueba quedó parcial. La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. En ese equipo la red virtual limita a la cámara a unos 200 megabits por segundo. Se habría medido la red, no el sistema.
+**Qué faltó.** La prueba quedó parcial. La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema.
 
 ## Los números
 

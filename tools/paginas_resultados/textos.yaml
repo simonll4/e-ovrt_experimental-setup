@@ -33,7 +33,7 @@ principal:
     AP50 y mAP50: Qué tan bien encuentra el modelo un tipo de objeto en imágenes, de 0 a 1. Un acierto pide que la caja del modelo y la anotada se superpongan en la mitad o más (IoU de 0,5). El total promedia las fuentes de imágenes según cuántos objetos anotados tiene cada una. El mAP50 es el promedio de los cuatro tipos (persona, casco, chaleco y cabeza descubierta).
     p50 y p95: La mitad de los casos, o 95 de cada 100, tardaron eso o menos.
     fps: Cuadros por segundo.
-    G2A: La latencia por cuadro, desde que el detector toma el cuadro hasta que termina de analizarlo. No cuenta lo que el cuadro tarda en llegar desde la cámara.
+    G2A: La latencia por cuadro, desde que la plataforma lo lee hasta que el detector termina de analizarlo, con la espera en la cola incluida. No cuenta lo que el cuadro tarda en llegar desde la cámara ni la regla, que decide sobre varios segundos.
     CR-01 y CR-02: "Las dos condiciones que se evalúan: persona sin casco (la alerta se confirma a los 4 segundos) y persona sin chaleco de alta visibilidad (a los 7)."
     Perfil operativo: "El modelo que la plataforma usa por defecto, Grounding DINO tiny, elegido con un criterio escrito antes de medir. Los otros tres (Grounding DINO base, YOLOE-26s y YOLOE-26x) se midieron para comparar."
     Repetición / medición nueva: "Repetición: ya se sabía qué tenía que dar, y la prueba comprobó que en el equipo final da lo mismo, campo por campo (la evidencia la llama «idéntica»). Medición nueva: no había una medición igual con que compararla («otra combinación»)."
@@ -285,7 +285,7 @@ preguntas:
         ninguno; en las demás pruebas a ese ritmo, 10 de unos 7.200. Desde que se le pide a la persona sacarse el casco hasta que la alerta se confirma pasan
         {RT-04:cr01_accion_a_alerta_s|1} segundos (mediana). La mayor parte es espera a propósito: la regla exige que la falta dure 4 segundos. El resto es lo
         que tarda la persona en sacárselo y el detector en dejar de verlo. Aparte, uno de cada cinco cuadros tardó más de 0,25 segundos de la captura al
-        resultado, el límite que el equipo se había fijado; no cambia cuándo sale la alerta.
+        resultado, lo máximo que el equipo había estimado antes de medir; casi no cambia cuándo sale la alerta.
       - >-
         En {RT-04:tomas_como_se_esperaba} tomas pasó lo que decía el guion. Alertó en {RT-04:cr01_ok} de las {RT-04:cr01_de} donde alguien
         quedaba sin casco, en {RT-04:cr02_ok} de las {RT-04:cr02_de} sin chaleco, y en ninguna de las {RT-04:quietas_de} donde no pasaba nada. Con una
@@ -637,7 +637,7 @@ pruebas:
     dio: "En 95 de cada 100 cuadros, {vidrio_a_resultado_p95_ms|0} milésimas de segundo o menos, y se analizan {fps_efectivos|2} de los 5 cuadros por segundo de la cámara."
     concluye: A ese ritmo el análisis sigue a la cámara. En una de las tres tomas se atrasó durante unos 12 segundos, descartó 6 cuadros y se recuperó solo.
     falto: "La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla."
-    falto_por: En ese equipo la red virtual limita a la cámara a unos 200 megabits por segundo. Se habría medido la red, no el sistema.
+    falto_por: En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema.
     con: La cámara OAK-D a 960×540 y 5 cuadros por segundo, el perfil operativo y personas en cuadro.
     nota: >-
       La segunda toma tuvo unos 12 segundos en que todo tardó más, y no se encontró la causa. Las otras dos se parecen a las tomas del guion de
@@ -712,6 +712,7 @@ pruebas:
     concluye: "A un ritmo parecido al de la cámara en vivo, la falta de casco se sigue detectando (23 de {cr01_episodios}, contra {ALR-01:cr01_aciertos} con todos los cuadros) y la de chaleco casi se pierde (2 de {cr02_episodios}, contra {ALR-01:cr02_aciertos})."
     con: Las condiciones de ALR-01, con uno de cada 7 cuadros.
     esperaba: Los mismos valores que daban las alertas de la etapa de desarrollo con la referencia corregida.
+    nota: "Los cuadros se saltean con un paso fijo, siempre los mismos. No es igual que perderlos porque el modelo no da abasto: en vivo se tira el más viejo y los huecos salen desparejos. En un control posterior, fuera de las 55 pruebas, se eligieron con los huecos reales de las tomas que descartaron, en la misma cantidad: el F1 medio cambió dos centésimas o menos. Con la cámara de la demostración casi no hay descarte ([[RT-04]])."
   DEN-02:
     pregunta: ¿Y siguiendo a cada persona, a ese ritmo?
     dio: "Detecta {aciertos} de {episodios_evaluables} (F1 {f1|3}), mejor que por escena ({DEN-01:f1|3})."
@@ -1258,6 +1259,7 @@ renombrar:
   - ["Cuadros por segundo procesados", "Cuadros analizados por segundo"]
   - ["Tomas que se comportaron como su guion (escena)", "Tomas como el guion, mirando la escena"]
   - ["Las mismas tomas releídas por sujeto", "Las mismas tomas, siguiendo a cada persona"]
+  - ["en vivo, de la confirmación al broker, la más lenta", "en vivo, la más lenta de las 16"]
   - ["De la confirmación al broker MQTT, p95", "De la alerta confirmada a la entrega del aviso, p95"]
   - ["Alerta → PUBACK MQTT QoS 1, p95 (todas las entregas)", "De la alerta a la entrega confirmada, p95"]
   - ["Notificaciones entregadas", "Avisos entregados"]

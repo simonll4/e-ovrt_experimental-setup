@@ -208,7 +208,7 @@ describe('RunsPage', () => {
     renderPage()
     await waitFor(() => expect(inTable('r_1')).toHaveLength(1))
 
-    const encabezado = screen.getByText('Cuadros/s')
+    const encabezado = screen.getByText('Cuadros/s (corrida entera)')
     fireEvent.click(encabezado)
     await waitFor(() => expect(ultimoListado()).toMatchObject({ orden: 'fps_effective', direccion: 'desc' }))
     fireEvent.click(encabezado)
@@ -222,7 +222,7 @@ describe('RunsPage', () => {
     renderPage()
     await waitFor(() => expect(inTable('r_1')).toHaveLength(1))
     const th = (t: string) => within(table()).getByText(t).closest('th')
-    expect(th('Cuadros/s')?.className).toContain('eo-th--sortable')
+    expect(th('Cuadros/s (corrida entera)')?.className).toContain('eo-th--sortable')
     expect(th('Fuente')?.className ?? '').not.toContain('eo-th--sortable')
     expect(th('Conjunto de prompts')?.className ?? '').not.toContain('eo-th--sortable')
   })

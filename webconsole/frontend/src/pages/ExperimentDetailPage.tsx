@@ -178,6 +178,11 @@ const readSkippedInvalidAlerts = (
   return null
 }
 
+/** Lo que un nombre del reporte no dice y se presta a confusión. */
+const ACLARACION: Record<string, string> = {
+  fps_efectivo: 'Divide por la corrida entera, con el arranque: en vivo da menos que los FPS efectivos',
+}
+
 /** Tabla de métricas: nombre literal, valor con unidad, estado y por qué. */
 function TablaMetricas({ filas, label }: { filas: MetricRow[]; label: string }) {
   return (
@@ -207,7 +212,7 @@ function TablaMetricas({ filas, label }: { filas: MetricRow[]; label: string }) 
               </td>
               <td className="eo-cell--wrap">
                 {m.status === 'computed'
-                  ? '—'
+                  ? (ACLARACION[m.name] ?? '—')
                   : [
                       applicabilityLabel(m.status, APPLICABILITY_STATUS),
                       m.cause ? applicabilityLabel(m.cause, APPLICABILITY_CAUSE) : null,

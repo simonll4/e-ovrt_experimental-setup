@@ -493,7 +493,7 @@ preguntas:
             prueba: DIST-01
             celdas:
               - - {etiqueta: p95, prueba: DIST-01, clave: p95_ms, decimales: 1}
-                - {etiqueta: en vivo, de la confirmación al broker p95, prueba: RT-04, clave: confirmacion_a_broker_p95_ms, decimales: 1}
+                - {etiqueta: "en vivo, de la confirmación al broker, la más lenta", prueba: RT-04, clave: confirmacion_a_broker_p95_ms, decimales: 1}
         nota: >-
           Los tramos tienen relojes distintos y sus percentiles no se suman. Las alertas en vivo se
           miden desde la consigna que le pide la acción a la persona, con su reacción incluida, no desde

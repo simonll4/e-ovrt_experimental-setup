@@ -53,7 +53,8 @@ trabajo que se rehízo al publicarla. El contenido es el mismo, archivo por arch
 | Este, solo en versiones anteriores que se guardan | `d2d6d26` · `11d0706` | `0257504` · `fdc30c3` |
 
 En las pruebas en vivo, los cuadros por segundo se miden entre el primer y el último cuadro. El campo `fps_sobre_duracion` es la cuenta anterior,
-que dividía por toda la corrida, incluido abrir y cerrar la cámara.
+que dividía por toda la corrida, incluido abrir y cerrar la cámara. En las pruebas con clips, el `fps_efectivos` de `corridas.json` todavía es esa
+cuenta anterior: es un dato interno y ninguna página lo informa.
 
 ## Cómo cierra cada prueba
 

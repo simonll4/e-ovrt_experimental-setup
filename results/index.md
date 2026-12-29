@@ -50,7 +50,7 @@ percentiles entre tramos** (los p95 no son aditivos). La formulación correcta p
 | Tramo | Qué mide | Cifra de esa etapa | Fuente |
 |---|---|---|---|
 | `capture_to_host` | fotón → dequeue en el host (F-101.8: el G2A arranca en el dequeue, no en el fotón) | **202–217 ms** en las 6 corridas del rodaje; hasta ~1,6 s degradado | [`realtime/`](realtime/index.md) §2 |
-| **G2A** | captura (dequeue) → alerta, por frame | por contexto: 31,8 ms p95 single-host video · **630–890 ms** GDINO live · 225–249 ms YOLOE live | [`realtime/`](realtime/index.md) §2 |
+| **G2A** | lectura del cuadro (dequeue) → resultado del detector, por frame | por contexto: 31,8 ms p95 single-host video · **630–890 ms** GDINO live · 225–249 ms YOLOE live | [`realtime/`](realtime/index.md) §2 |
 | **`t_alert-system`** | inicio anotado del episodio (GT) → alerta. **Otra referencia temporal**: está dominada por la persistencia del patrón (`confirm_after_ms` 4.000/7.000), no por el transporte — no se encadena aritméticamente con los tramos físicos | por campaña/condición, p. ej. T1 5.327 ms · G1 5.236 ms | [`clip_bench/`](clip_bench/index.md), equivalencia de nombres allí |
 | **`t_alert-notification`** | bus de alertas → PUBACK MQTT QoS 1 | **p95 64,534 ms (n=460)**; sostenido 102,025 ms (n=104) | [`realtime/t_alert_notification/`](realtime/t_alert_notification/README.md) |
 
@@ -110,6 +110,10 @@ Desde la raíz de este repositorio, `python3 tools/evidence_runs.py sync` regene
    live de hoy (stride 7 ≈ 4,29 fps nominal; el live entrega 1,16–4,42 fps). Es la
    única palanca del banco significativa bajo esa restricción. → `realtime/` +
    `clip_bench/` § densidad
+
+> ✎ **2026-12-29 — precisión.** «1,16–4,42 fps» divide los cuadros por la corrida entera, incluido abrir y cerrar la cámara, y queda por
+> debajo del ritmo real ([la cuenta corregida](realtime/index.md)). Las densidades valen como «uno de cada 7, 15 o 26
+> cuadros», no como el techo o el peor caso del vivo. Los F1 no cambian.
 
 ## Reglas de lectura que NO son negociables
 
