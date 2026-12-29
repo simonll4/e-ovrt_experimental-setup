@@ -19,6 +19,8 @@
 | Siguiendo a cada persona, con ByteTrack | 1 de 2 | 10 | **176** | 62 | 114 |
 | Con el algoritmo de la primera versión, sin juzgar a quien se ve con menos de 0,70 de confianza | 1 de 2 | 6 | **74** | 11 | 63 |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: siguiendo a cada persona, con el algoritmo de la primera versión, 5. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 Con el algoritmo de seguimiento anterior daba 323 falsas alarmas y 2 de 2 episodios. Es lo que se publicó en la etapa de desarrollo y lo que esta prueba dio y se firmó el 31 de octubre. Con BoT-SORT deja de contar un episodio, una escena nocturna, porque el aviso sale antes de que abra la ventana: [por qué se cambió](../../README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha). El que cuenta señala a otra persona: [qué pasó en cada uno](../../preguntas/obra-real.md).
 
 ## Clip por clip

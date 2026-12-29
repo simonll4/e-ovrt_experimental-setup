@@ -16,6 +16,8 @@
 |---|---|---|---|---|---|---|---|
 | Mirando la escena | 6 de 33 | 35 | 2 | 2 | 0,146 | 0,182 | **0,162** |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: mirando la escena, 1. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 Las frases se pidieron juntas y la de chaleco no recibió ninguna caja. Por eso los 7 episodios de chaleco perdidos hablan de cómo se armó el pedido, no de lo que el modelo ve. El descarte no depende de eso: un control posterior, hecho en el equipo de desarrollo con cada frase por separado y menos cuadros por segundo, tampoco pasó de 0,15 de precisión.
 
 No se calculó si la diferencia con [ALR-01](../../gen2/ALR-01/README.md) es firme. Son 33 episodios, y una de uno o dos conviene leerla como un empate.

@@ -323,7 +323,8 @@ preguntas:
           - {nombre: "Patrones con umbrales de EPP más exigentes: solo chaleco, escena", prueba: ALR-13, variante: chaleco, celdas: *alerta}
           - {nombre: "Patrones con umbrales de EPP más exigentes: solo chaleco, sujeto", prueba: ALR-13, variante: chaleco_sujeto, celdas: *alerta}
         nota: >-
-          El F1 no cuenta las falsas alarmas de los clips negativos (sin infracción): van en la última columna. El
+          El F1 sale de sumar los aciertos, las falsas alarmas y los perdidos de todos los clips con infracción, no
+          de promediar clip por clip. No cuenta las falsas alarmas de los clips negativos (sin infracción): van en la última columna. El
           tiempo hasta la alerta incluye la espera a propósito de la regla. Las lecturas por sujeto usan el
           asociador de la plataforma.
       # El asociador de la lectura por sujeto (ADR-021; docs: operacion/148). Las mismas detecciones del
@@ -361,10 +362,10 @@ preguntas:
         nota: >-
           Las mismas detecciones, leídas con cada asociador. BoT-SORT no le da una identidad a una persona
           hasta que el detector la ve con confianza alta, y a quien no tiene identidad no se lo juzga. La última
-          fila aplica esa misma exigencia con el asociador de la primera versión: la mejora viene de ahí, no de
-          asociar mejor. En obra real ese criterio deja sin juzgar a buena parte de las personas.
+          fila aplica esa misma exigencia con el asociador de la primera versión: la mejora sobre ese asociador viene de ahí,
+          no de asociar mejor. En obra real ese criterio deja sin juzgar a buena parte de las personas.
     limites:
-      - Seguir a cada persona supera a mirar la escena en todas las densidades, pero el intervalo de esa ganancia no excluye el cero en todas; viene sobre todo de no juzgar a quien el detector ve con poca confianza, y la identidad sola no se distingue de cero.
+      - Seguir a cada persona supera a mirar la escena en todas las densidades, pero el intervalo de esa ganancia excluye el cero solo en algunas, y en menos todavía si se sortean escenas del guion en lugar de clips. La ganancia se reparte en dos partes parecidas, la identidad y no juzgar a quien se ve con poca confianza, y ninguna de las dos, sola, se distingue de cero.
       - Cada clip de la referencia temporal lo anotó una sola persona, sin doble anotación.
       - El rodaje guionado es una obra simulada; en obra real el resultado cambia.
 

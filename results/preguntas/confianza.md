@@ -10,7 +10,7 @@ Eso no quiere decir que siempre se midiera a ciegas. En 27 pruebas ya se sabía 
 
 Datos, modelos y reglas se verificaron por huella: 6.477 imágenes, 47 videos y 33 archivos de los modelos (los pesos y su configuración) son exactamente los declarados.
 
-También se midió cuánto dependen las conclusiones de la anotación. Moviendo al azar los bordes de los episodios hasta medio segundo, 10 de las 12 comparaciones se sostienen siempre. Una de ellas, la de obra real, no puede fallar: compara clips sin infracción, donde no hay bordes que mover.
+También se midió cuánto dependen las conclusiones de la anotación. Moviendo al azar los bordes de los episodios hasta medio segundo, 10 de las 12 comparaciones se sostienen siempre. En la de obra real solo se mueven faltas más cortas que el mínimo, que cambian unas pocas falsas alarmas: la diferencia entre las dos lecturas es mucho mayor.
 
 ## Si se reproduce
 

@@ -17,6 +17,8 @@
 | Mirando la escena | 24 de 33 | 14 | 0 | 2 | 0,632 | 0,727 | **0,676** |
 | Siguiendo a cada persona | 30 de 33 | 5 | 0 | 3 | 0,857 | 0,909 | **0,882** |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: mirando la escena, 1. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y acá dio lo mismo. Una cuenta posterior a la campaña, sobre estas mismas evaluaciones, da que la diferencia con el perfil operativo es firme por escena y por sujeto, con los 30 cuadros por segundo del rodaje. Con 15 cuadros por segundo o menos, los dos modelos no se distinguen.
 
 ## Cómo se hizo

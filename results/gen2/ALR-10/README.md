@@ -17,6 +17,8 @@
 | Mirando la escena | 1 de 2 | 3 | **25** | 14 | 11 |
 | Siguiendo a cada persona | 1 de 2 | 10 | **179** | 54 | 125 |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: siguiendo a cada persona, 1. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y acá dio lo mismo.
 
 ## Cómo se hizo

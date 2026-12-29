@@ -16,7 +16,9 @@
 |---|---|---|---|---|---|---|---|
 | Mirando la escena | 13 de 33 | 34 | 2 | 5 | 0,277 | 0,394 | **0,325** |
 
-Con el chaleco la suma no se puso a prueba. La frase directa del chaleco no recibió ninguna caja en [ALR-04](../../gen2/ALR-04/README.md), y esos episodios los detecta la forma deducida.
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: mirando la escena, 1. No son aciertos ni falsas alarmas; se cuentan aparte.
+
+Con el chaleco la suma no se puso a prueba. La frase directa del chaleco no recibió ninguna caja en [ALR-04](../../gen2/ALR-04/README.md), y esos episodios los detecta la forma deducida. Eso no cambia el descarte. En un control posterior, fuera de las 55 pruebas, con cada frase por separado y un cuadro de cada tres, la suma dio F1 0,065 y 0,129, según el umbral. Con esos mismos cuadros, la forma deducida sola da 0,794.
 
 No se calculó si la diferencia con [ALR-01](../../gen2/ALR-01/README.md) es firme. Son 33 episodios, y una de uno o dos conviene leerla como un empate.
 

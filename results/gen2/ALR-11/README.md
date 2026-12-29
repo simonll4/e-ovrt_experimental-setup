@@ -17,6 +17,8 @@
 | Mirando la escena | 17 de 33 | 41 | 7 | 0 | 0,293 | 0,515 | **0,374** |
 | Siguiendo a cada persona | 23 de 33 | 37 | 8 | 2 | 0,383 | 0,697 | **0,495** |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: mirando la escena, 2; siguiendo a cada persona, 1. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 Una cuenta posterior a la campaña, sobre estas mismas evaluaciones, da que la diferencia con el perfil operativo es firme por escena y por sujeto, con los 30 cuadros por segundo del rodaje.
 
 ## Cómo se hizo

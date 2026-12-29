@@ -34,7 +34,7 @@ También se probaron otras formas de buscar la infracción, otros modelos y regl
 | Regla más exigente, solo en el chaleco, por escena | 0,879 | 0,725 | 0,795 | 4,85 s | 0,769 | 2 | [ALR-13](../gen2/ALR-13/README.md) |
 | Regla más exigente, solo en el chaleco, por sujeto | 0,970 | 0,800 | 0,877 | 4,84 s | 0,769 | 2 | [ALR-13](../gen2/ALR-13/README.md) |
 
-El F1 no cuenta las falsas alarmas de los clips sin infracción, que van en la última columna, ni los avisos repetidos, que están en la página de cada prueba. La demora incluye la espera que exige la regla. La cobertura (SDR) es la parte del episodio en que el detector mostró la falta de forma sostenida. En dos filas, los 7 episodios de chaleco cuentan como perdidos sin que se los haya puesto a prueba: buscar cabezas descubiertas mira solo la falta de casco, y al pedir la infracción directamente la frase del chaleco no recibió ninguna caja ([ALR-04](../gen2/ALR-04/README.md)).
+El F1 no cuenta las falsas alarmas de los clips sin infracción, que van en la última columna, ni los avisos repetidos, que están en la página de cada prueba. La demora incluye la espera que exige la regla y promedia casco y chaleco, que esperan distinto (4 y 7 segundos). La cobertura (SDR) es la parte del episodio en que el detector mostró la falta de forma sostenida. En dos filas, los 7 episodios de chaleco cuentan como perdidos sin que se los haya puesto a prueba: buscar cabezas descubiertas mira solo la falta de casco, y al pedir la infracción directamente la frase del chaleco no recibió ninguna caja ([ALR-04](../gen2/ALR-04/README.md)).
 
 ## Los algoritmos que siguen a cada persona
 
@@ -67,7 +67,7 @@ Son las mismas detecciones, leídas con cada algoritmo de seguimiento. BoT-SORT 
 
 - Seguir a cada persona mejora en las cuatro cadencias medidas, pero la ventaja solo es firme en 2 de 4 ([DEN-07](../gen2/DEN-07/README.md)). Esa cuenta sortea clips, que son tomas repetidas de 13 escenas. Sorteando escenas enteras queda firme en una sola, la de unos 4 cuadros por segundo, y corrigiendo por las 22 comparaciones que se miraron, en ninguna.
 - Entre modelos, la ventaja del perfil operativo es firme con 30 cuadros por segundo: se calculó después de la campaña, sobre las mismas evaluaciones. Con 15 o menos no se distingue de Grounding DINO base. Entre los dos YOLOE la diferencia no es firme. Entre formas de buscar la infracción y entre reglas no se calculó, y las diferencias de un episodio o dos conviene leerlas como un empate.
-- El evaluador empareja el aviso con la infracción por la falta y el momento, no por la persona. Se revisó aparte, aviso por aviso: en el rodaje ([ALR-02](../gen2/ALR-02/README.md)), los 32 aciertos por sujeto señalan a quien estaba en falta. En obra real no ([ver](obra-real.md)).
+- El evaluador empareja el aviso con la infracción por la falta y el momento, no por la persona. Se revisó aparte, aviso por aviso: en el rodaje ([ALR-02](../gen2/ALR-02/README.md)), los 32 aciertos por sujeto señalan a quien estaba en falta, aunque en 29 había una sola persona en cuadro: no alcanza para decir que distingue quién está en falta entre varias. En obra real, el único acierto señala a otra persona ([ver](obra-real.md)).
 - Cada clip de la referencia lo anotó una sola persona, sin doble anotación.
 - El algoritmo que sigue a cada persona [se cambió con la campaña en marcha](../README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha), y se eligió sobre estos mismos clips.
 - El rodaje son escenas actuadas. En obra real el resultado es otro ([ver](obra-real.md)).

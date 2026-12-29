@@ -620,8 +620,10 @@ vocabulario:
         termino: F1
         definicion: >
           La media armónica entre precision y recall. Es la cifra de cabecera
-          del banco temporal. Los clips negativos no entran: su métrica son los
-          falsos positivos.
+          del banco temporal. Se suman los aciertos, los falsos positivos y los
+          perdidos de todos los clips con infracción y se calcula una sola vez
+          (micro): no se promedia clip por clip. Los clips negativos no entran:
+          su métrica son los falsos positivos.
       - id: precision
         termino: precision
         definicion: >
@@ -730,8 +732,9 @@ vocabulario:
       - id: episodio
         termino: episodio
         definicion: >
-          Una ventana de tiempo anotada a mano donde una condición está presente
-          y es observable. Con la referencia corregida son 35 en el banco (33 en
+          Una falta que se sostiene en el video al menos lo que espera la regla: 4
+          segundos sin casco o 7 sin chaleco. Un script la calcula desde la
+          anotación, que hizo una persona. Con la referencia corregida son 35 en el banco (33 en
           el rodaje y 2 en la obra real), y son la unidad contra la que se juzga
           cada alerta.
 
@@ -745,8 +748,9 @@ vocabulario:
       - id: L1
         termino: L1
         definicion: >
-          Las falsas alarmas por hora se reportan como conteo crudo y no
-          sostienen ninguna cota. Harían falta 3 horas de cumplimiento anotado y
+          Las falsas alarmas se reportan como conteo. La tasa por hora se deriva
+          solo del único tramo continuo, de seis minutos, y no sostiene ninguna
+          cota. Harían falta 3 horas de cumplimiento anotado y
           el banco llega a 0,27 h de tiempo negativo. La evidencia principal de
           falsas alarmas es el control de negativos.
         # La duración negativa del banco sale de su registro público; la página pública la enlaza.
@@ -755,7 +759,9 @@ vocabulario:
         termino: L2
         definicion: >
           Sin doble anotación ni medida de acuerdo entre anotadores. Es una
-          decisión declarada, no una omisión.
+          decisión declarada, no una omisión: en su lugar se revisaron los casos
+          con indicios de error y se midió cuánto dependen las conclusiones de
+          los tiempos anotados.
       - id: L3
         termino: L3
         definicion: >

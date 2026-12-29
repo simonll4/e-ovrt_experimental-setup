@@ -28,7 +28,7 @@ principal:
     Falsa alarma: Una alerta que no corresponde a ninguna infracción de la referencia, o que sale antes o después de tiempo. Para ser un acierto tiene que salir entre 4 y 10 segundos después de que empieza la falta de casco, o entre 7 y 20 si es de chaleco, con medio segundo de tolerancia. Si sale durante una falta anotada demasiado corta para avisar, se cuenta aparte; con la configuración de la plataforma no pasó nunca.
     Por escena / por sujeto: "Las dos formas de leer lo mismo. Por escena, el sistema mira el cuadro entero y alcanza cuando hay una persona. Por sujeto, sigue a cada persona y le lleva la cuenta por separado."
     Precisión y recall: "Precisión: de lo que avisó, qué parte era cierto. Recall: de lo que tenía que avisar, qué parte avisó."
-    F1: Junta precisión y recall en un número de 0 a 1. En las alertas se calcula sobre los clips que tienen alguna infracción. No cuenta las falsas alarmas de los clips donde no pasa nada ni los avisos repetidos, que van en su propia columna.
+    F1: Junta precisión y recall en un número de 0 a 1. En las alertas se suman los aciertos, las falsas alarmas y las perdidas de todos los clips que tienen alguna infracción y se calcula una sola vez; no es el promedio de los clips. No cuenta las falsas alarmas de los clips donde no pasa nada ni los avisos repetidos, que van en su propia columna.
     Aviso repetido: Un aviso más por una infracción que ya se había avisado. No es una falsa alarma, pero molesta.
     AP50 y mAP50: Qué tan bien encuentra el modelo un tipo de objeto en imágenes, de 0 a 1. Un acierto pide que la caja del modelo y la anotada se superpongan en la mitad o más (IoU de 0,5). El total promedia las fuentes de imágenes según cuántos objetos anotados tiene cada una. El mAP50 es el promedio de los cuatro tipos (persona, casco, chaleco y cabeza descubierta).
     p50 y p95: La mitad de los casos, o 95 de cada 100, tardaron eso o menos.
@@ -249,7 +249,7 @@ preguntas:
     notas:
       0: >-
         El F1 no cuenta las falsas alarmas de los clips sin infracción, que van en la última columna, ni los avisos repetidos, que están en la página de cada
-        prueba. La demora incluye la espera que exige la regla. La cobertura (SDR) es la parte del episodio en que el detector mostró la falta de forma
+        prueba. La demora incluye la espera que exige la regla y promedia casco y chaleco, que esperan distinto (4 y 7 segundos). La cobertura (SDR) es la parte del episodio en que el detector mostró la falta de forma
         sostenida. En dos filas, los {ALR-06:cr02_episodios} episodios de chaleco cuentan como perdidos sin que se los haya puesto a prueba: buscar cabezas
         descubiertas mira solo la falta de casco, y al pedir la infracción directamente la frase del chaleco no recibió ninguna caja ([[ALR-04]]).
       1: >-
@@ -268,7 +268,8 @@ preguntas:
         reglas no se calculó, y las diferencias de un episodio o dos conviene leerlas como un empate.
       - >-
         El evaluador empareja el aviso con la infracción por la falta y el momento, no por la persona. Se revisó aparte, aviso por aviso: en el rodaje
-        ([[ALR-02]]), los {ALR-02:aciertos} aciertos por sujeto señalan a quien estaba en falta. En obra real no ([ver](obra-real.md)).
+        ([[ALR-02]]), los {ALR-02:aciertos} aciertos por sujeto señalan a quien estaba en falta, aunque en 29 había una sola
+        persona en cuadro: no alcanza para decir que distingue quién está en falta entre varias. En obra real, el único acierto señala a otra persona ([ver](obra-real.md)).
       - Cada clip de la referencia lo anotó una sola persona, sin doble anotación.
       - El algoritmo que sigue a cada persona [se cambió con la campaña en marcha](../README.md#el-algoritmo-de-seguimiento-se-cambió-con-la-campaña-en-marcha), y se eligió sobre estos mismos clips.
       - El rodaje son escenas actuadas. En obra real el resultado es otro ([ver](obra-real.md)).
@@ -371,8 +372,8 @@ preguntas:
         modelos (los pesos y su configuración) son exactamente los declarados.
       - >-
         También se midió cuánto dependen las conclusiones de la anotación. Moviendo al azar los bordes de los episodios hasta medio segundo,
-        {GT-02:conclusiones_firmes} de las {GT-02:conclusiones} comparaciones se sostienen siempre. Una de ellas, la de obra real, no puede fallar: compara
-        clips sin infracción, donde no hay bordes que mover.
+        {GT-02:conclusiones_firmes} de las {GT-02:conclusiones} comparaciones se sostienen siempre. En la de obra real solo se mueven faltas más cortas que el
+        mínimo, que cambian unas pocas falsas alarmas: la diferencia entre las dos lecturas es mucho mayor.
     notas:
       0: "«Idéntica» quiere decir que se repitieron los valores que la prueba tenía anotados de antes, no que la cifra sea igual a la que se publicó en la etapa de desarrollo: [qué cambió](../README.md#qué-cambió-desde-la-etapa-de-desarrollo)."
       1: Cada porcentaje dice en qué parte de las referencias simuladas, con los bordes movidos, se sostiene la conclusión.
@@ -595,7 +596,7 @@ pruebas:
     concluye: La forma directa marca sin casco a personas que lo tienen puesto. Eso dispara la alerta antes de tiempo y tapa la verdadera.
     con: Las detecciones de ALR-01 y ALR-04 juntas, con una regla que acepta cualquiera de las dos. Sin volver a correr el modelo.
     esperaba: Un F1 de 0,325, por debajo de la forma deducida.
-    nota: Con el chaleco la suma no se puso a prueba. La frase directa del chaleco no recibió ninguna caja en [[ALR-04]], y esos episodios los detecta la forma deducida.
+    nota: Con el chaleco la suma no se puso a prueba. La frase directa del chaleco no recibió ninguna caja en [[ALR-04]], y esos episodios los detecta la forma deducida. Eso no cambia el descarte. En un control posterior, fuera de las 55 pruebas, con cada frase por separado y un cuadro de cada tres, la suma dio F1 0,065 y 0,129, según el umbral. Con esos mismos cuadros, la forma deducida sola da 0,794.
   ALR-06:
     pregunta: ¿Sirve buscar cabezas descubiertas para avisar la falta de casco?
     dio: "No: detecta {aciertos} de {cr01_episodios} faltas de casco, con {falsas_alarmas_en_positivos} falsas alarmas. Deduciendo la falta desde las mismas detecciones se detectan {eind_mismo_caption:cr01_aciertos} de esas {cr01_episodios}, con {eind_mismo_caption:cr01_fa_pos}."
@@ -869,8 +870,8 @@ pruebas:
     esperaba: Las 12 comparaciones, con la fracción en que se sostiene cada una.
     nota: >-
       Con los bordes corridos hasta dos segundos, las que comparan cantidades de cuadros se sostienen menos (la más débil, en el {ritmos_2s|%} de los
-      casos). Las demás, en el {resto_2s|%} o más. La de obra real se sostiene siempre por cómo está hecha: compara clips sin infracción, donde no hay
-      bordes que mover.
+      casos). Las demás, en el {resto_2s|%} o más. En la de obra real solo se mueven faltas más cortas que el mínimo, que cambian unas pocas
+      falsas alarmas: la diferencia entre las dos lecturas es mucho mayor.
   INT-01:
     pregunta: ¿Las imágenes del banco son las declaradas?
     dio: "Sí: las {coinciden_1} coinciden con su huella, y el banco se vuelve a armar idéntico a partir de los archivos de sus cuatro partes."

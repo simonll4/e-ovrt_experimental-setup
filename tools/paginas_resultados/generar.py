@@ -120,6 +120,8 @@ class Evidencia:
                 "clips_neg": len(negativos),
                 "minutos_neg": sum(d["observed_duration_ms"] for d in negativos) / 60000,
                 "perdidos": sum(d["missed_alerts_count"] for d in por_clip),
+                # El resumen de la prueba suma estas alertas solo en los clips con infracción: acá van todas.
+                "en_faltas_cortas": sum(d["sub_threshold_count"] for d in por_clip),
             }
             for codigo, clave in CLAVE.items():
                 e[f"{clave}_episodios"] = por_condicion.get(codigo, {}).get("episodes", 0)
@@ -248,7 +250,7 @@ def numeros(ev: Evidencia, id_: str) -> list[str]:
     if id_ == "DEN-07":
         return numeros_intervalos(ev)
     if familia in ("ALR", "DEN"):
-        return [numeros_alertas(ev, id_)]
+        return [numeros_alertas(ev, id_), *nota_faltas_cortas(ev, id_)]
     if familia == "IMG":
         return numeros_imagenes(ev, id_, metricas)
     if id_ in ("PER-01", "PER-02"):
@@ -305,6 +307,16 @@ def numeros_alertas(ev: Evidencia, id_: str) -> str:
         filas.append(fila)
     comunes = ["Lectura", "Episodios detectados", "Falsas alarmas en los clips con infracción", "Falsas alarmas en los clips sin infracción"]
     return tabla([*comunes, "De ellas, de casco", "De ellas, de chaleco"] if obra else [*comunes, "Avisos repetidos", "Precisión", "Recall", "F1"], filas)
+
+
+def nota_faltas_cortas(ev: Evidencia, id_: str) -> list[str]:
+    """Las alertas que la tabla no cuenta por salir durante una falta más corta que el mínimo, si las hubo."""
+    casos = [(nombre, n) for lectura, nombre in ev.nombres_de_lecturas(id_).items() if (n := ev.cifras(id_, lectura)["en_faltas_cortas"])]
+    if not casos:
+        return []
+    detalle = "; ".join(f"{nombre[0].lower()}{nombre[1:]}, {n}" for nombre, n in casos)
+    return [f"**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: {detalle}. "
+            "No son aciertos ni falsas alarmas; se cuentan aparte."]
 
 
 def clip_por_clip(id_: str) -> str:

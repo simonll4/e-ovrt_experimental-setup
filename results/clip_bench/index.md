@@ -200,6 +200,12 @@ minutos antes del episodio*, la firma de la evidencia fabricada del doc 103.
   > antes de que abra la ventana y no vuelve a alertar dentro, porque la evidencia no se
   > corta. En CR-02 la fusión no se puso a prueba: la frase directa de «sin chaleco» no
   > recibió cajas. Ninguna cifra de este índice cambia.
+  >
+  > ✎ **2026-12-29 — la causa, probada.** Con las mismas detecciones y el mismo motor, si se quita
+  > solo lo que la vía directa marcó antes de la infracción, la híbrida pasa de 13 a 29 aciertos, los
+  > mismos que la indirecta. Tampoco depende del mínimo de la ventana: si valiera toda alerta desde
+  > el inicio de la infracción, las dos acertarían 32 de 33, y la híbrida quedaría por debajo por sus
+  > falsas alarmas (F1 0,800 contra 0,928).
 
 - **F-88.1 — el caption tiene un costo medido, y responde una pregunta abierta del
   pre-registro.** T2 y el control interno de B1 comparten modelo, evaluador, pattern

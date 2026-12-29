@@ -80,7 +80,7 @@ Están implementadas en `aggregate_clip_campaign.py` y cubiertas por
 | Regla | Por qué |
 |---|---|
 | Los clips **negativos no entran** a precision/recall/F1 | Su `applicability_state` es `not_applicable` (F-EV1): promediarlos hunde el agregado contando aciertos como catástrofes. Entran al **control de FP**, que es su métrica. |
-| Los episodios **censurados** salen del denominador de recall | A2, doc 57 §6.7 |
+| Los episodios **censurados** salen del denominador de recall | Quedaron sin alerta y el clip termina antes del plazo para alertar (10 s en CR-01, 20 s en CR-02). Si recibieron su alerta, cuentan como acierto |
 | Las **`re_alerts` no son FP** | ADR-011 |
 | **Siempre** el desglose por escenario | L5 de `registry/clip_bench.md`: el agregado está dominado por P1/P2 |
 | **micro ≠ macro**, se emiten los dos | Escenarios desbalanceados (P1=11 clips, P8=1). Micro = por episodio (default del informe); macro = media por clip. Declarar cuál se usa. |

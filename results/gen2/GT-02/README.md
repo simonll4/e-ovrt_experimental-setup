@@ -27,7 +27,7 @@
 | Uno de cada 15 cuadros supera a uno de cada 26 | 100 % |
 | En obra real, mirando la escena hay menos falsas alarmas que siguiendo a cada persona | 100 % |
 
-Con los bordes corridos hasta dos segundos, las que comparan cantidades de cuadros se sostienen menos (la más débil, en el 61 % de los casos). Las demás, en el 95 % o más. La de obra real se sostiene siempre por cómo está hecha: compara clips sin infracción, donde no hay bordes que mover.
+Con los bordes corridos hasta dos segundos, las que comparan cantidades de cuadros se sostienen menos (la más débil, en el 61 % de los casos). Las demás, en el 95 % o más. En la de obra real solo se mueven faltas más cortas que el mínimo, que cambian unas pocas falsas alarmas: la diferencia entre las dos lecturas es mucho mayor.
 
 ## Cómo se hizo
 

@@ -21,6 +21,8 @@
 | Más exigente solo con el chaleco, por escena | 1 de 2 | 3 | **26** | 15 | 11 |
 | Más exigente solo con el chaleco, por sujeto | 1 de 2 | 12 | **175** | 40 | 135 |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: regla más exigente en los dos, por sujeto, 4; más exigente solo con el casco, por sujeto, 3; más exigente solo con el chaleco, por sujeto, 1. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 Las lecturas por sujeto ya se habían medido en noviembre, al elegir BoT-SORT, y acá dieron lo mismo.
 
 ## Cómo se hizo

@@ -17,6 +17,8 @@
 | Mirando la escena | 1 de 2 | 3 | **23** | 12 | 11 |
 | Siguiendo a cada persona | 1 de 2 | 15 | **253** | 103 | 150 |
 
+**Fuera de la tabla.** Alertas que salieron durante una falta anotada demasiado corta para avisar: mirando la escena, 1; siguiendo a cada persona, 3. No son aciertos ni falsas alarmas; se cuentan aparte.
+
 ## Cómo se hizo
 
 |  |  |
