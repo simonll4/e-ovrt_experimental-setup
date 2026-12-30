@@ -28,7 +28,7 @@
 | Con qué | Las alertas de ALR-01, ALR-02 y ALR-08, dibujadas sobre su cuadro. |
 | Qué se esperaba | Sin valores. Se fijó antes qué cuadros se elegían, para no elegirlos a mano. |
 | Lee las corridas de | [ALR-01](../../gen2/ALR-01/README.md) [ALR-02](../../gen2/ALR-02/README.md) [ALR-07](../../gen2/ALR-07/README.md) [ALR-08](../../gen2/ALR-08/README.md) [ERR-01](../../gen2/ERR-01/README.md) |
-| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/f0229fb/experiments/evidencia/VIS-01/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/f0229fb/experiments/evidencia/VIS-01/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | 25 de noviembre de 2026, 20:32 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |

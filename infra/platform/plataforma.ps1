@@ -1,4 +1,4 @@
-# Plataforma E-OVRT desde PowerShell (PC de la demo, Docker Desktop): levanta lo que falte y
+# Plataforma E-OVRT-VDP desde PowerShell (PC de la demo, Docker Desktop): levanta lo que falte y
 # verifica que todo este listo para ejecutar cualquier cosa. Gemelo de plataforma.sh (mismo
 # orden y mismas guardas). Archivo en ASCII a proposito: Windows PowerShell 5.1 lee los .ps1
 # sin BOM como ANSI y un acento o una raya rompen las comillas.

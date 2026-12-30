@@ -28,7 +28,7 @@ La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y ac
 | Con qué | Las detecciones de ALR-07 filtradas con un umbral de 0,35 en lugar de 0,30. |
 | Qué se esperaba | Menos falsas alarmas. Por sujeto pasó lo contrario. |
 | Lee las corridas de | [ALR-07](../../gen2/ALR-07/README.md) |
-| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/f0229fb/experiments/evidencia/ALR-10/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/f0229fb/experiments/evidencia/ALR-10/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | 25 de noviembre de 2026, 20:07 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -39,7 +39,7 @@ La lectura por sujeto ya se había medido en noviembre, al elegir BoT-SORT, y ac
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,35 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_v2`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2.yaml)<br>Siguiendo a cada persona: [`cr01_cr02_v2_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_subject.yaml), con BoT-SORT |

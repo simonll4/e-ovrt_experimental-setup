@@ -26,7 +26,7 @@ No mide cuánto tarda la lectura por sujeto en vivo.
 |---|---|
 | Con qué | Un clip del rodaje con dos personas que se cruzan, en vivo y releído, por sujeto con BoT-SORT. |
 | Qué se esperaba | Ningún evento perdido y la misma salida. |
-| Cuándo se escribió | 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | 25 de noviembre de 2026, 20:38 UTC |
 | Frente a la medición anterior | **Idéntica.** Es una prueba nueva, sin medición anterior. Lo anotado de antes era lo que tenía que dar (ningún evento perdido y la misma salida), y es lo que dio. |
 | Estado | completa |
@@ -37,7 +37,7 @@ No mide cuánto tarda la lectura por sujeto en vivo.
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Siguiendo a cada persona: [`cr01_cr02_v2_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_subject.yaml), con BoT-SORT |

@@ -24,10 +24,10 @@ modelo; arrancan apagadas y se prende **una por vez**, desde la página **Plataf
 ```bash
 # 1. Los repositorios, uno al lado del otro
 mkdir e-ovrt && cd e-ovrt
-git clone https://github.com/simonll4/e-ovrt_media-plane.git
+git clone https://github.com/simonll4/e-ovrt-vdp-media-plane.git e-ovrt_media-plane
 git clone https://github.com/Pandulc/e-ovrt_control-plane.git
-git clone https://github.com/simonll4/e-ovrt_alert-distribution.git
-git clone https://github.com/simonll4/e-ovrt_experimental-setup.git
+git clone https://github.com/simonll4/e-ovrt-vdp-alert-distribution.git e-ovrt_alert-distribution
+git clone https://github.com/simonll4/e-ovrt-vdp-experimental-setup.git e-ovrt_experimental-setup
 git clone https://github.com/Pandulc/e-ovrt_datasets.git
 
 # 2. Los pesos de los modelos. Son unos 4 GB, y el entorno de Python (3.11 o 3.12) para bajarlos ocupa otros 6

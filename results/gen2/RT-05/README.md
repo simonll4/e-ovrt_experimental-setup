@@ -33,7 +33,7 @@ La tabla cuenta si avisó, no si la alerta se cerró. En 8 de las 9 tomas con YO
 |---|---|
 | Con qué | El guion corto (se saca el casco y después el chaleco) con cada uno de los cuatro modelos y la cámara OAK-D a 5 y a 15 cuadros por segundo. |
 | Qué se esperaba | Que YOLOE analizara más cuadros y Grounding DINO avisara de forma más confiable. Lo primero se cumplió; lo segundo no. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/e5dc258/experiments/evidencia/RT-05/prueba.yaml). Última enmienda, 5 de noviembre de 2026, 03:58 UTC ([commit f1e5578](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f1e5578)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/e5dc258/experiments/evidencia/RT-05/prueba.yaml). Última enmienda, 5 de noviembre de 2026, 03:58 UTC ([commit f1e5578](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f1e5578)) |
 | Cuándo corrió | Las tomas, el 7 de noviembre de 2026; la lectura final, el 12 de noviembre de 2026, 22:35 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | parcial |
@@ -44,7 +44,7 @@ La tabla cuenta si avisó, no si la alerta se cerró. En 8 de las 9 tomas con YO
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles<br>[Grounding DINO base](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-base-560.yaml), con la imagen llevada a 560 píxeles<br>[YOLOE-26s](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/yoloe/yoloe-26s.yaml), con la imagen llevada a 640 píxeles<br>[YOLOE-26x](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/yoloe/yoloe-26x.yaml), con la imagen llevada a 640 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles<br>[Grounding DINO base](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-base-560.yaml), con la imagen llevada a 560 píxeles<br>[YOLOE-26s](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/yoloe/yoloe-26s.yaml), con la imagen llevada a 640 píxeles<br>[YOLOE-26x](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/yoloe/yoloe-26x.yaml), con la imagen llevada a 640 píxeles |
 | Umbrales de confianza | Grounding DINO tiny: caja 0,30 · texto 0,25 · superposición entre cajas 0,50<br>Grounding DINO base: caja 0,30 · texto 0,25 · superposición entre cajas 0,50<br>YOLOE-26s: confianza 0,25<br>YOLOE-26x: confianza 0,25 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_v2`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2.yaml) |

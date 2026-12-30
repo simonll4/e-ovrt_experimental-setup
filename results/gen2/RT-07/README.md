@@ -38,7 +38,7 @@ Que no haya falsas alarmas con el chaleco puesto no alcanza para decir que lo re
 |---|---|
 | Con qué | La cámara OAK-D, el perfil operativo y el chaleco amarillo, con una remera lisa y oscura debajo. |
 | Qué se esperaba | Sin un pronóstico fuerte. Podía no reconocer el chaleco, o reconocerlo y avisar al sacárselo. |
-| Cuándo se escribió | 1 de noviembre de 2026, 18:38 UTC ([commit 363977c](https://github.com/simonll4/e-ovrt_experimental-setup/commit/363977c)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/363977c/experiments/evidencia/RT-07/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 1 de noviembre de 2026, 18:38 UTC ([commit 363977c](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/363977c)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/363977c/experiments/evidencia/RT-07/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | Las tomas, el 1 de noviembre de 2026; la lectura final, el 25 de noviembre de 2026, 20:35 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -49,7 +49,7 @@ Que no haya falsas alarmas con el chaleco puesto no alcanza para decir que lo re
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_v2`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2.yaml)<br>Siguiendo a cada persona: [`cr01_cr02_v2_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_subject.yaml), con BoT-SORT |

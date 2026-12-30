@@ -180,7 +180,7 @@ Las otras 52 se hicieron como estaban escritas. A estas tres les faltó una part
 
 ## Cómo citar un resultado
 
-Con el código de la prueba y el commit en que quedó firmada la evidencia, [`07b6a23`](https://github.com/simonll4/e-ovrt_experimental-setup/tree/07b6a23/results/gen2), del 29 de noviembre de 2026. Por ejemplo: «E-OVRT-VDP, prueba ALR-01, F1 0,841, commit 07b6a23», con el enlace a [su carpeta en ese commit](https://github.com/simonll4/e-ovrt_experimental-setup/tree/07b6a23/results/gen2/ALR-01). Ese enlace muestra siempre lo mismo, aunque el repositorio cambie. El archivo que vale es `resultado.json`; estas páginas se arman desde él.
+Con el código de la prueba y el commit en que quedó firmada la evidencia, [`07b6a23`](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/tree/07b6a23/results/gen2), del 29 de noviembre de 2026. Por ejemplo: «E-OVRT-VDP, prueba ALR-01, F1 0,841, commit 07b6a23», con el enlace a [su carpeta en ese commit](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/tree/07b6a23/results/gen2/ALR-01). Ese enlace muestra siempre lo mismo, aunque el repositorio cambie. El archivo que vale es `resultado.json`; estas páginas se arman desde él.
 
 ## Qué no dicen estos resultados
 

@@ -30,7 +30,7 @@ Las identidades por persona se promedian sobre las personas de la referencia que
 | Con qué | Las detecciones de ALR-01 y ALR-07, comparadas con las trayectorias anotadas, con tres algoritmos de seguimiento. |
 | Qué se esperaba | Los mismos valores que en la medición con que se eligió BoT-SORT. |
 | Lee las corridas de | [ALR-01](../../gen2/ALR-01/README.md) [ALR-07](../../gen2/ALR-07/README.md) |
-| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/f0229fb/experiments/evidencia/SEG-01/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/f0229fb/experiments/evidencia/SEG-01/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | 25 de noviembre de 2026, 20:30 UTC |
 | Frente a la medición anterior | **Idéntica.** Repitió, campo por campo, los valores que la prueba tenía anotados de antes. Quiere decir que el cálculo se reproduce, no que la cifra sea igual a la que se publicó en la etapa de desarrollo. |
 | Estado | completa |

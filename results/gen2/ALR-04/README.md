@@ -28,7 +28,7 @@ No se calculó si la diferencia con [ALR-01](../../gen2/ALR-01/README.md) es fir
 |---|---|
 | Con qué | El perfil operativo con frases que describen la infracción entera, sobre los clips del rodaje. |
 | Qué se esperaba | Los mismos valores que daban las alertas de la etapa de desarrollo con la referencia corregida. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/e5dc258/experiments/evidencia/ALR-04/prueba.yaml). Última enmienda, 30 de octubre de 2026, 02:35 UTC ([commit b6a4cc0](https://github.com/simonll4/e-ovrt_experimental-setup/commit/b6a4cc0)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/e5dc258/experiments/evidencia/ALR-04/prueba.yaml). Última enmienda, 30 de octubre de 2026, 02:35 UTC ([commit b6a4cc0](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/b6a4cc0)) |
 | Cuándo corrió | 30 de octubre de 2026, 06:43 UTC |
 | Frente a la medición anterior | **Idéntica.** Repitió, campo por campo, los valores que la prueba tenía anotados de antes. Quiere decir que el cálculo se reproduce, no que la cifra sea igual a la que se publicó en la etapa de desarrollo. |
 | Estado | completa |
@@ -39,7 +39,7 @@ No se calculó si la diferencia con [ALR-01](../../gen2/ALR-01/README.md) es fir
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» ([lista](../../../prompts/eind_v1.yaml))<br>«construction worker without safety helmet» · «person without bright colored safety clothing» ([lista](../../../prompts/edir_v1.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_edir_v1`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_edir_v1.yaml) |

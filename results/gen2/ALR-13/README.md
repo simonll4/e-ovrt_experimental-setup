@@ -32,7 +32,7 @@ No se calculó si la diferencia con [ALR-01](../../gen2/ALR-01/README.md) es fir
 | Con qué | Las detecciones de ALR-01, releídas con reglas que piden más confianza al casco (y miran una zona más chica de la cabeza) y al chaleco. |
 | Qué se esperaba | Un F1 igual o mejor en el rodaje, con el costo en obra real ([ALR-14](../../gen2/ALR-14/README.md)). No se cumplió: el F1 bajó en las seis lecturas. |
 | Lee las corridas de | [ALR-01](../../gen2/ALR-01/README.md) |
-| Cuándo se escribió | 12 de noviembre de 2026, 02:26 UTC ([commit f204b66](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f204b66)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/f204b66/experiments/evidencia/ALR-13/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 12 de noviembre de 2026, 02:26 UTC ([commit f204b66](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f204b66)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/f204b66/experiments/evidencia/ALR-13/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | Las detecciones, el 30 de octubre de 2026; la lectura final, el 25 de noviembre de 2026, 20:13 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -43,7 +43,7 @@ No se calculó si la diferencia con [ALR-01](../../gen2/ALR-01/README.md) es fir
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Regla más exigente en los dos, por escena: [`cr01_cr02_v2_sens_c`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_sens_c.yaml)<br>Regla más exigente en los dos, por sujeto: [`cr01_cr02_v2_sens_c_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_sens_c_subject.yaml), con BoT-SORT<br>Más exigente solo con el casco, por escena: [`cr01_cr02_v2_sens_casco`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_sens_casco.yaml)<br>Más exigente solo con el casco, por sujeto: [`cr01_cr02_v2_sens_casco_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_sens_casco_subject.yaml), con BoT-SORT<br>Más exigente solo con el chaleco, por escena: [`cr01_cr02_v2_sens_chaleco`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_sens_chaleco.yaml)<br>Más exigente solo con el chaleco, por sujeto: [`cr01_cr02_v2_sens_chaleco_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_sens_chaleco_subject.yaml), con BoT-SORT |

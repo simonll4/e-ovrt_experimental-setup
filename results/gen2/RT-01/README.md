@@ -23,7 +23,7 @@
 |---|---|
 | Con qué | La cadena completa en vivo, con un detector simulado que no calcula nada. |
 | Qué se esperaba | Decenas de milésimas de segundo. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) |
 | Cuándo corrió | 31 de octubre de 2026, 01:34 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -34,7 +34,7 @@
 
 |  |  |
 |---|---|
-| Modelo | [Un detector simulado](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/mock.yaml) |
+| Modelo | [Un detector simulado](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/mock.yaml) |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Material | Un clip del rodaje, 300 cuadros |
 

@@ -19,7 +19,7 @@ import yaml
 REPO = Path(__file__).resolve().parents[2]
 FUENTE = REPO / "results" / "evidence-vista" / "documentacion.yaml"
 SALIDA = REPO.parent / "e-ovrt-vdp" / "evidencia" / "consola" / "como-leer.md"
-EN_GITHUB = "https://github.com/simonll4/e-ovrt_experimental-setup"
+EN_GITHUB = "https://github.com/simonll4/e-ovrt-vdp-experimental-setup"
 
 
 def _resultado(rid: str) -> str:

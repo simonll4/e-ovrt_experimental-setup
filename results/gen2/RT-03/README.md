@@ -36,7 +36,7 @@ La segunda toma tuvo unos 12 segundos en que todo tardó más, y no se encontró
 |---|---|
 | Con qué | La cámara OAK-D a 960×540 y 5 cuadros por segundo, el perfil operativo y personas en cuadro. |
 | Qué se esperaba | Sin valor pronosticado; cada toma debía tener al menos 250 cuadros. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) |
 | Cuándo corrió | Las tomas, el 1 de noviembre de 2026; la lectura final, el 12 de noviembre de 2026, 22:35 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | parcial |
@@ -47,7 +47,7 @@ La segunda toma tuvo unos 12 segundos en que todo tardó más, y no se encontró
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_v2`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2.yaml) |

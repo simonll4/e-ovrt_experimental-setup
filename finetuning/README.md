@@ -1,4 +1,4 @@
-# Fine-tuning E-OVRT
+# Fine-tuning E-OVRT-VDP
 
 **Se probó si convenía entrenar uno de los modelos con fotos de obra. No se adoptó.**
 

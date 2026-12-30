@@ -25,7 +25,7 @@
 |---|---|
 | Con qué | El perfil operativo, con palabras que nunca se habían usado en el proyecto, sobre fotos de obra anotadas. |
 | Qué se esperaba | Los mismos valores que en la etapa de desarrollo. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) |
 | Cuándo corrió | 30 de octubre de 2026, 22:06 UTC |
 | Frente a la medición anterior | **Idéntica.** Repitió, campo por campo, los valores que la prueba tenía anotados de antes. Quiere decir que el cálculo se reproduce, no que la cifra sea igual a la que se publicó en la etapa de desarrollo. |
 | Estado | completa |
@@ -36,7 +36,7 @@
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» · «machinery» · «vehicle» · «excavator» · «dump truck» · «tower crane» ([lista](../../../prompts/clase_nueva_v1.yaml)) |
 | Material | Las 147 fotos de obra del banco, que tienen máquinas y vehículos anotados, y las de validación de [MOCS](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/license_registry.md), que solo anota personas |

@@ -37,7 +37,7 @@ Donde las fotos son más grandes, en CHV, tampoco cambia: las diferencias por ti
 | Con qué | Grounding DINO tiny a 800 píxeles, contra las detecciones de IMG-01 filtradas con el mismo umbral de confianza (0,35). |
 | Qué se esperaba | Sin pronóstico. Se informa al lado de las otras, no en su lugar. |
 | Lee las corridas de | [IMG-01](../../gen2/IMG-01/README.md) |
-| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f0229fb)) |
+| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f0229fb)) |
 | Cuándo corrió | 30 de octubre de 2026, 23:10 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -48,7 +48,7 @@ Donde las fotos son más grandes, en CHV, tampoco cambia: las diferencias por ti
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny.yaml), con la imagen llevada a 800 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny.yaml), con la imagen llevada a 800 píxeles |
 | Umbrales de confianza | caja 0,35 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» · «bare head» ([lista](../../../prompts/cr01_cr02_bench_v2.yaml)) |
 | Material | [El banco de 6.477 imágenes](https://github.com/simonll4/e-ovrt-vdp/blob/main/plataforma/05-metodo-experimental.md#el-banco-de-imágenes-bench_v3), de tres fuentes |

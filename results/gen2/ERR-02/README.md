@@ -34,7 +34,7 @@ Estas cuentas ya se habían hecho en noviembre, al elegir BoT-SORT, y acá diero
 | Con qué | Las falsas alarmas de ALR-09 y ALR-10, clasificadas con el criterio de ERR-01. |
 | Qué se esperaba | Sin valores. Se dijo antes qué contaría como señal: que a 800 píxeles bajaran las de un casco o un chaleco no visto en personas de menos de 120 píxeles de alto. |
 | Lee las corridas de | [ALR-09](../../gen2/ALR-09/README.md) [ALR-10](../../gen2/ALR-10/README.md) |
-| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/f0229fb/experiments/evidencia/ERR-02/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt_experimental-setup/commit/77d155a)) |
+| Cuándo se escribió | 29 de octubre de 2026, 02:42 UTC ([commit f0229fb](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f0229fb)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/f0229fb/experiments/evidencia/ERR-02/prueba.yaml). Última enmienda, 24 de noviembre de 2026, 03:36 UTC ([commit 77d155a](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/77d155a)) |
 | Cuándo corrió | 25 de noviembre de 2026, 20:20 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |

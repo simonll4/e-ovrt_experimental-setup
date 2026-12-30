@@ -28,7 +28,7 @@
 | Con qué | El perfil operativo sobre 17 clips de obra real (los 13 de las alertas y otros cuatro), dos cuadros por segundo, sin las reglas temporales. Cuenta personas en cada cuadro, no personas distintas. Las que no se alcanzaban a juzgar no están en la referencia, pero si el sistema marca una falta sobre una de ellas cuenta como error. |
 | Qué se esperaba | Los mismos valores que en la etapa de desarrollo. |
 | Lee las corridas de | [ALR-07](../../gen2/ALR-07/README.md) |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) |
 | Cuándo corrió | 31 de octubre de 2026, 01:27 UTC |
 | Frente a la medición anterior | **Idéntica.** Repitió, campo por campo, los valores que la prueba tenía anotados de antes. Quiere decir que el cálculo se reproduce, no que la cifra sea igual a la que se publicó en la etapa de desarrollo. |
 | Estado | completa |
@@ -39,7 +39,7 @@
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Material | 17 clips de obra real, uno de cada 15 cuadros |

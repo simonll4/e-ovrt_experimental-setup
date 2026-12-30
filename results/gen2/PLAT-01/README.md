@@ -32,7 +32,7 @@
 |---|---|
 | Con qué | El despliegue de [`infra/platform/`](../../../infra/platform/README.md). `plataforma.json` guarda la huella de cada imagen y `logs/` el registro del armado. |
 | Qué se esperaba | Que la consola respondiera, el detector quedara listo y todo coincidiera con lo que declara el repositorio. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) |
 | Cuándo corrió | 29 de noviembre de 2026, 22:41 UTC |
 | Frente a la medición anterior | **Idéntica.** Los archivos con que se arma el despliegue son los que declara el repositorio: todas las huellas coinciden. No compara resultados. |
 | Estado | completa |

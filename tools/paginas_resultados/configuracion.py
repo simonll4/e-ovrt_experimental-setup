@@ -14,7 +14,7 @@ from typing import Any
 
 from .comun import GEN2, RAIZ, formatear, leer_json, leer_yaml, numero, tabla
 
-MODELOS = "https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models"
+MODELOS = "https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models"
 REGLAS = "https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns"
 
 

@@ -26,7 +26,7 @@
 |---|---|
 | Con qué | Grounding DINO base, con las mismas imágenes y las mismas cuatro palabras que IMG-01. |
 | Qué se esperaba | Valores parecidos a los de la etapa de desarrollo, no idénticos, porque se corrigió cómo se cargan los pesos de este modelo. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/e5dc258/experiments/evidencia/IMG-02/prueba.yaml). Última enmienda, 30 de octubre de 2026, 18:59 UTC ([commit 0e61d24](https://github.com/simonll4/e-ovrt_experimental-setup/commit/0e61d24)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/e5dc258/experiments/evidencia/IMG-02/prueba.yaml). Última enmienda, 30 de octubre de 2026, 18:59 UTC ([commit 0e61d24](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/0e61d24)) |
 | Cuándo corrió | 30 de octubre de 2026, 22:41 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -37,7 +37,7 @@
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO base](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-base-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO base](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-base-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» · «bare head» ([lista](../../../prompts/cr01_cr02_bench_v2.yaml)) |
 | Material | [El banco de 6.477 imágenes](https://github.com/simonll4/e-ovrt-vdp/blob/main/plataforma/05-metodo-experimental.md#el-banco-de-imágenes-bench_v3), de tres fuentes |

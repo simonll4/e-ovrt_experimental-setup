@@ -4,7 +4,7 @@ Un experimento es un archivo que dice qué se corre: qué video o imágenes, qu�
 Viven en [`experiments/`](../experiments/README.md), que dice cuáles están vigentes. Se arman y se lanzan desde la
 [consola web](../webconsole/README.md), que resuelve las referencias y le manda a cada servicio su pedido. El archivo no se le puede
 mandar tal cual a un servicio: la API de cada uno tiene su propio formato (por ejemplo, la del
-[plano de medios](https://github.com/simonll4/e-ovrt_media-plane/blob/main/docs/usage.md)).
+[plano de medios](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/docs/usage.md)).
 
 Hay dos formatos:
 

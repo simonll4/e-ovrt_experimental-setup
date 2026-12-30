@@ -28,7 +28,7 @@
 |---|---|
 | Con qué | La cámara OAK-D y los chalecos reflectantes del rodaje. Se cambió la remera, el modelo o la frase que describe el chaleco. Las tomas con Grounding DINO base las hizo otra persona. |
 | Qué se esperaba | Que lo decisivo fuera si el chaleco falso se ve seguido, no cuántas veces aparece. También, que con la otra frase avisara aun con la remera negra: eso no se llegó a probar. |
-| Cuándo se escribió | 4 de noviembre de 2026, 12:18 UTC ([commit 42681ce](https://github.com/simonll4/e-ovrt_experimental-setup/commit/42681ce)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt_experimental-setup/blob/42681ce/experiments/evidencia/RT-09/prueba.yaml). Última enmienda, 5 de noviembre de 2026, 03:58 UTC ([commit f1e5578](https://github.com/simonll4/e-ovrt_experimental-setup/commit/f1e5578)) |
+| Cuándo se escribió | 4 de noviembre de 2026, 12:18 UTC ([commit 42681ce](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/42681ce)) · [cómo decía entonces](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/blob/42681ce/experiments/evidencia/RT-09/prueba.yaml). Última enmienda, 5 de noviembre de 2026, 03:58 UTC ([commit f1e5578](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/f1e5578)) |
 | Cuándo corrió | Las tomas, el 7 de noviembre de 2026; la lectura final, el 12 de noviembre de 2026, 22:35 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | parcial |
@@ -39,7 +39,7 @@
 
 |  |  |
 |---|---|
-| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles<br>[Grounding DINO base](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/grounding-dino/gdino-base-560.yaml), con la imagen llevada a 560 píxeles |
+| Modelo | [Grounding DINO tiny](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-tiny-560.yaml), con la imagen llevada a 560 píxeles<br>[Grounding DINO base](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/grounding-dino/gdino-base-560.yaml), con la imagen llevada a 560 píxeles |
 | Umbrales de confianza | caja 0,30 · texto 0,25 · superposición entre cajas 0,50 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml))<br>«person» · «helmet» · «reflective vest» ([lista](../../../prompts/cr01_cr02_v2_reflective.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_v2`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2.yaml) |

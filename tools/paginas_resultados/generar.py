@@ -33,7 +33,7 @@ from .comun import GEN2, RAIZ, fecha_llana, formatear, leer_json, leer_yaml, mom
 from .configuracion import Configuraciones, por_clip
 
 AQUI = Path(__file__).resolve().parent
-GITHUB = "https://github.com/simonll4/e-ovrt_experimental-setup"
+GITHUB = "https://github.com/simonll4/e-ovrt-vdp-experimental-setup"
 AVISO = (
     "<!-- Página generada desde la evidencia con `python -m tools.paginas_resultados`. "
     "El texto se edita en tools/paginas_resultados/textos.yaml; las cifras salen de results/gen2/. -->"

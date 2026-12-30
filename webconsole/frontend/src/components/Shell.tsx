@@ -121,7 +121,7 @@ function Presentacion({ children }: { children: ReactNode }) {
   return (
     <div className="eo-presentacion">
       <nav className="eo-presentacion__nav" aria-label="Demostrar">
-        <b className="eo-presentacion__marca">E-OVRT</b>
+        <b className="eo-presentacion__marca">E-OVRT-VDP</b>
         {demostrar.map((item) => (
           <Link key={item.to} to={`${item.to}${conPresentacion('', true)}`}
             aria-current={destinoActivo(item, pathname) ? 'page' : undefined}>
@@ -273,7 +273,7 @@ export default function Shell({ children }: { children: ReactNode }) {
           aria-label="Navegación principal"
         >
           <div className="eo-sidebar__brand">
-            <b>E-OVRT</b>
+            <b>E-OVRT-VDP</b>
             <span className="eo-sidebar__brand-sub">consola</span>
             <button
               type="button"
@@ -307,7 +307,7 @@ export default function Shell({ children }: { children: ReactNode }) {
             >
               <IconMenu />
             </button>
-            <b className="eo-topbar__brand">E-OVRT</b>
+            <b className="eo-topbar__brand">E-OVRT-VDP</b>
           </header>
         ) : null}
         <main className="eo-content" id="contenido">
@@ -339,7 +339,7 @@ export default function Shell({ children }: { children: ReactNode }) {
           {open && (
             <aside className="eo-sidebar eo-sidebar--drawer" aria-label="Navegación principal">
               <div className="eo-sidebar__brand">
-                <b>E-OVRT</b>
+                <b>E-OVRT-VDP</b>
                 <span className="eo-sidebar__brand-sub">consola</span>
                 <button
                   type="button"

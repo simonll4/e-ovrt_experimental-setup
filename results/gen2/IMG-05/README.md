@@ -26,7 +26,7 @@
 |---|---|
 | Con qué | YOLOE-26s a 640 píxeles, con las mismas imágenes y palabras que IMG-01. |
 | Qué se esperaba | Un promedio cercano a 0,42 y por debajo de los otros tres. Se cumplió. Por tipo de objeto, en cambio, personas dio menos de lo previsto (se esperaba 0,78), y chalecos y cascos, más (se esperaba 0,26 y 0,63). |
-| Cuándo se escribió | 24 de noviembre de 2026, 04:58 UTC ([commit 818ec99](https://github.com/simonll4/e-ovrt_experimental-setup/commit/818ec99)) |
+| Cuándo se escribió | 24 de noviembre de 2026, 04:58 UTC ([commit 818ec99](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/818ec99)) |
 | Cuándo corrió | 25 de noviembre de 2026, 22:49 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -37,7 +37,7 @@
 
 |  |  |
 |---|---|
-| Modelo | [YOLOE-26s](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/yoloe/yoloe-26s.yaml), con la imagen llevada a 640 píxeles |
+| Modelo | [YOLOE-26s](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/yoloe/yoloe-26s.yaml), con la imagen llevada a 640 píxeles |
 | Umbrales de confianza | confianza 0,25 |
 | Qué se le pide | «person» · «helmet» · «vest» · «bare head» ([lista](../../../prompts/cr01_cr02_bench_v2.yaml)) |
 | Material | [El banco de 6.477 imágenes](https://github.com/simonll4/e-ovrt-vdp/blob/main/plataforma/05-metodo-experimental.md#el-banco-de-imágenes-bench_v3), de tres fuentes |

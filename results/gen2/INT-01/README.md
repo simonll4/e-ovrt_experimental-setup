@@ -26,7 +26,7 @@ Una parte de lo previsto no se hizo en el equipo final: volver a generar los arc
 |---|---|
 | Con qué | La lista de huellas del banco de imágenes, [`bench_v3`](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/bench_v3.md). |
 | Qué se esperaba | Todas iguales. |
-| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt_experimental-setup/commit/e5dc258)) |
+| Cuándo se escribió | 27 de octubre de 2026, 02:21 UTC ([commit e5dc258](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/e5dc258)) |
 | Cuándo corrió | 29 de octubre de 2026, 23:33 UTC |
 | Frente a la medición anterior | **Idéntica.** Repitió, campo por campo, los valores que la prueba tenía anotados de antes. Quiere decir que el cálculo se reproduce, no que la cifra sea igual a la que se publicó en la etapa de desarrollo. |
 | Estado | completa |

@@ -27,7 +27,7 @@ El 0,09 de vehículo son 6 aciertos sobre 76. No quiere decir que YOLOE los vea 
 |---|---|
 | Con qué | YOLOE-26x, con las mismas palabras e imágenes que EXT-01. |
 | Qué se esperaba | Sin pronóstico; era la primera medición de una clase nueva con YOLOE. |
-| Cuándo se escribió | 24 de noviembre de 2026, 04:58 UTC ([commit 818ec99](https://github.com/simonll4/e-ovrt_experimental-setup/commit/818ec99)) |
+| Cuándo se escribió | 24 de noviembre de 2026, 04:58 UTC ([commit 818ec99](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/818ec99)) |
 | Cuándo corrió | 25 de noviembre de 2026, 22:42 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -38,7 +38,7 @@ El 0,09 de vehículo son 6 aciertos sobre 76. No quiere decir que YOLOE los vea 
 
 |  |  |
 |---|---|
-| Modelo | [YOLOE-26x](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/yoloe/yoloe-26x.yaml), con la imagen llevada a 640 píxeles |
+| Modelo | [YOLOE-26x](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/yoloe/yoloe-26x.yaml), con la imagen llevada a 640 píxeles |
 | Umbrales de confianza | confianza 0,25 |
 | Qué se le pide | «person» · «helmet» · «vest» · «machinery» · «vehicle» · «excavator» · «dump truck» · «tower crane» ([lista](../../../prompts/clase_nueva_v1.yaml)) |
 | Material | Las 147 fotos de obra del banco, que tienen máquinas y vehículos anotados, y las de validación de [MOCS](https://github.com/Pandulc/e-ovrt_datasets/blob/main/datasets/registry/license_registry.md), que solo anota personas |

@@ -45,11 +45,11 @@ proyecto:
     informe: https://github.com/simonll4/e-ovrt-vdp/tree/main/informe
     repositorios:
       - {nombre: e-ovrt-vdp, url: "https://github.com/simonll4/e-ovrt-vdp"}
-      - {nombre: e-ovrt_media-plane, url: "https://github.com/simonll4/e-ovrt_media-plane"}
+      - {nombre: e-ovrt-vdp-media-plane, url: "https://github.com/simonll4/e-ovrt-vdp-media-plane"}
       - {nombre: e-ovrt_control-plane, url: "https://github.com/Pandulc/e-ovrt_control-plane"}
-      - {nombre: e-ovrt_alert-distribution, url: "https://github.com/simonll4/e-ovrt_alert-distribution"}
+      - {nombre: e-ovrt-vdp-alert-distribution, url: "https://github.com/simonll4/e-ovrt-vdp-alert-distribution"}
       - {nombre: e-ovrt_datasets, url: "https://github.com/Pandulc/e-ovrt_datasets"}
-      - {nombre: e-ovrt_experimental-setup, url: "https://github.com/simonll4/e-ovrt_experimental-setup"}
+      - {nombre: e-ovrt-vdp-experimental-setup, url: "https://github.com/simonll4/e-ovrt-vdp-experimental-setup"}
 
 preguntas:
 

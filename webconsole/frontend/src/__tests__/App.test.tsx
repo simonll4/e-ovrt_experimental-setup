@@ -30,7 +30,7 @@ describe('App', () => {
   it('renderiza el título de la consola', () => {
     render(<MemoryRouter><App /></MemoryRouter>)
     const lateral = screen.getByRole('complementary', { name: 'Navegación principal' })
-    expect(within(lateral).getByText('E-OVRT')).toBeTruthy()
+    expect(within(lateral).getByText('E-OVRT-VDP')).toBeTruthy()
   })
 
   it('/experiments/new monta ExperimentsPage, NO ExperimentDetailPage buscando un experimento "new" (trampa de orden de rutas)', async () => {

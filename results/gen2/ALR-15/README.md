@@ -25,7 +25,7 @@ Una cuenta posterior a la campaña, sobre estas mismas evaluaciones, da que la d
 |---|---|
 | Con qué | YOLOE-26x sobre los clips del rodaje, con las mismas palabras y reglas que ALR-01. |
 | Qué se esperaba | Un F1 por debajo del perfil operativo. Se cumplió. |
-| Cuándo se escribió | 24 de noviembre de 2026, 04:58 UTC ([commit 818ec99](https://github.com/simonll4/e-ovrt_experimental-setup/commit/818ec99)) |
+| Cuándo se escribió | 24 de noviembre de 2026, 04:58 UTC ([commit 818ec99](https://github.com/simonll4/e-ovrt-vdp-experimental-setup/commit/818ec99)) |
 | Cuándo corrió | 25 de noviembre de 2026, 21:07 UTC |
 | Frente a la medición anterior | **Otra combinación.** No hay una medición anterior de toda la prueba con que compararla: cambió el modelo, el equipo, la cámara o el material. |
 | Estado | completa |
@@ -36,7 +36,7 @@ Una cuenta posterior a la campaña, sobre estas mismas evaluaciones, da que la d
 
 |  |  |
 |---|---|
-| Modelo | [YOLOE-26x](https://github.com/simonll4/e-ovrt_media-plane/blob/main/configs/models/yoloe/yoloe-26x.yaml), con la imagen llevada a 640 píxeles |
+| Modelo | [YOLOE-26x](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/configs/models/yoloe/yoloe-26x.yaml), con la imagen llevada a 640 píxeles |
 | Umbrales de confianza | confianza 0,25 |
 | Qué se le pide | «person» · «helmet» · «vest» ([lista](../../../prompts/cr01_cr02_v2_short.yaml)) |
 | Reglas | Mirando la escena: [`cr01_cr02_v2`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2.yaml)<br>Siguiendo a cada persona: [`cr01_cr02_v2_subject`](https://github.com/Pandulc/e-ovrt_control-plane/blob/main/configs/patterns/cr01_cr02_v2_subject.yaml), con BoT-SORT |

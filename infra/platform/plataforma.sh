@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Plataforma E-OVRT: levanta lo que falte y verifica que todo este listo para ejecutar
+# Plataforma E-OVRT-VDP: levanta lo que falte y verifica que todo este listo para ejecutar
 # cualquier cosa en ella (corridas, experimentos, la demo, la evidencia).
 #
 #   infra/platform/plataforma.sh [up]            asegura la plataforma (default)

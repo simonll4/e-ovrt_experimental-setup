@@ -1,4 +1,4 @@
-# e-ovrt_experimental-setup
+# e-ovrt-vdp-experimental-setup
 
 **Los experimentos y sus resultados, la consola web que los muestra y el despliegue de la plataforma completa.**
 
@@ -28,10 +28,10 @@ mensajes. No detecta ni decide alertas: eso lo hacen los otros repositorios.
 | Repositorio | Qué hace | Puerto |
 |---|---|---|
 | [e-ovrt-vdp](https://github.com/simonll4/e-ovrt-vdp) | La portada: qué es el proyecto, cómo funciona y qué resultados dio | — |
-| [e-ovrt_media-plane](https://github.com/simonll4/e-ovrt_media-plane) | Plano de medios: recibe video o imágenes y detecta personas, cascos y chalecos | `:8080` |
+| [e-ovrt-vdp-media-plane](https://github.com/simonll4/e-ovrt-vdp-media-plane) | Plano de medios: recibe video o imágenes y detecta personas, cascos y chalecos | `:8080` |
 | [e-ovrt_control-plane](https://github.com/Pandulc/e-ovrt_control-plane) | Plano de control: aplica las reglas y confirma la alerta cuando la falta se sostiene | `:8081` |
-| [e-ovrt_alert-distribution](https://github.com/simonll4/e-ovrt_alert-distribution) | Distribución: entrega cada alerta confirmada por MQTT | `:8082` |
-| **[e-ovrt_experimental-setup](https://github.com/simonll4/e-ovrt_experimental-setup)** | **Experimentos, resultados, consola web y despliegue de la plataforma completa** ← este repositorio | `:8090` |
+| [e-ovrt-vdp-alert-distribution](https://github.com/simonll4/e-ovrt-vdp-alert-distribution) | Distribución: entrega cada alerta confirmada por MQTT | `:8082` |
+| **[e-ovrt-vdp-experimental-setup](https://github.com/simonll4/e-ovrt-vdp-experimental-setup)** | **Experimentos, resultados, consola web y despliegue de la plataforma completa** ← este repositorio | `:8090` |
 | [e-ovrt_datasets](https://github.com/Pandulc/e-ovrt_datasets) | Datos: bancos de evaluación, anotaciones de referencia y los scripts que los arman | — |
 
 ## Probarlo
@@ -42,9 +42,9 @@ hace falta: en lugar de `python3.11 -m venv .venv`, `uv venv --python 3.11 --see
 
 ```bash
 mkdir e-ovrt && cd e-ovrt
-git clone https://github.com/simonll4/e-ovrt_experimental-setup.git
+git clone https://github.com/simonll4/e-ovrt-vdp-experimental-setup.git e-ovrt_experimental-setup
 git clone https://github.com/Pandulc/e-ovrt_control-plane.git
-git clone https://github.com/simonll4/e-ovrt_alert-distribution.git
+git clone https://github.com/simonll4/e-ovrt-vdp-alert-distribution.git e-ovrt_alert-distribution
 git clone https://github.com/Pandulc/e-ovrt_datasets.git      # qué se esperaba en cada video: la consola lo muestra
 cd e-ovrt_experimental-setup
 
