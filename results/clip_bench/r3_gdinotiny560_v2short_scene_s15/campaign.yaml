@@ -1,3 +1,6 @@
+# ✎ 2026-12-29 — precisión: los 3,75-4,42 fps que cita la descripción se midieron en una rama con una mejora (F-RT5) que
+# no se integró a la plataforma, y dividen por la corrida entera. La cadencia de esta campaña vale como «uno de cada N
+# cuadros», no como el techo de la plataforma. Los resultados no cambian.
 schema_version: clip_campaign.v1
 campaign_id: r3_gdinotiny560_v2short_scene_s15
 date: '2026-08-05'
