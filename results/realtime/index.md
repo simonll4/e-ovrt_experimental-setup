@@ -151,6 +151,9 @@ Gate de personas **en la cámara** (OAK-D, blob `person-detection-retail-0013`),
 fail-open estructural: A/B real con GDINO da **87% de drop on-device**. Solo aplica a
 `source.type = oak_d`.
 
+✎ 2026-12-31: **es experimental y ningún resultado lo usa.** Se probó un solo día (15 de julio). Las dos corridas no son
+comparables, y el 87 % (206 de 236 cuadros) no dice si descartó bien: no se midió cuántas personas deja de ver.
+
 ## 4. Calidad bajo restricción de tiempo real (doc 96 — el plano que faltaba)
 
 Hasta 2026-08-05 los tres planos anteriores estaban medidos pero **ninguna métrica de

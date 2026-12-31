@@ -162,7 +162,7 @@ Las otras 52 se hicieron como estaban escritas. A estas tres les faltó una part
 
 | Prueba | Qué faltó | Por qué |
 |---|---|---|
-| [RT-03](gen2/RT-03/README.md) | La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. | En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema. |
+| [RT-03](gen2/RT-03/README.md) | La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. | En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema. El detector tampoco aprovecharía esa resolución, porque reduce cada cuadro a 560 píxeles de ancho. |
 | [RT-05](gen2/RT-05/README.md) | Son 19 tomas de las 24 previstas. De las 8 combinaciones de modelo y cámara, 5 tienen las 3 tomas; Grounding DINO base a 15 cuadros por segundo y YOLOE-26x en las dos velocidades quedaron con una o dos. | Faltaba tiempo, y el equipo recortó donde daba el resultado por decidido. Es un recorte hecho mirando resultados: por eso esas tres combinaciones no se leen como un resultado propio. El cierre firmado menciona solo lo segundo; lo del tiempo consta en las notas de ese día. |
 | [RT-09](gen2/RT-09/README.md) | La otra frase para el chaleco («reflective vest») con la remera negra. | La falla con la remera negra ya estaba documentada, y esa frase había dado peor con la blanca. Con la negra no se midió en vivo. |
 

@@ -10,7 +10,7 @@
 
 **Qué se concluye.** A ese ritmo el análisis sigue a la cámara. En una de las tres tomas se atrasó durante unos 12 segundos, descartó 6 cuadros y se recuperó solo.
 
-**Qué faltó.** La prueba quedó parcial. La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema.
+**Qué faltó.** La prueba quedó parcial. La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla. En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema. El detector tampoco aprovecharía esa resolución, porque reduce cada cuadro a 560 píxeles de ancho.
 
 ## Los números
 

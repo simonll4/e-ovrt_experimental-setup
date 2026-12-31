@@ -284,11 +284,12 @@ Por qué:
   507 Mbit/s a Windows nativo (1080p a 20 fps) y ~190 Mbit/s al contenedor (7.6 fps);
   con `--network host` da lo mismo. 1080p@30 en NV12 pide ~750 Mbit/s: unos seis cuadros
   quedan siempre en la fila y llegan con ~1 s de atraso. 960x540@5 son ~31 Mbit/s.
-- **La causa no está aislada, y no es WSL en general.** En la PC de desarrollo, con WSL en modo
-  espejo y sin contenedores, la misma cámara entregó ~730 Mbit/s a 1080p@30. Lo más probable es
-  la red de Docker Desktop: `--network host` no la descarta, porque ahí el contenedor tampoco
-  accede directo a las placas de Windows. Para separarlo, correr la prueba de abajo en Ubuntu, sin
-  contenedor. En otro equipo, medir antes de asumir este número.
+- **La causa no está aislada, y no es la placa ni WSL en general.** En esa misma notebook Windows
+  recibe 507, y en la PC de desarrollo, con WSL en modo espejo y sin contenedores, la misma cámara
+  entregó ~730 Mbit/s a 1080p@30. Lo más probable es la red de Docker Desktop: `--network host` no
+  la descarta, porque ahí el contenedor tampoco accede directo a las placas de Windows. Para
+  separarlo, correr la prueba de abajo en Ubuntu, sin contenedor. En otro equipo, medir antes de
+  asumir este número.
 - **Mandar más cuadros de los que el modelo procesa no suma:** en vivo el productor lee
   y prepara cada cuadro aunque después se descarte, y lo que sobra espera en la cola. Con
   gdino-tiny-560 (~150 ms por cuadro) el techo es ~6 cuadros/s; a 5 fps se procesan todos
@@ -296,7 +297,8 @@ Por qué:
   G2A. **Para otro modelo, ajustar `fps` a su ritmo:** más bajo para gdino-base, más
   alto para los YOLOE chicos.
 - **No se pierde resolución útil:** gdino-560 reescala a 560 px de lado largo, así que
-  960x540 y 1080p le llegan igual (560x315). 960 en vez de 640 deja margen para las
+  960x540 y 1080p le llegan igual (560x315). Por eso se baja la resolución en vez de comprimir
+  para mantener 1080p: serían píxeles que el modelo descarta. 960 en vez de 640 deja margen para las
   variantes gdino de 800 px y para la vista previa. La confianza de `person` con persona
   en cuadro fue 0.78 (960x540) contra 0.77 (1080p).
 - **Con batería todo empeora:** la primera corrida a 1080p@30 dio 330 ms de inferencia a
@@ -321,8 +323,8 @@ docker compose run --rm --no-deps -v "$PWD/oakd_throughput.py:/tmp/t.py:ro" mp-m
   python3.11 /tmp/t.py 169.254.31.137 <fps> 1 <divisor isp> 12   # p. ej. 5 1 2
 ```
 
-Corre igual con Python en Windows (`depthai==2.32.0.0`, `numpy`, `opencv-python-headless`)
-para comparar contra el nativo.
+Corre igual sin contenedor, con Python en Windows o en Ubuntu (`depthai==2.32.0.0`, `numpy`,
+`opencv-python-headless`), para comparar.
 
 ---
 
@@ -417,7 +419,7 @@ respondiendo al ping: ahí depthai falla con `Failed to find device after bootin
 
 ## Lo que no anda igual en Docker
 
-- **El filtro previo en la cámara (EN-2; opcional, apagado por defecto):** dentro del contenedor la ruta
+- **El filtro previo en la cámara (EN-2; experimental, apagado por defecto; ningún resultado lo usa):** dentro del contenedor la ruta
   relativa de `prefilter.model_blob` se resuelve contra el directorio del paquete
   instalado y no encuentra el archivo. Si se activa, hay que pasar la absoluta
   `/app/models/edge/person-detection-retail-0013_6shave.blob` (los modelos se montan en

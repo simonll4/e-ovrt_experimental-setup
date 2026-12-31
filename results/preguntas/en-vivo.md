@@ -29,11 +29,13 @@ Mirar menos cuadros cuesta. Con unos 4 por segundo, un ritmo parecido al de la c
 | De la captura al resultado, por cuadro | p95 en la prueba de demoras: 495 ms · p95 en las tomas del guion: 288 ms | [RT-03](../gen2/RT-03/README.md) [RT-04](../gen2/RT-04/README.md) |
 | Cuadros analizados por segundo, con la cámara a 5 | FPS efectivos: 5,00 · descartados: 0 | [RT-04](../gen2/RT-04/README.md) |
 | Cuadros analizados por segundo, con la cámara IP | Video secundario (de 10): 6,93 · descartados: 684 · video principal (de 15): 6,52 · descartados: 613 | [RT-06](../gen2/RT-06/README.md) |
-| Hasta la alerta en vivo, sin casco | Desde que se le pide la acción, con la OAK-D: 6,2 s · con la cámara IP, video secundario: 7,6 s · principal: 6,9 s | [RT-04](../gen2/RT-04/README.md) [RT-06](../gen2/RT-06/README.md) |
-| Hasta la alerta en vivo, sin chaleco | Desde que se le pide la acción, con la OAK-D: 13,2 s · con la cámara IP, video secundario: 10,8 s · principal: 10,4 s | [RT-04](../gen2/RT-04/README.md) [RT-06](../gen2/RT-06/README.md) |
+| Hasta la alerta en vivo, sin casco | Desde que se le pide la acción, con la OAK-D: 6,2 s · con la cámara IP, video secundario*: 7,6 s · principal*: 6,9 s | [RT-04](../gen2/RT-04/README.md) [RT-06](../gen2/RT-06/README.md) |
+| Hasta la alerta en vivo, sin chaleco | Desde que se le pide la acción, con la OAK-D: 13,2 s · con la cámara IP, video secundario*: 10,8 s · principal*: 10,4 s | [RT-04](../gen2/RT-04/README.md) [RT-06](../gen2/RT-06/README.md) |
 | De la alerta a la entrega del aviso | p95: 22,9 ms · en vivo, la más lenta de las 16: 15,9 ms | [DIST-01](../gen2/DIST-01/README.md) [RT-04](../gen2/RT-04/README.md) |
 
 Cada tramo se midió con su propio reloj, así que sus demoras no se suman. En vivo la alerta se cuenta desde que se le pide la acción a la persona, con lo que tarda en hacerla. La demora por cuadro es de tres tomas ([RT-03](../gen2/RT-03/README.md)). En una hubo unos 12 segundos en que todo tardó más, y no se encontró la causa; sin esa toma, 95 de cada 100 cuadros están listos en unos 0,3 segundos, como en las tomas del guion. Los tiempos sin chaleco salen de muy pocos avisos: 2 con la OAK-D y 3 con la cámara IP.
+
+\* **Con la cámara IP, el tiempo hasta la alerta incluye una demora fija:** al descomprimir el video, el programa que lo lee retiene unos 11 cuadros, alrededor de 1,1 segundos con el video secundario y 0,7 con el principal ([RT-06](../gen2/RT-06/README.md)). Se encontró después de las pruebas.
 
 ## Los cuatro modelos en vivo
 

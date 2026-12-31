@@ -543,8 +543,8 @@ def pagina_de_pregunta(ev: Evidencia, qid: str) -> str:
         filas = [[ev.rotulo(f["nombre"]), *(ev.rotulo(" · ".join(cifra_de_tabla(c) for c in celda or []) or "—") for celda in f["celdas"]),
                   enlaces(f["pruebas"], base)] for f in tb["filas"]]
         partes.append(tabla(["", *(ev.rotulo(c) for c in tb["columnas"]), "Prueba"], filas))
-        if nota := (t.get("notas") or {}).get(i):
-            partes.append(ev.texto(nota, base))
+        nota = (t.get("notas") or {}).get(i) or []
+        partes += [ev.texto(parrafo, base) for parrafo in ([nota] if isinstance(nota, str) else nota)]
     partes += ["## Las pruebas de esta pregunta", tabla_de_pruebas(ev, qid, base),
                "## Qué no dicen estos resultados", "\n".join(f"- {ev.texto(x, base)}" for x in t["limites"])]
     orden = list(ev.preguntas)

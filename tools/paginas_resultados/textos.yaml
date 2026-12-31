@@ -295,11 +295,15 @@ preguntas:
         a {DEN-01:f1|3}. Lo que se pierde es la falta de chaleco: de {ALR-01:cr02_episodios} episodios se detectan 2, contra
         {ALR-01:cr02_aciertos} con todos los cuadros. La falta de casco se mantiene (23 de {ALR-01:cr01_episodios}, contra {ALR-01:cr01_aciertos}). Con uno por segundo la pérdida es grande en las dos, y el F1 baja a {DEN-05:f1|3}.
     notas:
-      0: >-
-        Cada tramo se midió con su propio reloj, así que sus demoras no se suman. En vivo la alerta se cuenta desde que se le pide la acción a
-        la persona, con lo que tarda en hacerla. La demora por cuadro es de tres tomas ([[RT-03]]). En una hubo unos 12 segundos en que todo tardó más,
-        y no se encontró la causa; sin esa toma, 95 de cada 100 cuadros están listos en unos 0,3 segundos, como en las tomas del guion.
-        Los tiempos sin chaleco salen de muy pocos avisos: {RT-04:cr02_ok} con la OAK-D y {RT-06:cr02_ok} con la cámara IP.
+      0:
+        - >-
+          Cada tramo se midió con su propio reloj, así que sus demoras no se suman. En vivo la alerta se cuenta desde que se le pide la acción a
+          la persona, con lo que tarda en hacerla. La demora por cuadro es de tres tomas ([[RT-03]]). En una hubo unos 12 segundos en que todo tardó más,
+          y no se encontró la causa; sin esa toma, 95 de cada 100 cuadros están listos en unos 0,3 segundos, como en las tomas del guion.
+          Los tiempos sin chaleco salen de muy pocos avisos: {RT-04:cr02_ok} con la OAK-D y {RT-06:cr02_ok} con la cámara IP.
+        - >-
+          \* **Con la cámara IP, el tiempo hasta la alerta incluye una demora fija:** al descomprimir el video, el programa que lo lee retiene unos 11
+          cuadros, alrededor de 1,1 segundos con el video secundario y 0,7 con el principal ([[RT-06]]). Se encontró después de las pruebas.
       1: >-
         El mismo guion con cada modelo, una persona cerca de la cámara. Lo que la tabla muestra bien es la velocidad: con la cámara a 15 cuadros por
         segundo, solo los dos YOLOE siguen el ritmo. Los aciertos son pocas tomas y no ordenan los modelos; en los clips del rodaje el orden es otro.
@@ -637,7 +641,7 @@ pruebas:
     dio: "En 95 de cada 100 cuadros, {vidrio_a_resultado_p95_ms|0} milésimas de segundo o menos, y se analizan {fps_efectivos|2} de los 5 cuadros por segundo de la cámara."
     concluye: A ese ritmo el análisis sigue a la cámara. En una de las tres tomas se atrasó durante unos 12 segundos, descartó 6 cuadros y se recuperó solo.
     falto: "La configuración de 1080p a 30 cuadros por segundo: se retiró sin correrla."
-    falto_por: En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema.
+    falto_por: En ese equipo, a la plataforma le llegan menos de 200 megabits por segundo de la cámara, y esa configuración necesita unos 750. Se habría medido la conexión, no el sistema. El detector tampoco aprovecharía esa resolución, porque reduce cada cuadro a 560 píxeles de ancho.
     con: La cámara OAK-D a 960×540 y 5 cuadros por segundo, el perfil operativo y personas en cuadro.
     nota: >-
       La segunda toma tuvo unos 12 segundos en que todo tardó más, y no se encontró la causa. Las otras dos se parecen a las tomas del guion de
@@ -675,7 +679,11 @@ pruebas:
     concluye: La cadena funciona también con una cámara IP, cambiando solo la configuración. Son 8 tomas, que no alcanzan para comparar las dos cámaras. Esta entrega más cuadros de los que se analizan, y los que sobran se descartan.
     con: Una cámara IP conectada por red, con tres escenas del guion, en sus dos calidades de video.
     esperaba: "Lo mismo que con la OAK-D en esas escenas: aviso sin casco y sin chaleco, y ninguno con todo puesto. Se cumplió en 7 de 8 tomas."
-    nota: Con esta cámara no se puede medir la demora desde la captura, porque su video no trae la hora de cada cuadro.
+    nota: &demora_camara_ip >-
+      **Al G2A de esta tabla le falta una demora.** Al descomprimir el video de esta cámara, el programa que lo lee retiene unos 11 cuadros:
+      alrededor de 1,1 segundos con el video secundario y 0,7 con el principal. El tiempo de la acción a la alerta sí la incluye. Se encontró
+      después de las pruebas ([cómo se calculó y cómo evitarla](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/docs/usage.md#la-fuente)).
+      La demora completa desde la captura no se puede medir: el video no trae la hora de cada cuadro.
   RT-07:
     pregunta: ¿Reconoce un chaleco distinto, amarillo y sin bandas reflectantes?
     dio: "Puesto, sí: el detector lo marcó en casi todos los cuadros y con confianza alta. Pero al sacárselo no avisó en ninguna de las {cr02_de} tomas donde correspondía. En total, {tomas_como_se_esperaba} como el guion."
@@ -692,6 +700,7 @@ pruebas:
     concluye: "Con la misma remera, la falla se repite con otra cámara: no es de una sola. No separa cuánto pesan la ropa, el modelo y el encuadre."
     con: La cámara IP, el perfil operativo y el mismo chaleco amarillo.
     esperaba: Lo mismo que en RT-07 si el efecto era de la prenda.
+    nota: *demora_camara_ip
   RT-09:
     pregunta: ¿De qué depende que siga viendo un chaleco que la persona ya se sacó?
     dio: >-

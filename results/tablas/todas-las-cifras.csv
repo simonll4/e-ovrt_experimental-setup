@@ -851,7 +851,7 @@ RT-06,,"Sin chaleco: de la acción a la alerta confirmada (mediana), video secun
 RT-06,,"De la alerta confirmada a la entrega del aviso, p95, video secundario",15.5,ms
 RT-06,,"Cuadros analizados por segundo, entre el primer y el último cuadro, video secundario",6.93,fps
 RT-06,,"Cuadros descartados (la cámara entregó más de los que se procesaron), video secundario",684,
-RT-06,,"G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps), video secundario",361.098,ms
+RT-06,,"G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps), video secundario, sin la demora al descomprimir (unos 1,1 s)",361.098,ms
 RT-06,,"Tomas como el guion, mirando la escena, video principal",2 de 2,
 RT-06,,"Las mismas tomas, siguiendo a cada persona, video principal",2 de 2,
 RT-06,,"Alertas antes de la acción (el guion no había abierto la infracción), video principal",0,
@@ -860,7 +860,7 @@ RT-06,,"Sin chaleco: de la acción a la alerta confirmada (mediana), video princ
 RT-06,,"De la alerta confirmada a la entrega del aviso, p95, video principal",14.9,ms
 RT-06,,"Cuadros analizados por segundo, entre el primer y el último cuadro, video principal",6.52,fps
 RT-06,,"Cuadros descartados (la cámara entregó más de los que se procesaron), video principal",613,
-RT-06,,"G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps), video principal",328.544,ms
+RT-06,,"G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps), video principal, sin la demora al descomprimir (unos 0,7 s)",328.544,ms
 RT-07,,"Tomas como el guion, mirando la escena",2 de 9,
 RT-07,,"Las mismas tomas, siguiendo a cada persona",2 de 9,
 RT-07,,Alertas antes de la acción (el guion no había abierto la infracción),0,
@@ -876,7 +876,7 @@ RT-08,,"Sin casco: de la acción a la alerta confirmada (mediana), video secunda
 RT-08,,"De la alerta confirmada a la entrega del aviso, p95, video secundario",15.8,ms
 RT-08,,"Cuadros analizados por segundo, entre el primer y el último cuadro, video secundario",7.03,fps
 RT-08,,"Cuadros descartados (la cámara entregó más de los que se procesaron), video secundario",466,
-RT-08,,"G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps), video secundario",357.961,ms
+RT-08,,"G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps), video secundario, sin la demora al descomprimir (unos 1,1 s)",357.961,ms
 RT-08,,"Tomas como el guion, mirando la escena, video principal",1 de 2,
 RT-08,,"Las mismas tomas, siguiendo a cada persona, video principal",1 de 2,
 RT-08,,"Alertas antes de la acción (el guion no había abierto la infracción), video principal",0,
@@ -884,7 +884,7 @@ RT-08,,"Sin casco: de la acción a la alerta confirmada (mediana), video princip
 RT-08,,"De la alerta confirmada a la entrega del aviso, p95, video principal",14.5,ms
 RT-08,,"Cuadros analizados por segundo, entre el primer y el último cuadro, video principal",6.5,fps
 RT-08,,"Cuadros descartados (la cámara entregó más de los que se procesaron), video principal",615,
-RT-08,,"G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps), video principal",334.513,ms
+RT-08,,"G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps), video principal, sin la demora al descomprimir (unos 0,7 s)",334.513,ms
 RT-09,,"Sin chaleco como el guion — P2, frases del perfil operativo con Grounding DINO base, remera negra lisa",2 de 2,
 RT-09,,"Fracción de cuadros en que el detector ve un chaleco en el torso (mediana) — P2, frases del perfil operativo con Grounding DINO base, remera negra lisa",0.0,
 RT-09,,"Racha más larga en que el detector ve un chaleco — P2, frases del perfil operativo con Grounding DINO base, remera negra lisa",0.19,s

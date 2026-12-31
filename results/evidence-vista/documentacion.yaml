@@ -120,7 +120,7 @@ metodo:
     hizo: >
       Se repitió el banco con menos fotogramas por segundo, a tres densidades, y
       se corrió el rodaje en vivo con la plataforma en contenedores: con la
-      OAK-D, con la cámara IP y con varios motores. La entrega por MQTT se midió
+      OAK-D, con la cámara IP y con varios modelos. La entrega por MQTT se midió
       aparte, como el tramo aparte que es.
     porque: >
       Offline se procesa cada fotograma; en vivo no. Una ganancia que se evapora

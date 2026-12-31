@@ -30,7 +30,7 @@
 | De la alerta confirmada a la entrega del aviso, la más lenta de 6, video secundario | 15,5 ms |
 | Cuadros analizados por segundo, entre el primer y el último cuadro, video secundario | 6,93 fps |
 | Cuadros descartados (la cámara entregó más de los que se procesaron), video secundario | 684 |
-| G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps), video secundario | 361,1 ms |
+| G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps), video secundario, sin la demora al descomprimir (unos 1,1 s) | 361,1 ms |
 | Tomas como el guion, mirando la escena, video principal | 2 de 2 |
 | Las mismas tomas, siguiendo a cada persona, video principal | 2 de 2 |
 | Alertas antes de la acción (el guion no había abierto la infracción), video principal | 0 |
@@ -39,9 +39,9 @@
 | De la alerta confirmada a la entrega del aviso, la más lenta de 2, video principal | 14,9 ms |
 | Cuadros analizados por segundo, entre el primer y el último cuadro, video principal | 6,52 fps |
 | Cuadros descartados (la cámara entregó más de los que se procesaron), video principal | 613 |
-| G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps), video principal | 328,5 ms |
+| G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps), video principal, sin la demora al descomprimir (unos 0,7 s) | 328,5 ms |
 
-Con esta cámara no se puede medir la demora desde la captura, porque su video no trae la hora de cada cuadro.
+**Al G2A de esta tabla le falta una demora.** Al descomprimir el video de esta cámara, el programa que lo lee retiene unos 11 cuadros: alrededor de 1,1 segundos con el video secundario y 0,7 con el principal. El tiempo de la acción a la alerta sí la incluye. Se encontró después de las pruebas ([cómo se calculó y cómo evitarla](https://github.com/simonll4/e-ovrt-vdp-media-plane/blob/main/docs/usage.md#la-fuente)). La demora completa desde la captura no se puede medir: el video no trae la hora de cada cuadro.
 
 ## Cómo se hizo
 

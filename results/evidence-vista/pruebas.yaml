@@ -345,8 +345,8 @@ pruebas:
     pregunta: en-vivo
     que_midio: "Si tres escenas del rodaje guionado se comportan como su guion con la cámara IP en lugar de la OAK-D, en sus dos configuraciones."
     cifras:
-      "g2a_p95_ms_secundario": "G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps) — stream secundario"
-      "g2a_p95_ms_principal": "G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps) — stream principal"
+      "g2a_p95_ms_secundario": "G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps) — stream secundario, sin la demora al descomprimir (unos 1,1 s)"
+      "g2a_p95_ms_principal": "G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps) — stream principal, sin la demora al descomprimir (unos 0,7 s)"
   RT-07:
     pregunta: en-vivo
     que_midio: "Si el sistema reconoce un chaleco distinto, amarillo y sin bandas reflectantes, y alerta cuando la persona se lo saca."
@@ -354,8 +354,8 @@ pruebas:
     pregunta: en-vivo
     que_midio: "Si el sistema reconoce el chaleco amarillo sin bandas reflectantes con la cámara IP en lugar de la OAK-D, y alerta cuando la persona se lo saca."
     cifras:
-      "g2a_p95_ms_secundario": "G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps) — stream secundario"
-      "g2a_p95_ms_principal": "G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps) — stream principal"
+      "g2a_p95_ms_secundario": "G2A (latencia por cuadro), p95 (cámara IP, 768×432 a 10 fps) — stream secundario, sin la demora al descomprimir (unos 1,1 s)"
+      "g2a_p95_ms_principal": "G2A (latencia por cuadro), p95 (cámara IP, 1920×1080 a 15 fps) — stream principal, sin la demora al descomprimir (unos 0,7 s)"
   RT-09:
     pregunta: en-vivo
     que_midio: "Con qué prenda debajo del chaleco el sistema deja de ver un chaleco falso al sacárselo, y si cambiar la frase del chaleco lo resuelve."

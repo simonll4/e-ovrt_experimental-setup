@@ -481,14 +481,14 @@ preguntas:
             prueba: RT-04
             celdas:
               - - {etiqueta: de la consigna a la alerta con la OAK-D, prueba: RT-04, clave: cr01_accion_a_alerta_s, decimales: 1}
-                - {etiqueta: cámara IP secundario, prueba: RT-06, clave: cr01_accion_a_alerta_s_secundario, decimales: 1}
-                - {etiqueta: principal, prueba: RT-06, clave: cr01_accion_a_alerta_s_principal, decimales: 1}
+                - {etiqueta: cámara IP secundario*, prueba: RT-06, clave: cr01_accion_a_alerta_s_secundario, decimales: 1}
+                - {etiqueta: principal*, prueba: RT-06, clave: cr01_accion_a_alerta_s_principal, decimales: 1}
           - nombre: "Alerta: CR-02 en vivo"
             prueba: RT-04
             celdas:
               - - {etiqueta: de la consigna a la alerta con la OAK-D, prueba: RT-04, clave: cr02_accion_a_alerta_s, decimales: 1}
-                - {etiqueta: cámara IP secundario, prueba: RT-06, clave: cr02_accion_a_alerta_s_secundario, decimales: 1}
-                - {etiqueta: principal, prueba: RT-06, clave: cr02_accion_a_alerta_s_principal, decimales: 1}
+                - {etiqueta: cámara IP secundario*, prueba: RT-06, clave: cr02_accion_a_alerta_s_secundario, decimales: 1}
+                - {etiqueta: principal*, prueba: RT-06, clave: cr02_accion_a_alerta_s_principal, decimales: 1}
           - nombre: "Canal: bus de alertas a confirmación del canal"
             prueba: DIST-01
             celdas:
@@ -497,7 +497,9 @@ preguntas:
         nota: >-
           Los tramos tienen relojes distintos y sus percentiles no se suman. Las alertas en vivo se
           miden desde la consigna que le pide la acción a la persona, con su reacción incluida, no desde
-          la primera evidencia.
+          la primera evidencia. * Con la cámara IP, ese tiempo incluye una demora fija: al descomprimir el
+          video, el programa que lo lee retiene unos cuadros, alrededor de un segundo con el stream
+          secundario y algo menos con el principal. El G2A no la cuenta. Se encontró después de las pruebas.
       # RT-05: los cuatro perfiles en vivo, con la OAK-D a 960×540 y una persona de cerca (docs: operacion/149).
       - titulo: Los cuatro perfiles en vivo
         informe: "§17.5.5"
